@@ -1,0 +1,224 @@
+{
+ "projectDir": "..",
+ "pages": [
+  "00_economic_models.html",
+  "01_consumer_choice.html",
+  "02_producer_choice.html",
+  "03_market_power.html",
+  "03m_midterm_review.html",
+  "04_game_theory.html",
+  "05_general_equilibrium.html",
+  "06_welfare_policy.html",
+  "07_information.html",
+  "07f_final_review.html",
+  "index.html",
+  "practice/index.html",
+  "tower.html",
+  "v2/01_technology.html",
+  "v2/02_profit_maximization.html",
+  "v2/03_profit_function.html",
+  "v2/04_cost_minimization.html",
+  "v2/05_cost_function.html",
+  "v2/06_duality.html",
+  "v2/07_utility_maximization.html",
+  "v2/08_choice.html",
+  "v2/09_demand.html",
+  "v2/10_consumer_surplus.html",
+  "v2/11_uncertainty.html",
+  "v2/12_econometrics.html",
+  "v2/13_competitive_markets.html",
+  "v2/14_monopoly.html",
+  "v2/15_game_theory.html",
+  "v2/16_oligopoly.html",
+  "v2/17_exchange.html",
+  "v2/18_production.html",
+  "v2/19_time.html",
+  "v2/20_asset_markets.html",
+  "v2/21_equilibrium_analysis.html",
+  "v2/22_welfare.html",
+  "v2/23_public_goods.html",
+  "v2/24_externalities.html",
+  "v2/25_information.html",
+  "v2/26_mathematics.html",
+  "v2/27_optimization.html",
+  "v2/index.html",
+  "v2/practice/index.html",
+  "v2/r1_producer_review.html",
+  "v2/r2_consumer_review.html",
+  "v2/r3_market_review.html",
+  "v2/r4_equilibrium_review.html",
+  "v2/r5_welfare_review.html",
+  "v2/terms.html",
+  "v2/tower.html"
+ ],
+ "distDir": "dist",
+ "layout": "suffix",
+ "langs": [
+  "en",
+  "zh",
+  "ja",
+  "ru",
+  "uz",
+  "vi"
+ ],
+ "runner": "api",
+ "bundleMaxTokens": 20000,
+ "tokensPerChar": 0.9,
+ "inlineRules": true,
+ "hintMaxLen": 20,
+ "hintChars": 30,
+ "metaFields": [
+  "title",
+  "series",
+  "suggestedCitation",
+  "todo"
+ ],
+ "dataBlocks": {
+  "kg": "kg-raw",
+  "meta": "page-meta"
+ },
+ "skipJsonIds": [
+  "kg-ld",
+  "refs-csl"
+ ],
+ "skipStrings": [
+  "한국어"
+ ],
+ "skipCallArgs": [],
+ "skipVars": [],
+ "codeTypes": [
+  "text/plain"
+ ],
+ "codeRunTimeout": 120,
+ "switcher": true,
+ "autoRedirect": true,
+ "hreflang": true,
+ "htmlLang": {
+  "zh": "zh-CN"
+ },
+ "langStorageKey": "micro_economics_lang",
+ "menuSelect": true,
+ "banner": true,
+ "switcherHosts": [
+  [
+   "#langSw",
+   "append"
+  ],
+  [
+   "nav.top .brand",
+   "after"
+  ],
+  [
+   "nav .in",
+   "append"
+  ],
+  [
+   "nav",
+   "append"
+  ]
+ ],
+ "switcherExistsMarkers": [
+  "i18n:switcher",
+  "s.id='langSel'"
+ ],
+ "fontSelector": "body,button,input,select,textarea",
+ "fontVars": [],
+ "cssVarFallback": {
+  "vi": {
+   "--px": "\"IBM Plex Sans\""
+  }
+ },
+ "fonts": {
+  "en": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",\"IBM Plex Sans KR\",system-ui,sans-serif"
+  },
+  "ru": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "uz": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "vi": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "zh": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans SC\",system-ui,sans-serif"
+  },
+  "ja": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans JP\",system-ui,sans-serif"
+  }
+ },
+ "postReplace": {
+  "en": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ]
+  ],
+  "ru": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "uz": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "vi": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "zh": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans SC\","
+   ]
+  ],
+  "ja": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans JP\","
+   ]
+  ]
+ },
+ "postReplaceRegex": {},
+ "ccDeed": {
+  "en": "deed.en",
+  "zh": "deed.zh-hans",
+  "ja": "deed.ja",
+  "uz": "deed.en",
+  "ru": "deed.ru",
+  "vi": "deed.vi"
+ },
+ "models": {
+  "en": "haiku",
+  "zh": "haiku",
+  "ja": "haiku",
+  "ru": "sonnet",
+  "uz": "sonnet",
+  "vi": "sonnet",
+  "retry": "한 단계 위"
+ },
+ "apiModels": {
+  "haiku": "claude-haiku-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "opus": "claude-opus-5-5"
+ },
+ "apiMaxTokens": 32000,
+ "apiBatch": true,
+ "readme": "README.md",
+ "readmeLangSection": true,
+ "readmeIndex": "index.html",
+ "siteUrl": "https://adminmrobo.github.io/micro_economics/"
+}

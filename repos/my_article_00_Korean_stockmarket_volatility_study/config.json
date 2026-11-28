@@ -1,0 +1,199 @@
+{
+ "projectDir": "..",
+ "pages": [
+  "ch1/1-1_time-series.html",
+  "ch1/1-2_efficient-market.html",
+  "ch1/1-3_risk-measures.html",
+  "ch1/1-4_clustering-tests.html",
+  "ch1/1-5_arch-garch.html",
+  "ch1/1-6_asymmetry-decomposition.html",
+  "ch1/1-7_volatility-index.html",
+  "ch1/index.html",
+  "ch2/2-1_literature-map.html",
+  "ch2/2-2_sector-questions.html",
+  "ch2/2-3_research-model.html",
+  "ch2/2-4_periods-chow.html",
+  "ch2/2-5_descriptive-stats.html",
+  "ch2/2-6_independence-correlation.html",
+  "ch2/index.html",
+  "ch3/3-1_garch-m-risk-premium.html",
+  "ch3/3-2_volatility-decomposition.html",
+  "ch3/3-3_decomposition-check.html",
+  "ch3/3-4_sector-contribution.html",
+  "ch3/3-5_vkospi-return-effect.html",
+  "ch3/3-6_usdf-k200f.html",
+  "ch3/3-7_conclusion.html",
+  "ch3/index.html",
+  "index.html"
+ ],
+ "distDir": "dist",
+ "layout": "suffix",
+ "langs": [
+  "en",
+  "zh",
+  "ja",
+  "ru",
+  "uz",
+  "vi"
+ ],
+ "runner": "api",
+ "bundleMaxTokens": 20000,
+ "tokensPerChar": 0.9,
+ "inlineRules": true,
+ "hintMaxLen": 20,
+ "hintChars": 30,
+ "metaFields": [
+  "title",
+  "series",
+  "suggestedCitation",
+  "todo"
+ ],
+ "dataBlocks": {
+  "kg": "kg-raw",
+  "meta": "page-meta"
+ },
+ "skipJsonIds": [
+  "kg-ld",
+  "refs-csl"
+ ],
+ "skipStrings": [
+  "한국어"
+ ],
+ "skipCallArgs": [],
+ "skipVars": [],
+ "codeTypes": [
+  "text/plain"
+ ],
+ "codeRunTimeout": 120,
+ "switcher": true,
+ "autoRedirect": true,
+ "hreflang": true,
+ "htmlLang": {
+  "zh": "zh-CN"
+ },
+ "langStorageKey": "my_article_00_korean_sto_lang",
+ "menuSelect": true,
+ "banner": true,
+ "switcherHosts": [
+  [
+   "#langSw",
+   "append"
+  ],
+  [
+   "nav.top .brand",
+   "after"
+  ],
+  [
+   "nav .in",
+   "append"
+  ],
+  [
+   "nav",
+   "append"
+  ]
+ ],
+ "switcherExistsMarkers": [
+  "i18n:switcher",
+  "s.id='langSel'"
+ ],
+ "fontSelector": "body,button,input,select,textarea",
+ "fontVars": [],
+ "cssVarFallback": {
+  "vi": {
+   "--px": "\"IBM Plex Sans\""
+  }
+ },
+ "fonts": {
+  "en": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",\"IBM Plex Sans KR\",system-ui,sans-serif"
+  },
+  "ru": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "uz": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "vi": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "zh": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans SC\",system-ui,sans-serif"
+  },
+  "ja": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans JP\",system-ui,sans-serif"
+  }
+ },
+ "postReplace": {
+  "en": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ]
+  ],
+  "ru": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "uz": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "vi": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "zh": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans SC\","
+   ]
+  ],
+  "ja": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans JP\","
+   ]
+  ]
+ },
+ "postReplaceRegex": {},
+ "ccDeed": {
+  "en": "deed.en",
+  "zh": "deed.zh-hans",
+  "ja": "deed.ja",
+  "uz": "deed.en",
+  "ru": "deed.ru",
+  "vi": "deed.vi"
+ },
+ "models": {
+  "en": "haiku",
+  "zh": "haiku",
+  "ja": "haiku",
+  "ru": "sonnet",
+  "uz": "sonnet",
+  "vi": "sonnet",
+  "retry": "한 단계 위"
+ },
+ "apiModels": {
+  "haiku": "claude-haiku-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "opus": "claude-opus-5-5"
+ },
+ "apiMaxTokens": 32000,
+ "apiBatch": true,
+ "readme": "README.md",
+ "readmeLangSection": true,
+ "readmeIndex": "index.html",
+ "siteUrl": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/"
+}

@@ -1,0 +1,206 @@
+{
+ "projectDir": "..",
+ "pages": [
+  "01_open_sets.html",
+  "02_closed_sets_boundary.html",
+  "03_basis.html",
+  "04_discrete_vs_indiscrete.html",
+  "05_topology_as_table.html",
+  "06_connectedness.html",
+  "07_paths_in_punctured_plane.html",
+  "08_compactness.html",
+  "09_hausdorff_compact.html",
+  "10_smallest_neighborhoods.html",
+  "11_order_and_neighbor_matrix.html",
+  "12_pixel_paradox.html",
+  "13_khalimsky.html",
+  "14_groups_and_matrices.html",
+  "15_orbits_quotients.html",
+  "16_proper_actions.html",
+  "17_tiles_dirichlet.html",
+  "18_lattices_modular.html",
+  "19_covering_spaces.html",
+  "20_deck_galois.html",
+  "21_functors_adjunction.html",
+  "22_ultrafilters_stone_cech.html",
+  "23_extremal_profinite.html",
+  "24_final_review.html",
+  "25_why_discrete_data.html",
+  "26_image_medical.html",
+  "27_mesh_holes.html",
+  "28_sensor_network.html",
+  "29_tda_python.html",
+  "index.html",
+  "practice/index.html"
+ ],
+ "distDir": "dist",
+ "layout": "suffix",
+ "langs": [
+  "en",
+  "zh",
+  "ja",
+  "ru",
+  "uz",
+  "vi"
+ ],
+ "runner": "api",
+ "bundleMaxTokens": 20000,
+ "tokensPerChar": 0.9,
+ "inlineRules": true,
+ "hintMaxLen": 20,
+ "hintChars": 30,
+ "metaFields": [
+  "title",
+  "series",
+  "suggestedCitation",
+  "todo"
+ ],
+ "dataBlocks": {
+  "kg": "kg-raw",
+  "meta": "page-meta"
+ },
+ "skipJsonIds": [
+  "kg-ld",
+  "refs-csl"
+ ],
+ "skipStrings": [
+  "한국어"
+ ],
+ "skipCallArgs": [],
+ "skipVars": [],
+ "codeTypes": [
+  "text/plain"
+ ],
+ "codeRunTimeout": 120,
+ "switcher": true,
+ "autoRedirect": true,
+ "hreflang": true,
+ "htmlLang": {
+  "zh": "zh-CN"
+ },
+ "langStorageKey": "discrete_topology_lab_lang",
+ "menuSelect": true,
+ "banner": true,
+ "switcherHosts": [
+  [
+   "#langSw",
+   "append"
+  ],
+  [
+   "nav.top .brand",
+   "after"
+  ],
+  [
+   "nav .in",
+   "append"
+  ],
+  [
+   "nav",
+   "append"
+  ]
+ ],
+ "switcherExistsMarkers": [
+  "i18n:switcher",
+  "s.id='langSel'"
+ ],
+ "fontSelector": "body,button,input,select,textarea",
+ "fontVars": [],
+ "cssVarFallback": {
+  "vi": {
+   "--px": "\"IBM Plex Sans\""
+  }
+ },
+ "fonts": {
+  "en": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",\"IBM Plex Sans KR\",system-ui,sans-serif"
+  },
+  "ru": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "uz": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "vi": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "zh": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans SC\",system-ui,sans-serif"
+  },
+  "ja": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans JP\",system-ui,sans-serif"
+  }
+ },
+ "postReplace": {
+  "en": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ]
+  ],
+  "ru": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "uz": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "vi": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "zh": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans SC\","
+   ]
+  ],
+  "ja": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans JP\","
+   ]
+  ]
+ },
+ "postReplaceRegex": {},
+ "ccDeed": {
+  "en": "deed.en",
+  "zh": "deed.zh-hans",
+  "ja": "deed.ja",
+  "uz": "deed.en",
+  "ru": "deed.ru",
+  "vi": "deed.vi"
+ },
+ "models": {
+  "en": "haiku",
+  "zh": "haiku",
+  "ja": "haiku",
+  "ru": "sonnet",
+  "uz": "sonnet",
+  "vi": "sonnet",
+  "retry": "한 단계 위"
+ },
+ "apiModels": {
+  "haiku": "claude-haiku-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "opus": "claude-opus-5-5"
+ },
+ "apiMaxTokens": 32000,
+ "apiBatch": true,
+ "readme": "README.md",
+ "readmeLangSection": true,
+ "readmeIndex": "index.html",
+ "siteUrl": "https://adminmrobo.github.io/discrete_topology_lab/"
+}

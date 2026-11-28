@@ -1,0 +1,202 @@
+{
+ "projectDir": "..",
+ "pages": [
+  "01-1_ai_models.html",
+  "01-2_nl_data_features.html",
+  "01-3_business_cases.html",
+  "02-1_analysis_process.html",
+  "02-2_tools_environment.html",
+  "02-3_models_methods.html",
+  "03-1_morpheme_overview.html",
+  "03-2_english_nltk.html",
+  "03-3_korean_konlpy.html",
+  "04-1_embedding_overview.html",
+  "04-2_tf_idf.html",
+  "04-3_topic_lda.html",
+  "05_midterm_review.html",
+  "06-1_word2vec_overview.html",
+  "06-2_vector_visualization.html",
+  "06-3_similarity.html",
+  "07-1_nlp_ai_models.html",
+  "07-2_rnn_lstm.html",
+  "07-3_seq2seq.html",
+  "08-1_seq2seq_limits.html",
+  "08-2_attention.html",
+  "08-3_transformer.html",
+  "09-1_modern_lm_overview.html",
+  "09-2_transfer_prompt.html",
+  "09-3_llm_rag.html",
+  "10_final_review.html",
+  "index.html"
+ ],
+ "distDir": "dist",
+ "layout": "suffix",
+ "langs": [
+  "en",
+  "zh",
+  "ja",
+  "ru",
+  "uz",
+  "vi"
+ ],
+ "runner": "api",
+ "bundleMaxTokens": 20000,
+ "tokensPerChar": 0.9,
+ "inlineRules": true,
+ "hintMaxLen": 20,
+ "hintChars": 30,
+ "metaFields": [
+  "title",
+  "series",
+  "suggestedCitation",
+  "todo"
+ ],
+ "dataBlocks": {
+  "kg": "kg-raw",
+  "meta": "page-meta"
+ },
+ "skipJsonIds": [
+  "kg-ld",
+  "refs-csl"
+ ],
+ "skipStrings": [
+  "한국어"
+ ],
+ "skipCallArgs": [],
+ "skipVars": [],
+ "codeTypes": [
+  "text/plain"
+ ],
+ "codeRunTimeout": 120,
+ "switcher": true,
+ "autoRedirect": true,
+ "hreflang": true,
+ "htmlLang": {
+  "zh": "zh-CN"
+ },
+ "langStorageKey": "ai_nlp_data_analysis_lang",
+ "menuSelect": true,
+ "banner": true,
+ "switcherHosts": [
+  [
+   "#langSw",
+   "append"
+  ],
+  [
+   "nav.top .brand",
+   "after"
+  ],
+  [
+   "nav .in",
+   "append"
+  ],
+  [
+   "nav",
+   "append"
+  ]
+ ],
+ "switcherExistsMarkers": [
+  "i18n:switcher",
+  "s.id='langSel'"
+ ],
+ "fontSelector": "body,button,input,select,textarea",
+ "fontVars": [],
+ "cssVarFallback": {
+  "vi": {
+   "--px": "\"IBM Plex Sans\""
+  }
+ },
+ "fonts": {
+  "en": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",\"IBM Plex Sans KR\",system-ui,sans-serif"
+  },
+  "ru": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "uz": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "vi": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "zh": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans SC\",system-ui,sans-serif"
+  },
+  "ja": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans JP\",system-ui,sans-serif"
+  }
+ },
+ "postReplace": {
+  "en": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ]
+  ],
+  "ru": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "uz": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "vi": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "zh": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans SC\","
+   ]
+  ],
+  "ja": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans JP\","
+   ]
+  ]
+ },
+ "postReplaceRegex": {},
+ "ccDeed": {
+  "en": "deed.en",
+  "zh": "deed.zh-hans",
+  "ja": "deed.ja",
+  "uz": "deed.en",
+  "ru": "deed.ru",
+  "vi": "deed.vi"
+ },
+ "models": {
+  "en": "haiku",
+  "zh": "haiku",
+  "ja": "haiku",
+  "ru": "sonnet",
+  "uz": "sonnet",
+  "vi": "sonnet",
+  "retry": "한 단계 위"
+ },
+ "apiModels": {
+  "haiku": "claude-haiku-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "opus": "claude-opus-5-5"
+ },
+ "apiMaxTokens": 32000,
+ "apiBatch": true,
+ "readme": "README.md",
+ "readmeLangSection": true,
+ "readmeIndex": "index.html",
+ "siteUrl": "https://adminmrobo.github.io/ai-nlp-data-analysis/"
+}

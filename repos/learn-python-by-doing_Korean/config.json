@@ -1,0 +1,228 @@
+{
+ "projectDir": "..",
+ "pages": [
+  "docs/assets/chars/index.html",
+  "docs/ep0/01-crew/index.html",
+  "docs/ep0/02-colab/index.html",
+  "docs/ep0/03-upload/index.html",
+  "docs/ep0/04-read-code/index.html",
+  "docs/ep0/05-rules/index.html",
+  "docs/ep0/06-hangul/index.html",
+  "docs/ep0/index.html",
+  "docs/ep1/01-read-sales/index.html",
+  "docs/ep1/02-dtypes-missing/index.html",
+  "docs/ep1/03-raw-excel/index.html",
+  "docs/ep1/04-clean-rows/index.html",
+  "docs/ep1/05-clean-values/index.html",
+  "docs/ep1/06-json/index.html",
+  "docs/ep1/07-select-filter/index.html",
+  "docs/ep1/08-new-columns/index.html",
+  "docs/ep1/09-map-trap/index.html",
+  "docs/ep1/10-strip-merge/index.html",
+  "docs/ep1/11-monthly-pl/index.html",
+  "docs/ep1/12-checks/index.html",
+  "docs/ep1/13-stock-waterfall/index.html",
+  "docs/ep1/index.html",
+  "docs/ep2/01-question-first/index.html",
+  "docs/ep2/02-korean-labels/index.html",
+  "docs/ep2/03-mean-or-sum/index.html",
+  "docs/ep2/04-expiry-buckets/index.html",
+  "docs/ep2/05-cash-cumsum/index.html",
+  "docs/ep2/06-mean-median/index.html",
+  "docs/ep2/07-pivot-heatmap/index.html",
+  "docs/ep2/08-first-digit/index.html",
+  "docs/ep2/09-weekend-round/index.html",
+  "docs/ep2/index.html",
+  "docs/ep3/01-text-price/index.html",
+  "docs/ep3/02-yfinance/index.html",
+  "docs/ep3/03-three-currencies/index.html",
+  "docs/ep3/04-multiply-or-divide/index.html",
+  "docs/ep3/05-weekend-ffill/index.html",
+  "docs/ep3/06-weighted-rate/index.html",
+  "docs/ep3/07-rate-vs-orders/index.html",
+  "docs/ep3/08-rounded-tag/index.html",
+  "docs/ep3/09-check-ai-tag/index.html",
+  "docs/ep3/index.html",
+  "docs/ep4/01-data-cube/index.html",
+  "docs/ep4/02-slice/index.html",
+  "docs/ep4/03-3d-scatter/index.html",
+  "docs/ep4/04-assumptions-grid/index.html",
+  "docs/ep4/05-contour/index.html",
+  "docs/ep4/06-change-fx/index.html",
+  "docs/ep4/07-surface-vs-contour/index.html",
+  "docs/ep4/08-save-download/index.html",
+  "docs/ep4/index.html",
+  "docs/final/index.html",
+  "docs/index.html"
+ ],
+ "distDir": "dist",
+ "layout": "suffix",
+ "langs": [
+  "en",
+  "zh",
+  "ja",
+  "ru",
+  "uz",
+  "vi"
+ ],
+ "runner": "api",
+ "bundleMaxTokens": 20000,
+ "tokensPerChar": 0.9,
+ "inlineRules": true,
+ "hintMaxLen": 20,
+ "hintChars": 30,
+ "metaFields": [
+  "title",
+  "series",
+  "suggestedCitation",
+  "todo"
+ ],
+ "dataBlocks": {
+  "kg": "kg-raw",
+  "meta": "page-meta"
+ },
+ "skipJsonIds": [
+  "kg-ld",
+  "refs-csl"
+ ],
+ "skipStrings": [
+  "한국어"
+ ],
+ "skipCallArgs": [],
+ "skipVars": [],
+ "codeTypes": [
+  "text/plain"
+ ],
+ "codeRunTimeout": 120,
+ "switcher": true,
+ "autoRedirect": true,
+ "hreflang": true,
+ "htmlLang": {
+  "zh": "zh-CN"
+ },
+ "langStorageKey": "learn_python_by_doing_ko_lang",
+ "menuSelect": true,
+ "banner": true,
+ "switcherHosts": [
+  [
+   "#langSw",
+   "append"
+  ],
+  [
+   "nav.top .brand",
+   "after"
+  ],
+  [
+   "nav .in",
+   "append"
+  ],
+  [
+   "nav",
+   "append"
+  ]
+ ],
+ "switcherExistsMarkers": [
+  "i18n:switcher",
+  "s.id='langSel'"
+ ],
+ "fontSelector": "body,button,input,select,textarea",
+ "fontVars": [],
+ "cssVarFallback": {
+  "vi": {
+   "--px": "\"IBM Plex Sans\""
+  }
+ },
+ "fonts": {
+  "en": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",\"IBM Plex Sans KR\",system-ui,sans-serif"
+  },
+  "ru": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "uz": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "vi": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "zh": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans SC\",system-ui,sans-serif"
+  },
+  "ja": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans JP\",system-ui,sans-serif"
+  }
+ },
+ "postReplace": {
+  "en": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ]
+  ],
+  "ru": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "uz": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "vi": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "zh": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans SC\","
+   ]
+  ],
+  "ja": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans JP\","
+   ]
+  ]
+ },
+ "postReplaceRegex": {},
+ "ccDeed": {
+  "en": "deed.en",
+  "zh": "deed.zh-hans",
+  "ja": "deed.ja",
+  "uz": "deed.en",
+  "ru": "deed.ru",
+  "vi": "deed.vi"
+ },
+ "models": {
+  "en": "haiku",
+  "zh": "haiku",
+  "ja": "haiku",
+  "ru": "sonnet",
+  "uz": "sonnet",
+  "vi": "sonnet",
+  "retry": "한 단계 위"
+ },
+ "apiModels": {
+  "haiku": "claude-haiku-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "opus": "claude-opus-5-5"
+ },
+ "apiMaxTokens": 32000,
+ "apiBatch": true,
+ "readme": "README.md",
+ "readmeLangSection": true,
+ "readmeIndex": "index.html",
+ "siteUrl": "https://adminmrobo.github.io/learn-python-by-doing_Korean/"
+}
