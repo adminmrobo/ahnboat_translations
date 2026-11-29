@@ -1,0 +1,180 @@
+{
+ "version": "1.0",
+ "page": "ch03__index",
+ "nodes": [
+  {
+   "id": "lab:concept/pdf",
+   "type": "Concept",
+   "label": {
+    "ko": "확률밀도함수",
+    "en": "PDF"
+   },
+   "page": "ch03__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/pmf",
+   "type": "Concept",
+   "label": {
+    "ko": "확률질량함수",
+    "en": "PMF"
+   },
+   "page": "ch03__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/distributions",
+   "type": "Concept",
+   "label": {
+    "ko": "확률분포(정규·포아송·지수·균등·이항)",
+    "en": "Probability distributions"
+   },
+   "page": "ch03__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "math",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터 모양의 이름표. 확률 = 넓이"
+   }
+  },
+  {
+   "id": "lab:dist/bernoulli",
+   "type": "Distribution",
+   "label": {
+    "ko": "베르누이",
+    "en": "Bernoulli"
+   },
+   "page": "ch03__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/continuous-distributions",
+   "type": "Topic",
+   "label": {
+    "ko": "연속분포",
+    "en": "Continuous distributions"
+   },
+   "page": "ch03__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/discrete-distributions",
+   "type": "Topic",
+   "label": {
+    "ko": "이산분포",
+    "en": "Discrete distributions"
+   },
+   "page": "ch03__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/distribution-family-map",
+   "type": "Topic",
+   "label": {
+    "ko": "분포 사이의 관계",
+    "en": "Relationships among distributions"
+   },
+   "page": "ch03__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/pdf",
+   "p": "lab:broader",
+   "o": "lab:topic/continuous-distributions",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/pmf",
+   "p": "lab:broader",
+   "o": "lab:topic/discrete-distributions",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/distributions",
+   "p": "lab:broader",
+   "o": "lab:topic/distribution-family-map",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/pmf",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/pdf",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/pmf",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:dist/bernoulli",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

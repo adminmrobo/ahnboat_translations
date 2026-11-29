@@ -1,0 +1,33 @@
+{
+ "title": "해 보면서 배우는 파이썬 라이브러리 — 하루·모아·시아의 라이브러리 수업",
+ "number": "01",
+ "series": "python_library_lab",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:term/library",
+  "lab:term/colab",
+  "lab:term/api",
+  "lab:term/sql",
+  "lab:term/pip"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/python_library_lab/build/template.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). python_library_lab."
+}

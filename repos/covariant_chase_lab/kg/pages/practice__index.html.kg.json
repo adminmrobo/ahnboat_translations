@@ -1,0 +1,450 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:concept/polar-coordinates",
+   "type": "Concept",
+   "label": {
+    "ko": "극좌표",
+    "en": "polar-coordinates"
+   },
+   "page": "practice/index",
+   "anchor": "#scenes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "작업대 현장에서 위치를 거리와 각도로 나타내는 2차원 극좌표 모형을 사용한다."
+   }
+  },
+  {
+   "id": "lab:concept/distance",
+   "type": "Concept",
+   "label": {
+    "ko": "거리",
+    "en": "distance"
+   },
+   "page": "practice/index",
+   "anchor": "#scenes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "항공 노선 현장에서 두 지점 사이의 거리를 구하며, 지구를 완전한 공으로 단순화해 다룬다."
+   }
+  },
+  {
+   "id": "lab:concept/mc-noise",
+   "type": "Concept",
+   "label": {
+    "ko": "잡음",
+    "en": "noise"
+   },
+   "page": "practice/index",
+   "anchor": "#scenes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "실제 항법과 측량에서는 센서 잡음까지 함께 다루어야 하며, 이 연습장의 모형은 이를 생략했다."
+   }
+  },
+  {
+   "id": "lab:concept/dimension",
+   "type": "Concept",
+   "label": {
+    "ko": "차원",
+    "en": "dimension"
+   },
+   "page": "practice/index",
+   "anchor": "#scenes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "geom"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "작업대는 2차원 극좌표로, 지구는 공 모양의 곡면으로 보는 등 현장마다 단순화한 차원의 모형을 쓴다."
+   }
+  },
+  {
+   "id": "lab:term/spherical-earth-model",
+   "type": "Term",
+   "label": {
+    "ko": "지구 구형 모형",
+    "en": "spherical-earth-model"
+   },
+   "page": "practice/index",
+   "anchor": "#scenes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "geom"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "지구를 완전한 공으로 보고 항법과 거리를 계산하는 단순화 모형이다."
+   }
+  },
+  {
+   "id": "lab:term/true-change",
+   "type": "Term",
+   "label": {
+    "ko": "진짜 변화",
+    "en": "true-change"
+   },
+   "page": "practice/index",
+   "anchor": "#scenes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자가 변한 것과 실제로 변한 것을 구분해, 눈금(기준)이 돌아서 생긴 겉보기 변화를 걸러낸 변화이다."
+   }
+  },
+  {
+   "id": "lab:term/reference-frame-shift",
+   "type": "Term",
+   "label": {
+    "ko": "기준(눈금)의 회전",
+    "en": "reference-frame-shift"
+   },
+   "page": "practice/index",
+   "anchor": "#scenes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "좌표의 눈금이 돌아서 숫자가 달라 보이지만 실제로는 변하지 않은 경우를 가리킨다."
+   }
+  },
+  {
+   "id": "lab:method/practice-simulation",
+   "type": "Method",
+   "label": {
+    "ko": "가상 현장 연습",
+    "en": "practice-simulation"
+   },
+   "page": "practice/index",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "현장 조건(초록 막대)과 내 결정(파란 막대)을 정하고 성적표와 그래프를 보며 아홉 현장을 직접 운영해 보는 연습 방식이다."
+   }
+  },
+  {
+   "id": "lab:limitation/simplified-models",
+   "type": "Limitation",
+   "label": {
+    "ko": "모형의 한계",
+    "en": "simplified-model-limits"
+   },
+   "page": "practice/index",
+   "anchor": "#scenes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "지구는 공, 레이더 비행은 직선, 드론은 2차 용수철 모형으로 단순화했으며 실제는 타원체와 바람과 잡음이 더해진다."
+   }
+  },
+  {
+   "id": "lab:concept/gate",
+   "type": "Concept",
+   "label": {
+    "ko": "게이트",
+    "en": "gate"
+   },
+   "page": "practice/index",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "변화가 진짜인지 판단하는 단계에서 통과 여부를 가르는 기준 관문이다."
+   }
+  },
+  {
+   "id": "lab:topic/continuity",
+   "type": "Topic",
+   "label": {
+    "ko": "연속",
+    "en": "Continuity"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/coordinates",
+   "type": "Topic",
+   "label": {
+    "ko": "좌표계",
+    "en": "Coordinate systems"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/distance-angle",
+   "type": "Topic",
+   "label": {
+    "ko": "거리와 각",
+    "en": "Distance and angle"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/euclidean-space",
+   "type": "Topic",
+   "label": {
+    "ko": "유클리드 공간",
+    "en": "Euclidean space"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/non-euclidean-geometry",
+   "type": "Topic",
+   "label": {
+    "ko": "비유클리드 기하",
+    "en": "Non-Euclidean geometry"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/numerical-error",
+   "type": "Topic",
+   "label": {
+    "ko": "근사와 오차",
+    "en": "Approximation and error"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/tensor-transformation",
+   "type": "Topic",
+   "label": {
+    "ko": "텐서의 변환 법칙",
+    "en": "Tensor transformation laws"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/transformations",
+   "type": "Topic",
+   "label": {
+    "ko": "합동·닮음·변환",
+    "en": "Congruence, similarity and transformations"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/polar-coordinates",
+   "p": "lab:broader",
+   "o": "lab:topic/coordinates",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/distance",
+   "p": "lab:broader",
+   "o": "lab:topic/distance-angle",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mc-noise",
+   "p": "lab:broader",
+   "o": "lab:topic/numerical-error",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/dimension",
+   "p": "lab:broader",
+   "o": "lab:topic/euclidean-space",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/spherical-earth-model",
+   "p": "lab:broader",
+   "o": "lab:topic/non-euclidean-geometry",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/true-change",
+   "p": "lab:broader",
+   "o": "lab:topic/tensor-transformation",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/reference-frame-shift",
+   "p": "lab:broader",
+   "o": "lab:topic/transformations",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/practice-simulation",
+   "p": "lab:broader",
+   "o": "lab:topic/coordinates",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/simplified-models",
+   "p": "lab:broader",
+   "o": "lab:topic/numerical-error",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/gate",
+   "p": "lab:broader",
+   "o": "lab:topic/continuity",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/reference-frame-shift",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:term/true-change",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/polar-coordinates",
+   "p": "lab:appliesIn",
+   "o": "lab:method/practice-simulation",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/distance",
+   "p": "lab:assumes",
+   "o": "lab:term/spherical-earth-model",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/spherical-earth-model",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/simplified-models",
+   "anchor": "#scenes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mc-noise",
+   "p": "lab:partOf",
+   "o": "lab:limitation/simplified-models",
+   "anchor": "#scenes",
+   "confidence": "low"
+  }
+ ]
+}

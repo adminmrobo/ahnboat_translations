@@ -1,0 +1,535 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/enterprise-value",
+   "type": "Concept",
+   "label": {
+    "ko": "기업가치(영업의 가치)",
+    "en": "enterprise value"
+   },
+   "page": "index",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "영업에 투입된 자산이 만드는 미래 현금흐름의 현재가치."
+   }
+  },
+  {
+   "id": "lab:concept/dashboards",
+   "type": "Concept",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#how",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "dl",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/som",
+   "type": "Concept",
+   "label": {
+    "ko": "SOM",
+    "en": "serviceable obtainable market"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "초기에 확보할 수 있는 시장. 매출 추정의 기준."
+   }
+  },
+  {
+   "id": "lab:method/vc-method",
+   "type": "Method",
+   "label": {
+    "ko": "VC 방법",
+    "en": "venture capital method"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "목표연도 이익 × 배수를 목표수익률로 할인해 투자 후 가치를 구하는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/sensitivity",
+   "type": "Concept",
+   "label": {
+    "ko": "민감도",
+    "en": "sensitivity"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "실제 있는 경우를 양성으로 잡아내는 비율. TP ÷ (TP+FN)"
+   }
+  },
+  {
+   "id": "lab:concept/pro-forma-income-statement",
+   "type": "Concept",
+   "label": {
+    "ko": "추정손익계산서",
+    "en": "pro forma income statement"
+   },
+   "page": "index",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "미래 연도의 매출·비용·이익을 가정으로 추정한 손익계산서."
+   }
+  },
+  {
+   "id": "lab:method/fermi-estimation",
+   "type": "Method",
+   "label": {
+    "ko": "페르미 추정",
+    "en": "Fermi estimation"
+   },
+   "page": "index",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "공식 통계에 근거 있는 비율을 곱해 규모를 어림하는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/central-tendency",
+   "type": "Concept",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "index",
+   "anchor": "#colab",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/sam",
+   "type": "Concept",
+   "label": {
+    "ko": "SAM",
+    "en": "serviceable available market"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "acct",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "실제로 서비스할 수 있는 시장."
+   }
+  },
+  {
+   "id": "lab:concept/tam",
+   "type": "Concept",
+   "label": {
+    "ko": "TAM",
+    "en": "total addressable market"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "acct",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "서비스가 닿을 수 있는 전체 시장."
+   }
+  },
+  {
+   "id": "lab:concept/training-development",
+   "type": "Concept",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "index",
+   "anchor": "#how",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/break-even",
+   "type": "Concept",
+   "label": {
+    "ko": "손익분기",
+    "en": "Break-even analysis"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/valuation",
+   "type": "Topic",
+   "label": {
+    "ko": "기업가치 평가",
+    "en": "Valuation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dashboards",
+   "type": "Topic",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/opportunity-discovery",
+   "type": "Topic",
+   "label": {
+    "ko": "기회 발견",
+    "en": "Opportunity discovery"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/precision-recall",
+   "type": "Topic",
+   "label": {
+    "ko": "정밀도·재현율",
+    "en": "Precision and recall"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/income-statement",
+   "type": "Topic",
+   "label": {
+    "ko": "포괄손익계산서",
+    "en": "Statement of comprehensive income"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/training-development",
+   "type": "Topic",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/break-even",
+   "type": "Topic",
+   "label": {
+    "ko": "손익분기",
+    "en": "Break-even analysis"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/enterprise-value",
+   "p": "lab:broader",
+   "o": "lab:topic/valuation",
+   "anchor": "#hero",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/dashboards",
+   "p": "lab:broader",
+   "o": "lab:topic/dashboards",
+   "anchor": "#how",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/som",
+   "p": "lab:broader",
+   "o": "lab:topic/opportunity-discovery",
+   "anchor": "#map",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/vc-method",
+   "p": "lab:broader",
+   "o": "lab:topic/valuation",
+   "anchor": "#map",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/sensitivity",
+   "p": "lab:broader",
+   "o": "lab:topic/precision-recall",
+   "anchor": "#map",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/pro-forma-income-statement",
+   "p": "lab:broader",
+   "o": "lab:topic/income-statement",
+   "anchor": "#hero",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/central-tendency",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#colab",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/sam",
+   "p": "lab:broader",
+   "o": "lab:topic/opportunity-discovery",
+   "anchor": "#map",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/tam",
+   "p": "lab:broader",
+   "o": "lab:topic/opportunity-discovery",
+   "anchor": "#map",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/training-development",
+   "p": "lab:broader",
+   "o": "lab:topic/training-development",
+   "anchor": "#how",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/break-even",
+   "p": "lab:broader",
+   "o": "lab:topic/break-even",
+   "anchor": "#map",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/tam",
+   "p": "lab:partOf",
+   "o": "lab:method/fermi-estimation",
+   "anchor": "#map",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/sam",
+   "p": "lab:partOf",
+   "o": "lab:method/fermi-estimation",
+   "anchor": "#map",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/som",
+   "p": "lab:partOf",
+   "o": "lab:method/fermi-estimation",
+   "anchor": "#map",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/pro-forma-income-statement",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/vc-method",
+   "anchor": "#hero",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

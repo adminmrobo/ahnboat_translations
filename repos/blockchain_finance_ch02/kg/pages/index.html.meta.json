@@ -1,0 +1,33 @@
+{
+ "title": "블록체인 2장 블록체인 기술",
+ "number": "01",
+ "series": "블록체인 2장 블록체인 기술",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/block",
+  "lab:concept/hash-function",
+  "lab:concept/blockchain",
+  "lab:concept/mining",
+  "lab:concept/ledger"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/blockchain_finance_ch02/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 블록체인 2장 블록체인 기술. 블록체인 2장 블록체인 기술, v1.1."
+}

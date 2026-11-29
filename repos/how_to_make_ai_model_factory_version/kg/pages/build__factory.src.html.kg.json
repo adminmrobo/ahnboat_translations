@@ -1,0 +1,709 @@
+{
+ "version": "1.0",
+ "page": "build/factory.src",
+ "nodes": [
+  {
+   "id": "lab:concept/bottleneck",
+   "type": "Concept",
+   "label": {
+    "ko": "병목",
+    "en": "bottleneck"
+   },
+   "page": "build/factory.src",
+   "anchor": "#bottleneck",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "라인 전체의 처리량은 가장 느린 공정의 처리량을 넘지 못하며, 그 공정이 병목이고 그 앞에는 셀이 쌓인다."
+   }
+  },
+  {
+   "id": "lab:concept/work-in-process",
+   "type": "Concept",
+   "label": {
+    "ko": "재공품",
+    "en": "work-in-process"
+   },
+   "page": "build/factory.src",
+   "anchor": "#bottleneck",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "병목 앞에 쌓인 셀로, 재료비를 이미 쓴 돈이 묶인 상태이며 많을수록 셀이 공장에 머무는 시간도 길어진다."
+   }
+  },
+  {
+   "id": "lab:concept/littles-law",
+   "type": "Theory",
+   "label": {
+    "ko": "리틀의 법칙",
+    "en": "Little's law"
+   },
+   "page": "build/factory.src",
+   "anchor": "#bottleneck",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "대기열이 길수록 셀이 공장 안에 머무는 시간도 길어진다는 관계이다."
+   }
+  },
+  {
+   "id": "lab:metric/utilization",
+   "type": "Metric",
+   "label": {
+    "ko": "가동률",
+    "en": "utilization"
+   },
+   "page": "build/factory.src",
+   "anchor": "#bottleneck",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공정별로 설비가 얼마나 일하고 있는지를 나타내며, 병목은 가동률이 100%에 붙는다."
+   }
+  },
+  {
+   "id": "lab:metric/defect-rate",
+   "type": "Metric",
+   "label": {
+    "ko": "공정 불량률",
+    "en": "process defect rate"
+   },
+   "page": "build/factory.src",
+   "anchor": "#defect",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "기준 불량률에 속도 증가분과 열의 영향이 곱해지고 더해져 정해지는 공정별 불량 비율이다."
+   }
+  },
+  {
+   "id": "lab:metric/escape-rate",
+   "type": "Metric",
+   "label": {
+    "ko": "출하 유출률",
+    "en": "escape rate"
+   },
+   "page": "build/factory.src",
+   "anchor": "#defect",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "검사를 빠져나가 출하되는 불량 셀의 비율로, 라벨이 틀린 셀은 검사가 40%밖에 잡지 못해 늘어난다."
+   }
+  },
+  {
+   "id": "lab:concept/thermal-buildup",
+   "type": "Concept",
+   "label": {
+    "ko": "열 누적",
+    "en": "thermal buildup"
+   },
+   "page": "build/factory.src",
+   "anchor": "#heat",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가동 중 기계 온도가 발열에서 냉각을 뺀 만큼 오르고 24시간 가동하면 식을 틈이 없어 높은 온도에 머문다."
+   }
+  },
+  {
+   "id": "lab:concept/sensor-misrecording",
+   "type": "Limitation",
+   "label": {
+    "ko": "센서 오기",
+    "en": "sensor misrecording"
+   },
+   "page": "build/factory.src",
+   "anchor": "#heat",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "기계가 60°C를 넘으면 센서 값이 잘못 적힐 확률이 오르고, 센서가 18개라 하나만 틀려도 그 라벨은 오염된다."
+   }
+  },
+  {
+   "id": "lab:concept/cell-traceability-label",
+   "type": "Concept",
+   "label": {
+    "ko": "셀 라벨",
+    "en": "cell traceability label"
+   },
+   "page": "build/factory.src",
+   "anchor": "#label",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "셀이 공정을 지날 때마다 기계의 센서 값이 셀 번호에 묶여 기록되며, 모델에서는 데이터세트의 한 줄이 된다."
+   }
+  },
+  {
+   "id": "lab:concept/data-contamination",
+   "type": "Limitation",
+   "label": {
+    "ko": "데이터 오염",
+    "en": "data contamination"
+   },
+   "page": "build/factory.src",
+   "anchor": "#label",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "라벨이 틀리게 적히면 모델이 틀린 데이터로 배우게 되는 문제이다."
+   }
+  },
+  {
+   "id": "lab:metric/label-error-rate",
+   "type": "Metric",
+   "label": {
+    "ko": "라벨 오기율",
+    "en": "label error rate"
+   },
+   "page": "build/factory.src",
+   "anchor": "#label",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "센서 값이 잘못 적힌 라벨의 비율로, 이 페이지의 최적화에서는 3% 이하를 제약으로 둔다."
+   }
+  },
+  {
+   "id": "lab:concept/time-of-use-tariff",
+   "type": "Concept",
+   "label": {
+    "ko": "시간대별 요금",
+    "en": "time-of-use tariff"
+   },
+   "page": "build/factory.src",
+   "anchor": "#power",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "경부하·중간부하·최대부하로 나뉜 시간대마다 단가가 달라, 같은 시간을 가동해도 시작 시각에 따라 전기료가 달라진다."
+   }
+  },
+  {
+   "id": "lab:concept/optimization",
+   "type": "Concept",
+   "label": {
+    "ko": "최적화",
+    "en": "optimization"
+   },
+   "page": "build/factory.src",
+   "anchor": "#optimize",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "하루 이익을 목표 함수로, 라벨 오기율 3% 이하를 제약으로 두고 가장 좋은 운전 조건을 찾는 일이다."
+   }
+  },
+  {
+   "id": "lab:method/grid-search",
+   "type": "Method",
+   "label": {
+    "ko": "격자 탐색",
+    "en": "grid search"
+   },
+   "page": "build/factory.src",
+   "anchor": "#optimize",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가능한 설정 조합을 빠짐없이 훑어 최적을 찾는 방법으로, 칸 사이의 답은 놓치고 칸이 늘면 시간이 곱으로 늘어난다."
+   }
+  },
+  {
+   "id": "lab:concept/curse-dim",
+   "type": "Limitation",
+   "label": {
+    "ko": "차원의 저주",
+    "en": "curse of dimensionality"
+   },
+   "page": "build/factory.src",
+   "anchor": "#optimize",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "탐색할 변수가 늘면 조합 수가 곱으로 늘어 전체 탐색이 어려워진다."
+   }
+  },
+  {
+   "id": "lab:concept/hyperparameter",
+   "type": "Concept",
+   "label": {
+    "ko": "하이퍼파라미터",
+    "en": "hyperparameter"
+   },
+   "page": "build/factory.src",
+   "anchor": "#sum",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공장의 운전 조건처럼 사람이 정해 주는 손잡이로, 이 페이지에서는 일곱 가지 설정의 조합이 탐색 대상이 된다."
+   }
+  },
+  {
+   "id": "lab:topic/business-simulation",
+   "type": "Topic",
+   "label": {
+    "ko": "경영 시뮬레이션",
+    "en": "Business simulation"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/capacity",
+   "type": "Topic",
+   "label": {
+    "ko": "생산 능력",
+    "en": "Capacity"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/cost-based-pricing",
+   "type": "Topic",
+   "label": {
+    "ko": "원가 기반 가격",
+    "en": "Cost-based pricing"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-driven-management",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 기반 경영",
+    "en": "Data-driven management"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-leakage",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "Data leakage"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/generalization",
+   "type": "Topic",
+   "label": {
+    "ko": "일반화·과적합",
+    "en": "Generalization and overfitting"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/monitoring",
+   "type": "Topic",
+   "label": {
+    "ko": "모니터링",
+    "en": "Monitoring"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/process-capability",
+   "type": "Topic",
+   "label": {
+    "ko": "공정 능력",
+    "en": "Process capability"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/queueing",
+   "type": "Topic",
+   "label": {
+    "ko": "대기행렬",
+    "en": "Queueing"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/smart-manufacturing",
+   "type": "Topic",
+   "label": {
+    "ko": "스마트 제조",
+    "en": "Smart manufacturing"
+   },
+   "page": "build/factory.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/bottleneck",
+   "p": "lab:broader",
+   "o": "lab:topic/capacity",
+   "anchor": "#bottleneck",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/work-in-process",
+   "p": "lab:broader",
+   "o": "lab:topic/queueing",
+   "anchor": "#bottleneck",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/littles-law",
+   "p": "lab:broader",
+   "o": "lab:topic/queueing",
+   "anchor": "#bottleneck",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/utilization",
+   "p": "lab:broader",
+   "o": "lab:topic/capacity",
+   "anchor": "#bottleneck",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/defect-rate",
+   "p": "lab:broader",
+   "o": "lab:topic/process-capability",
+   "anchor": "#defect",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/escape-rate",
+   "p": "lab:broader",
+   "o": "lab:topic/process-capability",
+   "anchor": "#defect",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/thermal-buildup",
+   "p": "lab:broader",
+   "o": "lab:topic/smart-manufacturing",
+   "anchor": "#heat",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/sensor-misrecording",
+   "p": "lab:broader",
+   "o": "lab:topic/smart-manufacturing",
+   "anchor": "#heat",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/cell-traceability-label",
+   "p": "lab:broader",
+   "o": "lab:topic/data-driven-management",
+   "anchor": "#label",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-contamination",
+   "p": "lab:broader",
+   "o": "lab:topic/data-leakage",
+   "anchor": "#label",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/label-error-rate",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#label",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/time-of-use-tariff",
+   "p": "lab:broader",
+   "o": "lab:topic/cost-based-pricing",
+   "anchor": "#power",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/optimization",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#optimize",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/grid-search",
+   "p": "lab:broader",
+   "o": "lab:topic/business-simulation",
+   "anchor": "#optimize",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/curse-dim",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#optimize",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hyperparameter",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#sum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/bottleneck",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/work-in-process",
+   "anchor": "#bottleneck",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/littles-law",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/work-in-process",
+   "anchor": "#bottleneck",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/thermal-buildup",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/sensor-misrecording",
+   "anchor": "#heat",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/sensor-misrecording",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/data-contamination",
+   "anchor": "#heat",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/cell-traceability-label",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/data-contamination",
+   "anchor": "#label",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-contamination",
+   "p": "lab:measuredBy",
+   "o": "lab:metric/label-error-rate",
+   "anchor": "#label",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/bottleneck",
+   "p": "lab:measuredBy",
+   "o": "lab:metric/utilization",
+   "anchor": "#bottleneck",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/grid-search",
+   "p": "lab:solves",
+   "o": "lab:concept/optimization",
+   "anchor": "#optimize",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/grid-search",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/curse-dim",
+   "anchor": "#optimize",
+   "confidence": "low"
+  }
+ ]
+}

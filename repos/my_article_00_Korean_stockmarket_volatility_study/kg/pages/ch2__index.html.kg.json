@@ -1,0 +1,448 @@
+{
+ "version": "1.0",
+ "page": "ch2__index",
+ "nodes": [
+  {
+   "id": "lab:concept/sector-index",
+   "type": "Concept",
+   "label": {
+    "ko": "섹터지수",
+    "en": "sector index"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "특정 업종 종목만 모아 만든 주가지수. KOSPI200 섹터지수는 KOSPI200 구성종목을 8개 업종으로 나눴다."
+   }
+  },
+  {
+   "id": "lab:concept/descriptive-statistics",
+   "type": "Concept",
+   "label": {
+    "ko": "기초통계량",
+    "en": "descriptive statistics"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "acct",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "자료의 모양을 몇 개의 숫자(평균, 표준편차, 왜도, 첨도 등)로 요약한 것."
+   }
+  },
+  {
+   "id": "lab:concept/correlation",
+   "type": "Concept",
+   "label": {
+    "ko": "상관",
+    "en": "Correlation"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/independence",
+   "type": "Concept",
+   "label": {
+    "ko": "독립",
+    "en": "Independence"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/jarque-bera",
+   "type": "Method",
+   "label": {
+    "ko": "Jarque-Bera 검정",
+    "en": "jarque bera"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "왜도와 첨도가 정규분포(0, 3)에서 얼마나 벗어났는지 묶어 재는 정규성 검정. 카이제곱(2) 분포를 따른다."
+   }
+  },
+  {
+   "id": "lab:concept/volatility-decomposition",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성 분해",
+    "en": "Volatility decomposition"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/lag",
+   "type": "Concept",
+   "label": {
+    "ko": "시차(공정 지연)",
+    "en": "lag / process delay"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "stats",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "원인 변화가 결과에 나타나기까지의 시간. 항상 과거 방향."
+   }
+  },
+  {
+   "id": "lab:concept/autocorrelation",
+   "type": "Concept",
+   "label": {
+    "ko": "자기상관(ACF·PACF)",
+    "en": "autocorrelation (ACF, PACF)"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "현재 값이 자기 자신의 과거 값과 얼마나 닮았는지."
+   }
+  },
+  {
+   "id": "lab:concept/stock-market",
+   "type": "Concept",
+   "label": {
+    "ko": "주식시장",
+    "en": "Stock market"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/kurtosis",
+   "type": "Concept",
+   "label": {
+    "ko": "첨도",
+    "en": "kurtosis"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "분포의 꼬리가 얼마나 두꺼운지 재는 값. 정규분포는 3이다."
+   }
+  },
+  {
+   "id": "lab:topic/stock-market",
+   "type": "Topic",
+   "label": {
+    "ko": "주식시장",
+    "en": "Stock market"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/correlation",
+   "type": "Topic",
+   "label": {
+    "ko": "상관",
+    "en": "Correlation"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/independence",
+   "type": "Topic",
+   "label": {
+    "ko": "독립",
+    "en": "Independence"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/null-alternative",
+   "type": "Topic",
+   "label": {
+    "ko": "귀무·대립가설",
+    "en": "Null and alternative hypotheses"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/volatility-decomposition",
+   "type": "Topic",
+   "label": {
+    "ko": "변동성 분해",
+    "en": "Volatility decomposition"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/autocorrelation",
+   "type": "Topic",
+   "label": {
+    "ko": "자기상관",
+    "en": "Autocorrelation"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dispersion",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼짐",
+    "en": "Measures of dispersion"
+   },
+   "page": "ch2__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/sector-index",
+   "p": "lab:broader",
+   "o": "lab:topic/stock-market",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/correlation",
+   "p": "lab:broader",
+   "o": "lab:topic/correlation",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/independence",
+   "p": "lab:broader",
+   "o": "lab:topic/independence",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/jarque-bera",
+   "p": "lab:broader",
+   "o": "lab:topic/null-alternative",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/volatility-decomposition",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-decomposition",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/autocorrelation",
+   "p": "lab:broader",
+   "o": "lab:topic/autocorrelation",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/stock-market",
+   "p": "lab:broader",
+   "o": "lab:topic/stock-market",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/kurtosis",
+   "p": "lab:broader",
+   "o": "lab:topic/dispersion",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/correlation",
+   "p": "lab:partOf",
+   "o": "lab:concept/independence",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/lag",
+   "p": "lab:partOf",
+   "o": "lab:concept/autocorrelation",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/kurtosis",
+   "p": "lab:partOf",
+   "o": "lab:method/jarque-bera",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/kurtosis",
+   "p": "lab:partOf",
+   "o": "lab:concept/descriptive-statistics",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/jarque-bera",
+   "p": "lab:partOf",
+   "o": "lab:concept/descriptive-statistics",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

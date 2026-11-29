@@ -1,0 +1,433 @@
+{
+ "version": "1.0",
+ "page": "ch04__2-10_mock_exam",
+ "nodes": [
+  {
+   "id": "lab:concept/estimation",
+   "type": "Concept",
+   "label": {
+    "ko": "추정",
+    "en": "estimation"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "표본의 결과를 모집단의 값으로 쓰는 일."
+   }
+  },
+  {
+   "id": "lab:concept/sample",
+   "type": "Concept",
+   "label": {
+    "ko": "표본",
+    "en": "sample"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모집단에서 실제로 조사한 일부. 무작위로 뽑아야 대표성이 생김."
+   }
+  },
+  {
+   "id": "lab:concept/confidence-interval",
+   "type": "Concept",
+   "label": {
+    "ko": "신뢰구간",
+    "en": "confidence interval"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "ml",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "같은 방법으로 반복하면 그중 약 95%가 참값을 포함하는 구간(빈도주의). \"이 구간에 참값이 있을 확률 95%\"로 읽지 않음."
+   }
+  },
+  {
+   "id": "lab:method/point-estimation",
+   "type": "Method",
+   "label": {
+    "ko": "점추정",
+    "en": "point estimation"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모수를 하나의 값으로 추정하는 방법."
+   }
+  },
+  {
+   "id": "lab:theory/central-limit-theorem",
+   "type": "Concept",
+   "label": {
+    "ko": "중심극한정리",
+    "en": "central limit theorem"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "표본평균을 여러 번 구하면 그 분포가 종 모양(정규분포)에 가까워진다는 정리."
+   }
+  },
+  {
+   "id": "lab:concept/t-chi2-f",
+   "type": "Concept",
+   "label": {
+    "ko": "t·카이제곱·F 분포",
+    "en": "t, chi-square and F distributions"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/normal-distribution",
+   "type": "Concept",
+   "label": {
+    "ko": "정규분포",
+    "en": "normal distribution"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "종 모양 분포. 비율 추정에서 모집단이 이 모양일 필요는 없다."
+   }
+  },
+  {
+   "id": "lab:concept/pdf",
+   "type": "Concept",
+   "label": {
+    "ko": "확률밀도함수",
+    "en": "PDF"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/population",
+   "type": "Concept",
+   "label": {
+    "ko": "모집단",
+    "en": "population"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "알고 싶은 대상 전체. 예: 전국 유권자."
+   }
+  },
+  {
+   "id": "lab:concept/variance",
+   "type": "Concept",
+   "label": {
+    "ko": "분산",
+    "en": "variance"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#scr-title",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats",
+    "math",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다."
+   }
+  },
+  {
+   "id": "lab:topic/unbiasedness",
+   "type": "Topic",
+   "label": {
+    "ko": "불편성",
+    "en": "Unbiasedness"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/confidence-interval",
+   "type": "Topic",
+   "label": {
+    "ko": "신뢰구간",
+    "en": "Confidence interval"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-limit-theorem",
+   "type": "Topic",
+   "label": {
+    "ko": "중심극한정리",
+    "en": "Central limit theorem"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/t-chi2-f",
+   "type": "Topic",
+   "label": {
+    "ko": "t·카이제곱·F 분포",
+    "en": "t, chi-square and F distributions"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/continuous-distributions",
+   "type": "Topic",
+   "label": {
+    "ko": "연속분포",
+    "en": "Continuous distributions"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/sampling-design",
+   "type": "Topic",
+   "label": {
+    "ko": "표본 설계",
+    "en": "Sampling design"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dispersion",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼짐",
+    "en": "Measures of dispersion"
+   },
+   "page": "ch04__2-10_mock_exam",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/estimation",
+   "p": "lab:broader",
+   "o": "lab:topic/unbiasedness",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/confidence-interval",
+   "p": "lab:broader",
+   "o": "lab:topic/confidence-interval",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/point-estimation",
+   "p": "lab:broader",
+   "o": "lab:topic/unbiasedness",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:theory/central-limit-theorem",
+   "p": "lab:broader",
+   "o": "lab:topic/central-limit-theorem",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/t-chi2-f",
+   "p": "lab:broader",
+   "o": "lab:topic/t-chi2-f",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/normal-distribution",
+   "p": "lab:broader",
+   "o": "lab:topic/continuous-distributions",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/pdf",
+   "p": "lab:broader",
+   "o": "lab:topic/continuous-distributions",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/population",
+   "p": "lab:broader",
+   "o": "lab:topic/sampling-design",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/variance",
+   "p": "lab:broader",
+   "o": "lab:topic/dispersion",
+   "anchor": "#scr-title",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/normal-distribution",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/confidence-interval",
+   "anchor": "#scr-title",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/sample",
+   "p": "lab:partOf",
+   "o": "lab:concept/population",
+   "anchor": "#scr-title",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

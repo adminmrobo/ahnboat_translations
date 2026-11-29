@@ -1,0 +1,186 @@
+{
+ "version": "1.0",
+ "page": "practice__index",
+ "nodes": [
+  {
+   "id": "lab:concept/llm",
+   "type": "Term",
+   "label": {
+    "ko": "LLM",
+    "en": "large language model"
+   },
+   "page": "practice__index",
+   "anchor": "#bot",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "llm",
+    "genai",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성."
+   }
+  },
+  {
+   "id": "lab:method/tf-idf",
+   "type": "Method",
+   "label": {
+    "ko": "TF-IDF",
+    "en": "term frequency-inverse document frequency"
+   },
+   "page": "practice__index",
+   "anchor": "#desk",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats",
+    "ai",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "문서 안 단어 빈도(TF)에 전체 문서에서의 희귀도(IDF = log(N ÷ df))를 곱해 문서별 단어 중요도를 매기는 방법."
+   }
+  },
+  {
+   "id": "lab:method/semantic-search",
+   "type": "Method",
+   "label": {
+    "ko": "의미 검색",
+    "en": "Semantic search"
+   },
+   "page": "practice__index",
+   "anchor": "#bot",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "data",
+    "llm",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "문장 임베딩과 벡터 DB로 뜻이 가까운 글을 찾기"
+   }
+  },
+  {
+   "id": "lab:concept/embedding",
+   "type": "Concept",
+   "label": {
+    "ko": "임베딩",
+    "en": "embedding"
+   },
+   "page": "practice__index",
+   "anchor": "#bM",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "data",
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것."
+   }
+  },
+  {
+   "id": "lab:topic/decoder-only",
+   "type": "Topic",
+   "label": {
+    "ko": "디코더 전용 트랜스포머",
+    "en": "Decoder-only transformers"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "llm"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/embedding-space",
+   "type": "Topic",
+   "label": {
+    "ko": "임베딩 공간",
+    "en": "Embedding space"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/llm",
+   "p": "lab:broader",
+   "o": "lab:topic/decoder-only",
+   "anchor": "#bot",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/tf-idf",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#desk",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/semantic-search",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#bot",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/embedding",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#bM",
+   "confidence": "medium"
+  }
+ ]
+}

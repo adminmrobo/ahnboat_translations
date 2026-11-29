@@ -1,0 +1,33 @@
+{
+ "title": "초파리 연구실 · 헤어 어레인지 벡터",
+ "number": "01",
+ "series": "초파리 연구실 · 캐릭터 표정 라이브러리",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/hair-arrangement-vector",
+  "lab:concept/hair-style-set",
+  "lab:concept/canonical-hair-h00",
+  "lab:concept/front-back-image-pair",
+  "lab:concept/identity-preservation"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 초파리 연구실 · 캐릭터 표정 라이브러리."
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "ref-codeflare-pylib",
+  "type": "graphic",
+  "title": "Python Libraries | Ultimate Cheat Sheet (All Python Libraries and Their Uses)",
+  "author": [
+   {
+    "literal": "Codeflare"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "note": "구성 참고. 설명·예제·그림은 새로 작성.",
+  "lab": {
+   "verified": {
+    "title": true,
+    "author": true
+   }
+  }
+ }
+]

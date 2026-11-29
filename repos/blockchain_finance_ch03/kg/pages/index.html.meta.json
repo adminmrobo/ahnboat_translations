@@ -1,0 +1,33 @@
+{
+ "title": "블록체인 3장 비트코인",
+ "number": "01",
+ "series": "블록체인 3장 비트코인",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/ledger",
+  "lab:concept/blockchain",
+  "lab:concept/bitcoin",
+  "lab:concept/pseudonymity",
+  "lab:concept/mining-farm"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/blockchain_finance_ch03/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 블록체인 3장 비트코인. 블록체인 3장 비트코인, v1.1."
+}

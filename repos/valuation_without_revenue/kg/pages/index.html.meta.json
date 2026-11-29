@@ -1,0 +1,33 @@
+{
+ "title": "매출이 없어도 기업가치는 만들 수 있다 · 연구실 해설",
+ "number": "01",
+ "series": "매출이 없어도 기업가치는 만들 수 있다 · 연구실 해설",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/enterprise-value",
+  "lab:concept/dashboards",
+  "lab:concept/som",
+  "lab:method/vc-method",
+  "lab:concept/sensitivity"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/valuation_without_revenue/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 매출이 없어도 기업가치는 만들 수 있다 · 연구실 해설. 매출이 없어도 기업가치는 만들 수 있다 · 연구실 해설, v1.1."
+}

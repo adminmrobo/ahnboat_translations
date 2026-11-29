@@ -1,0 +1,155 @@
+{
+ "version": "1.0",
+ "page": "cost_theory__exercise__index",
+ "nodes": [
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "cost_theory__exercise__index",
+   "anchor": "#prog",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "dl",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:concept/break-even-point",
+   "type": "Concept",
+   "label": {
+    "ko": "손익분기점",
+    "en": "Break-even point"
+   },
+   "page": "cost_theory__exercise__index",
+   "anchor": "#ex04",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "ml",
+    "acct",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "평균총비용의 최저점. 이윤 0."
+   }
+  },
+  {
+   "id": "lab:concept/marginal-cost",
+   "type": "Concept",
+   "label": {
+    "ko": "한계 비용",
+    "en": "marginal cost"
+   },
+   "page": "cost_theory__exercise__index",
+   "anchor": "#ex03",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ",
+    "acct",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "강도 1 MPa를 더 올릴 때 추가로 드는 돈(강의: 약 1,450원/t)."
+   }
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "cost_theory__exercise__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/break-even",
+   "type": "Topic",
+   "label": {
+    "ko": "손익분기",
+    "en": "Break-even analysis"
+   },
+   "page": "cost_theory__exercise__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/cost-curves",
+   "type": "Topic",
+   "label": {
+    "ko": "비용곡선",
+    "en": "Cost curves"
+   },
+   "page": "cost_theory__exercise__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#prog",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/break-even-point",
+   "p": "lab:broader",
+   "o": "lab:topic/break-even",
+   "anchor": "#ex04",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/marginal-cost",
+   "p": "lab:broader",
+   "o": "lab:topic/cost-curves",
+   "anchor": "#ex03",
+   "confidence": "medium"
+  }
+ ]
+}

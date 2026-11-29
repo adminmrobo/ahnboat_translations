@@ -1,0 +1,261 @@
+{
+ "version": "1.0",
+ "made": "2026-11-24",
+ "via": "rehang-2026-11-24",
+ "domains": [
+  "fin",
+  "acct",
+  "biz"
+ ],
+ "note": "분야 뼈대 주제에 다시 걸기(ai-lab-retrofit 15장). links는 자동 후보이며 틀린 줄은 지우면 된다. 빌드 스크립트가 있는 저장소는 빌드 끝에 rehang.apply_overlay()가 이 파일을 적용한다.",
+ "topics": {
+  "lab:topic/balance-sheet": {
+   "ko": "재무상태표",
+   "en": "Statement of financial position",
+   "domain": [
+    "acct"
+   ],
+   "level": 1
+  },
+  "lab:topic/break-even": {
+   "ko": "손익분기",
+   "en": "Break-even analysis",
+   "domain": [
+    "acct"
+   ],
+   "level": 2
+  },
+  "lab:topic/business-model": {
+   "ko": "비즈니스 모델",
+   "en": "Business model",
+   "domain": [
+    "biz"
+   ],
+   "level": 2
+  },
+  "lab:topic/cf-activities": {
+   "ko": "영업·투자·재무 활동",
+   "en": "Operating, investing and financing activities",
+   "domain": [
+    "acct"
+   ],
+   "level": 2
+  },
+  "lab:topic/cost-of-capital": {
+   "ko": "자본비용",
+   "en": "Cost of capital",
+   "domain": [
+    "biz"
+   ],
+   "level": 2
+  },
+  "lab:topic/efficient-market-hypothesis": {
+   "ko": "효율적 시장 가설(논쟁 표시)",
+   "en": "Efficient market hypothesis (contested)",
+   "domain": [
+    "fin"
+   ],
+   "level": 3
+  },
+  "lab:topic/income-statement": {
+   "ko": "포괄손익계산서",
+   "en": "Statement of comprehensive income",
+   "domain": [
+    "acct"
+   ],
+   "level": 1
+  },
+  "lab:topic/npv": {
+   "ko": "순현재가치",
+   "en": "Net present value",
+   "domain": [
+    "biz"
+   ],
+   "level": 2
+  },
+  "lab:topic/opportunity-discovery": {
+   "ko": "기회 발견",
+   "en": "Opportunity discovery",
+   "domain": [
+    "biz"
+   ],
+   "level": 2
+  },
+  "lab:topic/regression-analysis": {
+   "ko": "회귀분석(단순·다중)",
+   "en": "Regression analysis (simple and multiple)",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/stp": {
+   "ko": "세분화·표적·포지셔닝",
+   "en": "Segmentation, targeting, positioning",
+   "domain": [
+    "biz"
+   ],
+   "level": 1
+  },
+  "lab:topic/valuation": {
+   "ko": "기업가치 평가",
+   "en": "Valuation",
+   "domain": [
+    "fin"
+   ],
+   "level": 3
+  }
+ },
+ "links": {
+  "lab:concept/book-value": {
+   "topic": "lab:topic/balance-sheet",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "장부가치"
+  },
+  "lab:concept/break-even-point": {
+   "topic": "lab:topic/break-even",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "손익분기점"
+  },
+  "lab:concept/cost-of-equity": {
+   "topic": "lab:topic/cost-of-capital",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "자기자본비용"
+  },
+  "lab:concept/enterprise-value": {
+   "topic": "lab:topic/valuation",
+   "score": 2,
+   "why": "개념 이름이 주제 이름에 들어 있음",
+   "ko": "기업가치(영업의 가치)"
+  },
+  "lab:concept/equity-value": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "주주지분가치"
+  },
+  "lab:concept/free-cash-flow": {
+   "topic": "lab:topic/cf-activities",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "잉여현금흐름"
+  },
+  "lab:concept/market-segmentation": {
+   "topic": "lab:topic/stp",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "시장 세분화·페르소나"
+  },
+  "lab:concept/operating-leverage": {
+   "topic": "lab:topic/break-even",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "영업 레버리지"
+  },
+  "lab:concept/post-money-valuation": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "Post-money 가치"
+  },
+  "lab:concept/pre-money-valuation": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "Pre-money 가치"
+  },
+  "lab:concept/pro-forma-income-statement": {
+   "topic": "lab:topic/income-statement",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "추정손익계산서"
+  },
+  "lab:concept/residual-income": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "초과이익"
+  },
+  "lab:concept/sam": {
+   "topic": "lab:topic/opportunity-discovery",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "SAM"
+  },
+  "lab:concept/som": {
+   "topic": "lab:topic/opportunity-discovery",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "SOM"
+  },
+  "lab:concept/tam": {
+   "topic": "lab:topic/opportunity-discovery",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "TAM"
+  },
+  "lab:concept/wacc": {
+   "topic": "lab:topic/cost-of-capital",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "가중평균자본비용"
+  },
+  "lab:method/dcf": {
+   "topic": "lab:topic/npv",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "현금할인모형"
+  },
+  "lab:method/ddm": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "배당할인모형"
+  },
+  "lab:method/eva": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "EVA 모형"
+  },
+  "lab:method/event-study": {
+   "topic": "lab:topic/efficient-market-hypothesis",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "사건연구"
+  },
+  "lab:method/rim": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "초과이익모형"
+  },
+  "lab:method/traffic-revenue-model": {
+   "topic": "lab:topic/business-model",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "트래픽 매출식"
+  },
+  "lab:method/vc-method": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "VC 방법"
+  },
+  "lab:theory/ohlson-model": {
+   "topic": "lab:topic/valuation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "Ohlson 모형"
+  },
+  "lab:topic/linear-regression": {
+   "topic": "lab:topic/regression-analysis",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "선형회귀"
+  }
+ }
+}

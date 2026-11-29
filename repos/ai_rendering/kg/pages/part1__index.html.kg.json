@@ -1,0 +1,144 @@
+{
+ "version": "1.0",
+ "page": "part1__index",
+ "nodes": [
+  {
+   "id": "lab:method/masked-training",
+   "type": "Method",
+   "label": {
+    "ko": "가리고 맞히기",
+    "en": "masked training"
+   },
+   "page": "part1__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "입력 일부를 가리고 원래 입력을 맞히도록 배운다."
+   }
+  },
+  {
+   "id": "lab:method/autoencoder",
+   "type": "Method",
+   "label": {
+    "ko": "오토인코더",
+    "en": "autoencoder"
+   },
+   "page": "part1__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats",
+    "biz",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그림을 숫자 몇 개로 접었다 펴서, 넣은 그림 자신을 맞히도록 배우는 신경망."
+   }
+  },
+  {
+   "id": "lab:concept/latent-space",
+   "type": "Concept",
+   "label": {
+    "ko": "잠재공간",
+    "en": "Latent space"
+   },
+   "page": "part1__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "genai",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그림 하나 = 지도 위 점 하나"
+   }
+  },
+  {
+   "id": "lab:topic/autoencoder",
+   "type": "Topic",
+   "label": {
+    "ko": "오토인코더",
+    "en": "Autoencoder"
+   },
+   "page": "part1__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/embedding-space",
+   "type": "Topic",
+   "label": {
+    "ko": "임베딩 공간",
+    "en": "Embedding space"
+   },
+   "page": "part1__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/autoencoder",
+   "p": "lab:broader",
+   "o": "lab:topic/autoencoder",
+   "anchor": "#missions",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/latent-space",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#missions",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/autoencoder",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/masked-training",
+   "anchor": "#missions",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/latent-space",
+   "p": "lab:partOf",
+   "o": "lab:method/autoencoder",
+   "anchor": "#missions",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

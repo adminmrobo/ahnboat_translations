@@ -1,0 +1,1639 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:topic/pylib-part1",
+   "type": "Topic",
+   "label": {
+    "ko": "설치 없이 바로 쓰는 도구",
+    "en": "Python libraries part 1"
+   },
+   "page": "index",
+   "anchor": "#p1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "파이썬을 깔면 함께 따라오는 '기본 공구함'이 있어요. 계산, 제비뽑기, 날짜, 파일 위치, 평균 같은 일은 아무것도 더 설치하지 않고 바로 할 수 있습니다."
+   }
+  },
+  {
+   "id": "lab:topic/pylib-part2",
+   "type": "Topic",
+   "label": {
+    "ko": "글자와 기록 정리하기",
+    "en": "Python libraries part 2"
+   },
+   "page": "index",
+   "anchor": "#p2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "데이터의 첫 모습은 대개 글자예요. 전화번호 찾기, 많이 나온 단어 세기, 파일로 주고받기, 조합 만들기를 표준 도구로 해 봅니다."
+   }
+  },
+  {
+   "id": "lab:topic/pylib-part3",
+   "type": "Topic",
+   "label": {
+    "ko": "라이브러리를 들여오는 법",
+    "en": "Python libraries part 3"
+   },
+   "page": "index",
+   "anchor": "#p3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "이제 공구함 밖의 도구를 들여올 차례예요. 불러오는 세 가지 모양, 내 환경 확인, 설치와 버전 확인, 프로젝트별 방 나누기, 그리고 가장 흔한 오류를 봅니다."
+   }
+  },
+  {
+   "id": "lab:topic/pylib-part4",
+   "type": "Topic",
+   "label": {
+    "ko": "숫자와 표",
+    "en": "Python libraries part 4"
+   },
+   "page": "index",
+   "anchor": "#p4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "숫자가 많아지면 표준 도구로는 느리고 번거로워요. 숫자 묶음(NumPy), 표(pandas), 과학 계산(SciPy), 문자식(SymPy), 빠른 표(Polars)를 차례로 모아 볼게요."
+   }
+  },
+  {
+   "id": "lab:topic/pylib-part5",
+   "type": "Topic",
+   "label": {
+    "ko": "그래프로 보기",
+    "en": "Python libraries part 5"
+   },
+   "page": "index",
+   "anchor": "#p5",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "숫자 표는 한눈에 안 들어와요. 같은 데이터를 기본 그림(matplotlib), 통계 그림(seaborn), 움직이는 그림(Plotly)으로 그려 봅니다."
+   }
+  },
+  {
+   "id": "lab:topic/pylib-part6",
+   "type": "Topic",
+   "label": {
+    "ko": "웹과 파일과 데이터베이스",
+    "en": "Python libraries part 6"
+   },
+   "page": "index",
+   "anchor": "#p6",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "데이터는 웹페이지, 엑셀 파일, 데이터베이스에 흩어져 있어요. 가져오고, 골라내고, 쌓아 두고, 엑셀로 보내는 네 도구를 모아 봐요."
+   }
+  },
+  {
+   "id": "lab:topic/pylib-part7",
+   "type": "Topic",
+   "label": {
+    "ko": "기계에게 배우게 하기",
+    "en": "Python libraries part 7"
+   },
+   "page": "index",
+   "anchor": "#p7",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "지금까지는 사람이 규칙을 적었어요. 이제는 데이터를 주고 규칙을 기계가 찾게 합니다. 직선 맞추기부터 나무 모델, 신경망 재료까지 순서대로 정리하겠습니다."
+   }
+  },
+  {
+   "id": "lab:topic/pylib-part8",
+   "type": "Topic",
+   "label": {
+    "ko": "글자·그림·소리 다루기",
+    "en": "Python libraries part 8"
+   },
+   "page": "index",
+   "anchor": "#p8",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "AI가 다루는 글자·그림·소리도 결국 숫자로 바뀌어요. 글자를 조각내고, 그림을 '점의 표'로 보고, 소리를 파동 숫자로 읽는 도구를 확인합니다."
+   }
+  },
+  {
+   "id": "lab:topic/pylib-part9",
+   "type": "Topic",
+   "label": {
+    "ko": "만들어서 내보내기",
+    "en": "Python libraries part 9"
+   },
+   "page": "index",
+   "anchor": "#p9",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "만든 계산을 다른 사람이 쓰게 하려면 입력을 검사하고, 주소로 열어 주고, 화면을 만들고, 정해진 시간에 돌리고, 고장 나지 않았는지 시험해야 해요."
+   }
+  },
+  {
+   "id": "lab:method/pylib-math",
+   "type": "Method",
+   "label": {
+    "ko": "math",
+    "en": "math"
+   },
+   "page": "index",
+   "anchor": "#math",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "제곱근, 원주율, 올림·내림처럼 학교에서 배운 수학 계산을 한 줄로 해 준다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-random",
+   "type": "Method",
+   "label": {
+    "ko": "random",
+    "en": "random"
+   },
+   "page": "index",
+   "anchor": "#random",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "무작위로 고르고, 섞고, 뽑는다. 추첨, 표본 뽑기, 연습용 가짜 데이터 만들기에 쓴다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-datetime",
+   "type": "Method",
+   "label": {
+    "ko": "datetime",
+    "en": "datetime"
+   },
+   "page": "index",
+   "anchor": "#datetime",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "날짜·시각을 만들고, 더하고 빼고, 원하는 모양의 글자로 바꾼다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-pathlib",
+   "type": "Method",
+   "label": {
+    "ko": "pathlib",
+    "en": "pathlib"
+   },
+   "page": "index",
+   "anchor": "#pathlib",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "폴더를 만들고, 파일 경로를 잇고, 파일이 있는지 확인하고, 폴더 안 파일 목록을 본다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-statistics",
+   "type": "Method",
+   "label": {
+    "ko": "statistics",
+    "en": "statistics"
+   },
+   "page": "index",
+   "anchor": "#statistics",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "숫자 목록의 대표값(평균, 중앙값, 최빈값)과 흩어진 정도(표준편차)를 구한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-re",
+   "type": "Method",
+   "label": {
+    "ko": "re",
+    "en": "re"
+   },
+   "page": "index",
+   "anchor": "#re",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "'숫자 3개-4개-4개' 같은 글자 모양(패턴)을 정해, 긴 글에서 그 모양만 찾고 바꾸고 지운다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-collections",
+   "type": "Method",
+   "label": {
+    "ko": "collections",
+    "en": "collections"
+   },
+   "page": "index",
+   "anchor": "#collections",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "Counter로 많이 나온 것을 세고, defaultdict로 같은 종류끼리 묶어 담는다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-json",
+   "type": "Method",
+   "label": {
+    "ko": "json",
+    "en": "json"
+   },
+   "page": "index",
+   "anchor": "#json",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "파이썬의 사전·목록을 JSON 글자로 바꾸고(dumps), JSON 글자를 다시 사전으로 읽는다(loads)."
+   }
+  },
+  {
+   "id": "lab:method/pylib-csv",
+   "type": "Method",
+   "label": {
+    "ko": "csv",
+    "en": "csv"
+   },
+   "page": "index",
+   "anchor": "#csv",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "쉼표로 값을 나눈 표 파일을 줄 단위로 쓰고 읽는다. 엑셀·구글 시트와 주고받기 좋다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-itertools",
+   "type": "Method",
+   "label": {
+    "ko": "itertools",
+    "en": "itertools"
+   },
+   "page": "index",
+   "anchor": "#itertools",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "여러 목록에서 가능한 짝·순서·조합을 빠짐없이 만들어 준다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-import",
+   "type": "Method",
+   "label": {
+    "ko": "import",
+    "en": "import"
+   },
+   "page": "index",
+   "anchor": "#import",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "라이브러리를 이름 그대로, 별명으로, 필요한 도구만 골라서 불러온다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-sys",
+   "type": "Method",
+   "label": {
+    "ko": "sys · platform",
+    "en": "sys · platform"
+   },
+   "page": "index",
+   "anchor": "#sys",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "파이썬 버전, 운영체제, 실행 중인 파이썬 위치를 알려 준다. 오류를 물어볼 때 맨 먼저 확인할 정보다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-pip",
+   "type": "Method",
+   "label": {
+    "ko": "pip · importlib.metadata",
+    "en": "pip · importlib.metadata"
+   },
+   "page": "index",
+   "anchor": "#pip",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "pip로 라이브러리를 설치하고, 설치된 버전을 코드에서 확인한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-venv",
+   "type": "Method",
+   "label": {
+    "ko": "venv",
+    "en": "venv"
+   },
+   "page": "index",
+   "anchor": "#venv",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "프로젝트 폴더 안에 따로 쓰는 파이썬 방을 만들어, 라이브러리 버전이 서로 부딪히지 않게 한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-modnotfound",
+   "type": "Method",
+   "label": {
+    "ko": "ModuleNotFoundError",
+    "en": "ModuleNotFoundError"
+   },
+   "page": "index",
+   "anchor": "#modnotfound",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "'그런 모듈 없음' 오류가 났을 때 원인을 세 갈래(철자, 미설치, 다른 파이썬)로 나눠 확인한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-numpy",
+   "type": "Method",
+   "label": {
+    "ko": "NumPy",
+    "en": "NumPy"
+   },
+   "page": "index",
+   "anchor": "#numpy",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "같은 종류 숫자를 줄 세운 배열(array)을 만들어, for문 없이 값마다 한 번에 계산한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-pandas",
+   "type": "Method",
+   "label": {
+    "ko": "pandas",
+    "en": "pandas"
+   },
+   "page": "index",
+   "anchor": "#pandas",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "엑셀처럼 열 이름이 있는 표(DataFrame)를 만들고, 거르고, 묶어서 합계를 낸다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-scipy",
+   "type": "Method",
+   "label": {
+    "ko": "SciPy",
+    "en": "SciPy"
+   },
+   "page": "index",
+   "anchor": "#scipy",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "통계 검정, 적분, 최적화처럼 NumPy 위에서 하는 과학 계산을 함수로 제공한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-sympy",
+   "type": "Method",
+   "label": {
+    "ko": "SymPy",
+    "en": "SymPy"
+   },
+   "page": "index",
+   "anchor": "#sympy",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "x 같은 기호를 숫자로 바꾸지 않고 그대로 인수분해·전개·방정식 풀이·미분을 한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-polars",
+   "type": "Method",
+   "label": {
+    "ko": "Polars",
+    "en": "Polars"
+   },
+   "page": "index",
+   "anchor": "#polars",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "pandas와 비슷한 표 도구인데, 여러 CPU를 함께 써서 큰 데이터를 빠르게 처리한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-matplotlib",
+   "type": "Method",
+   "label": {
+    "ko": "matplotlib",
+    "en": "matplotlib"
+   },
+   "page": "index",
+   "anchor": "#matplotlib",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "가로·세로 값의 짝으로 점을 찍고 이어 선·막대·점 그래프를 그린다. 파이썬 그래프의 기본 바탕이다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-subplots",
+   "type": "Method",
+   "label": {
+    "ko": "matplotlib (subplots)",
+    "en": "matplotlib (subplots)"
+   },
+   "page": "index",
+   "anchor": "#subplots",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "그림판을 행·열로 나눠 막대·원·점 그래프를 한 장에 나란히 놓는다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-seaborn",
+   "type": "Method",
+   "label": {
+    "ko": "seaborn",
+    "en": "seaborn"
+   },
+   "page": "index",
+   "anchor": "#seaborn",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "pandas 표를 받아 분포·비교·관계를 보여 주는 통계 그림을 짧은 코드로 그린다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-plotly",
+   "type": "Method",
+   "label": {
+    "ko": "Plotly",
+    "en": "Plotly"
+   },
+   "page": "index",
+   "anchor": "#plotly",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "마우스를 올리면 값이 뜨고, 확대·이동이 되는 움직이는 그래프를 만든다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-requests",
+   "type": "Method",
+   "label": {
+    "ko": "requests",
+    "en": "requests"
+   },
+   "page": "index",
+   "anchor": "#requests",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "웹 주소에 요청을 보내고, 돌아온 글자·JSON·상태 번호를 받아 온다. 공공데이터 API에도 쓴다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-bs4",
+   "type": "Method",
+   "label": {
+    "ko": "BeautifulSoup",
+    "en": "BeautifulSoup"
+   },
+   "page": "index",
+   "anchor": "#bs4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "HTML 글자를 태그 나무로 읽어, 원하는 태그·이름표(class)의 글자만 뽑아낸다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-sqlite3",
+   "type": "Method",
+   "label": {
+    "ko": "sqlite3",
+    "en": "sqlite3"
+   },
+   "page": "index",
+   "anchor": "#sqlite3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "설치 없이 파일 하나로 된 데이터베이스를 만들어 SQL로 넣고, 찾고, 합계를 낸다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-openpyxl",
+   "type": "Method",
+   "label": {
+    "ko": "openpyxl",
+    "en": "openpyxl"
+   },
+   "page": "index",
+   "anchor": "#openpyxl",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "엑셀(.xlsx) 파일을 만들고, 셀에 값·수식·서식을 넣고, 기존 파일을 읽는다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-sklearn-reg",
+   "type": "Method",
+   "label": {
+    "ko": "scikit-learn (회귀)",
+    "en": "scikit-learn (회귀)"
+   },
+   "page": "index",
+   "anchor": "#sklearn_reg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "데이터를 보고 가장 잘 맞는 직선을 찾아(fit), 새 값의 결과를 예측한다(predict)."
+   }
+  },
+  {
+   "id": "lab:method/pylib-sklearn-split",
+   "type": "Method",
+   "label": {
+    "ko": "scikit-learn (분류·나누기)",
+    "en": "scikit-learn (분류·나누기)"
+   },
+   "page": "index",
+   "anchor": "#sklearn_split",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "데이터를 연습용(train)과 시험용(test)으로 나누고, 분류 모델을 연습용으로만 배우게 한 뒤 시험용으로 채점한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-xgboost",
+   "type": "Method",
+   "label": {
+    "ko": "XGBoost",
+    "en": "XGBoost"
+   },
+   "page": "index",
+   "anchor": "#xgboost",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "작은 결정나무를 차례로 여러 그루 만들어, 앞 나무가 틀린 부분을 다음 나무가 고치게 한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-torch",
+   "type": "Method",
+   "label": {
+    "ko": "PyTorch",
+    "en": "PyTorch"
+   },
+   "page": "index",
+   "anchor": "#torch",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "숫자 묶음(텐서)을 GPU에서도 계산하고, 결과가 각 숫자에 얼마나 민감한지(기울기)를 자동으로 구한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-nltk",
+   "type": "Method",
+   "label": {
+    "ko": "NLTK",
+    "en": "NLTK"
+   },
+   "page": "index",
+   "anchor": "#nltk",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "문장을 단어·문장 부호로 자르고, 단어 빈도를 세는 자연어 처리의 기본 도구 모음이다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-tokenizers",
+   "type": "Method",
+   "label": {
+    "ko": "tokenizers",
+    "en": "tokenizers"
+   },
+   "page": "index",
+   "anchor": "#tokenizers",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "자주 붙어 나오는 글자 조각을 사전으로 배워, 새 문장을 그 조각(토큰) 번호로 바꾼다. ChatGPT 같은 언어 모델의 첫 단계다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-pillow",
+   "type": "Method",
+   "label": {
+    "ko": "Pillow (PIL)",
+    "en": "Pillow (PIL)"
+   },
+   "page": "index",
+   "anchor": "#pillow",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "그림 파일을 열고 크기·색·방향을 바꾸고 글자를 얹어 저장한다. 그림을 숫자 표로 바꾸는 입구이기도 하다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-opencv",
+   "type": "Method",
+   "label": {
+    "ko": "OpenCV (cv2)",
+    "en": "OpenCV (cv2)"
+   },
+   "page": "index",
+   "anchor": "#opencv",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "그림의 경계(윤곽선)를 찾고, 물체 개수를 세고, 카메라 영상을 처리하는 컴퓨터 비전 도구 모음이다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-soundfile",
+   "type": "Method",
+   "label": {
+    "ko": "soundfile",
+    "en": "soundfile"
+   },
+   "page": "index",
+   "anchor": "#soundfile",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "WAV 같은 소리 파일을 숫자 배열로 읽고, 숫자 배열을 소리 파일로 저장한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-pydantic",
+   "type": "Method",
+   "label": {
+    "ko": "Pydantic",
+    "en": "Pydantic"
+   },
+   "page": "index",
+   "anchor": "#pydantic",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "'나이는 숫자, 이메일은 글자'처럼 데이터 모양을 정해 두고, 들어온 값을 검사하고 알맞게 바꾼다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-fastapi",
+   "type": "Method",
+   "label": {
+    "ko": "FastAPI",
+    "en": "FastAPI"
+   },
+   "page": "index",
+   "anchor": "#fastapi",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "파이썬 함수를 웹 주소에 연결해, 다른 프로그램이 요청을 보내 결과를 받아 가게 한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-streamlit",
+   "type": "Method",
+   "label": {
+    "ko": "Streamlit",
+    "en": "Streamlit"
+   },
+   "page": "index",
+   "anchor": "#streamlit",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "파이썬 몇 줄로 슬라이더·버튼·표·그래프가 있는 웹 화면을 만든다. 코드를 모르는 동료도 써 볼 수 있다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-schedule",
+   "type": "Method",
+   "label": {
+    "ko": "schedule",
+    "en": "schedule"
+   },
+   "page": "index",
+   "anchor": "#schedule",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "'매일 9시', '10분마다'처럼 사람 말에 가까운 문장으로 함수를 예약해 반복 실행한다."
+   }
+  },
+  {
+   "id": "lab:method/pylib-pytest",
+   "type": "Method",
+   "label": {
+    "ko": "pytest",
+    "en": "pytest"
+   },
+   "page": "index",
+   "anchor": "#pytest",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "'이 입력이면 이 결과가 나와야 한다'를 시험 함수로 적어 두고, 코드를 고칠 때마다 한 번에 확인한다."
+   }
+  },
+  {
+   "id": "lab:concept/standard-library",
+   "type": "Concept",
+   "label": {
+    "ko": "표준 라이브러리",
+    "en": "standard library"
+   },
+   "page": "index",
+   "anchor": "#p1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "파이썬을 설치하면 함께 들어 있어 import만 하면 쓰는 라이브러리."
+   }
+  },
+  {
+   "id": "lab:concept/virtual-environment",
+   "type": "Concept",
+   "label": {
+    "ko": "가상환경",
+    "en": "virtual environment"
+   },
+   "page": "index",
+   "anchor": "#venv",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "프로젝트마다 라이브러리 버전을 따로 두는 파이썬 방."
+   }
+  },
+  {
+   "id": "lab:concept/regular-expression",
+   "type": "Concept",
+   "label": {
+    "ko": "정규표현식",
+    "en": "regular expression"
+   },
+   "page": "index",
+   "anchor": "#re",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "글자의 모양(패턴)을 기호로 적어 찾고 바꾸는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/train-test-split",
+   "type": "Concept",
+   "label": {
+    "ko": "연습·시험 데이터 나누기",
+    "en": "train-test split"
+   },
+   "page": "index",
+   "anchor": "#sklearn_split",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "모델을 처음 보는 데이터로 채점하려고 데이터를 미리 나누는 일."
+   }
+  },
+  {
+   "id": "lab:concept/overfitting",
+   "type": "Concept",
+   "label": {
+    "ko": "과적합",
+    "en": "overfitting"
+   },
+   "page": "index",
+   "anchor": "#sklearn_split",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "연습 데이터는 잘 맞히지만 처음 보는 데이터에서는 점수가 떨어지는 상태."
+   }
+  },
+  {
+   "id": "lab:concept/floating-point-error",
+   "type": "Concept",
+   "label": {
+    "ko": "소수 표현 오차",
+    "en": "floating-point error"
+   },
+   "page": "index",
+   "anchor": "#pytest",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "0.1처럼 2진수로 정확히 못 나타내는 소수가 아주 조금 어긋나 저장되는 현상."
+   }
+  },
+  {
+   "id": "lab:concept/api",
+   "type": "Concept",
+   "label": {
+    "ko": "API",
+    "en": "API"
+   },
+   "page": "index",
+   "anchor": "#fastapi",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "프로그램끼리 정해진 주소로 요청하고 답을 주고받는 창구."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "토큰",
+    "en": "token"
+   },
+   "page": "index",
+   "anchor": "#tokenizers",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "AI 언어 모델이 글을 자르는 조각 단위."
+   }
+  },
+  {
+   "id": "lab:concept/ai-output-check",
+   "type": "Concept",
+   "label": {
+    "ko": "AI 결과 확인 습관",
+    "en": "checking AI output"
+   },
+   "page": "index",
+   "anchor": "#p3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "AI가 준 코드·숫자를 실행해 보고 가정과 철자를 확인하는 습관."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/pylib-math",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part1",
+   "anchor": "#math",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-random",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part1",
+   "anchor": "#random",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-datetime",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part1",
+   "anchor": "#datetime",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-pathlib",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part1",
+   "anchor": "#pathlib",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-statistics",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part1",
+   "anchor": "#statistics",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-re",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part2",
+   "anchor": "#re",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-collections",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part2",
+   "anchor": "#collections",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-json",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part2",
+   "anchor": "#json",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-csv",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part2",
+   "anchor": "#csv",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-itertools",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part2",
+   "anchor": "#itertools",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-import",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part3",
+   "anchor": "#import",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-sys",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part3",
+   "anchor": "#sys",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-pip",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part3",
+   "anchor": "#pip",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-venv",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part3",
+   "anchor": "#venv",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-modnotfound",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part3",
+   "anchor": "#modnotfound",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-numpy",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part4",
+   "anchor": "#numpy",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-pandas",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part4",
+   "anchor": "#pandas",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-scipy",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part4",
+   "anchor": "#scipy",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-sympy",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part4",
+   "anchor": "#sympy",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-polars",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part4",
+   "anchor": "#polars",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-matplotlib",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part5",
+   "anchor": "#matplotlib",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-subplots",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part5",
+   "anchor": "#subplots",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-seaborn",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part5",
+   "anchor": "#seaborn",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-plotly",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part5",
+   "anchor": "#plotly",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-requests",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part6",
+   "anchor": "#requests",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-bs4",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part6",
+   "anchor": "#bs4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-sqlite3",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part6",
+   "anchor": "#sqlite3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-openpyxl",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part6",
+   "anchor": "#openpyxl",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-sklearn-reg",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part7",
+   "anchor": "#sklearn_reg",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-sklearn-split",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part7",
+   "anchor": "#sklearn_split",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-xgboost",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part7",
+   "anchor": "#xgboost",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-torch",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part7",
+   "anchor": "#torch",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-nltk",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part8",
+   "anchor": "#nltk",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-tokenizers",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part8",
+   "anchor": "#tokenizers",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-pillow",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part8",
+   "anchor": "#pillow",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-opencv",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part8",
+   "anchor": "#opencv",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-soundfile",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part8",
+   "anchor": "#soundfile",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-pydantic",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part9",
+   "anchor": "#pydantic",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-fastapi",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part9",
+   "anchor": "#fastapi",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-streamlit",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part9",
+   "anchor": "#streamlit",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-schedule",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part9",
+   "anchor": "#schedule",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/pylib-pytest",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part9",
+   "anchor": "#pytest",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/standard-library",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part1",
+   "anchor": "#p1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/virtual-environment",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part3",
+   "anchor": "#venv",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/regular-expression",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part2",
+   "anchor": "#re",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/train-test-split",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part7",
+   "anchor": "#sklearn_split",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/overfitting",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part7",
+   "anchor": "#sklearn_split",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/floating-point-error",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part9",
+   "anchor": "#pytest",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/api",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part9",
+   "anchor": "#fastapi",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part8",
+   "anchor": "#tokenizers",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ai-output-check",
+   "p": "lab:broader",
+   "o": "lab:topic/pylib-part3",
+   "anchor": "#p3",
+   "confidence": "high"
+  }
+ ]
+}

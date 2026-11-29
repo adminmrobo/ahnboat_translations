@@ -1,0 +1,230 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/random-variable",
+   "type": "Concept",
+   "label": {
+    "ko": "확률변수",
+    "en": "random variable"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "조건에 따라 값이 변하는 변수."
+   }
+  },
+  {
+   "id": "lab:concept/ito-formula",
+   "type": "Concept",
+   "label": {
+    "ko": "이토 공식 (확률적 연쇄법칙)",
+    "en": "Itô's formula"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "dX = μdt + σdW이면 df(X, t) = (fₜ + μfₓ + ½σ²fₓₓ)dt + σfₓdW. 덤 ½σ²fₓₓ는 이차변동에서 온다."
+   }
+  },
+  {
+   "id": "lab:concept/chain-rule",
+   "type": "Concept",
+   "label": {
+    "ko": "연쇄 법칙",
+    "en": "Chain rule"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "겉 미분 × 속 미분. 역전파의 전부"
+   }
+  },
+  {
+   "id": "lab:concept/stochastic-processes",
+   "type": "Concept",
+   "label": {
+    "ko": "확률과정",
+    "en": "Stochastic processes"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 4,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "dl",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:topic/expectation-variance",
+   "type": "Topic",
+   "label": {
+    "ko": "기댓값·분산",
+    "en": "Expectation and variance"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/stochastic-processes",
+   "type": "Topic",
+   "label": {
+    "ko": "확률과정",
+    "en": "Stochastic processes"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/random-variable",
+   "p": "lab:broader",
+   "o": "lab:topic/expectation-variance",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/chain-rule",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/stochastic-processes",
+   "p": "lab:broader",
+   "o": "lab:topic/stochastic-processes",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/chain-rule",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/ito-formula",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

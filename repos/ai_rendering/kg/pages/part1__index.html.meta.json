@@ -1,0 +1,31 @@
+{
+ "title": "이름표 없는 사진 더미에서, 조수를 찾아라 — 1부 정답표 없이 배우기 | AI 렌더링 연구실 1부 목차",
+ "number": "02",
+ "series": "AI 렌더링 연구실 — 3부작",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/masked-training",
+  "lab:method/autoencoder",
+  "lab:concept/latent-space"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ai_rendering/part1/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 이름표 없는 사진 더미에서, 조수를 찾아라 — 1부 정답표 없이 배우기 | AI 렌더링 연구실 1부 목차. AI 렌더링 연구실 — 3부작, v1.1."
+}

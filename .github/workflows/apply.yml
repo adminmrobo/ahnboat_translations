@@ -1,0 +1,41 @@
+name: 한 번에 올리기 (외국어판·지식 색인)
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "몇 곳만 (쉼표로, 비우면 전부)"
+        required: false
+        default: ""
+      dry:
+        description: "조립만 하고 올리지 않기"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 저장소마다 조립·커밋·푸시
+        env:
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+        run: |
+          if [ -z "$PUSH_TOKEN" ]; then echo "Secrets에 PUSH_TOKEN이 없습니다 (콘텐츠 저장소 Contents 쓰기 권한 토큰)"; exit 1; fi
+          ARGS="--token-env PUSH_TOKEN"
+          [ -n "${{ inputs.only }}" ] && ARGS="$ARGS --only ${{ inputs.only }}"
+          [ "${{ inputs.dry }}" = "true" ] && ARGS="$ARGS --dry"
+          python3 tools/apply_to_repos.py $ARGS
+      - name: 기록 남기기
+        if: always()
+        run: |
+          mkdir -p logs && cp work/apply_log.json logs/apply_log.json 2>/dev/null || true
+          git config user.name adminmrobo && git config user.email sangsun.ahn@gmail.com
+          git add logs && git commit -q -m "올리기 기록 $(date -u +%F)" && git push -q || true

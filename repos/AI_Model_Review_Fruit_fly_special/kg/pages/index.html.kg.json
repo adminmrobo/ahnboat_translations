@@ -1,0 +1,110 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:bio/fly-brain",
+   "type": "BioAnalogue",
+   "label": {
+    "ko": "초파리 뇌",
+    "en": "adult fruit fly brain"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "뇌 전체 배선도가 처음 완성된 다 자란 동물의 뇌. 뉴런 139,255개."
+   }
+  },
+  {
+   "id": "lab:concept/memory-retrieval",
+   "type": "Concept",
+   "label": {
+    "ko": "기억 인출",
+    "en": "Memory retrieval"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "훈련 뒤 같은 냄새를 만났을 때 저장된 기억이 행동으로 꺼내지는 과정."
+   }
+  },
+  {
+   "id": "lab:concept/artificial-neural-network",
+   "type": "Concept",
+   "label": {
+    "ko": "인공신경망",
+    "en": "artificial neural network"
+   },
+   "page": "index",
+   "anchor": "#say",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "neuro",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가중합과 활성화 함수로 된 단위를 층으로 이어, 미분과 최적화로 가중치를 학습하는 모델."
+   }
+  },
+  {
+   "id": "lab:topic/learning-memory-circuits",
+   "type": "Topic",
+   "label": {
+    "ko": "학습·기억 회로",
+    "en": "Learning and memory circuits"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/memory-retrieval",
+   "p": "lab:broader",
+   "o": "lab:topic/learning-memory-circuits",
+   "anchor": "#map",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:bio/fly-brain",
+   "p": "lab:bioAnalogueOf",
+   "o": "lab:concept/artificial-neural-network",
+   "anchor": "#map",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

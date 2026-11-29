@@ -1,0 +1,459 @@
+{
+ "version": "1.0",
+ "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+ "nodes": [
+  {
+   "id": "lab:concept/synthetic-identity",
+   "type": "Concept",
+   "label": {
+    "ko": "합성 신원",
+    "en": "Synthetic identity"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#sec-2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "존재하지 않는 사람의 신원을 AI로 만든 것"
+   }
+  },
+  {
+   "id": "lab:concept/deepfake",
+   "type": "Concept",
+   "label": {
+    "ko": "딥페이크",
+    "en": "Deepfake"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "딥러닝으로 만든 합성 영상·음성"
+   }
+  },
+  {
+   "id": "lab:concept/pdf",
+   "type": "Concept",
+   "label": {
+    "ko": "확률밀도함수",
+    "en": "PDF"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#glance",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/true-identity-theft",
+   "type": "Concept",
+   "label": {
+    "ko": "실제 신원 도용",
+    "en": "True identity theft"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ai",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "실제 사람의 신원·계정을 훔쳐 그 사람인 척하는 사기"
+   }
+  },
+  {
+   "id": "lab:concept/scalable-identity",
+   "type": "Concept",
+   "label": {
+    "ko": "규모(대량 생산)",
+    "en": "Scalable"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#unk-1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ai",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "신원을 공장처럼 만들고 시험·반복한다"
+   }
+  },
+  {
+   "id": "lab:term/index",
+   "type": "Term",
+   "label": {
+    "ko": "인덱스",
+    "en": "index"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#outro",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "data",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "책 뒤의 찾아보기처럼, 특정 열로 빨리 찾도록 미리 정리해 둔 구조."
+   }
+  },
+  {
+   "id": "lab:concept/identity-verification",
+   "type": "Concept",
+   "label": {
+    "ko": "신원 확인(시점·생애주기)",
+    "en": "Identity verification (point-in-time and lifecycle)"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#glance",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/orchestration",
+   "type": "Method",
+   "label": {
+    "ko": "오케스트레이션",
+    "en": "Orchestration"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#q-risk",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ai",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "여러 확인 도구의 신호를 순서대로 엮어 하나의 판단으로 모으는 일"
+   }
+  },
+  {
+   "id": "lab:concept/first-party-fraud",
+   "type": "Concept",
+   "label": {
+    "ko": "제1자 사기",
+    "en": "First-party fraud"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#fig-4-1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ai",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "고객이 자기 이름으로 기관을 속이는 사기"
+   }
+  },
+  {
+   "id": "lab:method/point-in-time-verification",
+   "type": "Method",
+   "label": {
+    "ko": "시점 검증",
+    "en": "Point-in-time verification"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#fig-2-1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ",
+    "ai",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가입 같은 한 순간에만 신원을 확인하는 방식"
+   }
+  },
+  {
+   "id": "lab:topic/ai-safety",
+   "type": "Topic",
+   "label": {
+    "ko": "안전성",
+    "en": "AI safety"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deepfake-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "딥페이크 범죄",
+    "en": "Deepfake crime"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/continuous-distributions",
+   "type": "Topic",
+   "label": {
+    "ko": "연속분포",
+    "en": "Continuous distributions"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/keys-constraints",
+   "type": "Topic",
+   "label": {
+    "ko": "키와 제약조건",
+    "en": "Keys and constraints"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/identity-verification",
+   "type": "Topic",
+   "label": {
+    "ko": "신원 확인(시점·생애주기)",
+    "en": "Identity verification (point-in-time and lifecycle)"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deployment",
+   "type": "Topic",
+   "label": {
+    "ko": "배포",
+    "en": "Deployment"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/monitoring",
+   "type": "Topic",
+   "label": {
+    "ko": "모니터링",
+    "en": "Monitoring"
+   },
+   "page": "reports__2026-11-23_lnrs-synthetic-identity-deepfake__kg__page",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/synthetic-identity",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#sec-2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/deepfake",
+   "p": "lab:broader",
+   "o": "lab:topic/deepfake-crime",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/pdf",
+   "p": "lab:broader",
+   "o": "lab:topic/continuous-distributions",
+   "anchor": "#glance",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/true-identity-theft",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/scalable-identity",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#unk-1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/index",
+   "p": "lab:broader",
+   "o": "lab:topic/keys-constraints",
+   "anchor": "#outro",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/identity-verification",
+   "p": "lab:broader",
+   "o": "lab:topic/identity-verification",
+   "anchor": "#glance",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/orchestration",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#q-risk",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/first-party-fraud",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#fig-4-1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/point-in-time-verification",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#fig-2-1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/scalable-identity",
+   "p": "lab:partOf",
+   "o": "lab:concept/synthetic-identity",
+   "anchor": "#unk-1",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/synthetic-identity",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/true-identity-theft",
+   "anchor": "#sec-2",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/deepfake",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/synthetic-identity",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

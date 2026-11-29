@@ -1,0 +1,237 @@
+{
+ "version": "1.0",
+ "page": "practice__index",
+ "nodes": [
+  {
+   "id": "lab:concept/central-bank",
+   "type": "Concept",
+   "label": {
+    "ko": "중앙은행",
+    "en": "Central bank"
+   },
+   "page": "practice__index",
+   "anchor": "#bank",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/demand",
+   "type": "Concept",
+   "label": {
+    "ko": "수요",
+    "en": "demand"
+   },
+   "page": "practice__index",
+   "anchor": "#ticket",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "일정 기간 각 가격에서 살 의사와 능력이 있는 양의 관계."
+   }
+  },
+  {
+   "id": "lab:term/policy-rate",
+   "type": "Term",
+   "label": {
+    "ko": "기준금리",
+    "en": "policy rate"
+   },
+   "page": "practice__index",
+   "anchor": "#bank",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "중앙은행이 정하는 정책금리. 시중 금리의 기준."
+   }
+  },
+  {
+   "id": "lab:concept/deadweight-loss",
+   "type": "Concept",
+   "label": {
+    "ko": "사중손실",
+    "en": "deadweight loss"
+   },
+   "page": "practice__index",
+   "anchor": "#city",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "세금 등 시장 왜곡 때문에 거래가 줄어 사라진 총잉여."
+   }
+  },
+  {
+   "id": "lab:concept/government-spending",
+   "type": "Concept",
+   "label": {
+    "ko": "정부 지출",
+    "en": "Government spending"
+   },
+   "page": "practice__index",
+   "anchor": "#bank",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/central-bank",
+   "type": "Topic",
+   "label": {
+    "ko": "중앙은행",
+    "en": "Central bank"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/demand-supply-curves",
+   "type": "Topic",
+   "label": {
+    "ko": "수요·공급 곡선",
+    "en": "Demand and supply curves"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/policy-rate",
+   "type": "Topic",
+   "label": {
+    "ko": "기준금리",
+    "en": "Policy rate"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deadweight-loss",
+   "type": "Topic",
+   "label": {
+    "ko": "사중손실",
+    "en": "Deadweight loss"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/government-spending",
+   "type": "Topic",
+   "label": {
+    "ko": "정부 지출",
+    "en": "Government spending"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/central-bank",
+   "p": "lab:broader",
+   "o": "lab:topic/central-bank",
+   "anchor": "#bank",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:broader",
+   "o": "lab:topic/demand-supply-curves",
+   "anchor": "#ticket",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/policy-rate",
+   "p": "lab:broader",
+   "o": "lab:topic/policy-rate",
+   "anchor": "#bank",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/deadweight-loss",
+   "p": "lab:broader",
+   "o": "lab:topic/deadweight-loss",
+   "anchor": "#city",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/government-spending",
+   "p": "lab:broader",
+   "o": "lab:topic/government-spending",
+   "anchor": "#bank",
+   "confidence": "medium"
+  }
+ ]
+}

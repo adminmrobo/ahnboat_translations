@@ -1,0 +1,197 @@
+{
+ "version": "1.0",
+ "page": "tower",
+ "nodes": [
+  {
+   "id": "lab:concept/labor-market",
+   "type": "Concept",
+   "label": {
+    "ko": "노동시장",
+    "en": "Labor Market"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "임금과 일자리가 정해지는 원리를 일자리 장터의 부스를 하나씩 돌며 배우는 노동경제학의 중심 무대이다."
+   }
+  },
+  {
+   "id": "lab:concept/supply",
+   "type": "Concept",
+   "label": {
+    "ko": "노동공급",
+    "en": "Labor Supply"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "일할지 쉴지를 선택하는 개인의 결정과 임금 변화 및 정책에 따른 반응을 다룬다."
+   }
+  },
+  {
+   "id": "lab:concept/demand",
+   "type": "Concept",
+   "label": {
+    "ko": "노동수요",
+    "en": "Labor Demand"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "기업이 노동자를 채용하는 결정을 다루는 개념으로 채용 부스에서 설명된다."
+   }
+  },
+  {
+   "id": "lab:concept/market-equilibrium",
+   "type": "Concept",
+   "label": {
+    "ko": "시장균형",
+    "en": "Market Equilibrium"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "노동공급과 노동수요가 만나 임금과 고용이 정해지는 상태를 다룬다."
+   }
+  },
+  {
+   "id": "lab:concept/compensating-differential",
+   "type": "Concept",
+   "label": {
+    "ko": "보상적 임금격차",
+    "en": "Compensating Wage Differential"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "위험수당 부스에서 다루듯 일자리의 위험 등 특성에 대한 보상으로 생기는 임금 차이를 설명한다."
+   }
+  },
+  {
+   "id": "lab:term/human-capital",
+   "type": "Term",
+   "label": {
+    "ko": "인적자본",
+    "en": "Human Capital"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "교육 투자 부스에서 다루듯 교육을 통해 쌓이는 사람의 생산 능력을 투자 관점으로 본 개념이다."
+   }
+  },
+  {
+   "id": "lab:concept/policy-table",
+   "type": "Concept",
+   "label": {
+    "ko": "정책",
+    "en": "Labor Policy"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "근로장려 부스에서 다루듯 임금 변화와 노동공급에 영향을 주는 정책을 설명한다."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/supply",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/market-equilibrium",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/market-equilibrium",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/supply",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/policy-table",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/human-capital",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/compensating-differential",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/labor-market",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/market-equilibrium",
+   "anchor": "#tower",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "version": "1.0",
+ "page": "src/index_tpl",
+ "nodes": [
+  {
+   "id": "lab:concept/three-part-series",
+   "type": "Framework",
+   "label": {
+    "ko": "3부작 구성(가계도·명부·회합)",
+    "en": "three-part-series"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#parts",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "세 부는 전체, 지도, 비지도, 강화, 앙상블의 같은 순서로 구성되어 같은 가문을 개념, 기술, 실전으로 세 번 만나게 한다."
+   }
+  },
+  {
+   "id": "lab:concept/algorithm-family-map",
+   "type": "Concept",
+   "label": {
+    "ko": "구역 지도",
+    "en": "algorithm-family-map"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "열다섯 구역을 위에서부터 차례로 읽으면 이야기가 이어지는 지도이며, 가로는 가문 세로는 부로 한눈에 볼 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/supervised-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "지도 학습 가문",
+    "en": "supervised-learning"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "지도 학습 가문은 구역 지도에 나오는 알고리즘 가문 중 하나이다."
+   }
+  },
+  {
+   "id": "lab:concept/unsupervised-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "비지도 학습 가문",
+    "en": "unsupervised-learning"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "비지도 학습 가문은 구역 지도에 나오는 알고리즘 가문 중 하나이다."
+   }
+  },
+  {
+   "id": "lab:concept/reinforcement-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "강화 학습 가문",
+    "en": "reinforcement-learning"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "강화 가문은 구역 지도에 나오는 알고리즘 가문 중 하나이다."
+   }
+  },
+  {
+   "id": "lab:method/ensemble",
+   "type": "Method",
+   "label": {
+    "ko": "앙상블 연합",
+    "en": "ensemble"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "앙상블 연합은 구역 지도에 나오는 알고리즘 가문 중 하나이다."
+   }
+  },
+  {
+   "id": "lab:concept/head-to-head-showdown",
+   "type": "Method",
+   "label": {
+    "ko": "구역별 담판",
+    "en": "head-to-head-showdown"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "구역마다 두 세력이 같은 문제에 서로 다른 방법을 고르고, 결과는 페이지가 브라우저에서 직접 계산한다."
+   }
+  },
+  {
+   "id": "lab:concept/data-dependent-outcome",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터에 따라 뒤집히는 승패",
+    "en": "data-dependent-outcome"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "의심하는 쪽이나 확신하는 쪽이 늘 이기지 않으며, 조건 바꾸기로 데이터를 바꾸면 승패가 뒤집히기도 한다."
+   }
+  },
+  {
+   "id": "lab:method/replication",
+   "type": "Method",
+   "label": {
+    "ko": "직접 돌려 보기(Colab 재현)",
+    "en": "replication"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "편마다 끝에 있는 Colab 코드는 그 편의 담판을 그대로 재현한다."
+   }
+  },
+  {
+   "id": "lab:concept/cast-of-characters",
+   "type": "Concept",
+   "label": {
+    "ko": "집안 식구들(등장인물)",
+    "en": "cast-of-characters"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#cast",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "대부 박사가 판정하고 참모 조수가 장부를 쥐며, 두 세력의 얼굴인 초파리 연구원과 주판봇이 구역마다 담판을 짓는다."
+   }
+  },
+  {
+   "id": "lab:topic/ablation",
+   "type": "Topic",
+   "label": {
+    "ko": "절제 실험",
+    "en": "Ablation study"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/distribution-shift",
+   "type": "Topic",
+   "label": {
+    "ko": "분포 이동",
+    "en": "Distribution shift"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/mdp",
+   "type": "Topic",
+   "label": {
+    "ko": "마르코프 결정 과정",
+    "en": "Markov decision process"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/rule-vs-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "규칙 기반 vs 학습 기반",
+    "en": "Rule-based vs learned systems"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/stacking",
+   "type": "Topic",
+   "label": {
+    "ko": "스태킹",
+    "en": "Stacking"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/unsupervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "비지도 학습 개념",
+    "en": "Unsupervised learning (concept)"
+   },
+   "page": "src/index_tpl",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/three-part-series",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#parts",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/algorithm-family-map",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/supervised-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/unsupervised-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/unsupervised-learning",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/reinforcement-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/mdp",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/ensemble",
+   "p": "lab:broader",
+   "o": "lab:topic/stacking",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/head-to-head-showdown",
+   "p": "lab:broader",
+   "o": "lab:topic/ablation",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-dependent-outcome",
+   "p": "lab:broader",
+   "o": "lab:topic/distribution-shift",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/replication",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/cast-of-characters",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#cast",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/algorithm-family-map",
+   "p": "lab:partOf",
+   "o": "lab:concept/three-part-series",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/supervised-learning",
+   "p": "lab:partOf",
+   "o": "lab:concept/algorithm-family-map",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/unsupervised-learning",
+   "p": "lab:partOf",
+   "o": "lab:concept/algorithm-family-map",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/reinforcement-learning",
+   "p": "lab:partOf",
+   "o": "lab:concept/algorithm-family-map",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/ensemble",
+   "p": "lab:partOf",
+   "o": "lab:concept/algorithm-family-map",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/head-to-head-showdown",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/data-dependent-outcome",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/replication",
+   "p": "lab:solves",
+   "o": "lab:concept/head-to-head-showdown",
+   "anchor": "#rules",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/bayes-theorem",
+   "type": "Concept",
+   "label": {
+    "ko": "베이즈 정리",
+    "en": "Bayes' theorem"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "crime",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "P(A|B)를 P(B|A), P(A), P(B)로 뒤집어 계산하는 식."
+   }
+  },
+  {
+   "id": "lab:concept/estimation",
+   "type": "Concept",
+   "label": {
+    "ko": "추정",
+    "en": "estimation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "표본의 결과를 모집단의 값으로 쓰는 일."
+   }
+  },
+  {
+   "id": "lab:concept/distributions",
+   "type": "Concept",
+   "label": {
+    "ko": "확률분포(정규·포아송·지수·균등·이항)",
+    "en": "Probability distributions"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "math",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터 모양의 이름표. 확률 = 넓이"
+   }
+  },
+  {
+   "id": "lab:concept/regression-analysis",
+   "type": "Concept",
+   "label": {
+    "ko": "회귀분석(단순·다중)",
+    "en": "Regression analysis (simple and multiple)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/hypothesis-test",
+   "type": "Method",
+   "label": {
+    "ko": "통계적 가설검정",
+    "en": "statistical hypothesis test"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "차이가 없다는 가정을 세우고, 그 가정 아래에서 관측 결과가 얼마나 드문지를 계산해 가정을 버릴지 정하는 절차."
+   }
+  },
+  {
+   "id": "lab:topic/bayes-theorem",
+   "type": "Topic",
+   "label": {
+    "ko": "베이즈 정리",
+    "en": "Bayes' theorem"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/unbiasedness",
+   "type": "Topic",
+   "label": {
+    "ko": "불편성",
+    "en": "Unbiasedness"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/distribution-family-map",
+   "type": "Topic",
+   "label": {
+    "ko": "분포 사이의 관계",
+    "en": "Relationships among distributions"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/regression-analysis",
+   "type": "Topic",
+   "label": {
+    "ko": "회귀분석(단순·다중)",
+    "en": "Regression analysis (simple and multiple)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/null-alternative",
+   "type": "Topic",
+   "label": {
+    "ko": "귀무·대립가설",
+    "en": "Null and alternative hypotheses"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/bayes-theorem",
+   "p": "lab:broader",
+   "o": "lab:topic/bayes-theorem",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/estimation",
+   "p": "lab:broader",
+   "o": "lab:topic/unbiasedness",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/distributions",
+   "p": "lab:broader",
+   "o": "lab:topic/distribution-family-map",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/regression-analysis",
+   "p": "lab:broader",
+   "o": "lab:topic/regression-analysis",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/hypothesis-test",
+   "p": "lab:broader",
+   "o": "lab:topic/null-alternative",
+   "anchor": "#kg",
+   "confidence": "medium"
+  }
+ ]
+}

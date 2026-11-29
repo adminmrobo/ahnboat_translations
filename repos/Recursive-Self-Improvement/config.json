@@ -1,7 +1,8 @@
 {
  "projectDir": "..",
  "pages": [
-  "index.html"
+  "index.html",
+  "part2/index.html"
  ],
  "distDir": "dist",
  "layout": "suffix",

@@ -1,0 +1,549 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/tensor",
+   "type": "Concept",
+   "label": {
+    "ko": "텐서",
+    "en": "tensor"
+   },
+   "page": "index",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "축이 여러 개인 숫자 묶음. 이 페이지에서는 데이터·코드에서 쓰는 '다차원 배열'의 뜻으로 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/gradient",
+   "type": "Concept",
+   "label": {
+    "ko": "기울기",
+    "en": "gradient"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다."
+   }
+  },
+  {
+   "id": "lab:concept/embedding",
+   "type": "Concept",
+   "label": {
+    "ko": "임베딩",
+    "en": "embedding"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것."
+   }
+  },
+  {
+   "id": "lab:method/einsum",
+   "type": "Method",
+   "label": {
+    "ko": "einsum (아인슈타인 표기)",
+    "en": "einsum notation"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "축 이름 글자로 연산을 적고, 오른쪽에 없는 글자를 곱해 더해 없앤다."
+   }
+  },
+  {
+   "id": "lab:concept/vector",
+   "type": "Concept",
+   "label": {
+    "ko": "벡터",
+    "en": "Vector"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "숫자 한 줄. 데이터 한 행, 가중치, 임베딩"
+   }
+  },
+  {
+   "id": "lab:concept/feature-engineering",
+   "type": "Concept",
+   "label": {
+    "ko": "특성공학(PolynomialFeatures)",
+    "en": "feature engineering"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "원시 데이터에서 모델이 더 잘 배우도록 특성을 새로 만들거나 바꾸는 과정."
+   }
+  },
+  {
+   "id": "lab:term/gradient-descent",
+   "type": "Term",
+   "label": {
+    "ko": "경사하강",
+    "en": "gradient descent"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "math",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "손실이 줄어드는 방향으로 가중치를 조금씩 옮기는 최적화 방법."
+   }
+  },
+  {
+   "id": "lab:concept/covariance",
+   "type": "Concept",
+   "label": {
+    "ko": "공분산",
+    "en": "covariance"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "dl",
+    "fin",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "두 변수가 평균에서 같은 방향으로 벗어나는 정도. 단위가 남음."
+   }
+  },
+  {
+   "id": "lab:concept/coordinate-transform",
+   "type": "Concept",
+   "label": {
+    "ko": "좌표 변환",
+    "en": "Coordinate transformation"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "dl",
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "같은 자리를 다른 자의 주소로 바꾸기."
+   }
+  },
+  {
+   "id": "lab:concept/contraction",
+   "type": "Concept",
+   "label": {
+    "ko": "축약",
+    "en": "tensor contraction"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "두 텐서의 같은 축을 따라 곱해 더해 그 축을 없애는 연산."
+   }
+  },
+  {
+   "id": "lab:concept/matmul",
+   "type": "Concept",
+   "label": {
+    "ko": "행렬곱",
+    "en": "matrix multiplication (matmul)"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "dl",
+    "math",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "입력 벡터를 가중치 행렬에 곱해 출력 벡터를 만드는 계산."
+   }
+  },
+  {
+   "id": "lab:concept/activation-function",
+   "type": "Concept",
+   "label": {
+    "ko": "활성화 함수",
+    "en": "Activation function"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "dl",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다."
+   }
+  },
+  {
+   "id": "lab:topic/linear-algebra",
+   "type": "Topic",
+   "label": {
+    "ko": "선형대수",
+    "en": "Linear algebra"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/embedding-space",
+   "type": "Topic",
+   "label": {
+    "ko": "임베딩 공간",
+    "en": "Embedding space"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/vector-spaces",
+   "type": "Topic",
+   "label": {
+    "ko": "벡터공간",
+    "en": "Vector spaces"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/gradient-descent",
+   "type": "Topic",
+   "label": {
+    "ko": "경사하강법",
+    "en": "Gradient descent"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/correlation",
+   "type": "Topic",
+   "label": {
+    "ko": "상관",
+    "en": "Correlation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/transformations",
+   "type": "Topic",
+   "label": {
+    "ko": "합동·닮음·변환",
+    "en": "Congruence, similarity and transformations"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/matrices-linear-maps",
+   "type": "Topic",
+   "label": {
+    "ko": "행렬과 선형사상",
+    "en": "Matrices and linear maps"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/activation-function",
+   "type": "Topic",
+   "label": {
+    "ko": "활성화 함수",
+    "en": "Activation function"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/tensor",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#hero",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/gradient",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/embedding",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/vector",
+   "p": "lab:broader",
+   "o": "lab:topic/vector-spaces",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/feature-engineering",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/gradient-descent",
+   "p": "lab:broader",
+   "o": "lab:topic/gradient-descent",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/covariance",
+   "p": "lab:broader",
+   "o": "lab:topic/correlation",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/coordinate-transform",
+   "p": "lab:broader",
+   "o": "lab:topic/transformations",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/matmul",
+   "p": "lab:broader",
+   "o": "lab:topic/matrices-linear-maps",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/activation-function",
+   "p": "lab:broader",
+   "o": "lab:topic/activation-function",
+   "anchor": "#list",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/einsum",
+   "p": "lab:explainedIn",
+   "o": "lab:concept/contraction",
+   "anchor": "#list",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

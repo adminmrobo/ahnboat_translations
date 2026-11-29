@@ -1,0 +1,33 @@
+{
+ "title": "건물 보기 — P&E 글로벌 본사 타워 · 베이지안 통계 연구실",
+ "number": "01",
+ "series": "베이지안 통계 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/monte-carlo-simulation",
+  "lab:method/bayesian-network",
+  "lab:method/nlp",
+  "lab:method/hierarchical-bayesian-model",
+  "lab:concept/prior-and-evidence"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/tower.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 베이지안 통계 연구실."
+}

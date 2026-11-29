@@ -1,0 +1,632 @@
+{
+ "version": "1.0",
+ "page": "build/solar.src",
+ "nodes": [
+  {
+   "id": "lab:concept/six-sigma",
+   "type": "Concept",
+   "label": {
+    "ko": "6시그마",
+    "en": "six-sigma"
+   },
+   "page": "build/solar.src",
+   "anchor": "#control",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "출하한 셀 100만 개 중 불량이 3.4개 이하인 품질 수준을 목표로 하는 공정 품질 기준이다."
+   }
+  },
+  {
+   "id": "lab:concept/ppk",
+   "type": "Indicator",
+   "label": {
+    "ko": "공정 성능 지수 Ppk",
+    "en": "process-performance-index-ppk"
+   },
+   "page": "build/solar.src",
+   "anchor": "#control",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "(평균 − 규격 하한) ÷ (3 × 표준편차)로 계산하며, 장기 변동을 모두 넣은 값이 1.5 이상이면 효율 불량만으로는 6시그마 수준이다."
+   }
+  },
+  {
+   "id": "lab:metric/dpmo",
+   "type": "Metric",
+   "label": {
+    "ko": "DPMO",
+    "en": "dpmo"
+   },
+   "page": "build/solar.src",
+   "anchor": "#control",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "100만 개당 불량 수로, 효율 불량과 크랙 불량을 합쳐 계산하고 정규분포의 z값에 1.5를 더해 시그마 수준으로 바꾼다."
+   }
+  },
+  {
+   "id": "lab:concept/specification-limit",
+   "type": "Concept",
+   "label": {
+    "ko": "규격 하한(LSL)",
+    "en": "lower-specification-limit"
+   },
+   "page": "build/solar.src",
+   "anchor": "#control",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "고객이 요구하는 광열화 뒤 효율의 최저선으로, 이 페이지에서는 22.40%이다."
+   }
+  },
+  {
+   "id": "lab:concept/light-induced-degradation",
+   "type": "Concept",
+   "label": {
+    "ko": "광열화",
+    "en": "light-induced-degradation"
+   },
+   "page": "build/solar.src",
+   "anchor": "#why",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "햇빛을 받은 뒤 셀 효율이 떨어지는 현상으로, 고객이 보는 품질은 출하 직후가 아니라 광열화 뒤의 효율이다."
+   }
+  },
+  {
+   "id": "lab:concept/decision-threshold",
+   "type": "Concept",
+   "label": {
+    "ko": "판정 문턱",
+    "en": "decision-threshold"
+   },
+   "page": "build/solar.src",
+   "anchor": "#judge",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "측정 효율이 이 값보다 낮으면 셀을 걸러 내는 기준으로, 분포가 조건마다 다르면 최적 문턱도 달라진다."
+   }
+  },
+  {
+   "id": "lab:method/regression-inspector",
+   "type": "Method",
+   "label": {
+    "ko": "회귀 기반 간이 판정기",
+    "en": "regression-based-inspector"
+   },
+   "page": "build/solar.src",
+   "anchor": "#judge",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "출하 효율로 광열화 뒤 효율을 맞히는 회귀식을 학습해 문턱 하나로 정리한 HTML 판정기이다."
+   }
+  },
+  {
+   "id": "lab:concept/type-i-error",
+   "type": "Concept",
+   "label": {
+    "ko": "1종 오류(과잉 폐기)",
+    "en": "type-i-error"
+   },
+   "page": "build/solar.src",
+   "anchor": "#dist",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "멀쩡한 셀을 불량으로 판정해 버리는 오류로, 문턱을 올리면 늘어난다."
+   }
+  },
+  {
+   "id": "lab:concept/type-ii-error",
+   "type": "Concept",
+   "label": {
+    "ko": "2종 오류(유출)",
+    "en": "type-ii-error"
+   },
+   "page": "build/solar.src",
+   "anchor": "#dist",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "불량 셀을 걸러 내지 못하고 내보내는 오류로, 문턱을 올리면 줄어든다."
+   }
+  },
+  {
+   "id": "lab:concept/distribution-shift",
+   "type": "Concept",
+   "label": {
+    "ko": "조건에 따른 분포 이동",
+    "en": "distribution-shift-by-condition"
+   },
+   "page": "build/solar.src",
+   "anchor": "#control",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "수입처·공장·교대·계절·생산량에 따라 효율 분포의 평균과 퍼짐이 달라지는 현상이다."
+   }
+  },
+  {
+   "id": "lab:concept/combinatorial-explosion",
+   "type": "Limitation",
+   "label": {
+    "ko": "조합 폭발",
+    "en": "combinatorial-explosion"
+   },
+   "page": "build/solar.src",
+   "anchor": "#pain",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "조건을 모두 나누면 칸이 144개로 늘어 칸마다 따로 기준을 만들기에는 데이터가 모자라는 문제이다."
+   }
+  },
+  {
+   "id": "lab:concept/label-scarcity",
+   "type": "Limitation",
+   "label": {
+    "ko": "라벨 지연·부족",
+    "en": "label-scarcity"
+   },
+   "page": "build/solar.src",
+   "anchor": "#pain",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "진짜 품질은 빛에 오래 쬐어야 알 수 있어 라벨이 늦고 비싸며, 잘 돌아가는 조건에서는 불량 표본이 0개이다."
+   }
+  },
+  {
+   "id": "lab:method/partial-pooling",
+   "type": "Method",
+   "label": {
+    "ko": "부분 풀링",
+    "en": "partial-pooling"
+   },
+   "page": "build/solar.src",
+   "anchor": "#pain",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "라벨이 적은 조건은 다른 조건과 묶어 기준을 추정하고 라벨이 쌓이면 조건별로 나누는 방식이다."
+   }
+  },
+  {
+   "id": "lab:method/control-chart",
+   "type": "Method",
+   "label": {
+    "ko": "관리도",
+    "en": "control-chart"
+   },
+   "page": "build/solar.src",
+   "anchor": "#spc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "출하 효율을 시간 순서로 감시하는 도구이지만, 신규 수입처의 문제처럼 재지 못하는 광열화는 보이지 않는 사각지대가 있다."
+   }
+  },
+  {
+   "id": "lab:concept/measurement-noise",
+   "type": "Limitation",
+   "label": {
+    "ko": "측정 잡음",
+    "en": "measurement-noise"
+   },
+   "page": "build/solar.src",
+   "anchor": "#pain",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "효율 측정기의 잡음과 교정 드리프트가 문턱 근처 셀의 판정을 바꿀 수 있다."
+   }
+  },
+  {
+   "id": "lab:topic/confusion-matrix",
+   "type": "Topic",
+   "label": {
+    "ko": "혼동 행렬",
+    "en": "Confusion matrix"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/control-charts",
+   "type": "Topic",
+   "label": {
+    "ko": "관리도",
+    "en": "Control charts"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/distribution-shift",
+   "type": "Topic",
+   "label": {
+    "ko": "분포 이동",
+    "en": "Distribution shift"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/generalization",
+   "type": "Topic",
+   "label": {
+    "ko": "일반화·과적합",
+    "en": "Generalization and overfitting"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/linear-regression",
+   "type": "Topic",
+   "label": {
+    "ko": "선형 회귀",
+    "en": "Linear regression"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/monitoring",
+   "type": "Topic",
+   "label": {
+    "ko": "모니터링",
+    "en": "Monitoring"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/precision-recall",
+   "type": "Topic",
+   "label": {
+    "ko": "정밀도·재현율",
+    "en": "Precision and recall"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/process-capability",
+   "type": "Topic",
+   "label": {
+    "ko": "공정 능력",
+    "en": "Process capability"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "build/solar.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/six-sigma",
+   "p": "lab:broader",
+   "o": "lab:topic/process-capability",
+   "anchor": "#control",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/ppk",
+   "p": "lab:broader",
+   "o": "lab:topic/process-capability",
+   "anchor": "#control",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/dpmo",
+   "p": "lab:broader",
+   "o": "lab:topic/process-capability",
+   "anchor": "#control",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/specification-limit",
+   "p": "lab:broader",
+   "o": "lab:topic/process-capability",
+   "anchor": "#control",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/light-induced-degradation",
+   "p": "lab:broader",
+   "o": "lab:topic/process-capability",
+   "anchor": "#why",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/decision-threshold",
+   "p": "lab:broader",
+   "o": "lab:topic/precision-recall",
+   "anchor": "#judge",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/regression-inspector",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-regression",
+   "anchor": "#judge",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/type-i-error",
+   "p": "lab:broader",
+   "o": "lab:topic/confusion-matrix",
+   "anchor": "#dist",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/type-ii-error",
+   "p": "lab:broader",
+   "o": "lab:topic/confusion-matrix",
+   "anchor": "#dist",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/distribution-shift",
+   "p": "lab:broader",
+   "o": "lab:topic/distribution-shift",
+   "anchor": "#control",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/combinatorial-explosion",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#pain",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/label-scarcity",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#pain",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/partial-pooling",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#pain",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/control-chart",
+   "p": "lab:broader",
+   "o": "lab:topic/control-charts",
+   "anchor": "#spc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/measurement-noise",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#pain",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/ppk",
+   "p": "lab:measuredBy",
+   "o": "lab:concept/six-sigma",
+   "anchor": "#control",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/six-sigma",
+   "p": "lab:measuredBy",
+   "o": "lab:metric/dpmo",
+   "anchor": "#control",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/type-i-error",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/type-ii-error",
+   "anchor": "#dist",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/distribution-shift",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/decision-threshold",
+   "anchor": "#control",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/partial-pooling",
+   "p": "lab:solves",
+   "o": "lab:concept/combinatorial-explosion",
+   "anchor": "#pain",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/partial-pooling",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/label-scarcity",
+   "anchor": "#pain",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/regression-inspector",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/label-scarcity",
+   "anchor": "#judge",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/control-chart",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/light-induced-degradation",
+   "anchor": "#spc",
+   "confidence": "low"
+  }
+ ]
+}

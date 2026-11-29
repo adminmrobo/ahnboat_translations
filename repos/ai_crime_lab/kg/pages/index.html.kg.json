@@ -1,0 +1,428 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/economics-of-crime",
+   "type": "Concept",
+   "label": {
+    "ko": "범죄경제학",
+    "en": "Economics of crime"
+   },
+   "page": "index",
+   "anchor": "#book",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범죄를 비용과 편익의 선택으로 분석하는 경제학"
+   }
+  },
+  {
+   "id": "lab:concept/institutions",
+   "type": "Concept",
+   "label": {
+    "ko": "제도",
+    "en": "Institutions"
+   },
+   "page": "index",
+   "anchor": "#book",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/phishing",
+   "type": "Concept",
+   "label": {
+    "ko": "피싱",
+    "en": "Phishing"
+   },
+   "page": "index",
+   "anchor": "#book",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/incentive-enforcement-design",
+   "type": "Concept",
+   "label": {
+    "ko": "제도 설계(인센티브·강제력)",
+    "en": "Institutional design with enforcement"
+   },
+   "page": "index",
+   "anchor": "#book",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "규칙·인센티브·디스인센티브와 이를 적용하는 강제력의 설계"
+   }
+  },
+  {
+   "id": "lab:term/assumption",
+   "type": "Term",
+   "label": {
+    "ko": "가정",
+    "en": "assumption"
+   },
+   "page": "index",
+   "anchor": "#book",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "분석을 위해 단순하게 정한 조건."
+   }
+  },
+  {
+   "id": "lab:concept/expected-utility-crime",
+   "type": "Concept",
+   "label": {
+    "ko": "기대이익",
+    "en": "Expected gain from crime"
+   },
+   "page": "index",
+   "anchor": "#book",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime",
+    "econ",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "확률을 곱해 평균적으로 남는 이익"
+   }
+  },
+  {
+   "id": "lab:concept/impersonation",
+   "type": "Concept",
+   "label": {
+    "ko": "사칭",
+    "en": "Impersonation"
+   },
+   "page": "index",
+   "anchor": "#book",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/llm-agent",
+   "type": "Concept",
+   "label": {
+    "ko": "에이전트",
+    "en": "LLM agent"
+   },
+   "page": "index",
+   "anchor": "#book",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime",
+    "llm",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템."
+   }
+  },
+  {
+   "id": "lab:concept/ontology",
+   "type": "Concept",
+   "label": {
+    "ko": "온톨로지",
+    "en": "Ontology"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime",
+    "logic",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "개념·관계·속성·규칙을 명시적으로 정한 공유 가능한 지식 모델."
+   }
+  },
+  {
+   "id": "lab:topic/expected-utility-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "범죄의 기대효용(베커 모형)",
+    "en": "Expected utility of crime (Becker model)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/institutions",
+   "type": "Topic",
+   "label": {
+    "ko": "제도",
+    "en": "Institutions"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/phishing",
+   "type": "Topic",
+   "label": {
+    "ko": "피싱",
+    "en": "Phishing"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/incentive-design",
+   "type": "Topic",
+   "label": {
+    "ko": "인센티브·디스인센티브 설계",
+    "en": "Incentive design"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/economic-models-assumptions",
+   "type": "Topic",
+   "label": {
+    "ko": "모형과 가정",
+    "en": "Economic models and assumptions"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/impersonation",
+   "type": "Topic",
+   "label": {
+    "ko": "사칭",
+    "en": "Impersonation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/mdp",
+   "type": "Topic",
+   "label": {
+    "ko": "마르코프 결정 과정",
+    "en": "Markov decision process"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/economics-of-crime",
+   "p": "lab:broader",
+   "o": "lab:topic/expected-utility-crime",
+   "anchor": "#book",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/institutions",
+   "p": "lab:broader",
+   "o": "lab:topic/institutions",
+   "anchor": "#book",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/phishing",
+   "p": "lab:broader",
+   "o": "lab:topic/phishing",
+   "anchor": "#book",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/incentive-enforcement-design",
+   "p": "lab:broader",
+   "o": "lab:topic/incentive-design",
+   "anchor": "#book",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/assumption",
+   "p": "lab:broader",
+   "o": "lab:topic/economic-models-assumptions",
+   "anchor": "#book",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/expected-utility-crime",
+   "p": "lab:broader",
+   "o": "lab:topic/expected-utility-crime",
+   "anchor": "#book",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/impersonation",
+   "p": "lab:broader",
+   "o": "lab:topic/impersonation",
+   "anchor": "#book",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/llm-agent",
+   "p": "lab:broader",
+   "o": "lab:topic/mdp",
+   "anchor": "#book",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ontology",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/expected-utility-crime",
+   "p": "lab:partOf",
+   "o": "lab:concept/economics-of-crime",
+   "anchor": "#book",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/incentive-enforcement-design",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/expected-utility-crime",
+   "anchor": "#book",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

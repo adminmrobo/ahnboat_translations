@@ -1,0 +1,33 @@
+{
+ "title": "AI Lab Explainer — 추론 엔지니어링 시리즈",
+ "number": "01",
+ "series": "AI Lab Explainer — 추론 엔지니어링 시리즈",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/inference-engineering",
+  "lab:concept/break-even",
+  "lab:concept/deployment",
+  "lab:method/fine-tuning",
+  "lab:method/distillation"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/inference_engineering_study_week_01_textbook_ch01/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). AI Lab Explainer — 추론 엔지니어링 시리즈."
+}

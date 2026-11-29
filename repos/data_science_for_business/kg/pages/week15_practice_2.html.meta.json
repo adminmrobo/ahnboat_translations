@@ -1,0 +1,33 @@
+{
+ "title": "15주차 연습 · 연습 ② — 9~14주차 문제풀이",
+ "number": "03",
+ "series": "비즈니스를 위한 데이터 과학 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/mean",
+  "lab:metric/rmse",
+  "lab:concept/coefficient-of-variation",
+  "lab:concept/standard-deviation",
+  "lab:concept/sigmoid"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/data_science_for_business/week15_practice_2.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 15주차 연습 · 연습 ② — 9~14주차 문제풀이. 비즈니스를 위한 데이터 과학 연구실, v1.1."
+}

@@ -1,0 +1,31 @@
+{
+ "title": "뉴런 반응 연구실 — 뉴런은 어떻게 반응하고 배울까 (비전공자판)",
+ "number": "01",
+ "series": "뉴런 반응 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/backpropagation",
+  "lab:concept/activation-function",
+  "lab:method/relu"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/neuron_reaction/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 뉴런 반응 연구실 — 뉴런은 어떻게 반응하고 배울까 (비전공자판). 뉴런 반응 연구실, v1.1."
+}

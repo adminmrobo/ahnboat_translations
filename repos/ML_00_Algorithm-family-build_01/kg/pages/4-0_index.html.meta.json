@@ -1,0 +1,33 @@
+{
+ "title": "인공지능 알고리즘 패밀리 조직도 — 목차",
+ "number": "01",
+ "series": "인공지능 알고리즘 패밀리 조직도 — 목차",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/algorithm-family-tree",
+  "lab:concept/supervised-learning",
+  "lab:concept/unsupervised-learning",
+  "lab:concept/reinforcement-learning",
+  "lab:concept/ensemble"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_01/4-0_index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 인공지능 알고리즘 패밀리 조직도 — 목차."
+}

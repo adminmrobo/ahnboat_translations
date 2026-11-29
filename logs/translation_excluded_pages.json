@@ -1,0 +1,80 @@
+{
+ "Gen_AI_strategy_ch05": [
+  [
+   "05_startup_prompt.html",
+   "Cannot read properties of undefined (reading '1')"
+  ]
+ ],
+ "data_base_design": [
+  [
+   "weeks/w09_sql_ddl.html",
+   "Cannot read properties of undefined (reading 'length')"
+  ]
+ ],
+ "lagrangian_hamiltonian_lab": [
+  [
+   "04_ai_hamiltonian.html",
+   "Cannot read properties of undefined (reading 'addEventListener')"
+  ]
+ ],
+ "Reinforcement-Learning-lab_project_01": [
+  [
+   "ch1_why.html",
+   "Cannot read properties of undefined (reading '0')"
+  ]
+ ],
+ "agentic_ai_crash_guide": [
+  [
+   "index.html",
+   "Cannot read properties of undefined (reading 'WW')"
+  ]
+ ],
+ "smart_product": [
+  [
+   "weeks/w05/index.html",
+   "Cannot read properties of undefined (reading '0')"
+  ]
+ ],
+ "cnn_face_game_lab": [
+  [
+   "index.html",
+   "Cannot read properties of undefined (reading '0')"
+  ]
+ ],
+ "nlp20_five_floor_map": [
+  [
+   "index.html",
+   "Cannot read properties of undefined (reading '0')"
+  ]
+ ],
+ "what_is_tensor": [
+  [
+   "02_tensor_map.html",
+   "Cannot read properties of undefined (reading 'join')"
+  ]
+ ],
+ "defense_for_ai_lab": [
+  [
+   "index.html",
+   "Cannot read properties of undefined (reading 'toFixed')"
+  ]
+ ],
+ "LLM_summary_note": [
+  [
+   "index.html",
+   "Cannot read properties of undefined (reading 'toFixed')"
+  ]
+ ],
+ "generative-ai-prompt-strategy": [
+  [
+   "05_startup_prompt.html",
+   "Cannot read properties of undefined (reading '1')"
+  ]
+ ],
+ "my_article_00_Korean_stockmarket_volatility_study": [
+  [
+   "ch3/3-2_volatility-decomposition.html",
+   "Cannot read properties of undefined (reading 'map')"
+  ]
+ ]
+}

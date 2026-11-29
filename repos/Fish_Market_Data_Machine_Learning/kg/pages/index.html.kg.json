@@ -1,0 +1,538 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:dataset/fish-market",
+   "type": "Dataset",
+   "label": {
+    "ko": "Fish Market 데이터",
+    "en": "Fish Market Data"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "어시장에서 잰 물고기 1,554마리의 측정값으로, 종을 맞히는 머신러닝 실습에 쓰는 데이터이다."
+   }
+  },
+  {
+   "id": "lab:concept/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류",
+    "en": "Classification"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "물고기의 길이와 높이 같은 숫자를 넣으면 종 이름이 나오는 함수를 만드는 일이다."
+   }
+  },
+  {
+   "id": "lab:method/rule-based",
+   "type": "Method",
+   "label": {
+    "ko": "규칙 기반",
+    "en": "Rule-based"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사람이 정한 규칙으로 분류하는 방법으로, 여덟 가지 모델 중 가장 단순한 출발점이다."
+   }
+  },
+  {
+   "id": "lab:method/deep-learning",
+   "type": "Method",
+   "label": {
+    "ko": "딥러닝",
+    "en": "Deep learning"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "규칙 기반 방법과 함께 여덟 가지 분류 모델 중 하나로 소개되는 방법이다."
+   }
+  },
+  {
+   "id": "lab:term/decision-boundary",
+   "type": "Term",
+   "label": {
+    "ko": "결정 경계",
+    "en": "Decision boundary"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 좌표 평면 위에서 모델이 종을 가르는 경계로, 여덟 모델의 경계를 나란히 비교해 본다."
+   }
+  },
+  {
+   "id": "lab:method/scatter-plot",
+   "type": "Method",
+   "label": {
+    "ko": "산점도",
+    "en": "Scatter plot"
+   },
+   "page": "index",
+   "anchor": "#day",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "물고기의 측정값을 점으로 찍어 종별 분포를 눈으로 살펴보는 그림이다."
+   }
+  },
+  {
+   "id": "lab:term/baseline",
+   "type": "Term",
+   "label": {
+    "ko": "기준선",
+    "en": "Baseline"
+   },
+   "page": "index",
+   "anchor": "#crew",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "실험 결과가 나아졌는지 판단할 때 비교하는 기준 점수이다."
+   }
+  },
+  {
+   "id": "lab:method/ensemble",
+   "type": "Method",
+   "label": {
+    "ko": "앙상블",
+    "en": "Ensemble"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "여러 모델을 묶어 점수를 올리는 방법으로, 여러 나무의 투표가 한 예이다."
+   }
+  },
+  {
+   "id": "lab:concept/data-leakage",
+   "type": "Limitation",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "Data leakage"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 물고기의 복제본이 나뉜 데이터에 섞여 들어가 점수를 부풀리는 문제이다."
+   }
+  },
+  {
+   "id": "lab:method/feature-engineering",
+   "type": "Method",
+   "label": {
+    "ko": "특성 만들기(꼬리 비율)",
+    "en": "Feature engineering"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "꼬리 비율 같은 새 특성 하나가 모델을 바꾸는 것보다 더 큰 효과를 낼 수 있다."
+   }
+  },
+  {
+   "id": "lab:method/data-splitting",
+   "type": "Method",
+   "label": {
+    "ko": "데이터 나누기",
+    "en": "Data splitting"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모델은 그대로 두고 데이터를 나누는 방식을 바꿔 성능을 확인하고 올리는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/evals",
+   "type": "Method",
+   "label": {
+    "ko": "평가와 실험 기록",
+    "en": "Evaluation and experiment log"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "분할, 스케일링, 특성, 앙상블을 바꿔 가며 실험 기록을 쌓고 무엇이 진짜 효과였는지 비교하는 일이다."
+   }
+  },
+  {
+   "id": "lab:topic/ablation",
+   "type": "Topic",
+   "label": {
+    "ko": "절제 실험",
+    "en": "Ablation study"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-leakage",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "Data leakage"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/mlp",
+   "type": "Topic",
+   "label": {
+    "ko": "다층 퍼셉트론",
+    "en": "Multilayer perceptron"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/random-forest",
+   "type": "Topic",
+   "label": {
+    "ko": "랜덤 포레스트",
+    "en": "Random forest"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/rule-vs-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "규칙 기반 vs 학습 기반",
+    "en": "Rule-based vs learned systems"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/svm",
+   "type": "Topic",
+   "label": {
+    "ko": "서포트 벡터 머신",
+    "en": "Support vector machine"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:dataset/fish-market",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/rule-based",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/deep-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/mlp",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/decision-boundary",
+   "p": "lab:broader",
+   "o": "lab:topic/svm",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/scatter-plot",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#day",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/baseline",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#crew",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/ensemble",
+   "p": "lab:broader",
+   "o": "lab:topic/random-forest",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-leakage",
+   "p": "lab:broader",
+   "o": "lab:topic/data-leakage",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/feature-engineering",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/data-splitting",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/evals",
+   "p": "lab:broader",
+   "o": "lab:topic/ablation",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:dataset/fish-market",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/classification",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/rule-based",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/deep-learning",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:measuredBy",
+   "o": "lab:term/baseline",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/data-splitting",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/data-leakage",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/evals",
+   "p": "lab:evaluatedBy",
+   "o": "lab:term/baseline",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:appliesIn",
+   "o": "lab:dataset/fish-market",
+   "anchor": "#map",
+   "confidence": "low"
+  }
+ ]
+}

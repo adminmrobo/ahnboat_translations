@@ -1,0 +1,201 @@
+{
+ "version": "1.0",
+ "page": "data",
+ "nodes": [
+  {
+   "id": "lab:method/s09-01",
+   "type": "Method",
+   "label": {
+    "ko": "SUM",
+    "en": "SUM"
+   },
+   "page": "data",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범위의 숫자를 더하거나 평균을 구해요."
+   }
+  },
+  {
+   "id": "lab:term/assumption",
+   "type": "Term",
+   "label": {
+    "ko": "가정",
+    "en": "assumption"
+   },
+   "page": "data",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "분석을 위해 단순하게 정한 조건."
+   }
+  },
+  {
+   "id": "lab:dist/binomial",
+   "type": "Distribution",
+   "label": {
+    "ko": "이항분포",
+    "en": "binomial"
+   },
+   "page": "data",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/gan",
+   "type": "Method",
+   "label": {
+    "ko": "GAN",
+    "en": "Generative adversarial network"
+   },
+   "page": "data",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime",
+    "genai",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "생성자와 판별자가 겨루며 학습하는 구조"
+   }
+  },
+  {
+   "id": "lab:dist/poisson",
+   "type": "Distribution",
+   "label": {
+    "ko": "포아송분포",
+    "en": "Poisson"
+   },
+   "page": "data",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/spreadsheets-automation",
+   "type": "Topic",
+   "label": {
+    "ko": "스프레드시트 자동화",
+    "en": "Spreadsheet automation"
+   },
+   "page": "data",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/economic-models-assumptions",
+   "type": "Topic",
+   "label": {
+    "ko": "모형과 가정",
+    "en": "Economic models and assumptions"
+   },
+   "page": "data",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deepfake-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "딥페이크 범죄",
+    "en": "Deepfake crime"
+   },
+   "page": "data",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/s09-01",
+   "p": "lab:broader",
+   "o": "lab:topic/spreadsheets-automation",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/assumption",
+   "p": "lab:broader",
+   "o": "lab:topic/economic-models-assumptions",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/gan",
+   "p": "lab:broader",
+   "o": "lab:topic/deepfake-crime",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:dist/binomial",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:dist/poisson",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

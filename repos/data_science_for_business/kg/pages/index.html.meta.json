@@ -1,0 +1,33 @@
+{
+ "title": "비즈니스를 위한 데이터 과학 연구실",
+ "number": "01",
+ "series": "비즈니스를 위한 데이터 과학 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/inductive",
+  "lab:metric/accuracy",
+  "lab:method/knn",
+  "lab:concept/regression",
+  "lab:concept/correlation"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/data_science_for_business/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 비즈니스를 위한 데이터 과학 연구실. 비즈니스를 위한 데이터 과학 연구실, v1.1."
+}

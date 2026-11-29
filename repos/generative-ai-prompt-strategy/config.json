@@ -1,7 +1,6 @@
 {
  "projectDir": "..",
  "pages": [
-  "05_startup_prompt.html",
   "06_prompt_startup.html",
   "07_character_prompt.html",
   "index.html"

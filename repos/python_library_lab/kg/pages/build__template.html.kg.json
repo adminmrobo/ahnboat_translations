@@ -1,0 +1,168 @@
+{
+ "version": "1.0",
+ "page": "build/template",
+ "nodes": [
+  {
+   "id": "lab:term/library",
+   "type": "Term",
+   "label": {
+    "ko": "라이브러리",
+    "en": "library"
+   },
+   "page": "build/template",
+   "anchor": "#v-home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "파이썬 라이브러리는 250개가 넘지만 다 외울 필요 없이 일에 맞는 도구를 고르는 눈이 중요하다."
+   }
+  },
+  {
+   "id": "lab:term/colab",
+   "type": "Term",
+   "label": {
+    "ko": "Colab",
+    "en": "Google Colab"
+   },
+   "page": "build/template",
+   "anchor": "#v-home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "Colab은 구글이 주는 무료 파이썬 실행 공간으로 브라우저만 있으면 코드를 붙여 넣어 바로 돌릴 수 있다."
+   }
+  },
+  {
+   "id": "lab:term/api",
+   "type": "Term",
+   "label": {
+    "ko": "API",
+    "en": "API"
+   },
+   "page": "build/template",
+   "anchor": "#v-home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "API는 프로그램끼리 정해진 주소로 요청하고 답을 주고받는 창구이다."
+   }
+  },
+  {
+   "id": "lab:term/sql",
+   "type": "Term",
+   "label": {
+    "ko": "SQL",
+    "en": "SQL"
+   },
+   "page": "build/template",
+   "anchor": "#v-home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "SQL은 데이터베이스에 말을 거는 데 쓰는 언어이다."
+   }
+  },
+  {
+   "id": "lab:term/pip",
+   "type": "Term",
+   "label": {
+    "ko": "pip",
+    "en": "pip"
+   },
+   "page": "build/template",
+   "anchor": "#v-home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "pip은 파이썬 꾸러미(라이브러리)를 설치하는 도구이다."
+   }
+  },
+  {
+   "id": "lab:term/import",
+   "type": "Term",
+   "label": {
+    "ko": "import",
+    "en": "import"
+   },
+   "page": "build/template",
+   "anchor": "#v-home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "import는 설치된 라이브러리를 내 코드로 불러오는 말이다."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/import",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:term/library",
+   "anchor": "#v-home",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/pip",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:term/import",
+   "anchor": "#v-home",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/colab",
+   "p": "lab:appliesIn",
+   "o": "lab:term/library",
+   "anchor": "#v-home",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/sql",
+   "p": "lab:relatedTo",
+   "o": "lab:term/api",
+   "anchor": "#v-home",
+   "confidence": "low"
+  }
+ ]
+}

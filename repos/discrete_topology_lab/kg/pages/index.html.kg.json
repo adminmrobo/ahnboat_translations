@@ -1,0 +1,219 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/discrete-topology",
+   "type": "Concept",
+   "label": {
+    "ko": "이산 위상",
+    "en": "discrete topology"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 부분집합이 열린 집합인 위상. 모든 집합이 열리면서 닫혀 있고 경계는 항상 공집합이다."
+   }
+  },
+  {
+   "id": "lab:concept/lattice-modular-group",
+   "type": "Concept",
+   "label": {
+    "ko": "격자와 모듈러 군",
+    "en": "lattice, modular group"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "몫공간의 넓이가 유한한 이산 부분군이 격자이며, 모듈러 군은 넓이 π/3의 기본 영역을 가진 코콤팩트가 아닌 격자이다."
+   }
+  },
+  {
+   "id": "lab:concept/dirichlet-domain",
+   "type": "Concept",
+   "label": {
+    "ko": "디리클레 영역",
+    "en": "Dirichlet domain"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "D_x = {y : d(y, x) ≤ d(y, gx) ∀g ∈ G}. 거리를 보존하는 얌전한 작용에서 기본 영역이 되며, 수직이등분선들로 잘라 만든다."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "stats",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/path-lifting",
+   "type": "Concept",
+   "label": {
+    "ko": "길 들어올리기",
+    "en": "unique path lifting"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "덮개에서 바닥 길과 출발점의 올 원소를 정하면 위층 길이 유일하게 정해지고, 출발점↦도착점은 올 사이의 전단사이다."
+   }
+  },
+  {
+   "id": "lab:concept/covering-space",
+   "type": "Concept",
+   "label": {
+    "ko": "덮개 공간",
+    "en": "covering space"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "바닥의 모든 점에 동네 U가 있어 p⁻¹(U)가 U와 위상동형인 서로소 열린 조각들의 합인 지도 p. 올은 이산 공간이다."
+   }
+  },
+  {
+   "id": "lab:concept/indiscrete-topology",
+   "type": "Concept",
+   "label": {
+    "ko": "밀착 위상",
+    "en": "indiscrete topology"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "열린 집합이 공집합과 전체뿐인 위상. 서로 다른 점을 열린 집합으로 구별할 수 없다."
+   }
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/discrete-topology",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/indiscrete-topology",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/covering-space",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/path-lifting",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/dirichlet-domain",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/lattice-modular-group",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

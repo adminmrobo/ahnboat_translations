@@ -1,0 +1,200 @@
+{
+ "version": "1.0",
+ "page": "practice__index",
+ "nodes": [
+  {
+   "id": "lab:concept/training-development",
+   "type": "Concept",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "practice__index",
+   "anchor": "#how",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/cnn-junior",
+   "type": "Method",
+   "label": {
+    "ko": "CNN (후배, 6-4)",
+    "en": "CNN (junior, 6-4)"
+   },
+   "page": "practice__index",
+   "anchor": "#wrapup",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "ml",
+    "dl",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "작은 필터가 이웃 칸을 함께 보는 합성곱 신경망. 같은 시험지에서 봉인 97.6%를 기록한 6-4의 후배다."
+   }
+  },
+  {
+   "id": "lab:concept/deep-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "딥러닝",
+    "en": "Deep learning"
+   },
+   "page": "practice__index",
+   "anchor": "#wrapup",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "ml",
+    "ai",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "층을 여러 겹 쌓은 신경망으로 데이터에서 단서를 스스로 찾아 배우는 방법. 머신러닝의 한 갈래."
+   }
+  },
+  {
+   "id": "lab:method/gru",
+   "type": "Method",
+   "label": {
+    "ko": "GRU (6-8)",
+    "en": "GRU (6-8)"
+   },
+   "page": "practice__index",
+   "anchor": "#wrapup",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "ml",
+    "dl",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "LSTM과 같은 목적의 더 간단한 후배. 이 편에서는 이름만 나온다."
+   }
+  },
+  {
+   "id": "lab:topic/training-development",
+   "type": "Topic",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/convolution",
+   "type": "Topic",
+   "label": {
+    "ko": "합성곱·가중치 공유",
+    "en": "Convolution and weight sharing"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/mlp",
+   "type": "Topic",
+   "label": {
+    "ko": "다층 퍼셉트론",
+    "en": "Multilayer perceptron"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/lstm-gru",
+   "type": "Topic",
+   "label": {
+    "ko": "LSTM·GRU",
+    "en": "LSTM and GRU"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/training-development",
+   "p": "lab:broader",
+   "o": "lab:topic/training-development",
+   "anchor": "#how",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/cnn-junior",
+   "p": "lab:broader",
+   "o": "lab:topic/convolution",
+   "anchor": "#wrapup",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/deep-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/mlp",
+   "anchor": "#wrapup",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/gru",
+   "p": "lab:broader",
+   "o": "lab:topic/lstm-gru",
+   "anchor": "#wrapup",
+   "confidence": "medium"
+  }
+ ]
+}

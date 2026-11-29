@@ -1,0 +1,348 @@
+{
+ "version": "1.0",
+ "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+ "nodes": [
+  {
+   "id": "lab:term/index",
+   "type": "Term",
+   "label": {
+    "ko": "인덱스",
+    "en": "index"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "data",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "책 뒤의 찾아보기처럼, 특정 열로 빨리 찾도록 미리 정리해 둔 구조."
+   }
+  },
+  {
+   "id": "lab:concept/lag",
+   "type": "Concept",
+   "label": {
+    "ko": "시차(공정 지연)",
+    "en": "lag / process delay"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "ml",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "원인 변화가 결과에 나타나기까지의 시간. 항상 과거 방향."
+   }
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#s9",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "llm",
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI에게 무엇을 만들지 알려 주는 글."
+   }
+  },
+  {
+   "id": "lab:concept/hidden-state",
+   "type": "Concept",
+   "label": {
+    "ko": "상태",
+    "en": "Hidden state"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "dl",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다."
+   }
+  },
+  {
+   "id": "lab:concept/training-development",
+   "type": "Concept",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#s10",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/lag-search",
+   "type": "Method",
+   "label": {
+    "ko": "시차 탐색(상관 비교)",
+    "en": "lag search by correlation"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "원인 신호를 0~60분 옮기며 결과와의 상관을 재 꼭대기를 찾는 일."
+   }
+  },
+  {
+   "id": "lab:concept/correlation",
+   "type": "Concept",
+   "label": {
+    "ko": "상관",
+    "en": "Correlation"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#s4",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/random-split",
+   "type": "Method",
+   "label": {
+    "ko": "무작위 분할",
+    "en": "random train-test split"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#s7",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "ml",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "줄을 섞어 80/20으로 나누기. 연속 공정에선 과대평가 위험."
+   }
+  },
+  {
+   "id": "lab:topic/keys-constraints",
+   "type": "Topic",
+   "label": {
+    "ko": "키와 제약조건",
+    "en": "Keys and constraints"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rnn",
+   "type": "Topic",
+   "label": {
+    "ko": "순환 신경망",
+    "en": "Recurrent neural network"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/training-development",
+   "type": "Topic",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/correlation",
+   "type": "Topic",
+   "label": {
+    "ko": "상관",
+    "en": "Correlation"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/data-leakage",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "Data leakage"
+   },
+   "page": "ch08_timeseries_lag_preprocessing__practice_guide",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/index",
+   "p": "lab:broader",
+   "o": "lab:topic/keys-constraints",
+   "anchor": "#s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#s9",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/hidden-state",
+   "p": "lab:broader",
+   "o": "lab:topic/rnn",
+   "anchor": "#s5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/training-development",
+   "p": "lab:broader",
+   "o": "lab:topic/training-development",
+   "anchor": "#s10",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/correlation",
+   "p": "lab:broader",
+   "o": "lab:topic/correlation",
+   "anchor": "#s4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/random-split",
+   "p": "lab:broader",
+   "o": "lab:topic/data-leakage",
+   "anchor": "#s7",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/lag",
+   "p": "lab:relatedTo",
+   "o": "lab:method/lag-search",
+   "anchor": "#s4",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

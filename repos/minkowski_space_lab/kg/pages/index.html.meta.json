@@ -1,0 +1,33 @@
+{
+ "title": "빼기가 하나 있는 방 — 시아·모아의 민코프스키 시공간",
+ "number": "01",
+ "series": "빼기가 하나 있는 방 — 시아·모아의 민코프스키 시공간",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/minkowski-space",
+  "lab:concept/space-coordinates",
+  "lab:concept/event",
+  "lab:concept/hyperbola",
+  "lab:concept/euclidean-space"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/minkowski_space_lab/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 빼기가 하나 있는 방 — 시아·모아의 민코프스키 시공간. 빼기가 하나 있는 방 — 시아·모아의 민코프스키 시공간, v1.1."
+}

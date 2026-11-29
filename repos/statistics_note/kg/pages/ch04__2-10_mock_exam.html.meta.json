@@ -1,0 +1,33 @@
+{
+ "title": "통계적 추정 모의고사",
+ "number": "04",
+ "series": "우연의 과학통계학",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/estimation",
+  "lab:concept/sample",
+  "lab:concept/confidence-interval",
+  "lab:method/point-estimation",
+  "lab:theory/central-limit-theorem"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/statistics_note/ch04/2-10_mock_exam.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 통계적 추정 모의고사. 우연의 과학통계학, v1.1."
+}

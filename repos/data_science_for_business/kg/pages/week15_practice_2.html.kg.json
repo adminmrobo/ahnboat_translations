@@ -1,0 +1,451 @@
+{
+ "version": "1.0",
+ "page": "week15_practice_2",
+ "nodes": [
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#plain",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:metric/rmse",
+   "type": "Metric",
+   "label": {
+    "ko": "RMSE",
+    "en": "Root mean squared error"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#calc0",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "평균 제곱근 오차. 목표와 같은 단위."
+   }
+  },
+  {
+   "id": "lab:concept/coefficient-of-variation",
+   "type": "Concept",
+   "label": {
+    "ko": "변동계수",
+    "en": "coefficient of variation"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#plain",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "stats",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "표준편차 ÷ 평균 × 100%. 평균이 다른 집단의 상대적 기복을 비교."
+   }
+  },
+  {
+   "id": "lab:concept/standard-deviation",
+   "type": "Concept",
+   "label": {
+    "ko": "표준편차",
+    "en": "standard deviation"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#calc3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "dl",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터가 평균에서 보통 얼마나 떨어져 있는지 나타내는 폭. 표준화의 한 눈금."
+   }
+  },
+  {
+   "id": "lab:concept/sigmoid",
+   "type": "Concept",
+   "label": {
+    "ko": "시그모이드",
+    "en": "Sigmoid"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#calc1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "점수를 0~1 사이 확률로 바꾸는 함수."
+   }
+  },
+  {
+   "id": "lab:metric/lift",
+   "type": "Concept",
+   "label": {
+    "ko": "향상도",
+    "en": "lift"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#calc5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "신뢰도 ÷ B의 평소 구매율. 1보다 크면 함께 사는 경향."
+   }
+  },
+  {
+   "id": "lab:concept/inductive",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터 과학(귀납)",
+    "en": "inductive data science"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#cover",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "stats",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터를 탐색해 패턴을 찾고 가설을 끌어내는 방식. 데이터 과학의 특징."
+   }
+  },
+  {
+   "id": "lab:metric/confidence",
+   "type": "Concept",
+   "label": {
+    "ko": "신뢰도",
+    "en": "confidence"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#calc5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "A를 산 거래 중 B도 산 비율. 조건부 확률 P(B|A)."
+   }
+  },
+  {
+   "id": "lab:metric/gini-impurity",
+   "type": "Metric",
+   "label": {
+    "ko": "지니 불순도",
+    "en": "Gini impurity"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#calc1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "data",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "1−Σp², 섞인 정도"
+   }
+  },
+  {
+   "id": "lab:metric/mae",
+   "type": "Metric",
+   "label": {
+    "ko": "평균 절대 오차(MAE)",
+    "en": "mean absolute error"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#plain",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "|실제 − 예측|의 평균."
+   }
+  },
+  {
+   "id": "lab:concept/mse-loss",
+   "type": "Concept",
+   "label": {
+    "ko": "평균제곱오차",
+    "en": "Mean squared error"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#plain",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "dl",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "회귀의 손실. (예측 − 정답)²의 평균."
+   }
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dispersion",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼짐",
+    "en": "Measures of dispersion"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/activation-function",
+   "type": "Topic",
+   "label": {
+    "ko": "활성화 함수",
+    "en": "Activation function"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deduction-induction-abduction",
+   "type": "Topic",
+   "label": {
+    "ko": "연역·귀납·가추",
+    "en": "Deduction, induction and abduction"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "logic"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/decision-tree",
+   "type": "Topic",
+   "label": {
+    "ko": "결정 트리",
+    "en": "Decision tree"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "week15_practice_2",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#plain",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/coefficient-of-variation",
+   "p": "lab:broader",
+   "o": "lab:topic/dispersion",
+   "anchor": "#plain",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/standard-deviation",
+   "p": "lab:broader",
+   "o": "lab:topic/dispersion",
+   "anchor": "#calc3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/sigmoid",
+   "p": "lab:broader",
+   "o": "lab:topic/activation-function",
+   "anchor": "#calc1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/inductive",
+   "p": "lab:broader",
+   "o": "lab:topic/deduction-induction-abduction",
+   "anchor": "#cover",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:metric/gini-impurity",
+   "p": "lab:broader",
+   "o": "lab:topic/decision-tree",
+   "anchor": "#calc1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mse-loss",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#plain",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:metric/confidence",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:metric/lift",
+   "anchor": "#calc5",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:metric/mae",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/mse-loss",
+   "anchor": "#plain",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:metric/mae",
+   "p": "lab:contrastsWith",
+   "o": "lab:metric/rmse",
+   "anchor": "#plain",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

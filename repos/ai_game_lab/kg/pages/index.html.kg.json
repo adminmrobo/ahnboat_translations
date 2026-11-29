@@ -1,0 +1,154 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/reinforcement-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "강화학습",
+    "en": "reinforcement learning"
+   },
+   "page": "index",
+   "anchor": "#h-games",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "rl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "행동을 해 보고 점수(보상)를 받으며 더 좋은 행동을 익히는 학습."
+   }
+  },
+  {
+   "id": "lab:concept/expected-value",
+   "type": "Concept",
+   "label": {
+    "ko": "기댓값",
+    "en": "Expected value"
+   },
+   "page": "index",
+   "anchor": "#h-games",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "ai",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "결과마다 몫 × 확률을 더한 값."
+   }
+  },
+  {
+   "id": "lab:concept/exploration-exploitation",
+   "type": "Concept",
+   "label": {
+    "ko": "탐험과 활용",
+    "en": "Exploration vs exploitation"
+   },
+   "page": "index",
+   "anchor": "#h-games",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "ml",
+    "rl",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "아는 것을 쓸지, 덜 알려진 것을 해 볼지의 줄다리기."
+   }
+  },
+  {
+   "id": "lab:topic/reward",
+   "type": "Topic",
+   "label": {
+    "ko": "보상",
+    "en": "Reward"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/probability-statistics",
+   "type": "Topic",
+   "label": {
+    "ko": "확률·통계",
+    "en": "Probability and statistics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/exploration",
+   "type": "Topic",
+   "label": {
+    "ko": "탐험과 활용",
+    "en": "Exploration–exploitation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/reinforcement-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/reward",
+   "anchor": "#h-games",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/expected-value",
+   "p": "lab:broader",
+   "o": "lab:topic/probability-statistics",
+   "anchor": "#h-games",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/exploration-exploitation",
+   "p": "lab:broader",
+   "o": "lab:topic/exploration",
+   "anchor": "#h-games",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,662 @@
+{
+ "version": "1.0",
+ "page": "answers",
+ "nodes": [
+  {
+   "id": "lab:metric/accuracy",
+   "type": "Metric",
+   "label": {
+    "ko": "정확도",
+    "en": "Accuracy"
+   },
+   "page": "answers",
+   "anchor": "#a-s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "stats",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "맞힌 비율. 불균형 데이터에서 속기 쉽다."
+   }
+  },
+  {
+   "id": "lab:concept/mlp",
+   "type": "Method",
+   "label": {
+    "ko": "MLP",
+    "en": "Multi-layer perceptron"
+   },
+   "page": "answers",
+   "anchor": "#a-s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "dl",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "분류 모델과 성적표"
+   }
+  },
+  {
+   "id": "lab:metric/validation-accuracy",
+   "type": "Metric",
+   "label": {
+    "ko": "검증 정확도",
+    "en": "Validation accuracy"
+   },
+   "page": "answers",
+   "anchor": "#a-s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/memory-retrieval",
+   "type": "Concept",
+   "label": {
+    "ko": "기억 인출",
+    "en": "Memory retrieval"
+   },
+   "page": "answers",
+   "anchor": "#a-s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "훈련 뒤 같은 냄새를 만났을 때 저장된 기억이 행동으로 꺼내지는 과정."
+   }
+  },
+  {
+   "id": "lab:method/perceptron",
+   "type": "Method",
+   "label": {
+    "ko": "퍼셉트론",
+    "en": "Perceptron"
+   },
+   "page": "answers",
+   "anchor": "#a-s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "neuro",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "여러 입력에 가중치를 곱해 더하고 편향을 더한 뒤 시그모이드로 0~1 확률로 바꾸는 뉴런 하나."
+   }
+  },
+  {
+   "id": "lab:bio/convergence-neurons",
+   "type": "BioAnalogue",
+   "label": {
+    "ko": "합류 뉴런",
+    "en": "PD2a1/b1 lateral horn output neurons"
+   },
+   "page": "answers",
+   "anchor": "#a-s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:metric/train-accuracy",
+   "type": "Metric",
+   "label": {
+    "ko": "훈련 정확도",
+    "en": "Training accuracy"
+   },
+   "page": "answers",
+   "anchor": "#a-s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:bio/kenyon-cells",
+   "type": "BioAnalogue",
+   "label": {
+    "ko": "케니언 세포",
+    "en": "Kenyon cells"
+   },
+   "page": "answers",
+   "anchor": "#a-s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "neuro",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "같은 냄새도 시도마다 조금씩 다른 케년 세포 묶음이 켜져 점이 아니라 흩어진 구름 같은 표현이 된다. 다만 흩어짐은 신경 잡음이고 VAE의 σ는 배운 값이다."
+   }
+  },
+  {
+   "id": "lab:concept/class",
+   "type": "Concept",
+   "label": {
+    "ko": "클래스",
+    "en": "Class"
+   },
+   "page": "answers",
+   "anchor": "#a-s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "ai",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "사물이나 개념의 종류."
+   }
+  },
+  {
+   "id": "lab:concept/overfitting",
+   "type": "Concept",
+   "label": {
+    "ko": "과적합",
+    "en": "Overfitting"
+   },
+   "page": "answers",
+   "anchor": "#a-s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "학습 데이터의 잡음까지 외운 상태."
+   }
+  },
+  {
+   "id": "lab:concept/genetic-controls",
+   "type": "Concept",
+   "label": {
+    "ko": "대조군 (유전자 한쪽, 온도만)",
+    "en": "Genetic and temperature controls"
+   },
+   "page": "answers",
+   "anchor": "#a-s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "ml",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "온도 자체나 유전자 삽입만으로 기억이 떨어지지 않는지 확인하는 파리 무리."
+   }
+  },
+  {
+   "id": "lab:method/connectome-lif-readout",
+   "type": "Method",
+   "label": {
+    "ko": "배선 고정 스파이킹 모델 (해독층만 학습)",
+    "en": "Fixed-wiring spiking model with trained readout"
+   },
+   "page": "answers",
+   "anchor": "#a-s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "neuro",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "숨은 LIF 뉴런 160개의 연결을 고정하고 해독층만 학습한다."
+   }
+  },
+  {
+   "id": "lab:bio/mn9",
+   "type": "BioAnalogue",
+   "label": {
+    "ko": "주둥이 운동 뉴런 (MN9)",
+    "en": "Proboscis motor neuron MN9"
+   },
+   "page": "answers",
+   "anchor": "#a-s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/learning-curve",
+   "type": "Method",
+   "label": {
+    "ko": "학습 곡선",
+    "en": "Learning curve"
+   },
+   "page": "answers",
+   "anchor": "#a-s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "neuro",
+    "data",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터를 더 모으면 나아질까? 가로는 학습 데이터 양, 두 선은 학습 점수와 검증 점수입니다."
+   }
+  },
+  {
+   "id": "lab:concept/confusion-matrix",
+   "type": "Concept",
+   "label": {
+    "ko": "혼동 행렬",
+    "en": "Confusion matrix"
+   },
+   "page": "answers",
+   "anchor": "#a-s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/mlp",
+   "type": "Topic",
+   "label": {
+    "ko": "다층 퍼셉트론",
+    "en": "Multilayer perceptron"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/learning-memory-circuits",
+   "type": "Topic",
+   "label": {
+    "ko": "학습·기억 회로",
+    "en": "Learning and memory circuits"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/perceptron",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼셉트론",
+    "en": "Perceptron"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/bias-variance",
+   "type": "Topic",
+   "label": {
+    "ko": "편향-분산 균형",
+    "en": "Bias–variance trade-off"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ablation",
+   "type": "Topic",
+   "label": {
+    "ko": "절제 실험",
+    "en": "Ablation study"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/biological-neuron",
+   "type": "Topic",
+   "label": {
+    "ko": "생물 뉴런과 스파이크",
+    "en": "Biological neurons and spikes"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/sensory-processing",
+   "type": "Topic",
+   "label": {
+    "ko": "감각 처리",
+    "en": "Sensory processing"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/generalization",
+   "type": "Topic",
+   "label": {
+    "ko": "일반화·과적합",
+    "en": "Generalization and overfitting"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/confusion-matrix",
+   "type": "Topic",
+   "label": {
+    "ko": "혼동 행렬",
+    "en": "Confusion matrix"
+   },
+   "page": "answers",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:metric/accuracy",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#a-s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mlp",
+   "p": "lab:broader",
+   "o": "lab:topic/mlp",
+   "anchor": "#a-s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/memory-retrieval",
+   "p": "lab:broader",
+   "o": "lab:topic/learning-memory-circuits",
+   "anchor": "#a-s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/perceptron",
+   "p": "lab:broader",
+   "o": "lab:topic/perceptron",
+   "anchor": "#a-s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:bio/convergence-neurons",
+   "p": "lab:broader",
+   "o": "lab:topic/learning-memory-circuits",
+   "anchor": "#a-s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:bio/kenyon-cells",
+   "p": "lab:broader",
+   "o": "lab:topic/learning-memory-circuits",
+   "anchor": "#a-s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/class",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#a-s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/overfitting",
+   "p": "lab:broader",
+   "o": "lab:topic/bias-variance",
+   "anchor": "#a-s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/genetic-controls",
+   "p": "lab:broader",
+   "o": "lab:topic/ablation",
+   "anchor": "#a-s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/connectome-lif-readout",
+   "p": "lab:broader",
+   "o": "lab:topic/biological-neuron",
+   "anchor": "#a-s3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:bio/mn9",
+   "p": "lab:broader",
+   "o": "lab:topic/sensory-processing",
+   "anchor": "#a-s3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/learning-curve",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#a-s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/confusion-matrix",
+   "p": "lab:broader",
+   "o": "lab:topic/confusion-matrix",
+   "anchor": "#a-s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:metric/validation-accuracy",
+   "p": "lab:contrastsWith",
+   "o": "lab:metric/train-accuracy",
+   "anchor": "#a-s1",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/confusion-matrix",
+   "p": "lab:relatedTo",
+   "o": "lab:metric/validation-accuracy",
+   "anchor": "#a-s2",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:metric/accuracy",
+   "p": "lab:partOf",
+   "o": "lab:concept/confusion-matrix",
+   "anchor": "#a-s1",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "title": "태양광 패널 셀 생산 공장 — 6시그마와, 조건마다 달라지는 불량 판정 기준",
+ "number": "01",
+ "series": "배터리 불량품 판정기 ① 엔진부 제작 — 도감에서 엔진을 골라 장착하기",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/six-sigma",
+  "lab:concept/ppk",
+  "lab:metric/dpmo",
+  "lab:concept/specification-limit",
+  "lab:concept/light-induced-degradation"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/build/solar.src.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 배터리 불량품 판정기 ① 엔진부 제작 — 도감에서 엔진을 골라 장착하기."
+}

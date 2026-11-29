@@ -1,0 +1,552 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/data-as-numbers",
+   "type": "Concept",
+   "label": {
+    "ko": "모든 데이터는 숫자가 된다",
+    "en": "data-as-numbers"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사진·영상·글·소리를 AI는 숫자로 바꾸어 읽고, 그 숫자를 다시 다듬어 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/translation-vs-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "번역과 학습",
+    "en": "translation-vs-learning"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자로 바꾸는 일은 규칙에 따른 번역이고, 그 숫자가 뜻을 담게 만드는 일은 최적화로서의 학습이다."
+   }
+  },
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "practice-room"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "6장에서 접수 창구, 검수대, 보안실, 이삿짐 센터를 오가며 미션 12개를 직접 해 보는 체험 공간이다."
+   }
+  },
+  {
+   "id": "lab:term/token",
+   "type": "Term",
+   "label": {
+    "ko": "토큰",
+    "en": "token"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "글을 숫자로 바꿀 때 쪼개는 조각으로, 2장에서 숫자로 바꾸는 창구 중 하나로 다룬다."
+   }
+  },
+  {
+   "id": "lab:method/normalization",
+   "type": "Method",
+   "label": {
+    "ko": "정규화",
+    "en": "normalization"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자로 바꾼 값을 다듬어 다루기 쉬운 범위로 맞추는 과정이다."
+   }
+  },
+  {
+   "id": "lab:concept/common-corruption",
+   "type": "Concept",
+   "label": {
+    "ko": "흔한 손상",
+    "en": "common-corruption"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "실제 환경에서 흔히 생기는 잡음과 변형으로, 4장에서 모델이 흔들리는 상황으로 다룬다."
+   }
+  },
+  {
+   "id": "lab:concept/adversarial-example",
+   "type": "Concept",
+   "label": {
+    "ko": "적대적 변조",
+    "en": "adversarial-example"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모델을 속이려고 입력에 일부러 가한 변조로, 4장에서 사진과 소리, 글에 대해 다룬다."
+   }
+  },
+  {
+   "id": "lab:method/adversarial-training",
+   "type": "Method",
+   "label": {
+    "ko": "적대적 학습",
+    "en": "adversarial-training"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "적대적 변조에 맞서 모델을 단단하게 만드는 방어 학습이다."
+   }
+  },
+  {
+   "id": "lab:concept/prompt-injection",
+   "type": "Concept",
+   "label": {
+    "ko": "간접 프롬프트 주입",
+    "en": "indirect-prompt-injection"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "데이터 속에 숨은 명령으로 모델의 동작을 바꾸려는 공격으로, 4장에서 숨은 명령으로 다룬다."
+   }
+  },
+  {
+   "id": "lab:method/quantization",
+   "type": "Method",
+   "label": {
+    "ko": "양자화",
+    "en": "quantization"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모델의 숫자를 더 적은 비트로 표현해 크기를 줄이는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/pruning",
+   "type": "Method",
+   "label": {
+    "ko": "가지치기",
+    "en": "pruning"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모델에서 덜 중요한 연결을 덜어내 가볍게 만드는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/knowledge-distillation",
+   "type": "Method",
+   "label": {
+    "ko": "지식 증류",
+    "en": "knowledge-distillation"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "큰 모델이 가진 지식을 작은 모델에 옮겨 가볍게 만드는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/deep-compression",
+   "type": "Method",
+   "label": {
+    "ko": "압축 3단계",
+    "en": "deep-compression"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모델을 줄이는 세 단계의 압축 방법으로, 5장에서 가지치기와 양자화와 함께 다룬다."
+   }
+  },
+  {
+   "id": "lab:topic/ai-safety",
+   "type": "Topic",
+   "label": {
+    "ko": "안전성",
+    "en": "AI safety"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/dashboards",
+   "type": "Topic",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-cleaning",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 정제·결측치",
+    "en": "Data cleaning and missing values"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/deployment",
+   "type": "Topic",
+   "label": {
+    "ko": "배포",
+    "en": "Deployment"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/distribution-shift",
+   "type": "Topic",
+   "label": {
+    "ko": "분포 이동",
+    "en": "Distribution shift"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/encoding-categorical",
+   "type": "Topic",
+   "label": {
+    "ko": "범주형 인코딩",
+    "en": "Encoding categorical data"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/rule-vs-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "규칙 기반 vs 학습 기반",
+    "en": "Rule-based vs learned systems"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/transfer-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "전이 학습·파인튜닝",
+    "en": "Transfer learning and fine-tuning"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/data-as-numbers",
+   "p": "lab:broader",
+   "o": "lab:topic/encoding-categorical",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/translation-vs-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/dashboards",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/normalization",
+   "p": "lab:broader",
+   "o": "lab:topic/data-cleaning",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/common-corruption",
+   "p": "lab:broader",
+   "o": "lab:topic/distribution-shift",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/adversarial-example",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/adversarial-training",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/prompt-injection",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/quantization",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/pruning",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/knowledge-distillation",
+   "p": "lab:broader",
+   "o": "lab:topic/transfer-learning",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/deep-compression",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/adversarial-training",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/adversarial-example",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/deep-compression",
+   "p": "lab:derivedFrom",
+   "o": "lab:method/pruning",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/deep-compression",
+   "p": "lab:derivedFrom",
+   "o": "lab:method/quantization",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-as-numbers",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/translation-vs-learning",
+   "anchor": "#top",
+   "confidence": "low"
+  }
+ ]
+}

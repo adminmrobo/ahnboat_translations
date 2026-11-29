@@ -1,0 +1,507 @@
+{
+ "version": "1.0",
+ "page": "part2",
+ "nodes": [
+  {
+   "id": "lab:concept/top-statement",
+   "type": "Concept",
+   "label": {
+    "ko": "꼭대기 문장",
+    "en": "top-statement"
+   },
+   "page": "part2",
+   "anchor": "#p2c1",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "증명하려는 최종 문장(정리)으로, 증명은 이 문장을 향해 블록을 한 단계씩 쌓는 일이다."
+   }
+  },
+  {
+   "id": "lab:concept/borrowed-theorem",
+   "type": "Concept",
+   "label": {
+    "ko": "빌려 온 정리",
+    "en": "borrowed-theorem"
+   },
+   "page": "part2",
+   "anchor": "#p2c1",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "이미 증명되어 수학 도서관(Mathlib)에 있는 정리로, 다시 증명하지 않고 가져다 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/mathlib",
+   "type": "Dataset",
+   "label": {
+    "ko": "수학 도서관(Mathlib)",
+    "en": "mathlib"
+   },
+   "page": "part2",
+   "anchor": "#p2c1",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "전 세계 수학자들이 함께 쌓아 온 Lean의 정리 모음으로, 리만 가설이라는 문장도 이미 들어 있었다."
+   }
+  },
+  {
+   "id": "lab:method/lean-checker",
+   "type": "Method",
+   "label": {
+    "ko": "Lean 채점기",
+    "en": "lean-proof-checker"
+   },
+   "page": "part2",
+   "anchor": "#p2c2",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "증명을 한 줄씩 받아 '이 줄이 앞 줄과 규칙에서 정말 나오나?'를 따져 보는 검사 프로그램이다."
+   }
+  },
+  {
+   "id": "lab:term/sorry-placeholder",
+   "type": "Term",
+   "label": {
+    "ko": "빈자리(sorry)",
+    "en": "sorry-placeholder"
+   },
+   "page": "part2",
+   "anchor": "#p2c2",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다."
+   }
+  },
+  {
+   "id": "lab:concept/trusted-kernel",
+   "type": "Concept",
+   "label": {
+    "ko": "검사기 핵심(커널)",
+    "en": "trusted-kernel"
+   },
+   "page": "part2",
+   "anchor": "#p2c2",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "Lean 안에서 최종 판정을 내리는 작은 검사기로, 사람은 이 부분이 제대로 만들어졌는지만 믿으면 된다."
+   }
+  },
+  {
+   "id": "lab:concept/proof-tree",
+   "type": "Concept",
+   "label": {
+    "ko": "증명 나무",
+    "en": "proof-tree"
+   },
+   "page": "part2",
+   "anchor": "#p2c3",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "줄기(뼈대)·가지(빌려 온 정리)·먼지(쓰이지 않은 파일)로 읽는 증명의 모양으로, 모든 증명이 같은 모양이고 크기만 다르다."
+   }
+  },
+  {
+   "id": "lab:term/proof-dust",
+   "type": "Term",
+   "label": {
+    "ko": "먼지(안 쓰인 파일)",
+    "en": "proof-dust"
+   },
+   "page": "part2",
+   "anchor": "#p2c3",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "증명 나무에서 끝내 쓰이지 않고 버려진 시도들로, 줄기보다 훨씬 많을 수 있다."
+   }
+  },
+  {
+   "id": "lab:method/statement-check",
+   "type": "Method",
+   "label": {
+    "ko": "진술 확인",
+    "en": "statement-check"
+   },
+   "page": "part2",
+   "anchor": "#p2c4",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "꼭대기 문장이 정말 우리가 묻던 문제인지 사람이 확인하는 일로, 채점기는 적힌 문장만 검사한다."
+   }
+  },
+  {
+   "id": "lab:concept/assumption-list",
+   "type": "Concept",
+   "label": {
+    "ko": "가정 목록",
+    "en": "assumption-list"
+   },
+   "page": "part2",
+   "anchor": "#p2c4",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "증명이 기대는 가정의 목록으로, 몰래 넣은 가정이 없고 표준 가정뿐인지 검토자들이 확인한다."
+   }
+  },
+  {
+   "id": "lab:limitation/passing-not-proof",
+   "type": "Limitation",
+   "label": {
+    "ko": "통과와 증명의 차이",
+    "en": "passing-is-not-proof"
+   },
+   "page": "part2",
+   "anchor": "#p2c4",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "'Lean으로 썼다'와 'Lean이 증명을 인정했다'는 전혀 다른 말이며, 정리를 진술만 해 둔 것은 증명이 아니다."
+   }
+  },
+  {
+   "id": "lab:concept/riemann-hypothesis",
+   "type": "Concept",
+   "label": {
+    "ko": "리만 가설",
+    "en": "riemann-hypothesis"
+   },
+   "page": "part2",
+   "anchor": "#p2c3",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "160년 동안 아무도 줄기를 끝까지 잇지 못한 문제로, 문장은 Mathlib에 이미 있었지만 증명이 없었다."
+   }
+  },
+  {
+   "id": "lab:topic/argument-structure",
+   "type": "Topic",
+   "label": {
+    "ko": "논증의 구조",
+    "en": "Structure of arguments"
+   },
+   "page": "part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/axiomatic-method",
+   "type": "Topic",
+   "label": {
+    "ko": "공리적 방법",
+    "en": "Axiomatic method"
+   },
+   "page": "part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/consistency-completeness",
+   "type": "Topic",
+   "label": {
+    "ko": "무모순성과 완전성",
+    "en": "Consistency and completeness"
+   },
+   "page": "part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/direct-proof",
+   "type": "Topic",
+   "label": {
+    "ko": "직접 증명",
+    "en": "Direct proof"
+   },
+   "page": "part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/riemann-hypothesis",
+   "type": "Topic",
+   "label": {
+    "ko": "리만 가설",
+    "en": "Riemann hypothesis"
+   },
+   "page": "part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/soundness-completeness",
+   "type": "Topic",
+   "label": {
+    "ko": "건전성과 완전성 정리",
+    "en": "Soundness and completeness theorems"
+   },
+   "page": "part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/top-statement",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-proof",
+   "anchor": "#p2c1",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/borrowed-theorem",
+   "p": "lab:broader",
+   "o": "lab:topic/axiomatic-method",
+   "anchor": "#p2c1",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mathlib",
+   "p": "lab:broader",
+   "o": "lab:topic/axiomatic-method",
+   "anchor": "#p2c1",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/lean-checker",
+   "p": "lab:broader",
+   "o": "lab:topic/soundness-completeness",
+   "anchor": "#p2c2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/sorry-placeholder",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-proof",
+   "anchor": "#p2c2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/trusted-kernel",
+   "p": "lab:broader",
+   "o": "lab:topic/soundness-completeness",
+   "anchor": "#p2c2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/proof-tree",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-proof",
+   "anchor": "#p2c3",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/proof-dust",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-proof",
+   "anchor": "#p2c3",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/statement-check",
+   "p": "lab:broader",
+   "o": "lab:topic/argument-structure",
+   "anchor": "#p2c4",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/assumption-list",
+   "p": "lab:broader",
+   "o": "lab:topic/axiomatic-method",
+   "anchor": "#p2c4",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/passing-not-proof",
+   "p": "lab:broader",
+   "o": "lab:topic/consistency-completeness",
+   "anchor": "#p2c4",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/riemann-hypothesis",
+   "p": "lab:broader",
+   "o": "lab:topic/riemann-hypothesis",
+   "anchor": "#p2c3",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/borrowed-theorem",
+   "p": "lab:partOf",
+   "o": "lab:concept/proof-tree",
+   "anchor": "#p2c1",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/proof-dust",
+   "p": "lab:partOf",
+   "o": "lab:concept/proof-tree",
+   "anchor": "#p2c3",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/trusted-kernel",
+   "p": "lab:partOf",
+   "o": "lab:method/lean-checker",
+   "anchor": "#p2c2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mathlib",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/borrowed-theorem",
+   "anchor": "#p2c1",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/passing-not-proof",
+   "p": "lab:addressedBy",
+   "o": "lab:method/statement-check",
+   "anchor": "#p2c4",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/passing-not-proof",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/assumption-list",
+   "anchor": "#p2c4",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/lean-checker",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/passing-not-proof",
+   "anchor": "#p2c2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/sorry-placeholder",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/top-statement",
+   "anchor": "#p2c2",
+   "confidence": "low"
+  }
+ ]
+}

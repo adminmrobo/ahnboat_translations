@@ -1,0 +1,144 @@
+{
+ "version": "1.0",
+ "page": "scenes",
+ "nodes": [
+  {
+   "id": "lab:concept/optimization",
+   "type": "Concept",
+   "label": {
+    "ko": "최적화",
+    "en": "optimization"
+   },
+   "page": "scenes",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "이 장면 그림 묶음이 소재로 삼는 「최적화 첫걸음」 글의 주제입니다."
+   }
+  },
+  {
+   "id": "lab:concept/derivative",
+   "type": "Concept",
+   "label": {
+    "ko": "미분",
+    "en": "derivative"
+   },
+   "page": "scenes",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "첫 묶음의 \"혹시… 미분 좋아하세요?\" 장면이 다루는 소재입니다."
+   }
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "scenes",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "장면 그림을 만들 때 쓴 생성 프롬프트가 별도 문서로 정리되어 있습니다."
+   }
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "scenes",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/gradient-descent",
+   "type": "Topic",
+   "label": {
+    "ko": "경사하강법",
+    "en": "Gradient descent"
+   },
+   "page": "scenes",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "scenes",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/optimization",
+   "p": "lab:broader",
+   "o": "lab:topic/gradient-descent",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/derivative",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/derivative",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/optimization",
+   "anchor": "#grid",
+   "confidence": "low"
+  }
+ ]
+}

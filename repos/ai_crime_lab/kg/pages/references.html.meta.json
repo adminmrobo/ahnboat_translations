@@ -1,0 +1,33 @@
+{
+ "title": "참고문헌과 출처 · AI 범죄 연구실",
+ "number": "05",
+ "series": "AI 범죄 연구실 — 범죄자의 계산서를 뒤집어라",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/pdf",
+  "lab:concept/deepfake",
+  "lab:method/idsgan",
+  "lab:concept/incident-response",
+  "lab:concept/cyber-herd-immunity"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ai_crime_lab/references.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 참고문헌과 출처 · AI 범죄 연구실. AI 범죄 연구실 — 범죄자의 계산서를 뒤집어라, v1.1."
+}

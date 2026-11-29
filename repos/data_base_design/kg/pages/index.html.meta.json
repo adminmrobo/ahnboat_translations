@@ -1,0 +1,33 @@
+{
+ "title": "데이터베이스 설계 연구실 — 데이터베이스 설계 15회차 연구실 해설",
+ "number": "01",
+ "series": "데이터베이스 설계 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:term/sql",
+  "lab:concept/database",
+  "lab:concept/database-design-overview",
+  "lab:term/transaction",
+  "lab:method/normalization"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/data_base_design/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 데이터베이스 설계 연구실 — 데이터베이스 설계 15회차 연구실 해설. 데이터베이스 설계 연구실, v1.1."
+}

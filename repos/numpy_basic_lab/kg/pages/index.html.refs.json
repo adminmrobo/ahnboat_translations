@@ -1,0 +1,89 @@
+[
+ {
+  "id": "codeflare-numpy-cheatsheet",
+  "type": "document",
+  "title": "NumPy Ultimate Cheat Sheet: Arrays, Mathematics, Functions & Practical Examples (30 pages)",
+  "author": [
+   {
+    "literal": "Codeflare"
+   }
+  ],
+  "note": "목차 구성 참고. 표기 오류는 실행 결과로 바로잡음.",
+  "lab": {
+   "verified": {
+    "title": true,
+    "author": true
+   },
+   "role": "basedOn"
+  }
+ },
+ {
+  "id": "harris2020numpy",
+  "type": "article-journal",
+  "title": "Array programming with NumPy",
+  "author": [
+   {
+    "family": "Harris",
+    "given": "Charles R."
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "container-title": "Nature",
+  "volume": "585",
+  "page": "357-362",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.1038/s41586-020-2649-2",
+  "lab": {
+   "verified": {
+    "title": true,
+    "author": true,
+    "issued": true,
+    "DOI": true
+   }
+  }
+ },
+ {
+  "id": "numpy-docs",
+  "type": "webpage",
+  "title": "NumPy documentation",
+  "author": [
+   {
+    "literal": "NumPy Developers"
+   }
+  ],
+  "URL": "https://numpy.org/doc/stable/",
+  "lab": {
+   "verified": {
+    "title": true,
+    "author": true,
+    "URL": true
+   }
+  }
+ },
+ {
+  "id": "pyodide",
+  "type": "software",
+  "title": "Pyodide: Python distribution for the browser",
+  "author": [
+   {
+    "literal": "Pyodide contributors"
+   }
+  ],
+  "URL": "https://pyodide.org/",
+  "lab": {
+   "verified": {
+    "title": true,
+    "author": true,
+    "URL": true
+   }
+  }
+ }
+]

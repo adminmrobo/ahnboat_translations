@@ -1,0 +1,224 @@
+{
+ "version": "1.0",
+ "page": "tower",
+ "nodes": [
+  {
+   "id": "lab:concept/taxation",
+   "type": "Concept",
+   "label": {
+    "ko": "조세",
+    "en": "Taxation"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/elasticity",
+   "type": "Concept",
+   "label": {
+    "ko": "탄력성",
+    "en": "Elasticity"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/economic-surplus",
+   "type": "Concept",
+   "label": {
+    "ko": "잉여",
+    "en": "Economic surplus"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/supply",
+   "type": "Concept",
+   "label": {
+    "ko": "공급",
+    "en": "supply"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "일정 기간 각 가격에서 팔 의사와 능력이 있는 양의 관계."
+   }
+  },
+  {
+   "id": "lab:concept/demand",
+   "type": "Concept",
+   "label": {
+    "ko": "수요",
+    "en": "demand"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "일정 기간 각 가격에서 살 의사와 능력이 있는 양의 관계."
+   }
+  },
+  {
+   "id": "lab:topic/taxation",
+   "type": "Topic",
+   "label": {
+    "ko": "조세",
+    "en": "Taxation"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/elasticity",
+   "type": "Topic",
+   "label": {
+    "ko": "탄력성",
+    "en": "Elasticity"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/economic-surplus",
+   "type": "Topic",
+   "label": {
+    "ko": "잉여",
+    "en": "Economic surplus"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/demand-supply-curves",
+   "type": "Topic",
+   "label": {
+    "ko": "수요·공급 곡선",
+    "en": "Demand and supply curves"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/taxation",
+   "p": "lab:broader",
+   "o": "lab:topic/taxation",
+   "anchor": "#tower",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/elasticity",
+   "p": "lab:broader",
+   "o": "lab:topic/elasticity",
+   "anchor": "#tower",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/economic-surplus",
+   "p": "lab:broader",
+   "o": "lab:topic/economic-surplus",
+   "anchor": "#tower",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/supply",
+   "p": "lab:broader",
+   "o": "lab:topic/demand-supply-curves",
+   "anchor": "#tower",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:broader",
+   "o": "lab:topic/demand-supply-curves",
+   "anchor": "#tower",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/supply",
+   "anchor": "#tower",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

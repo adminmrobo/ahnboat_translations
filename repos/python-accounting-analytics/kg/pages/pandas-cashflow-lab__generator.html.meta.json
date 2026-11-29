@@ -1,0 +1,31 @@
+{
+ "title": "내 회사 재무제표 생성기 — pandas 로 만드는 현금흐름표",
+ "number": "02",
+ "series": "AI 회계 컨설팅 연구실 — 파이썬과 회계데이터 분석",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/cash-flow-statement",
+  "lab:concept/income-statement",
+  "lab:concept/balance-sheet"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/python-accounting-analytics/pandas-cashflow-lab/generator.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 내 회사 재무제표 생성기 — pandas 로 만드는 현금흐름표. AI 회계 컨설팅 연구실 — 파이썬과 회계데이터 분석, v1.1."
+}

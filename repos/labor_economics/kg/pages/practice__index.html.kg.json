@@ -1,0 +1,505 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:concept/optimal-labor-supply",
+   "type": "Concept",
+   "label": {
+    "ko": "최적 근로시간",
+    "en": "optimal-labor-supply"
+   },
+   "page": "practice/index",
+   "anchor": "#home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시급과 비근로소득이 주어졌을 때 소비와 여가의 만족(효용)이 가장 커지는 주당 근로시간이다."
+   }
+  },
+  {
+   "id": "lab:concept/utility-function",
+   "type": "Concept",
+   "label": {
+    "ko": "효용함수",
+    "en": "utility-function"
+   },
+   "page": "practice/index",
+   "anchor": "#home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "이 장면에서는 소비와 여가를 곱한 U = C × L로 만족의 크기를 나타낸다."
+   }
+  },
+  {
+   "id": "lab:term/nonlabor-income",
+   "type": "Term",
+   "label": {
+    "ko": "비근로소득",
+    "en": "nonlabor-income"
+   },
+   "page": "practice/index",
+   "anchor": "#home-V",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "일하지 않아도 얻는 용돈 같은 소득 V로, 상담자가 바꿀 수 없는 조건이다."
+   }
+  },
+  {
+   "id": "lab:concept/reservation-wage",
+   "type": "Concept",
+   "label": {
+    "ko": "유보임금",
+    "en": "reservation-wage"
+   },
+   "page": "practice/index",
+   "anchor": "#home",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "V ÷ 112로 계산되며, 시급보다 커지면 근로시간 0이 최선이 되는 기준 임금이다."
+   }
+  },
+  {
+   "id": "lab:term/marginal-product",
+   "type": "Term",
+   "label": {
+    "ko": "한계생산",
+    "en": "marginal-product"
+   },
+   "page": "practice/index",
+   "anchor": "#factory",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "노동자를 한 명 더 뽑을 때 늘어나는 생산량으로, 이 장면에서는 n번째 노동자가 63 − 6n개를 만든다."
+   }
+  },
+  {
+   "id": "lab:term/vmp",
+   "type": "Term",
+   "label": {
+    "ko": "VMP",
+    "en": "vmp"
+   },
+   "page": "practice/index",
+   "anchor": "#factory-p",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "한계생산에 제품 가격을 곱한 값으로, 마지막 한 명이 더하는 가치이며 시급과 비교해 고용을 정한다."
+   }
+  },
+  {
+   "id": "lab:concept/stopping-rule",
+   "type": "Concept",
+   "label": {
+    "ko": "정지규칙",
+    "en": "stopping-rule"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "마지막 한 단위의 이득과 비용이 같아지는 곳에서 멈추는 선택 원리로, 네 장면 모두에 쓰인다."
+   }
+  },
+  {
+   "id": "lab:concept/minimum-wage",
+   "type": "Concept",
+   "label": {
+    "ko": "최저임금",
+    "en": "minimum-wage"
+   },
+   "page": "practice/index",
+   "anchor": "#ministry-m",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "정책실이 정하는 임금의 하한으로, 시장 구조에 따라 고용을 늘리기도 줄이기도 한다."
+   }
+  },
+  {
+   "id": "lab:term/monopsony",
+   "type": "Term",
+   "label": {
+    "ko": "수요독점",
+    "en": "monopsony"
+   },
+   "page": "practice/index",
+   "anchor": "#ministry-mono",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "고용주가 하나뿐인 노동시장으로, 적절한 최저임금이 오히려 고용을 늘릴 수 있다."
+   }
+  },
+  {
+   "id": "lab:term/marginal-cost-of-labor",
+   "type": "Term",
+   "label": {
+    "ko": "한계노동비용",
+    "en": "marginal-cost-of-labor"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "노동자를 한 명 더 고용할 때 고용주가 추가로 부담하는 비용으로, 최저임금이 이를 바꾸는 방식이 핵심이다."
+   }
+  },
+  {
+   "id": "lab:term/mrr",
+   "type": "Term",
+   "label": {
+    "ko": "한계수익률",
+    "en": "mrr"
+   },
+   "page": "practice/index",
+   "anchor": "#career-r",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "학교를 1년 더 다닐 때 임금이 오르는 비율로, 이 장면에서는 (24 + 능력) − 1.2s(%)이다."
+   }
+  },
+  {
+   "id": "lab:term/discount-rate",
+   "type": "Term",
+   "label": {
+    "ko": "할인율",
+    "en": "discount-rate"
+   },
+   "page": "practice/index",
+   "anchor": "#career-r",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "미래의 이득을 현재 가치로 바꿀 때 쓰는 비율 r로, 교육 연수를 정하는 비교 기준이 된다."
+   }
+  },
+  {
+   "id": "lab:concept/present-value",
+   "type": "Concept",
+   "label": {
+    "ko": "현재가치",
+    "en": "present-value"
+   },
+   "page": "practice/index",
+   "anchor": "#career",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "미래에 얻을 소득을 할인율로 환산해 지금의 가치로 나타낸 값이다."
+   }
+  },
+  {
+   "id": "lab:concept/income-effect",
+   "type": "Concept",
+   "label": {
+    "ko": "소득효과",
+    "en": "income-effect"
+   },
+   "page": "practice/index",
+   "anchor": "#home-V",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "비근로소득이 늘면 일하는 시간이 줄어드는 식으로 소득 변화가 근로 선택에 미치는 영향이다."
+   }
+  },
+  {
+   "id": "lab:topic/gradient-descent",
+   "type": "Topic",
+   "label": {
+    "ko": "경사하강법",
+    "en": "Gradient descent"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/optimal-labor-supply",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#home",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/utility-function",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#home",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/nonlabor-income",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#home-V",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/reservation-wage",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#home",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/marginal-product",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#factory",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/vmp",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#factory-p",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/stopping-rule",
+   "p": "lab:broader",
+   "o": "lab:topic/gradient-descent",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/minimum-wage",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#ministry-m",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/monopsony",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#ministry-mono",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/marginal-cost-of-labor",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/mrr",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#career-r",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/discount-rate",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#career-r",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/present-value",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#career",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/income-effect",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#home-V",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/marginal-product",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:term/vmp",
+   "anchor": "#factory",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/discount-rate",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/present-value",
+   "anchor": "#career-r",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/monopsony",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/minimum-wage",
+   "anchor": "#ministry-mono",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/marginal-cost-of-labor",
+   "p": "lab:partOf",
+   "o": "lab:term/monopsony",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/utility-function",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/optimal-labor-supply",
+   "anchor": "#home",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/reservation-wage",
+   "p": "lab:derivedFrom",
+   "o": "lab:term/nonlabor-income",
+   "anchor": "#home",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/stopping-rule",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/optimal-labor-supply",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/stopping-rule",
+   "p": "lab:appliesIn",
+   "o": "lab:term/vmp",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/stopping-rule",
+   "p": "lab:appliesIn",
+   "o": "lab:term/mrr",
+   "anchor": "#wrap",
+   "confidence": "low"
+  }
+ ]
+}

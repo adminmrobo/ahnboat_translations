@@ -1,0 +1,668 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/ndarray",
+   "type": "Concept",
+   "label": {
+    "ko": "배열(ndarray)",
+    "en": "NumPy array"
+   },
+   "page": "index",
+   "anchor": "#list_vs_array",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "같은 종류의 숫자를 줄·표 모양으로 빽빽이 담아, 연산 하나로 모든 원소를 계산하는 묶음."
+   }
+  },
+  {
+   "id": "lab:concept/array-shape",
+   "type": "Concept",
+   "label": {
+    "ko": "모양(shape)과 차원",
+    "en": "Array shape and ndim"
+   },
+   "page": "index",
+   "anchor": "#shape_ndim_size",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "각 방향(축)의 길이를 괄호로 묶은 것. 곱하면 원소 개수가 된다."
+   }
+  },
+  {
+   "id": "lab:concept/dtype",
+   "type": "Concept",
+   "label": {
+    "ko": "자료형(dtype)",
+    "en": "Data type"
+   },
+   "page": "index",
+   "anchor": "#dtype_bytes",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "원소 하나의 종류와 크기(예: int32는 4바이트 정수)."
+   }
+  },
+  {
+   "id": "lab:concept/integer-overflow",
+   "type": "Concept",
+   "label": {
+    "ko": "정수 넘침",
+    "en": "Integer overflow"
+   },
+   "page": "index",
+   "anchor": "#dtype_limits",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "자료형이 담을 수 있는 범위를 넘으면 오류 없이 반대쪽 끝으로 돌아가는 현상."
+   }
+  },
+  {
+   "id": "lab:concept/array-axis",
+   "type": "Concept",
+   "label": {
+    "ko": "축(axis)",
+    "en": "Axis"
+   },
+   "page": "index",
+   "anchor": "#sum_axis",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "배열의 방향. 요약 함수에서 axis는 '사라지는 축'을 고른다."
+   }
+  },
+  {
+   "id": "lab:concept/view-vs-copy",
+   "type": "Concept",
+   "label": {
+    "ko": "뷰와 복사본",
+    "en": "View vs copy"
+   },
+   "page": "index",
+   "anchor": "#view",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "슬라이스는 원본 메모리를 같이 보는 뷰, copy()와 팬시 인덱싱은 새 메모리의 복사본."
+   }
+  },
+  {
+   "id": "lab:method/boolean-mask",
+   "type": "Method",
+   "label": {
+    "ko": "불리언 마스크",
+    "en": "Boolean masking"
+   },
+   "page": "index",
+   "anchor": "#mask",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "조건을 배열 전체에 던져 참인 자리만 고르는 방법."
+   }
+  },
+  {
+   "id": "lab:method/fancy-indexing",
+   "type": "Method",
+   "label": {
+    "ko": "팬시 인덱싱",
+    "en": "Fancy indexing"
+   },
+   "page": "index",
+   "anchor": "#fancy",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "번호 목록으로 원소를 골라 새 배열(복사본)을 만드는 방법."
+   }
+  },
+  {
+   "id": "lab:method/reshape",
+   "type": "Method",
+   "label": {
+    "ko": "reshape",
+    "en": "Reshape"
+   },
+   "page": "index",
+   "anchor": "#reshape",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "원소 순서는 그대로 두고 끊어 읽는 모양만 바꾼다. 모양의 곱 = 원소 개수."
+   }
+  },
+  {
+   "id": "lab:method/concatenate-stack",
+   "type": "Method",
+   "label": {
+    "ko": "이어 붙이기와 쌓기",
+    "en": "Concatenate vs stack"
+   },
+   "page": "index",
+   "anchor": "#concat_stack",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "concatenate는 있던 축으로 이어 붙이고, stack은 새 축을 만들어 쌓는다."
+   }
+  },
+  {
+   "id": "lab:concept/vectorization",
+   "type": "Concept",
+   "label": {
+    "ko": "벡터화(ufunc)",
+    "en": "Vectorization"
+   },
+   "page": "index",
+   "anchor": "#vector_arith",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "반복문 없이 원소마다 같은 계산을 한 번에 하는 방식."
+   }
+  },
+  {
+   "id": "lab:concept/broadcasting",
+   "type": "Concept",
+   "label": {
+    "ko": "브로드캐스팅",
+    "en": "Broadcasting"
+   },
+   "page": "index",
+   "anchor": "#broadcast",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "오른쪽 축부터 길이를 비교해, 같거나 한쪽이 1이면 늘린 것처럼 계산하는 규칙."
+   }
+  },
+  {
+   "id": "lab:concept/bankers-rounding",
+   "type": "Concept",
+   "label": {
+    "ko": "은행가 반올림",
+    "en": "Round half to even"
+   },
+   "page": "index",
+   "anchor": "#round_clip",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "딱 .5일 때 가까운 짝수로 반올림해 쏠림을 줄인다."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "index",
+   "anchor": "#mean_std",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:concept/standard-deviation",
+   "type": "Concept",
+   "label": {
+    "ko": "표준편차",
+    "en": "Standard deviation"
+   },
+   "page": "index",
+   "anchor": "#mean_std",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "값들이 평균에서 평균적으로 떨어진 거리. 분산의 제곱근."
+   }
+  },
+  {
+   "id": "lab:concept/ddof",
+   "type": "Concept",
+   "label": {
+    "ko": "자유도 보정(ddof)",
+    "en": "Delta degrees of freedom"
+   },
+   "page": "index",
+   "anchor": "#var_percentile",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "분산을 N으로 나눌지(모집단) N−1로 나눌지(표본) 정하는 값."
+   }
+  },
+  {
+   "id": "lab:concept/cumulative-sum",
+   "type": "Concept",
+   "label": {
+    "ko": "누적합과 차분",
+    "en": "Cumulative sum and difference"
+   },
+   "page": "index",
+   "anchor": "#cumsum_diff",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "앞에서부터 더한 누적합과 이웃 값의 차이. 서로 되돌리는 관계."
+   }
+  },
+  {
+   "id": "lab:concept/dot-product",
+   "type": "Concept",
+   "label": {
+    "ko": "내적",
+    "en": "Dot product"
+   },
+   "page": "index",
+   "anchor": "#dot_norm",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "같은 자리끼리 곱해 모두 더한 숫자 하나. 수량·단가의 합계와 같다."
+   }
+  },
+  {
+   "id": "lab:concept/matrix-multiplication",
+   "type": "Concept",
+   "label": {
+    "ko": "행렬곱",
+    "en": "Matrix multiplication"
+   },
+   "page": "index",
+   "anchor": "#matmul",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ai"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "왼쪽 행과 오른쪽 열의 내적으로 표를 채운다. 안쪽 길이가 같아야 한다."
+   }
+  },
+  {
+   "id": "lab:method/linear-solve",
+   "type": "Method",
+   "label": {
+    "ko": "연립방정식 풀기(solve)",
+    "en": "Solving linear systems"
+   },
+   "page": "index",
+   "anchor": "#linear_system",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "Ax = b를 역행렬 없이 직접 푼다. 답은 A @ x로 검산한다."
+   }
+  },
+  {
+   "id": "lab:concept/eigen-svd",
+   "type": "Concept",
+   "label": {
+    "ko": "고윳값과 SVD",
+    "en": "Eigenvalues and SVD"
+   },
+   "page": "index",
+   "anchor": "#eig_svd",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "방향은 그대로 두고 길이만 바뀌는 특별한 방향과 배율, 그리고 행렬을 돌리기·늘리기·돌리기로 쪼개는 분해."
+   }
+  },
+  {
+   "id": "lab:concept/random-seed",
+   "type": "Concept",
+   "label": {
+    "ko": "난수 시드",
+    "en": "Random seed"
+   },
+   "page": "index",
+   "anchor": "#rng_basic",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "stats"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "같은 시드·같은 호출 순서면 같은 난수가 나와 실험을 재현할 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/nan-inf",
+   "type": "Concept",
+   "label": {
+    "ko": "빈 값(nan)과 무한대(inf)",
+    "en": "NaN and infinity"
+   },
+   "page": "index",
+   "anchor": "#nan_inf",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "계산을 망가뜨리는 특수 값. isfinite로 찾아 빼거나 바꾼다."
+   }
+  },
+  {
+   "id": "lab:concept/ai-output-verification",
+   "type": "Concept",
+   "label": {
+    "ko": "AI 결과 검증",
+    "en": "Verifying AI output"
+   },
+   "page": "index",
+   "anchor": "#rng_basic",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "data"
+   ],
+   "match": [],
+   "definition": {
+    "ko": "AI가 준 코드·숫자를 실제로 실행하거나 원래 식에 넣어 확인하는 습관."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/broadcasting",
+   "p": "lab:broader",
+   "o": "lab:concept/vectorization",
+   "anchor": "#broadcast",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vectorization",
+   "p": "lab:partOf",
+   "o": "lab:concept/ndarray",
+   "anchor": "#vector_arith",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/array-shape",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/reshape",
+   "anchor": "#reshape",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/array-shape",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/broadcasting",
+   "anchor": "#broadcast",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/dtype",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/integer-overflow",
+   "anchor": "#dtype_limits",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/view-vs-copy",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/fancy-indexing",
+   "anchor": "#fancy",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/concatenate-stack",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/array-axis",
+   "anchor": "#concat_stack",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/array-axis",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/mean",
+   "anchor": "#sum_axis",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/standard-deviation",
+   "p": "lab:broader",
+   "o": "lab:topic/expectation-variance",
+   "anchor": "#mean_std",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ddof",
+   "p": "lab:partOf",
+   "o": "lab:concept/standard-deviation",
+   "anchor": "#var_percentile",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/dot-product",
+   "p": "lab:broader",
+   "o": "lab:topic/vectors-geometry",
+   "anchor": "#dot_norm",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/dot-product",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/matrix-multiplication",
+   "anchor": "#matmul",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/matrix-multiplication",
+   "p": "lab:relatedTo",
+   "o": "lab:topic/index-notation",
+   "anchor": "#matmul",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/eigen-svd",
+   "p": "lab:broader",
+   "o": "lab:topic/eigenvalues",
+   "anchor": "#eig_svd",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/eigen-svd",
+   "p": "lab:broader",
+   "o": "lab:topic/matrix-decompositions",
+   "anchor": "#eig_svd",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/cumulative-sum",
+   "p": "lab:relatedTo",
+   "o": "lab:topic/riemann-integral",
+   "anchor": "#gradient_trapezoid",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/random-seed",
+   "p": "lab:broader",
+   "o": "lab:topic/randomization",
+   "anchor": "#rng_basic",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/nan-inf",
+   "p": "lab:addressedBy",
+   "o": "lab:method/boolean-mask",
+   "anchor": "#nan_inf",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ndarray",
+   "p": "lab:relatedTo",
+   "o": "lab:topic/image-as-array",
+   "anchor": "#index_3d",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/linear-solve",
+   "p": "lab:demonstratedBy",
+   "o": "lab:concept/ai-output-verification",
+   "anchor": "#linear_system",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/bankers-rounding",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/mean",
+   "anchor": "#round_clip",
+   "confidence": "high"
+  }
+ ]
+}

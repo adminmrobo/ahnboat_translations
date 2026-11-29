@@ -1,0 +1,368 @@
+{
+ "version": "1.0",
+ "page": "factory",
+ "nodes": [
+  {
+   "id": "lab:concept/factory-wear-pose-vector",
+   "type": "Concept",
+   "label": {
+    "ko": "공장 복장·동작 벡터",
+    "en": "factory-wear-pose-vector"
+   },
+   "page": "factory",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "제조업 현장 장면을 위해 복장 8종과 동작 16종을 여섯 식구에게 같은 규칙으로 입히는 다섯 번째 축이다."
+   }
+  },
+  {
+   "id": "lab:concept/uniform-vector",
+   "type": "Concept",
+   "label": {
+    "ko": "복장 벡터(U00~U07)",
+    "en": "uniform-vector"
+   },
+   "page": "factory",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "복장 8종은 U00 정본과 U01~U07로 이루어지며, U를 정하지 않으면 U00(정본)을 사용한다."
+   }
+  },
+  {
+   "id": "lab:concept/pose-vector",
+   "type": "Concept",
+   "label": {
+    "ko": "동작 벡터(P01~P16)",
+    "en": "pose-vector"
+   },
+   "page": "factory",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "동작 16종(P01~P16)은 키 포즈로 정의되며, 동작마다 기본 복장이 정해져 있다."
+   }
+  },
+  {
+   "id": "lab:concept/default-uniform-per-pose",
+   "type": "Concept",
+   "label": {
+    "ko": "동작별 기본 복장",
+    "en": "default-uniform-per-pose"
+   },
+   "page": "factory",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "각 동작에는 기본 복장이 미리 정해져 있어 복장을 따로 고르지 않아도 장면이 구성된다."
+   }
+  },
+  {
+   "id": "lab:concept/hair-tying-near-machine",
+   "type": "Concept",
+   "label": {
+    "ko": "기계 근처 머리 처리 규칙",
+    "en": "hair-tying-near-machine"
+   },
+   "page": "factory",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "기계 가까이에서는 긴 머리를 묶거나 캡 안에 넣으며, 이는 헤어 벡터 H02·H17과 연결된다."
+   }
+  },
+  {
+   "id": "lab:concept/six-character-cast",
+   "type": "Concept",
+   "label": {
+    "ko": "여섯 식구 캐릭터",
+    "en": "six-character-cast"
+   },
+   "page": "factory",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "박사·하루·초파리·주판봇·시아·모아 여섯 식구에게 같은 복장·동작 규칙이 적용된다."
+   }
+  },
+  {
+   "id": "lab:method/selfie-sheet-prompt",
+   "type": "Method",
+   "label": {
+    "ko": "폰 배경 셀카 시트 프롬프트",
+    "en": "selfie-sheet-prompt"
+   },
+   "page": "factory",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "폰 배경 셀카 시트용 프롬프트는 카드 아래 버튼으로 복사해 사용할 수 있다."
+   }
+  },
+  {
+   "id": "lab:term/generation-prompt",
+   "type": "Term",
+   "label": {
+    "ko": "생성 프롬프트",
+    "en": "generation-prompt"
+   },
+   "page": "factory",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "장면 이미지를 만들기 위한 프롬프트로, 카드 아래 버튼으로 복사할 수 있다."
+   }
+  },
+  {
+   "id": "lab:term/factory-json",
+   "type": "Term",
+   "label": {
+    "ko": "factory.json",
+    "en": "factory-json"
+   },
+   "page": "factory",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공장 복장·동작 벡터 설정을 담은 파일로, 페이지 상단 링크로 제공된다."
+   }
+  },
+  {
+   "id": "lab:term/character-db",
+   "type": "Term",
+   "label": {
+    "ko": "캐릭터 DB(엑셀)",
+    "en": "character-db"
+   },
+   "page": "factory",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "캐릭터 DB는 엑셀 파일로 db/ 폴더에 판마다 쌓인다."
+   }
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "factory",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/rule-vs-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "규칙 기반 vs 학습 기반",
+    "en": "Rule-based vs learned systems"
+   },
+   "page": "factory",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/factory-wear-pose-vector",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/uniform-vector",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/pose-vector",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/default-uniform-per-pose",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hair-tying-near-machine",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/six-character-cast",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/selfie-sheet-prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/generation-prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/factory-json",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/character-db",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/uniform-vector",
+   "p": "lab:partOf",
+   "o": "lab:concept/factory-wear-pose-vector",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/pose-vector",
+   "p": "lab:partOf",
+   "o": "lab:concept/factory-wear-pose-vector",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/default-uniform-per-pose",
+   "p": "lab:derivedFrom",
+   "o": "lab:concept/pose-vector",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hair-tying-near-machine",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/pose-vector",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/factory-wear-pose-vector",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/six-character-cast",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/selfie-sheet-prompt",
+   "p": "lab:derivedFrom",
+   "o": "lab:term/generation-prompt",
+   "anchor": "#tabs",
+   "confidence": "low"
+  }
+ ]
+}

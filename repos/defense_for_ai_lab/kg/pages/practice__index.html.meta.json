@@ -1,0 +1,33 @@
+{
+ "title": "마지막 장 · 실전 연습장 — 시험 보안 운영실 | AI 추론 장벽 토론",
+ "number": "01",
+ "series": "AI의 추론을 방해하는 것은 나쁜가? — AI 추론 장벽 찬반 토론 | 초파리 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/patch-printing",
+  "lab:method/patch-rotation",
+  "lab:method/exam-notice",
+  "lab:method/network-gate",
+  "lab:concept/budget-constrained-optimum"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/defense_for_ai_lab/practice/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). AI의 추론을 방해하는 것은 나쁜가? — AI 추론 장벽 찬반 토론 | 초파리 연구실."
+}

@@ -1,0 +1,33 @@
+{
+ "title": "교육자용 정답 — 딥러닝 A to Z · 초파리 특별편",
+ "number": "01",
+ "series": "딥러닝 A to Z · 초파리 특별편 — 초파리 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:metric/accuracy",
+  "lab:concept/mlp",
+  "lab:metric/validation-accuracy",
+  "lab:concept/memory-retrieval",
+  "lab:method/perceptron"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/answers.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 교육자용 정답 — 딥러닝 A to Z · 초파리 특별편. 딥러닝 A to Z · 초파리 특별편 — 초파리 연구실, v1.1."
+}

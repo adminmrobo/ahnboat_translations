@@ -1,0 +1,33 @@
+{
+ "title": "춤춰 GPU 시뮬레이터",
+ "number": "01",
+ "series": "인퍼런스 스터디 북",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:term/temperature",
+  "lab:concept/token",
+  "lab:method/flashattention",
+  "lab:concept/bottleneck",
+  "lab:concept/patient-identity"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/gpu_dance_simulator.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 춤춰 GPU 시뮬레이터. 인퍼런스 스터디 북, v1.1."
+}

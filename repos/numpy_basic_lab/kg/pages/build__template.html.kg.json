@@ -1,0 +1,433 @@
+{
+ "version": "1.0",
+ "page": "build/template",
+ "nodes": [
+  {
+   "id": "lab:concept/numpy-array",
+   "type": "Concept",
+   "label": {
+    "ko": "NumPy 배열",
+    "en": "NumPy array"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "NumPy 배열은 숫자 묶음을 빠르게 계산하기 위한 기본 자료 구조이며, 반복문 없이 한 줄로 합계·통계를 낼 수 있게 해 줍니다."
+   }
+  },
+  {
+   "id": "lab:concept/numpy",
+   "type": "Concept",
+   "label": {
+    "ko": "NumPy",
+    "en": "NumPy"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "NumPy는 파이썬에서 숫자 묶음을 빠르게 계산하는 도구로, pandas와 그래프, 인공지능 도구의 바탕이 됩니다."
+   }
+  },
+  {
+   "id": "lab:method/import-numpy-as-np",
+   "type": "Method",
+   "label": {
+    "ko": "import numpy as np",
+    "en": "import numpy as np"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "import numpy as np는 NumPy 도구 상자를 꺼내 짧게 np라고 부르겠다는 약속이며 모든 예제의 첫 줄입니다."
+   }
+  },
+  {
+   "id": "lab:method/np-array-creation",
+   "type": "Method",
+   "label": {
+    "ko": "배열 만들기 np.array",
+    "en": "Creating arrays with np.array"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "np.array([1, 2])처럼 숫자 목록으로 배열을 만들어 a 같은 이름표에 담을 수 있습니다."
+   }
+  },
+  {
+   "id": "lab:term/variable-assignment",
+   "type": "Term",
+   "label": {
+    "ko": "이름표에 담기(대입)",
+    "en": "Assignment"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "a = ...에서 =는 ‘같다’가 아니라 오른쪽에서 만든 것을 이름표에 담는다는 뜻입니다."
+   }
+  },
+  {
+   "id": "lab:method/print",
+   "type": "Method",
+   "label": {
+    "ko": "print로 결과 보기",
+    "en": "print"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "print는 값을 화면에 보여 주며, 실행 결과 상자에 나오는 글자는 모두 print가 낸 것입니다."
+   }
+  },
+  {
+   "id": "lab:term/code-comment",
+   "type": "Term",
+   "label": {
+    "ko": "주석",
+    "en": "Comment"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "#부터 그 줄 끝까지는 사람을 위한 메모이며 컴퓨터는 읽지 않습니다."
+   }
+  },
+  {
+   "id": "lab:term/brackets-parentheses",
+   "type": "Term",
+   "label": {
+    "ko": "대괄호와 소괄호",
+    "en": "Brackets and parentheses"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "대괄호는 숫자 목록이나 번호로 꺼내기에, 소괄호는 함수에 재료를 넘기거나 모양을 적을 때 씁니다."
+   }
+  },
+  {
+   "id": "lab:term/colab",
+   "type": "Term",
+   "label": {
+    "ko": "Colab",
+    "en": "Google Colab"
+   },
+   "page": "build/template",
+   "anchor": "#first",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "Colab에 새 노트를 열고 복사한 코드를 셀에 붙여 넣은 뒤 Shift+Enter로 실행해 볼 수 있습니다."
+   }
+  },
+  {
+   "id": "lab:method/in-browser-python-run",
+   "type": "Method",
+   "label": {
+    "ko": "페이지에서 직접 실행",
+    "en": "In-page Python execution"
+   },
+   "page": "build/template",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "페이지 안에서 파이썬을 직접 돌릴 수 있으며, 처음 한 번 약 10MB를 받아 10~30초가 걸리고 코드를 고쳐 다시 실행할 수 있습니다."
+   }
+  },
+  {
+   "id": "lab:method/ai-prompt-verification",
+   "type": "Method",
+   "label": {
+    "ko": "AI 결과 검증 프롬프트",
+    "en": "Verification prompt"
+   },
+   "page": "build/template",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "부마다 있는 검증 프롬프트로 AI가 준 결과를 그대로 믿지 않고 확인하는 연습을 합니다."
+   }
+  },
+  {
+   "id": "lab:concept/pandas",
+   "type": "Concept",
+   "label": {
+    "ko": "pandas",
+    "en": "pandas"
+   },
+   "page": "build/template",
+   "anchor": "#outro",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "pandas는 표 정리를 위한 도구로, 보면서 배우는 pandas 수업이 NumPy 다음 단계로 이어집니다."
+   }
+  },
+  {
+   "id": "lab:topic/linear-algebra",
+   "type": "Topic",
+   "label": {
+    "ko": "선형대수",
+    "en": "Linear algebra"
+   },
+   "page": "build/template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "build/template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "build/template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/numpy-array",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/numpy",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/import-numpy-as-np",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/np-array-creation",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/variable-assignment",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/print",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/code-comment",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/brackets-parentheses",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/colab",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/in-browser-python-run",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/ai-prompt-verification",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/pandas",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#outro",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/import-numpy-as-np",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/np-array-creation",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/np-array-creation",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/numpy-array",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/numpy-array",
+   "p": "lab:partOf",
+   "o": "lab:concept/numpy",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/numpy",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/pandas",
+   "anchor": "#first",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/variable-assignment",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/np-array-creation",
+   "anchor": "#first",
+   "confidence": "low"
+  }
+ ]
+}

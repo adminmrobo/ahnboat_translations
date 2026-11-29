@@ -1,0 +1,333 @@
+{
+ "version": "1.0",
+ "page": "references",
+ "nodes": [
+  {
+   "id": "lab:concept/pdf",
+   "type": "Concept",
+   "label": {
+    "ko": "확률밀도함수",
+    "en": "PDF"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/deepfake",
+   "type": "Concept",
+   "label": {
+    "ko": "딥페이크",
+    "en": "Deepfake"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime",
+    "econ",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "딥러닝으로 만든 합성 영상·음성"
+   }
+  },
+  {
+   "id": "lab:method/idsgan",
+   "type": "Method",
+   "label": {
+    "ko": "IDSGAN",
+    "en": "IDSGAN"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "GAN으로 침입 탐지를 속이는 트래픽을 만든 연구"
+   }
+  },
+  {
+   "id": "lab:concept/incident-response",
+   "type": "Concept",
+   "label": {
+    "ko": "사고 대응",
+    "en": "Incident response"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/cyber-herd-immunity",
+   "type": "Concept",
+   "label": {
+    "ko": "사이버 집단 면역",
+    "en": "Cyber herd immunity"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "사회 전체 보안 수준이 문턱을 넘으면 확산이 멈춤"
+   }
+  },
+  {
+   "id": "lab:concept/anomaly-detection",
+   "type": "Concept",
+   "label": {
+    "ko": "이상 탐지",
+    "en": "anomaly detection"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats",
+    "biz",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "대부분의 데이터와 다르게 움직이는 드문 데이터를 찾아내는 일. 사기 결제·설비 고장·전표 오류 찾기에 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/phishing",
+   "type": "Concept",
+   "label": {
+    "ko": "피싱",
+    "en": "Phishing"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/continuous-distributions",
+   "type": "Topic",
+   "label": {
+    "ko": "연속분포",
+    "en": "Continuous distributions"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deepfake-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "딥페이크 범죄",
+    "en": "Deepfake crime"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/adaptive-evasion",
+   "type": "Topic",
+   "label": {
+    "ko": "적응형 탐지 회피",
+    "en": "Adaptive evasion"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/incident-response",
+   "type": "Topic",
+   "label": {
+    "ko": "사고 대응",
+    "en": "Incident response"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/security-cooperation-dilemma",
+   "type": "Topic",
+   "label": {
+    "ko": "보안 협력의 딜레마",
+    "en": "Cooperation dilemma in security"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/anomaly-detection",
+   "type": "Topic",
+   "label": {
+    "ko": "이상 탐지",
+    "en": "Anomaly detection"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/phishing",
+   "type": "Topic",
+   "label": {
+    "ko": "피싱",
+    "en": "Phishing"
+   },
+   "page": "references",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/pdf",
+   "p": "lab:broader",
+   "o": "lab:topic/continuous-distributions",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/deepfake",
+   "p": "lab:broader",
+   "o": "lab:topic/deepfake-crime",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/idsgan",
+   "p": "lab:broader",
+   "o": "lab:topic/adaptive-evasion",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/incident-response",
+   "p": "lab:broader",
+   "o": "lab:topic/incident-response",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/cyber-herd-immunity",
+   "p": "lab:broader",
+   "o": "lab:topic/security-cooperation-dilemma",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/anomaly-detection",
+   "p": "lab:broader",
+   "o": "lab:topic/anomaly-detection",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/phishing",
+   "p": "lab:broader",
+   "o": "lab:topic/phishing",
+   "anchor": "#kg",
+   "confidence": "medium"
+  }
+ ]
+}

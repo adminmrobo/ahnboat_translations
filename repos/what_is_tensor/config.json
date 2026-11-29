@@ -2,7 +2,6 @@
  "projectDir": "..",
  "pages": [
   "01_what_is_tensor.html",
-  "02_tensor_map.html",
   "03_tensor_ops.html",
   "04_decompose_change.html",
   "W01_word_embedding.html",

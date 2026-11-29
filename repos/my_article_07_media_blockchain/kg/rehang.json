@@ -1,0 +1,266 @@
+{
+ "version": "1.0",
+ "made": "2026-11-24",
+ "via": "rehang-2026-11-24",
+ "domains": [
+  "fin",
+  "econ"
+ ],
+ "note": "분야 뼈대 주제에 다시 걸기(ai-lab-retrofit 15장). links는 자동 후보이며 틀린 줄은 지우면 된다. 빌드 스크립트가 있는 저장소는 빌드 끝에 rehang.apply_overlay()가 이 파일을 적용한다.",
+ "topics": {
+  "lab:topic/autocorrelation": {
+   "ko": "자기상관",
+   "en": "Autocorrelation",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/blockchain-consensus": {
+   "ko": "합의 알고리즘",
+   "en": "Consensus algorithms",
+   "domain": [
+    "fin"
+   ],
+   "level": 2
+  },
+  "lab:topic/continuous-distributions": {
+   "ko": "연속분포",
+   "en": "Continuous distributions",
+   "domain": [
+    "stats"
+   ],
+   "level": 1
+  },
+  "lab:topic/crypto-market-efficiency": {
+   "ko": "가상자산 시장 효율성",
+   "en": "Crypto market efficiency",
+   "domain": [
+    "fin"
+   ],
+   "level": 3
+  },
+  "lab:topic/digital-payments": {
+   "ko": "디지털 결제",
+   "en": "Digital payments",
+   "domain": [
+    "fin"
+   ],
+   "level": 2
+  },
+  "lab:topic/dispersion": {
+   "ko": "퍼짐",
+   "en": "Measures of dispersion",
+   "domain": [
+    "stats"
+   ],
+   "level": 1
+  },
+  "lab:topic/efficient-market-hypothesis": {
+   "ko": "효율적 시장 가설(논쟁 표시)",
+   "en": "Efficient market hypothesis (contested)",
+   "domain": [
+    "fin"
+   ],
+   "level": 3
+  },
+  "lab:topic/ledger-evolution": {
+   "ko": "장부의 진화",
+   "en": "Evolution of ledgers",
+   "domain": [
+    "fin"
+   ],
+   "level": 2
+  },
+  "lab:topic/maximum-likelihood": {
+   "ko": "최대우도",
+   "en": "Maximum likelihood",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/smart-contracts": {
+   "ko": "스마트 계약",
+   "en": "Smart contracts",
+   "domain": [
+    "fin"
+   ],
+   "level": 2
+  },
+  "lab:topic/token-economics": {
+   "ko": "토큰 경제",
+   "en": "Token economics",
+   "domain": [
+    "econ"
+   ],
+   "level": 3
+  },
+  "lab:topic/volatility-models": {
+   "ko": "변동성 모형(GARCH)",
+   "en": "Volatility models (GARCH)",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  }
+ },
+ "links": {
+  "lab:concept/cryptocurrency": {
+   "topic": "lab:topic/crypto-market-efficiency",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "加密货币"
+  },
+  "lab:concept/decentralization": {
+   "topic": "lab:topic/blockchain-consensus",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "去中心化"
+  },
+  "lab:concept/efficient-market-hypothesis": {
+   "topic": "lab:topic/efficient-market-hypothesis",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "efficient market hypothesis"
+  },
+  "lab:concept/electronic-money": {
+   "topic": "lab:topic/digital-payments",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "电子货币"
+  },
+  "lab:concept/heteroskedasticity": {
+   "topic": "lab:topic/volatility-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "heteroskedasticity"
+  },
+  "lab:concept/peg": {
+   "topic": "lab:topic/token-economics",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "1美元锚定目标"
+  },
+  "lab:concept/random-walk": {
+   "topic": "lab:topic/efficient-market-hypothesis",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "tasodifiy yurish"
+  },
+  "lab:concept/reward-pool": {
+   "topic": "lab:topic/token-economics",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "奖励篮子"
+  },
+  "lab:concept/steem-dollar": {
+   "topic": "lab:topic/token-economics",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "斯蒂姆美元"
+  },
+  "lab:concept/steem-power": {
+   "topic": "lab:topic/token-economics",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "斯蒂姆能量"
+  },
+  "lab:concept/virtual-currency": {
+   "topic": "lab:topic/crypto-market-efficiency",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "虚拟货币"
+  },
+  "lab:concept/volatility": {
+   "topic": "lab:topic/volatility-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "volatility"
+  },
+  "lab:concept/volatility-clustering": {
+   "topic": "lab:topic/volatility-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "volatility clustering"
+  },
+  "lab:method/arch": {
+   "topic": "lab:topic/volatility-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "ARCH"
+  },
+  "lab:method/curation-reward": {
+   "topic": "lab:topic/token-economics",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "策展奖励"
+  },
+  "lab:method/ewma": {
+   "topic": "lab:topic/volatility-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "Exponentially weighted moving average"
+  },
+  "lab:method/garch": {
+   "topic": "lab:topic/volatility-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "GARCH"
+  },
+  "lab:term/autocorrelation": {
+   "topic": "lab:topic/autocorrelation",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "autocorrelation"
+  },
+  "lab:term/distributed-ledger": {
+   "topic": "lab:topic/ledger-evolution",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "分布式账本"
+  },
+  "lab:term/erc-20": {
+   "topic": "lab:topic/smart-contracts",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "ERC-20"
+  },
+  "lab:term/maximum-likelihood": {
+   "topic": "lab:topic/maximum-likelihood",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "maximum likelihood"
+  },
+  "lab:term/normal-distribution": {
+   "topic": "lab:topic/continuous-distributions",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "normal distribution"
+  },
+  "lab:term/random-walk": {
+   "topic": "lab:topic/efficient-market-hypothesis",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "random walk"
+  },
+  "lab:term/standard-deviation": {
+   "topic": "lab:topic/dispersion",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "standard deviation"
+  },
+  "lab:term/token-economy": {
+   "topic": "lab:topic/token-economics",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "代币经济"
+  }
+ },
+ "retag": {
+  "from": [],
+  "to": [
+   "fin"
+  ]
+ }
+}

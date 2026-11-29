@@ -1,0 +1,167 @@
+{
+ "version": "1.0",
+ "made": "2026-11-24",
+ "via": "rehang-2026-11-24",
+ "domains": [
+  "geom"
+ ],
+ "note": "분야 뼈대 주제에 다시 걸기(ai-lab-retrofit 15장). links는 자동 후보이며 틀린 줄은 지우면 된다. 빌드 스크립트가 있는 저장소는 빌드 끝에 rehang.apply_overlay()가 이 파일을 적용한다.",
+ "topics": {
+  "lab:topic/euclidean-space": {
+   "ko": "유클리드 공간",
+   "en": "Euclidean space",
+   "domain": [
+    "geom"
+   ],
+   "level": 1
+  },
+  "lab:topic/hilbert-space": {
+   "ko": "힐베르트 공간",
+   "en": "Hilbert space",
+   "domain": [
+    "math"
+   ],
+   "level": 3
+  },
+  "lab:topic/metric-signature": {
+   "ko": "계량 부호",
+   "en": "Metric signature",
+   "domain": [
+    "geom"
+   ],
+   "level": 3
+  },
+  "lab:topic/minkowski-spacetime": {
+   "ko": "민코프스키 시공간",
+   "en": "Minkowski spacetime",
+   "domain": [
+    "geom"
+   ],
+   "level": 3
+  },
+  "lab:topic/non-euclidean-geometry": {
+   "ko": "비유클리드 기하",
+   "en": "Non-Euclidean geometry",
+   "domain": [
+    "geom"
+   ],
+   "level": 3
+  },
+  "lab:topic/normed-spaces": {
+   "ko": "노름공간과 거리",
+   "en": "Normed spaces and metrics",
+   "domain": [
+    "math"
+   ],
+   "level": 3
+  },
+  "lab:topic/transformations": {
+   "ko": "합동·닮음·변환",
+   "en": "Congruence, similarity and transformations",
+   "domain": [
+    "geom"
+   ],
+   "level": 1
+  }
+ },
+ "links": {
+  "lab:concept/causality": {
+   "topic": "lab:topic/minkowski-spacetime",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "원인과 결과 판정"
+  },
+  "lab:concept/euclidean-space": {
+   "topic": "lab:topic/euclidean-space",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "유클리드 공간"
+  },
+  "lab:concept/event": {
+   "topic": "lab:topic/minkowski-spacetime",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "사건"
+  },
+  "lab:concept/hilbert-space": {
+   "topic": "lab:topic/hilbert-space",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "힐베르트 공간"
+  },
+  "lab:concept/hyperbola": {
+   "topic": "lab:topic/minkowski-spacetime",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "쌍곡선"
+  },
+  "lab:concept/light-cone": {
+   "topic": "lab:topic/minkowski-spacetime",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "빛원뿔"
+  },
+  "lab:concept/lorentz-boost": {
+   "topic": "lab:topic/minkowski-spacetime",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "관찰자 바꾸기(로렌츠 변환)"
+  },
+  "lab:concept/lorentz-embedding": {
+   "topic": "lab:topic/non-euclidean-geometry",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "로렌츠 모형 임베딩"
+  },
+  "lab:concept/minkowski-metric": {
+   "topic": "lab:topic/metric-signature",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "부호표 η"
+  },
+  "lab:concept/minkowski-space": {
+   "topic": "lab:topic/minkowski-spacetime",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "민코프스키 시공간"
+  },
+  "lab:concept/positive-norm": {
+   "topic": "lab:topic/normed-spaces",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "길이²는 언제나 0 이상"
+  },
+  "lab:concept/relativity-of-simultaneity": {
+   "topic": "lab:topic/minkowski-spacetime",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "동시의 상대성"
+  },
+  "lab:concept/rotation-invariance": {
+   "topic": "lab:topic/transformations",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "돌려도 길이는 그대로"
+  },
+  "lab:concept/spacetime-interval": {
+   "topic": "lab:topic/metric-signature",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "시공간 거리²"
+  },
+  "lab:concept/time-dilation": {
+   "topic": "lab:topic/minkowski-spacetime",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "시간 팽창"
+  }
+ },
+ "retag": {
+  "from": [
+   "ai"
+  ],
+  "to": [
+   "geom"
+  ]
+ }
+}

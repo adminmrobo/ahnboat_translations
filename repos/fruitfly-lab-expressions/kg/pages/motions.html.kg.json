@@ -1,0 +1,232 @@
+{
+ "version": "1.0",
+ "page": "motions",
+ "nodes": [
+  {
+   "id": "lab:term/library",
+   "type": "Term",
+   "label": {
+    "ko": "동작·의상 라이브러리",
+    "en": "motion-costume-library"
+   },
+   "page": "motions",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "캐릭터 6명과 미공개 식구 3명의 전신 동작 시트 59장, 프레임 464장을 모아 놓은 모음이다."
+   }
+  },
+  {
+   "id": "lab:term/prompt",
+   "type": "Term",
+   "label": {
+    "ko": "생성 프롬프트",
+    "en": "generation-prompt"
+   },
+   "page": "motions",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "캐릭터와 동작 그림을 만들 때 사용하는 생성 프롬프트를 따로 제공한다."
+   }
+  },
+  {
+   "id": "lab:method/backpropagation",
+   "type": "Method",
+   "label": {
+    "ko": "역전파 카운터 필살기",
+    "en": "backpropagation-counter"
+   },
+   "page": "motions",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "역전파 카운터는 박사와 조수 두 사람 모두가 쓰는 필살기이다."
+   }
+  },
+  {
+   "id": "lab:concept/motion-sheet",
+   "type": "Concept",
+   "label": {
+    "ko": "전신 동작 시트",
+    "en": "full-body-motion-sheet"
+   },
+   "page": "motions",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "서기·걷기·점프·돌진·잽·가드·피격·승리·KO 같은 동작을 프레임으로 모아 놓은 시트이다."
+   }
+  },
+  {
+   "id": "lab:concept/costume-variants",
+   "type": "Concept",
+   "label": {
+    "ko": "의상 3종",
+    "en": "costume-variants"
+   },
+   "page": "motions",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "연구복·전투복·사이버 의상이 있으며 의상별 돌진과 필살기가 따로 있다."
+   }
+  },
+  {
+   "id": "lab:concept/frame-playback",
+   "type": "Concept",
+   "label": {
+    "ko": "프레임 재생",
+    "en": "frame-playback"
+   },
+   "page": "motions",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "카드 그림은 실제 프레임을 이어 재생한 것이고 프레임 줄에서 한 칸을 누르면 그 칸에 멈춘다."
+   }
+  },
+  {
+   "id": "lab:concept/transparent-webp",
+   "type": "Concept",
+   "label": {
+    "ko": "투명 배경 WebP 프레임",
+    "en": "transparent-webp-frames"
+   },
+   "page": "motions",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "프레임은 투명 배경 WebP(무손실)이고 생성 원본 시트는 별도 폴더에 보관한다."
+   }
+  },
+  {
+   "id": "lab:topic/backpropagation",
+   "type": "Topic",
+   "label": {
+    "ko": "역전파",
+    "en": "Backpropagation"
+   },
+   "page": "motions",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "motions",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/backpropagation",
+   "p": "lab:broader",
+   "o": "lab:topic/backpropagation",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/motion-sheet",
+   "p": "lab:partOf",
+   "o": "lab:term/library",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/costume-variants",
+   "p": "lab:partOf",
+   "o": "lab:term/library",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/frame-playback",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/motion-sheet",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/transparent-webp",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/motion-sheet",
+   "anchor": "#grid",
+   "confidence": "low"
+  }
+ ]
+}

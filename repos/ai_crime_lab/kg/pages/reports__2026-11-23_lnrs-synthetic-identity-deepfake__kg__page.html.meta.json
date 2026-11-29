@@ -1,0 +1,33 @@
+{
+ "title": "만들어진 신원과 딥페이크 사기 — LexisNexis 보고서를 책으로 읽기 · AI 범죄 연구실",
+ "number": "06",
+ "series": "AI 범죄 연구실 — 범죄자의 계산서를 뒤집어라",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/synthetic-identity",
+  "lab:concept/deepfake",
+  "lab:concept/pdf",
+  "lab:concept/true-identity-theft",
+  "lab:concept/scalable-identity"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ai_crime_lab/reports/2026-11-23_lnrs-synthetic-identity-deepfake/kg/page.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 만들어진 신원과 딥페이크 사기 — LexisNexis 보고서를 책으로 읽기 · AI 범죄 연구실. AI 범죄 연구실 — 범죄자의 계산서를 뒤집어라, v1.1."
+}

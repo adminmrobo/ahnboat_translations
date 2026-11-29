@@ -1,0 +1,33 @@
+{
+ "title": "가설검정 모의고사",
+ "number": "06",
+ "series": "우연의 과학통계학",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/hypothesis-test",
+  "lab:concept/multiple-comparisons",
+  "lab:concept/variance",
+  "lab:method/anova",
+  "lab:concept/estimation"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/statistics_note/ch05/3-6_mock_exam.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 가설검정 모의고사. 우연의 과학통계학, v1.1."
+}

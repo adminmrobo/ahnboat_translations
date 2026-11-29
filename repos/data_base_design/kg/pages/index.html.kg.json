@@ -1,0 +1,530 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:term/sql",
+   "type": "Term",
+   "label": {
+    "ko": "SQL",
+    "en": "SQL"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "Structured Query Language. 데이터베이스의 정형 데이터를 조회·처리하는 언어."
+   }
+  },
+  {
+   "id": "lab:concept/database",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터베이스",
+    "en": "database in everyday life"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "여러 사람이 함께 쓰려고 한 곳에 통합해 저장·운영하는 데이터 모음."
+   }
+  },
+  {
+   "id": "lab:concept/database-design-overview",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터베이스 설계",
+    "en": "database design overview"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "무엇을 개체로 보고 어떻게 잇고 어디에 규칙을 걸지 정하는 일."
+   }
+  },
+  {
+   "id": "lab:term/transaction",
+   "type": "Concept",
+   "label": {
+    "ko": "트랜잭션",
+    "en": "transaction"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "함께 성공하거나 함께 취소되어야 하는 작업 묶음. 13주차에 자세히."
+   }
+  },
+  {
+   "id": "lab:method/normalization",
+   "type": "Concept",
+   "label": {
+    "ko": "정규화",
+    "en": "normalization"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "data",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "다르게 쓴 표현을 하나의 형태로 통일하는 일."
+   }
+  },
+  {
+   "id": "lab:concept/join",
+   "type": "Concept",
+   "label": {
+    "ko": "조인",
+    "en": "join operations"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "공통 속성의 값으로 두 릴레이션의 튜플을 잇는 연산(세타·동등·자연·외부·세미 조인)."
+   }
+  },
+  {
+   "id": "lab:term/dbms",
+   "type": "Term",
+   "label": {
+    "ko": "DBMS",
+    "en": "dbms"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터베이스 관리 시스템. 데이터를 저장하고, 규칙을 지키게 하고, 여러 사용자의 요청을 정리하는 소프트웨어."
+   }
+  },
+  {
+   "id": "lab:term/dcl",
+   "type": "Term",
+   "label": {
+    "ko": "DCL",
+    "en": "dcl"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터 제어어. GRANT, REVOKE처럼 권한 등을 제어하는 SQL."
+   }
+  },
+  {
+   "id": "lab:term/data-model",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터 모델",
+    "en": "data model"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터의 구조·연산·제약 조건을 표현하는 틀."
+   }
+  },
+  {
+   "id": "lab:concept/data-modeling",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터 모델링",
+    "en": "data modeling"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "현실 세계의 정보를 목적에 맞게 추상화해 컴퓨터 세계의 데이터베이스로 옮기는 과정(개념·논리·물리)."
+   }
+  },
+  {
+   "id": "lab:concept/dbms",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터베이스 관리 시스템",
+    "en": "database management system"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "파일 시스템의 데이터 중복과 종속 문제를 해결하는 시스템. 정의·조작·제어 기능을 가진다."
+   }
+  },
+  {
+   "id": "lab:method/database",
+   "type": "Method",
+   "label": {
+    "ko": "데이터베이스",
+    "en": "database"
+   },
+   "page": "index",
+   "anchor": "#archive",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "대량의 데이터를 중앙 시스템에서 효율적으로 저장·검색·수정하도록 관리하는 체계."
+   }
+  },
+  {
+   "id": "lab:method/mariadb",
+   "type": "Method",
+   "label": {
+    "ko": "MariaDB",
+    "en": "MariaDB Server"
+   },
+   "page": "index",
+   "anchor": "#course",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "MySQL에서 갈라져 나온 무료 데이터베이스. 기본 문 번호 3306."
+   }
+  },
+  {
+   "id": "lab:term/entity",
+   "type": "Concept",
+   "label": {
+    "ko": "개체",
+    "en": "entity"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터로 관리할 대상. 고객, 상품, 주문처럼 서로 구별되는 것."
+   }
+  },
+  {
+   "id": "lab:topic/sql",
+   "type": "Topic",
+   "label": {
+    "ko": "SQL",
+    "en": "SQL"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/relational-model",
+   "type": "Topic",
+   "label": {
+    "ko": "관계 모형",
+    "en": "Relational model"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/transactions",
+   "type": "Topic",
+   "label": {
+    "ko": "트랜잭션과 ACID",
+    "en": "Transactions and ACID"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/normalization-db",
+   "type": "Topic",
+   "label": {
+    "ko": "정규화",
+    "en": "Normalization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/joins",
+   "type": "Topic",
+   "label": {
+    "ko": "조인",
+    "en": "Joins"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/entity-relationship",
+   "type": "Topic",
+   "label": {
+    "ko": "개체-관계 모형(ERD)",
+    "en": "Entity–relationship modeling"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/sql",
+   "p": "lab:broader",
+   "o": "lab:topic/sql",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/database",
+   "p": "lab:broader",
+   "o": "lab:topic/relational-model",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/transaction",
+   "p": "lab:broader",
+   "o": "lab:topic/transactions",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/normalization",
+   "p": "lab:broader",
+   "o": "lab:topic/normalization-db",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/join",
+   "p": "lab:broader",
+   "o": "lab:topic/joins",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/dbms",
+   "p": "lab:broader",
+   "o": "lab:topic/relational-model",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/dcl",
+   "p": "lab:broader",
+   "o": "lab:topic/sql",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/dbms",
+   "p": "lab:broader",
+   "o": "lab:topic/relational-model",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/database",
+   "p": "lab:broader",
+   "o": "lab:topic/relational-model",
+   "anchor": "#archive",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/mariadb",
+   "p": "lab:broader",
+   "o": "lab:topic/relational-model",
+   "anchor": "#course",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/entity",
+   "p": "lab:broader",
+   "o": "lab:topic/entity-relationship",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/entity",
+   "p": "lab:partOf",
+   "o": "lab:concept/database-design-overview",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:term/dcl",
+   "p": "lab:partOf",
+   "o": "lab:concept/dbms",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:term/data-model",
+   "p": "lab:partOf",
+   "o": "lab:concept/data-modeling",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

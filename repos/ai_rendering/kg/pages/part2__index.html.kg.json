@@ -1,0 +1,172 @@
+{
+ "version": "1.0",
+ "page": "part2__index",
+ "nodes": [
+  {
+   "id": "lab:concept/rendering",
+   "type": "Concept",
+   "label": {
+    "ko": "렌더링",
+    "en": "rendering"
+   },
+   "page": "part2__index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "3D 장면 변수(모양·재질·조명·카메라)를 2D 이미지로 바꾸는 계산."
+   }
+  },
+  {
+   "id": "lab:method/differentiable-rendering",
+   "type": "Method",
+   "label": {
+    "ko": "미분 가능한 렌더링",
+    "en": "differentiable rendering"
+   },
+   "page": "part2__index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "렌더링 전체를 미분할 수 있게 만들어, 손실의 기울기를 장면 변수까지 보내는 기술."
+   }
+  },
+  {
+   "id": "lab:method/inverse-rendering",
+   "type": "Method",
+   "label": {
+    "ko": "역렌더링",
+    "en": "inverse rendering"
+   },
+   "page": "part2__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "이미지에서 그것을 만든 장면 변수를 추정하는 일. 짐작하고, 그리고, 비교하고, 고치기를 되풀이한다."
+   }
+  },
+  {
+   "id": "lab:concept/projection",
+   "type": "Concept",
+   "label": {
+    "ko": "투영",
+    "en": "projection"
+   },
+   "page": "part2__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "3D 좌표를 화면 좌표로 옮기는 것. 원근 투영은 z로 나눠 멀수록 작게 한다."
+   }
+  },
+  {
+   "id": "lab:topic/inverse-rendering",
+   "type": "Topic",
+   "label": {
+    "ko": "역렌더링",
+    "en": "Inverse rendering"
+   },
+   "page": "part2__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/linear-algebra",
+   "type": "Topic",
+   "label": {
+    "ko": "선형대수",
+    "en": "Linear algebra"
+   },
+   "page": "part2__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/inverse-rendering",
+   "p": "lab:broader",
+   "o": "lab:topic/inverse-rendering",
+   "anchor": "#missions",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/projection",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#missions",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/rendering",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/inverse-rendering",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/inverse-rendering",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/differentiable-rendering",
+   "anchor": "#missions",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/projection",
+   "p": "lab:partOf",
+   "o": "lab:concept/rendering",
+   "anchor": "#missions",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "version": "1.0",
+ "made": "2026-11-24",
+ "via": "rehang-2026-11-24",
+ "domains": [
+  "stats"
+ ],
+ "note": "분야 뼈대 주제에 다시 걸기(ai-lab-retrofit 15장). links는 자동 후보이며 틀린 줄은 지우면 된다. 빌드 스크립트가 있는 저장소는 빌드 끝에 rehang.apply_overlay()가 이 파일을 적용한다.",
+ "topics": {
+  "lab:topic/central-limit-theorem": {
+   "ko": "중심극한정리",
+   "en": "Central limit theorem",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/confidence-interval": {
+   "ko": "신뢰구간",
+   "en": "Confidence interval",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/continuous-distributions": {
+   "ko": "연속분포",
+   "en": "Continuous distributions",
+   "domain": [
+    "stats"
+   ],
+   "level": 1
+  },
+  "lab:topic/cross-validation": {
+   "ko": "교차검증",
+   "en": "Cross-validation",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/data-leakage": {
+   "ko": "데이터 누수",
+   "en": "Data leakage",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/hierarchical-models": {
+   "ko": "계층 모형",
+   "en": "Hierarchical models",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/nonresponse-adjustment": {
+   "ko": "무응답 보정",
+   "en": "Nonresponse adjustment",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/poll-calibration": {
+   "ko": "여론조사 보정",
+   "en": "Poll calibration",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/propensity-score": {
+   "ko": "성향점수",
+   "en": "Propensity score",
+   "domain": [
+    "stats"
+   ],
+   "level": 4
+  },
+  "lab:topic/sampling-design": {
+   "ko": "표본 설계",
+   "en": "Sampling design",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/survey-weights": {
+   "ko": "가중치",
+   "en": "Survey weights",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  }
+ },
+ "links": {
+  "lab:concept/central-limit-theorem": {
+   "topic": "lab:topic/central-limit-theorem",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "중심극한정리"
+  },
+  "lab:concept/data-leakage": {
+   "topic": "lab:topic/data-leakage",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "정보 누수"
+  },
+  "lab:concept/effective-sample-size": {
+   "topic": "lab:topic/survey-weights",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "유효 표본 크기"
+  },
+  "lab:concept/house-effect": {
+   "topic": "lab:topic/poll-calibration",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "기관 효과"
+  },
+  "lab:concept/nonresponse-bias": {
+   "topic": "lab:topic/nonresponse-adjustment",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "무응답 편향"
+  },
+  "lab:concept/normal-distribution": {
+   "topic": "lab:topic/continuous-distributions",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "정규분포"
+  },
+  "lab:concept/partisan-nonresponse": {
+   "topic": "lab:topic/nonresponse-adjustment",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "당파적 무응답"
+  },
+  "lab:concept/population": {
+   "topic": "lab:topic/sampling-design",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "모집단"
+  },
+  "lab:concept/sampling-error": {
+   "topic": "lab:topic/confidence-interval",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "우연 오차"
+  },
+  "lab:concept/survey-weight": {
+   "topic": "lab:topic/survey-weights",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "가중치"
+  },
+  "lab:concept/turnout-model": {
+   "topic": "lab:topic/poll-calibration",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "투표율 모형"
+  },
+  "lab:method/election-cross-validation": {
+   "topic": "lab:topic/cross-validation",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "선거 단위 교차검증"
+  },
+  "lab:method/empirical-bayes": {
+   "topic": "lab:topic/hierarchical-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "경험적 베이즈"
+  },
+  "lab:method/inverse-propensity-weighting": {
+   "topic": "lab:topic/propensity-score",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "역확률 가중"
+  },
+  "lab:method/mrp": {
+   "topic": "lab:topic/hierarchical-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "MRP"
+  },
+  "lab:method/partial-pooling": {
+   "topic": "lab:topic/hierarchical-models",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "부분 풀링"
+  },
+  "lab:method/past-vote-weighting": {
+   "topic": "lab:topic/poll-calibration",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "지난 투표 가중"
+  },
+  "lab:method/poststratification": {
+   "topic": "lab:topic/survey-weights",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "사후층화"
+  },
+  "lab:method/raking": {
+   "topic": "lab:topic/survey-weights",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "레이킹"
+  }
+ },
+ "retag": {
+  "from": [],
+  "to": [
+   "stats"
+  ]
+ }
+}

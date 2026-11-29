@@ -1,0 +1,33 @@
+{
+ "title": "시계열 3부작 · 퀴즈 정답표",
+ "number": "01",
+ "series": "시계열 3부작 · 목차",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/lstm",
+  "lab:concept/lookback",
+  "lab:concept/arima",
+  "lab:concept/hidden-state",
+  "lab:term/gate"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/timeseries-trilogy/00_answers.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 시계열 3부작 · 퀴즈 정답표. 시계열 3부작 · 목차, v1.1."
+}

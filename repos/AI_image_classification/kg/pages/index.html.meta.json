@@ -1,0 +1,33 @@
+{
+ "title": "AI는 이미지를 어떻게 구분할까? — 긴급 미션 네 개",
+ "number": "01",
+ "series": "AI는 이미지를 어떻게 구분할까? — 긴급 미션 네 개",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:term/classification",
+  "lab:concept/feature",
+  "lab:method/perceptron",
+  "lab:method/svm",
+  "lab:method/standardization"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/AI_image_classification/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). AI는 이미지를 어떻게 구분할까? — 긴급 미션 네 개."
+}

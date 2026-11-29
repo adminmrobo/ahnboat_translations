@@ -1,0 +1,416 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "Practice Room"
+   },
+   "page": "practice/index",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "배운 NumPy 명령어를 가상 사업장에서 직접 조작해 보며 써 보는 마지막 장이다."
+   }
+  },
+  {
+   "id": "lab:concept/environment-vs-decision",
+   "type": "Concept",
+   "label": {
+    "ko": "환경과 내 결정",
+    "en": "Environment vs Decision"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "초록색은 바꿀 수 없는 환경(손님, 날씨, 고장)이고 파랑색은 내가 정하는 결정이다."
+   }
+  },
+  {
+   "id": "lab:method/numpy-array-summary",
+   "type": "Method",
+   "label": {
+    "ko": "NumPy 배열 요약",
+    "en": "NumPy Array Summarization"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 숫자 묶음도 어느 축으로 요약하느냐에 따라 결론이 달라진다."
+   }
+  },
+  {
+   "id": "lab:method/missing-value-handling",
+   "type": "Method",
+   "label": {
+    "ko": "빈 값 처리",
+    "en": "Missing Value Handling"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "데이터의 빈 값을 어떻게 다루느냐에 따라 계산 결과와 결론이 달라진다."
+   }
+  },
+  {
+   "id": "lab:concept/array-shape",
+   "type": "Concept",
+   "label": {
+    "ko": "배열의 모양",
+    "en": "Array Shape"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자들을 어떤 모양으로 놓느냐에 따라 같은 데이터에서도 다른 결론이 나온다."
+   }
+  },
+  {
+   "id": "lab:concept/result-sanity-check",
+   "type": "Concept",
+   "label": {
+    "ko": "결과 타당성 확인",
+    "en": "Result Sanity Check"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "계산은 NumPy가 하지만 무엇을 계산할지 고르고 결과가 그럴듯한지 확인하는 일은 사용자의 몫이다."
+   }
+  },
+  {
+   "id": "lab:limitation/simplified-model",
+   "type": "Limitation",
+   "label": {
+    "ko": "단순화된 모형의 한계",
+    "en": "Simplified Model Limitation"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "수요 반응과 센서 잡음은 설명을 위해 단순하게 만든 식이며 숫자는 교육용 예시다."
+   }
+  },
+  {
+   "id": "lab:concept/mc-noise",
+   "type": "Concept",
+   "label": {
+    "ko": "잡음",
+    "en": "Noise"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "센서 잡음은 이 연습장에서 설명용으로 단순하게 만든 식으로 표현된다."
+   }
+  },
+  {
+   "id": "lab:concept/demand",
+   "type": "Concept",
+   "label": {
+    "ko": "수요",
+    "en": "Demand"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "수요 반응은 연습장에서 설명을 위해 단순하게 만든 식으로 다뤄진다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/generalization",
+   "type": "Topic",
+   "label": {
+    "ko": "일반화·과적합",
+    "en": "Generalization and overfitting"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/linear-algebra",
+   "type": "Topic",
+   "label": {
+    "ko": "선형대수",
+    "en": "Linear algebra"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/probability-statistics",
+   "type": "Topic",
+   "label": {
+    "ko": "확률·통계",
+    "en": "Probability and statistics"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/rule-vs-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "규칙 기반 vs 학습 기반",
+    "en": "Rule-based vs learned systems"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/environment-vs-decision",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/numpy-array-summary",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/missing-value-handling",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/array-shape",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/result-sanity-check",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/simplified-model",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mc-noise",
+   "p": "lab:broader",
+   "o": "lab:topic/probability-statistics",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:broader",
+   "o": "lab:topic/probability-statistics",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:partOf",
+   "o": "lab:method/numpy-array-summary",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/numpy-array-summary",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/array-shape",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/numpy-array-summary",
+   "p": "lab:evaluatedBy",
+   "o": "lab:concept/result-sanity-check",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/missing-value-handling",
+   "p": "lab:evaluatedBy",
+   "o": "lab:concept/result-sanity-check",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mc-noise",
+   "p": "lab:partOf",
+   "o": "lab:limitation/simplified-model",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:partOf",
+   "o": "lab:limitation/simplified-model",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/environment-vs-decision",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/practice-room",
+   "anchor": "#scene",
+   "confidence": "low"
+  }
+ ]
+}

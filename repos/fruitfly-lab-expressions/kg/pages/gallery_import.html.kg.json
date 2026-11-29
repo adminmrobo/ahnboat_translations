@@ -1,0 +1,167 @@
+{
+ "version": "1.0",
+ "page": "gallery_import",
+ "nodes": [
+  {
+   "id": "lab:method/model-sheet",
+   "type": "Method",
+   "label": {
+    "ko": "설정 시트",
+    "en": "Model sheet"
+   },
+   "page": "gallery_import",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "캐릭터의 표정·포즈·설정을 한 장에 정리해 보여 주는 그림 시트이다."
+   }
+  },
+  {
+   "id": "lab:concept/gallery-import",
+   "type": "Concept",
+   "label": {
+    "ko": "갤러리 가져오기",
+    "en": "Gallery import"
+   },
+   "page": "gallery_import",
+   "anchor": "#chars",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "연구실 식구 갤러리에 모인 그림 중 이 라이브러리에 없는 표정·포즈·설정 시트를 골라 이 저장소로 복사해 오는 작업이다."
+   }
+  },
+  {
+   "id": "lab:method/deduplication",
+   "type": "Method",
+   "label": {
+    "ko": "중복 제거",
+    "en": "Deduplication"
+   },
+   "page": "gallery_import",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 파일, 크기나 배경만 다른 사본, 같은 표정 ID를 걸러 내고 겹치는 것 가운데 가장 큰 원본 하나만 남기는 방식이다."
+   }
+  },
+  {
+   "id": "lab:concept/expression-library",
+   "type": "Concept",
+   "label": {
+    "ko": "표정 라이브러리",
+    "en": "Expression library"
+   },
+   "page": "gallery_import",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "캐릭터의 표정을 모아 둔 모음으로, 갤러리 가져오기는 이를 넓히는 일곱 번째 축이다."
+   }
+  },
+  {
+   "id": "lab:concept/provenance",
+   "type": "Concept",
+   "label": {
+    "ko": "출처 정보",
+    "en": "Provenance"
+   },
+   "page": "gallery_import",
+   "anchor": "#dlgBody",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "카드를 누르면 원래 실렸던 저장소·콘텐츠·생성일을 보여 주는 출처 정보이다."
+   }
+  },
+  {
+   "id": "lab:topic/data-leakage",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "Data leakage"
+   },
+   "page": "gallery_import",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/deduplication",
+   "p": "lab:broader",
+   "o": "lab:topic/data-leakage",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/deduplication",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/gallery-import",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/gallery-import",
+   "p": "lab:partOf",
+   "o": "lab:concept/expression-library",
+   "anchor": "#chars",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/provenance",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/gallery-import",
+   "anchor": "#dlgBody",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/model-sheet",
+   "p": "lab:partOf",
+   "o": "lab:concept/gallery-import",
+   "anchor": "#grid",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,505 @@
+{
+ "version": "1.0",
+ "page": "cement/strength/index",
+ "nodes": [
+  {
+   "id": "lab:term/rmse",
+   "type": "Term",
+   "label": {
+    "ko": "RMSE",
+    "en": "rmse"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kRmse",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "28일 실측 결과가 나온 로트를 기준으로 예측과 실측의 평균적인 오차 크기를 나타내는 지표이며, 출하 여유 계산에 쓰입니다."
+   }
+  },
+  {
+   "id": "lab:concept/safety-margin",
+   "type": "Concept",
+   "label": {
+    "ko": "안전 여유",
+    "en": "safety-margin"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#sMargin",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "규격 42.5에 더해 출하 기준을 정하는 값으로, 기본값은 2 × RMSE입니다."
+   }
+  },
+  {
+   "id": "lab:concept/base-value",
+   "type": "Concept",
+   "label": {
+    "ko": "기준값",
+    "en": "base-value"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#wf",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "전체 평균인 48.0 MPa에서 출발해 변수별 기여를 더하면 예측값이 되는 SHAP 설명의 시작점입니다."
+   }
+  },
+  {
+   "id": "lab:term/shap",
+   "type": "Term",
+   "label": {
+    "ko": "SHAP",
+    "en": "shap"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#wf",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "선택한 로트의 예측 강도를 변수마다 보탠 몫으로 나누어 설명하는 방법입니다."
+   }
+  },
+  {
+   "id": "lab:term/group-split",
+   "type": "Term",
+   "label": {
+    "ko": "그룹 분할",
+    "en": "group-split"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#modes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가마 하나씩 빼고 학습해 처음 보는 가마에서의 성능을 재는 시험 방식입니다."
+   }
+  },
+  {
+   "id": "lab:concept/data-leakage-7day",
+   "type": "Limitation",
+   "label": {
+    "ko": "7일 강도 누수",
+    "en": "data-leakage-7day"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#tab2",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "7일 강도는 생산 후 7일이 지나야 알 수 있는 값이라, 입력으로 쓰면 R²가 0.92로 치솟는 반칙이 됩니다."
+   }
+  },
+  {
+   "id": "lab:concept/future-information-ban",
+   "type": "Concept",
+   "label": {
+    "ko": "미래 정보 금지",
+    "en": "future-information-ban"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#tab2",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "예측 시점 이후에 등록되는 값은 입력으로 쓸 수 없다는 공장 World의 규칙(R5)입니다."
+   }
+  },
+  {
+   "id": "lab:metric/r2",
+   "type": "Metric",
+   "label": {
+    "ko": "R²",
+    "en": "r2"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kbias",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모델 점수를 나타내며, 한 번 나눈 시험 0.77, 그룹 분할 0.68, 누수 0.92처럼 시험 방식에 따라 값이 달라집니다."
+   }
+  },
+  {
+   "id": "lab:method/cross-validation-5fold",
+   "type": "Method",
+   "label": {
+    "ko": "5겹 교차 예측",
+    "en": "cross-validation-5fold"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#modes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모든 로트에 처음 보는 예측을 주기 위해 데이터를 5겹으로 나누어 교차로 예측하는 방식입니다."
+   }
+  },
+  {
+   "id": "lab:concept/prediction-vs-actual",
+   "type": "Concept",
+   "label": {
+    "ko": "예측 vs 실측",
+    "en": "prediction-vs-actual"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#scatter",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "AI가 생산일에 말한 28일 강도를 28일째 압축 시험의 실측값과 비교해 예측 품질을 확인하는 것입니다."
+   }
+  },
+  {
+   "id": "lab:concept/shipping-decision",
+   "type": "Concept",
+   "label": {
+    "ko": "출하 판정과 보류",
+    "en": "shipping-decision"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#tab1",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "예측이 출하 기준보다 낮으면 품질예측 에이전트가 보류를 제안하고 연구원이 승인합니다."
+   }
+  },
+  {
+   "id": "lab:concept/importance-not-causation",
+   "type": "Limitation",
+   "label": {
+    "ko": "중요도는 원인이 아니다",
+    "en": "importance-not-causation"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#gbars",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "기여 몫이 크다는 것은 모델이 그 변수에 기댔다는 뜻이지, 값을 바꾸면 강도가 그만큼 바뀐다는 보장이 아닙니다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-driven-management",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 기반 경영",
+    "en": "Data-driven management"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-leakage",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "Data leakage"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/expected-value-decision",
+   "type": "Topic",
+   "label": {
+    "ko": "기대값 의사결정",
+    "en": "Expected-value decisions"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/linear-regression",
+   "type": "Topic",
+   "label": {
+    "ko": "선형 회귀",
+    "en": "Linear regression"
+   },
+   "page": "cement/strength/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/rmse",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#kRmse",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/safety-margin",
+   "p": "lab:broader",
+   "o": "lab:topic/expected-value-decision",
+   "anchor": "#sMargin",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/base-value",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#wf",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/shap",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#wf",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/group-split",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#modes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-leakage-7day",
+   "p": "lab:broader",
+   "o": "lab:topic/data-leakage",
+   "anchor": "#tab2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/future-information-ban",
+   "p": "lab:broader",
+   "o": "lab:topic/data-leakage",
+   "anchor": "#tab2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/r2",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#kbias",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/cross-validation-5fold",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#modes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/prediction-vs-actual",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-regression",
+   "anchor": "#scatter",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/shipping-decision",
+   "p": "lab:broader",
+   "o": "lab:topic/data-driven-management",
+   "anchor": "#tab1",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/importance-not-causation",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#gbars",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/rmse",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/safety-margin",
+   "anchor": "#kRmse",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/safety-margin",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/shipping-decision",
+   "anchor": "#sMargin",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/base-value",
+   "p": "lab:partOf",
+   "o": "lab:term/shap",
+   "anchor": "#wf",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/shap",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/importance-not-causation",
+   "anchor": "#wf",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-leakage-7day",
+   "p": "lab:derivedFrom",
+   "o": "lab:concept/future-information-ban",
+   "anchor": "#tab2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/group-split",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/data-leakage-7day",
+   "anchor": "#modes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/rmse",
+   "p": "lab:measuredBy",
+   "o": "lab:concept/prediction-vs-actual",
+   "anchor": "#kRmse",
+   "confidence": "low"
+  }
+ ]
+}

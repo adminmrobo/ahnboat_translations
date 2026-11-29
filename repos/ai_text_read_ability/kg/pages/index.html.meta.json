@@ -1,0 +1,33 @@
+{
+ "title": "AI 글 읽기 어려움 · 목차",
+ "number": "01",
+ "series": "AI 글 읽기 어려움 · 목차",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/processing-difficulty",
+  "lab:concept/dependency-length",
+  "lab:method/round-trip",
+  "lab:method/length-penalty",
+  "lab:concept/post-training"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ai_text_read_ability/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). AI 글 읽기 어려움 · 목차."
+}

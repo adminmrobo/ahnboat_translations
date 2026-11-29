@@ -1,0 +1,357 @@
+{
+ "version": "1.0",
+ "page": "practice__index",
+ "nodes": [
+  {
+   "id": "lab:concept/demand",
+   "type": "Concept",
+   "label": {
+    "ko": "수요",
+    "en": "demand"
+   },
+   "page": "practice__index",
+   "anchor": "#s_k",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "일정 기간 각 가격에서 살 의사와 능력이 있는 양의 관계."
+   }
+  },
+  {
+   "id": "lab:concept/marginal-cost",
+   "type": "Concept",
+   "label": {
+    "ko": "한계 비용",
+    "en": "marginal cost"
+   },
+   "page": "practice__index",
+   "anchor": "#s_k",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "acct",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "강도 1 MPa를 더 올릴 때 추가로 드는 돈(강의: 약 1,450원/t)."
+   }
+  },
+  {
+   "id": "lab:concept/marginal-revenue",
+   "type": "Concept",
+   "label": {
+    "ko": "한계수입",
+    "en": "marginal revenue"
+   },
+   "page": "practice__index",
+   "anchor": "#s_k",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한 단위 더 팔 때 늘어나는 수입."
+   }
+  },
+  {
+   "id": "lab:concept/economic-surplus",
+   "type": "Concept",
+   "label": {
+    "ko": "잉여",
+    "en": "Economic surplus"
+   },
+   "page": "practice__index",
+   "anchor": "#s_k",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/adverse-selection",
+   "type": "Concept",
+   "label": {
+    "ko": "역선택",
+    "en": "adverse selection"
+   },
+   "page": "practice__index",
+   "anchor": "#i_talk",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 전 숨은 정보(품질·위험) 때문에 나쁜 유형만 시장에 남는 현상."
+   }
+  },
+  {
+   "id": "lab:concept/expected-utility",
+   "type": "Concept",
+   "label": {
+    "ko": "기대효용",
+    "en": "Expected utility"
+   },
+   "page": "practice__index",
+   "anchor": "#insurer",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ",
+    "ai",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "결과마다 확률 × 만족도를 더해 행동별 점수를 내고 큰 쪽을 고르는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/deadweight-loss",
+   "type": "Concept",
+   "label": {
+    "ko": "사중손실",
+    "en": "deadweight loss"
+   },
+   "page": "practice__index",
+   "anchor": "#shop",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "세금 등 시장 왜곡 때문에 거래가 줄어 사라진 총잉여."
+   }
+  },
+  {
+   "id": "lab:concept/profit-maximization",
+   "type": "Concept",
+   "label": {
+    "ko": "이윤극대화",
+    "en": "profit maximization"
+   },
+   "page": "practice__index",
+   "anchor": "#factory",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가격이 주어진 상태에서 매출 − 비용이 가장 큰 생산 계획을 고르는 것."
+   }
+  },
+  {
+   "id": "lab:concept/value-of-information",
+   "type": "Concept",
+   "label": {
+    "ko": "정보의 가치",
+    "en": "value of information"
+   },
+   "page": "practice__index",
+   "anchor": "#insurer",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "정보를 보고 결정을 바꿔 얻는 기대 이득. 정보 없이 최선의 기대비용 − 정보를 쓸 때의 기대비용."
+   }
+  },
+  {
+   "id": "lab:topic/demand-supply-curves",
+   "type": "Topic",
+   "label": {
+    "ko": "수요·공급 곡선",
+    "en": "Demand and supply curves"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/cost-curves",
+   "type": "Topic",
+   "label": {
+    "ko": "비용곡선",
+    "en": "Cost curves"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/economic-surplus",
+   "type": "Topic",
+   "label": {
+    "ko": "잉여",
+    "en": "Economic surplus"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/probability-statistics",
+   "type": "Topic",
+   "label": {
+    "ko": "확률·통계",
+    "en": "Probability and statistics"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deadweight-loss",
+   "type": "Topic",
+   "label": {
+    "ko": "사중손실",
+    "en": "Deadweight loss"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:broader",
+   "o": "lab:topic/demand-supply-curves",
+   "anchor": "#s_k",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/marginal-cost",
+   "p": "lab:broader",
+   "o": "lab:topic/cost-curves",
+   "anchor": "#s_k",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/economic-surplus",
+   "p": "lab:broader",
+   "o": "lab:topic/economic-surplus",
+   "anchor": "#s_k",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/expected-utility",
+   "p": "lab:broader",
+   "o": "lab:topic/probability-statistics",
+   "anchor": "#insurer",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/deadweight-loss",
+   "p": "lab:broader",
+   "o": "lab:topic/deadweight-loss",
+   "anchor": "#shop",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/marginal-revenue",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/deadweight-loss",
+   "anchor": "#s_k",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/value-of-information",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/adverse-selection",
+   "anchor": "#insurer",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/marginal-cost",
+   "p": "lab:partOf",
+   "o": "lab:concept/profit-maximization",
+   "anchor": "#s_k",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

@@ -1,0 +1,440 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/graph",
+   "type": "Concept",
+   "label": {
+    "ko": "그래프",
+    "en": "graph"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "점과 선으로 관계를 적은 것으로, 반 친구 관계도 같은 구조를 말한다."
+   }
+  },
+  {
+   "id": "lab:term/degree",
+   "type": "Term",
+   "label": {
+    "ko": "차수",
+    "en": "degree"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "한 점에 붙어 있는 선의 수로, 친구 수에 비유할 수 있다."
+   }
+  },
+  {
+   "id": "lab:method/adjacency-representation",
+   "type": "Method",
+   "label": {
+    "ko": "인접 리스트와 인접 행렬",
+    "en": "adjacency list and matrix"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 관계를 점별 이웃 목록(인접 리스트)이나 n × n의 0/1 표(인접 행렬)로 적는 방법이다."
+   }
+  },
+  {
+   "id": "lab:concept/path-and-cycle",
+   "type": "Concept",
+   "label": {
+    "ko": "경로와 사이클",
+    "en": "path and cycle"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "경로는 점이 겹치지 않는 길이고, 사이클은 제자리로 돌아오는 길이다."
+   }
+  },
+  {
+   "id": "lab:concept/connected-component",
+   "type": "Concept",
+   "label": {
+    "ko": "연결 요소",
+    "en": "connected component"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "서로 길이 있는 점들의 덩어리를 말하며, 다리로 이어진 섬 무리에 비유된다."
+   }
+  },
+  {
+   "id": "lab:concept/spanning-tree",
+   "type": "Concept",
+   "label": {
+    "ko": "트리와 신장 트리",
+    "en": "tree and spanning tree"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "트리는 사이클 없는 연결 그래프이고, 신장 트리는 모든 점을 잇는 트리다."
+   }
+  },
+  {
+   "id": "lab:concept/euler-hamilton",
+   "type": "Concept",
+   "label": {
+    "ko": "오일러와 해밀턴 경로",
+    "en": "Euler and Hamilton paths"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "오일러 경로는 모든 선을 한 번씩, 해밀턴 경로는 모든 점을 한 번씩 지나는 길이다."
+   }
+  },
+  {
+   "id": "lab:concept/planar-graph-coloring",
+   "type": "Concept",
+   "label": {
+    "ko": "평면 그래프와 채색수",
+    "en": "planar graph and chromatic number"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "평면 그래프는 선이 엇갈리지 않게 그릴 수 있는 그래프이고, 채색수는 이웃끼리 다른 색을 칠할 때 필요한 최소 색의 수다."
+   }
+  },
+  {
+   "id": "lab:concept/matching-and-flow",
+   "type": "Concept",
+   "label": {
+    "ko": "매칭과 최대 흐름",
+    "en": "matching and maximum flow"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "매칭은 겹치지 않는 짝을 맺는 것이고, 최대 흐름은 용량 안에서 최대한 많이 보내는 것이다."
+   }
+  },
+  {
+   "id": "lab:method/shortest-path",
+   "type": "Method",
+   "label": {
+    "ko": "최단 경로",
+    "en": "shortest path"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "무게의 합이 가장 작은 길을 찾는 문제로, 가장 빠른 통학길에 비유된다."
+   }
+  },
+  {
+   "id": "lab:concept/graph-spectrum",
+   "type": "Concept",
+   "label": {
+    "ko": "고윳값과 스펙트럼",
+    "en": "eigenvalues and spectrum"
+   },
+   "page": "index",
+   "anchor": "#terms",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "그래프를 나타낸 행렬의 고윳값 모음으로, 그래프의 숫자 지문 역할을 한다."
+   }
+  },
+  {
+   "id": "lab:framework/four-pillars",
+   "type": "Framework",
+   "label": {
+    "ko": "네 기둥 학습 흐름",
+    "en": "four pillars"
+   },
+   "page": "index",
+   "anchor": "#pillars",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "그래프, 인접 행렬, 경로, 신장 트리, 스펙트럼의 흐름을 기초, 길과 나무, 나누기, 최적과 숫자 지문의 네 기둥으로 나눈 학습 구성이다."
+   }
+  },
+  {
+   "id": "lab:topic/gnn",
+   "type": "Topic",
+   "label": {
+    "ko": "그래프 신경망",
+    "en": "Graph neural networks"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/linear-algebra",
+   "type": "Topic",
+   "label": {
+    "ko": "선형대수",
+    "en": "Linear algebra"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/graph",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/degree",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/adjacency-representation",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/path-and-cycle",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/connected-component",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/spanning-tree",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/euler-hamilton",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/planar-graph-coloring",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/matching-and-flow",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/shortest-path",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/graph-spectrum",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:framework/four-pillars",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#pillars",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/graph",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/path-and-cycle",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/path-and-cycle",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/spanning-tree",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/path-and-cycle",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/connected-component",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/degree",
+   "p": "lab:partOf",
+   "o": "lab:concept/graph",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/adjacency-representation",
+   "p": "lab:derivedFrom",
+   "o": "lab:concept/graph",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/euler-hamilton",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/path-and-cycle",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/graph-spectrum",
+   "p": "lab:derivedFrom",
+   "o": "lab:method/adjacency-representation",
+   "anchor": "#terms",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/shortest-path",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/graph",
+   "anchor": "#terms",
+   "confidence": "low"
+  }
+ ]
+}

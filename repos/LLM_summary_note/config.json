@@ -1,7 +1,6 @@
 {
  "projectDir": "..",
  "pages": [
-  "index.html",
   "practice/index.html"
  ],
  "distDir": "dist",

@@ -1,0 +1,840 @@
+{
+ "version": "1.0",
+ "page": "build/page.src",
+ "nodes": [
+  {
+   "id": "lab:concept/train-val-test-split",
+   "type": "Concept",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "train-validation-test-split"
+   },
+   "page": "build/page.src",
+   "anchor": "#data",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "셀 1,000개를 훈련 600·검증 200·시험 200으로 나누고, 시험 데이터는 2편까지 봉인해 엔진 비교의 공정성을 지킨다."
+   }
+  },
+  {
+   "id": "lab:method/normalization",
+   "type": "Method",
+   "label": {
+    "ko": "표준화",
+    "en": "standardization"
+   },
+   "page": "build/page.src",
+   "anchor": "#data",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "단위가 다른 측정값의 눈금을 맞추기 위해 훈련 셀의 평균을 빼고 표준편차로 나누며, 검증·시험 셀에도 같은 값을 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/class-imbalance",
+   "type": "Concept",
+   "label": {
+    "ko": "클래스 불균형",
+    "en": "class-imbalance"
+   },
+   "page": "build/page.src",
+   "anchor": "#data",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "불량 셀이 약 20%뿐이라 양품만 말해도 정확도가 80%가 나오므로 정확도만으로는 엔진 차이가 잘 드러나지 않는다."
+   }
+  },
+  {
+   "id": "lab:metric/f1",
+   "type": "Metric",
+   "label": {
+    "ko": "F1 점수",
+    "en": "f1-score"
+   },
+   "page": "build/page.src",
+   "anchor": "#bench",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "정밀도와 재현율의 조화 평균으로, 불량이 적은 데이터에서 엔진을 비교하는 기준으로 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/decision-threshold-cost",
+   "type": "Concept",
+   "label": {
+    "ko": "판정 문턱과 오류 비용",
+    "en": "decision-threshold-and-cost"
+   },
+   "page": "build/page.src",
+   "anchor": "#mount",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "엔진이 낸 불량 확률이 문턱을 넘으면 불량으로 판정하며, 불량을 놓친 비용과 양품을 버린 비용에 따라 문턱을 다시 정할 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/decision-boundary",
+   "type": "Concept",
+   "label": {
+    "ko": "판정 경계",
+    "en": "decision-boundary"
+   },
+   "page": "build/page.src",
+   "anchor": "#mount",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "엔진마다 경계의 모양이 다르다. 로지스틱 회귀는 곧은 선, 트리는 계단, SVM·신경망은 부드럽게 굽은 선을 긋는다."
+   }
+  },
+  {
+   "id": "lab:method/logistic-regression",
+   "type": "Method",
+   "label": {
+    "ko": "로지스틱 회귀",
+    "en": "logistic-regression"
+   },
+   "page": "build/page.src",
+   "anchor": "#w2",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "뉴런 하나(입력 4개, 파라미터 5개)짜리 엔진으로, 곧은 경계 하나로 불량을 가른다."
+   }
+  },
+  {
+   "id": "lab:concept/overfitting",
+   "type": "Limitation",
+   "label": {
+    "ko": "외움(과적합)",
+    "en": "overfitting"
+   },
+   "page": "build/page.src",
+   "anchor": "#bench",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "훈련 F1과 검증 F1의 차이가 크면 엔진이 훈련 셀을 외운 것이며, 트리·포레스트·부스팅에서 크게 나타난다."
+   }
+  },
+  {
+   "id": "lab:concept/parameter-count",
+   "type": "Concept",
+   "label": {
+    "ko": "파라미터 수와 엔진 무게",
+    "en": "parameter-count-and-model-size"
+   },
+   "page": "build/page.src",
+   "anchor": "#w4",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "완전 연결층의 파라미터는 입력 수×출력 수에 출력 수를 더한 값이며, 여기에 숫자 하나의 바이트 수를 곱하면 가중치 메모리가 된다."
+   }
+  },
+  {
+   "id": "lab:concept/weights-and-biases",
+   "type": "Concept",
+   "label": {
+    "ko": "가중치와 편향",
+    "en": "weights-and-biases"
+   },
+   "page": "build/page.src",
+   "anchor": "#w1",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가중치는 입력 신호를 몇 배로 키울지, 편향은 합을 얼마나 밀어 올릴지 정하며, 둘 다 데이터에서 배우는 파라미터다."
+   }
+  },
+  {
+   "id": "lab:concept/single-neuron",
+   "type": "Concept",
+   "label": {
+    "ko": "뉴런 하나",
+    "en": "single-neuron"
+   },
+   "page": "build/page.src",
+   "anchor": "#w2",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "뉴런 하나는 가중합 z를 만들고 활성화 함수를 거쳐 출력하며, 학습되는 값은 w₁, w₂, b 세 개다."
+   }
+  },
+  {
+   "id": "lab:concept/cross-entropy",
+   "type": "Concept",
+   "label": {
+    "ko": "교차 엔트로피 손실",
+    "en": "cross-entropy-loss"
+   },
+   "page": "build/page.src",
+   "anchor": "#w5",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "정답에 준 확률이 작을수록 손실이 커지며, 학습 전 초기 손실이 약 0.69 근처인지 보는 것이 흔한 점검이다."
+   }
+  },
+  {
+   "id": "lab:method/backpropagation",
+   "type": "Method",
+   "label": {
+    "ko": "역전파",
+    "en": "backpropagation"
+   },
+   "page": "build/page.src",
+   "anchor": "#w6",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "손실에서 출발해 층을 거꾸로 지나며 연쇄 법칙으로 파라미터마다 손실의 변화량(기울기)을 구한다."
+   }
+  },
+  {
+   "id": "lab:method/gradient-check",
+   "type": "Method",
+   "label": {
+    "ko": "기울기 검사",
+    "en": "gradient-check"
+   },
+   "page": "build/page.src",
+   "anchor": "#w6",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "파라미터를 조금 흔들어 직접 잰 값과 역전파 값을 비교해 역전파 코드가 옳은지 확인한다."
+   }
+  },
+  {
+   "id": "lab:method/gradient-descent",
+   "type": "Method",
+   "label": {
+    "ko": "경사하강법과 Adam",
+    "en": "gradient-descent-and-adam"
+   },
+   "page": "build/page.src",
+   "anchor": "#w7",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "기울기 반대쪽으로 학습률만큼 움직이며, Adam은 기울기의 평균과 크기를 기억해 파라미터마다 보폭을 맞춘다."
+   }
+  },
+  {
+   "id": "lab:concept/learning-rate",
+   "type": "Concept",
+   "label": {
+    "ko": "학습률",
+    "en": "learning-rate"
+   },
+   "page": "build/page.src",
+   "anchor": "#w7",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "한 걸음의 크기로, 너무 크면 바닥을 지나쳐 발산하고 너무 작으면 학습이 오래 걸린다."
+   }
+  },
+  {
+   "id": "lab:method/early-stopping",
+   "type": "Method",
+   "label": {
+    "ko": "조기 종료",
+    "en": "early-stopping"
+   },
+   "page": "build/page.src",
+   "anchor": "#w8",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "훈련 손실은 계속 내려가도 검증 손실이 다시 오르기 시작하면 학습을 멈추고 검증 손실이 가장 낮았던 파라미터를 남긴다."
+   }
+  },
+  {
+   "id": "lab:method/fine-tuning",
+   "type": "Method",
+   "label": {
+    "ko": "사전학습과 미세조정",
+    "en": "pretraining-and-fine-tuning"
+   },
+   "page": "build/page.src",
+   "anchor": "#w9",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "한 공장에서 배운 엔진을 새 공장의 적은 셀로 다시 고치며, 전부 고치거나 원래 가중치를 잠그고 작은 보정 행렬만 배우는 LoRA 방식이 있다."
+   }
+  },
+  {
+   "id": "lab:concept/capacity-generalization",
+   "type": "Concept",
+   "label": {
+    "ko": "용량과 일반화",
+    "en": "capacity-and-generalization"
+   },
+   "page": "build/page.src",
+   "anchor": "#w10",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "은닉 뉴런을 늘리면 훈련 손실은 계속 줄지만 처음 보는 셀의 손실은 어느 크기부터 다시 늘어난다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/backpropagation",
+   "type": "Topic",
+   "label": {
+    "ko": "역전파",
+    "en": "Backpropagation"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/early-stopping",
+   "type": "Topic",
+   "label": {
+    "ko": "조기 종료",
+    "en": "Early stopping"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/generalization",
+   "type": "Topic",
+   "label": {
+    "ko": "일반화·과적합",
+    "en": "Generalization and overfitting"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/learning-rate-schedule",
+   "type": "Topic",
+   "label": {
+    "ko": "학습률 조정",
+    "en": "Learning-rate schedules"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/logistic-regression",
+   "type": "Topic",
+   "label": {
+    "ko": "로지스틱 회귀",
+    "en": "Logistic regression"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/momentum-adam",
+   "type": "Topic",
+   "label": {
+    "ko": "모멘텀·Adam",
+    "en": "Momentum and Adam"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/perceptron",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼셉트론",
+    "en": "Perceptron"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/precision-recall",
+   "type": "Topic",
+   "label": {
+    "ko": "정밀도·재현율",
+    "en": "Precision and recall"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/roc-auc",
+   "type": "Topic",
+   "label": {
+    "ko": "ROC·AUC",
+    "en": "ROC and AUC"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/transfer-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "전이 학습·파인튜닝",
+    "en": "Transfer learning and fine-tuning"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/weights-and-biases",
+   "type": "Topic",
+   "label": {
+    "ko": "가중치와 편향",
+    "en": "Weights and biases"
+   },
+   "page": "build/page.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/train-val-test-split",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#data",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/normalization",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#data",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/class-imbalance",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#data",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/f1",
+   "p": "lab:broader",
+   "o": "lab:topic/precision-recall",
+   "anchor": "#bench",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/decision-threshold-cost",
+   "p": "lab:broader",
+   "o": "lab:topic/roc-auc",
+   "anchor": "#mount",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/decision-boundary",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#mount",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/logistic-regression",
+   "p": "lab:broader",
+   "o": "lab:topic/logistic-regression",
+   "anchor": "#w2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/overfitting",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#bench",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/parameter-count",
+   "p": "lab:broader",
+   "o": "lab:topic/weights-and-biases",
+   "anchor": "#w4",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/weights-and-biases",
+   "p": "lab:broader",
+   "o": "lab:topic/weights-and-biases",
+   "anchor": "#w1",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/single-neuron",
+   "p": "lab:broader",
+   "o": "lab:topic/perceptron",
+   "anchor": "#w2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/cross-entropy",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#w5",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/backpropagation",
+   "p": "lab:broader",
+   "o": "lab:topic/backpropagation",
+   "anchor": "#w6",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/gradient-check",
+   "p": "lab:broader",
+   "o": "lab:topic/backpropagation",
+   "anchor": "#w6",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/gradient-descent",
+   "p": "lab:broader",
+   "o": "lab:topic/momentum-adam",
+   "anchor": "#w7",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/learning-rate",
+   "p": "lab:broader",
+   "o": "lab:topic/learning-rate-schedule",
+   "anchor": "#w7",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/early-stopping",
+   "p": "lab:broader",
+   "o": "lab:topic/early-stopping",
+   "anchor": "#w8",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/fine-tuning",
+   "p": "lab:broader",
+   "o": "lab:topic/transfer-learning",
+   "anchor": "#w9",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/capacity-generalization",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#w10",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/weights-and-biases",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/single-neuron",
+   "anchor": "#w1",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/single-neuron",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/parameter-count",
+   "anchor": "#w2",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/cross-entropy",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/backpropagation",
+   "anchor": "#w5",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/backpropagation",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/gradient-descent",
+   "anchor": "#w6",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/gradient-check",
+   "p": "lab:evaluatedBy",
+   "o": "lab:method/backpropagation",
+   "anchor": "#w6",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/overfitting",
+   "p": "lab:addressedBy",
+   "o": "lab:method/early-stopping",
+   "anchor": "#bench",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/class-imbalance",
+   "p": "lab:measuredBy",
+   "o": "lab:metric/f1",
+   "anchor": "#data",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/logistic-regression",
+   "p": "lab:partOf",
+   "o": "lab:concept/single-neuron",
+   "anchor": "#w2",
+   "confidence": "low"
+  }
+ ]
+}

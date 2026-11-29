@@ -2,7 +2,6 @@
  "projectDir": "..",
  "pages": [
   "digitmap/index.html",
-  "index.html",
   "part2.html"
  ],
  "distDir": "dist",

@@ -1,0 +1,525 @@
+{
+ "version": "1.0",
+ "page": "build/blast.src",
+ "nodes": [
+  {
+   "id": "lab:concept/thermal-runaway",
+   "type": "Concept",
+   "label": {
+    "ko": "열폭주",
+    "en": "thermal-runaway"
+   },
+   "page": "build/blast.src",
+   "anchor": "#lab",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "충격을 받은 배터리 셀이 부풀고 가스를 뿜다가 연기와 화염, 폭발로 이어지는 현상이다."
+   }
+  },
+  {
+   "id": "lab:concept/state-of-charge",
+   "type": "Concept",
+   "label": {
+    "ko": "충전율",
+    "en": "state-of-charge"
+   },
+   "page": "build/blast.src",
+   "anchor": "#news",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "충전율이 높을수록 셀 안에 쌓인 에너지가 많아 같은 충격에도 연기와 화염으로 넘어갈 확률이 커진다."
+   }
+  },
+  {
+   "id": "lab:method/logistic-regression",
+   "type": "Method",
+   "label": {
+    "ko": "로지스틱 모델",
+    "en": "logistic-regression"
+   },
+   "page": "build/blast.src",
+   "anchor": "#logit",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "충전율·압력 등의 조건으로 연기 이상과 화염이 날 확률을 시그모이드 곡선으로 나타내는 모델이다."
+   }
+  },
+  {
+   "id": "lab:concept/odds",
+   "type": "Concept",
+   "label": {
+    "ko": "오즈",
+    "en": "odds"
+   },
+   "page": "build/blast.src",
+   "anchor": "#logit",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "충전율이 10%p 오를 때 오즈가 e의 b제곱 배가 되며, 이 배수가 기울기 b의 뜻이다."
+   }
+  },
+  {
+   "id": "lab:concept/proportional-odds",
+   "type": "Concept",
+   "label": {
+    "ko": "비례 오즈 모형",
+    "en": "proportional-odds"
+   },
+   "page": "build/blast.src",
+   "anchor": "#logit",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "결과가 변화 없음·연기·화염의 순서 단계일 때 두 확률 곡선이 기울기를 함께 쓰고 출발점만 다르게 두는 모형이다."
+   }
+  },
+  {
+   "id": "lab:concept/complete-separation",
+   "type": "Concept",
+   "label": {
+    "ko": "완전 분리",
+    "en": "complete-separation"
+   },
+   "page": "build/blast.src",
+   "anchor": "#sep",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "뉴스의 점 4개처럼 결과가 충전율로 완벽히 갈리면 기울기가 끝없이 커져 확률을 말할 수 없게 되는 상황이다."
+   }
+  },
+  {
+   "id": "lab:concept/regularization",
+   "type": "Concept",
+   "label": {
+    "ko": "규제",
+    "en": "regularization"
+   },
+   "page": "build/blast.src",
+   "anchor": "#sep",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "기울기가 너무 커지지 않도록 벌점(L2)을 주어 계단 같은 곡선을 완만한 언덕으로 바꾸는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/firth-correction",
+   "type": "Method",
+   "label": {
+    "ko": "Firth 보정",
+    "en": "firth-correction"
+   },
+   "page": "build/blast.src",
+   "anchor": "#sep",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "작은 표본의 편향을 줄이는 방법으로 완전 분리에서도 유한한 추정값을 준다."
+   }
+  },
+  {
+   "id": "lab:method/repeated-experiments",
+   "type": "Method",
+   "label": {
+    "ko": "경계 근처 반복 실험",
+    "en": "repeated-experiments"
+   },
+   "page": "build/blast.src",
+   "anchor": "#sep",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "결과가 갈리는 70~90% 구간에서 실험을 늘려 같은 조건에서도 결과가 달라지는 사례를 만들어 분리를 푸는 가장 근본적인 해법이다."
+   }
+  },
+  {
+   "id": "lab:metric/log-loss",
+   "type": "Metric",
+   "label": {
+    "ko": "로그 손실",
+    "en": "log-loss"
+   },
+   "page": "build/blast.src",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "새 실험 300회에서 모델이 확률을 얼마나 정직하게 맞혔는지 재는 판정 기준이다."
+   }
+  },
+  {
+   "id": "lab:concept/soc-storage-policy",
+   "type": "Concept",
+   "label": {
+    "ko": "보관·유통 충전율 기준",
+    "en": "soc-storage-policy"
+   },
+   "page": "build/blast.src",
+   "anchor": "#policy",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "충전율 30%·50%·80%별 화재 확률에 충격 비율을 곱해 보관·유통 기준의 효과를 견주는 방식이다."
+   }
+  },
+  {
+   "id": "lab:limitation/model-simplification",
+   "type": "Limitation",
+   "label": {
+    "ko": "모델의 한계",
+    "en": "model-simplification"
+   },
+   "page": "build/blast.src",
+   "anchor": "#sum",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "실제 열폭주는 셀 화학·용량·노화·결함에 크게 좌우되는데 이 모델은 충전율·압력·형태·온도만 보며 확률은 가정이다."
+   }
+  },
+  {
+   "id": "lab:topic/anomaly-detection",
+   "type": "Topic",
+   "label": {
+    "ko": "이상 탐지",
+    "en": "Anomaly detection"
+   },
+   "page": "build/blast.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/expected-value-decision",
+   "type": "Topic",
+   "label": {
+    "ko": "기대값 의사결정",
+    "en": "Expected-value decisions"
+   },
+   "page": "build/blast.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/generalization",
+   "type": "Topic",
+   "label": {
+    "ko": "일반화·과적합",
+    "en": "Generalization and overfitting"
+   },
+   "page": "build/blast.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/logistic-regression",
+   "type": "Topic",
+   "label": {
+    "ko": "로지스틱 회귀",
+    "en": "Logistic regression"
+   },
+   "page": "build/blast.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "build/blast.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/probability-statistics",
+   "type": "Topic",
+   "label": {
+    "ko": "확률·통계",
+    "en": "Probability and statistics"
+   },
+   "page": "build/blast.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/validation-experiments",
+   "type": "Topic",
+   "label": {
+    "ko": "검증 실험",
+    "en": "Validation experiments"
+   },
+   "page": "build/blast.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/weight-decay",
+   "type": "Topic",
+   "label": {
+    "ko": "가중치 감쇠(L2)",
+    "en": "Weight decay (L2)"
+   },
+   "page": "build/blast.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/thermal-runaway",
+   "p": "lab:broader",
+   "o": "lab:topic/anomaly-detection",
+   "anchor": "#lab",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/state-of-charge",
+   "p": "lab:broader",
+   "o": "lab:topic/logistic-regression",
+   "anchor": "#news",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/logistic-regression",
+   "p": "lab:broader",
+   "o": "lab:topic/logistic-regression",
+   "anchor": "#logit",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/odds",
+   "p": "lab:broader",
+   "o": "lab:topic/logistic-regression",
+   "anchor": "#logit",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/proportional-odds",
+   "p": "lab:broader",
+   "o": "lab:topic/logistic-regression",
+   "anchor": "#logit",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/complete-separation",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#sep",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/regularization",
+   "p": "lab:broader",
+   "o": "lab:topic/weight-decay",
+   "anchor": "#sep",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/firth-correction",
+   "p": "lab:broader",
+   "o": "lab:topic/probability-statistics",
+   "anchor": "#sep",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/repeated-experiments",
+   "p": "lab:broader",
+   "o": "lab:topic/validation-experiments",
+   "anchor": "#sep",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/log-loss",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#duel",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/soc-storage-policy",
+   "p": "lab:broader",
+   "o": "lab:topic/expected-value-decision",
+   "anchor": "#policy",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/model-simplification",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#sum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/odds",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/logistic-regression",
+   "anchor": "#logit",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/logistic-regression",
+   "p": "lab:assumes",
+   "o": "lab:concept/proportional-odds",
+   "anchor": "#logit",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/complete-separation",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/regularization",
+   "anchor": "#sep",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/complete-separation",
+   "p": "lab:addressedBy",
+   "o": "lab:method/firth-correction",
+   "anchor": "#sep",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/complete-separation",
+   "p": "lab:addressedBy",
+   "o": "lab:method/repeated-experiments",
+   "anchor": "#sep",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/logistic-regression",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/log-loss",
+   "anchor": "#logit",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/state-of-charge",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/soc-storage-policy",
+   "anchor": "#news",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/logistic-regression",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/model-simplification",
+   "anchor": "#logit",
+   "confidence": "low"
+  }
+ ]
+}

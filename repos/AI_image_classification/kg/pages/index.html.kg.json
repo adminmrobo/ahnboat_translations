@@ -1,0 +1,588 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:term/classification",
+   "type": "Term",
+   "label": {
+    "ko": "분류",
+    "en": "classification"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "주어진 입력(물고기, 사진 등)을 도미와 빙어, 고양이와 사람처럼 정해진 범주 중 하나로 가르는 일이다."
+   }
+  },
+  {
+   "id": "lab:concept/feature",
+   "type": "Concept",
+   "label": {
+    "ko": "특징",
+    "en": "feature"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "길이와 무게 같은 변수에서 분류에 쓸 단서로 뽑아낸 값이다."
+   }
+  },
+  {
+   "id": "lab:method/perceptron",
+   "type": "Method",
+   "label": {
+    "ko": "퍼셉트론",
+    "en": "perceptron"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "입력에 가중치를 곱해 더한 값으로 두 부류를 가르는 가장 단순한 분류 장치이다."
+   }
+  },
+  {
+   "id": "lab:method/svm",
+   "type": "Method",
+   "label": {
+    "ko": "SVM",
+    "en": "support vector machine"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "두 부류를 가르는 경계를 찾아 도미와 빙어 같은 데이터를 분류하는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/standardization",
+   "type": "Method",
+   "label": {
+    "ko": "표준화",
+    "en": "standardization"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "길이와 무게처럼 크기가 다른 값을 같은 기준으로 맞춰 거리 기반 분류에 쓰는 처리이다."
+   }
+  },
+  {
+   "id": "lab:method/knn",
+   "type": "Method",
+   "label": {
+    "ko": "k-NN",
+    "en": "k-nearest neighbors"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다."
+   }
+  },
+  {
+   "id": "lab:concept/convolution",
+   "type": "Concept",
+   "label": {
+    "ko": "합성곱 필터",
+    "en": "convolution filter"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사진의 픽셀 위를 훑으며 특정 무늬(단서)를 찾아내는 작은 필터이다."
+   }
+  },
+  {
+   "id": "lab:method/cnn-junior",
+   "type": "Method",
+   "label": {
+    "ko": "CNN",
+    "en": "convolutional neural network"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "층을 쌓아 좌표를 바꿔 가며 고양이와 강아지처럼 평면으로는 안 갈리는 이미지를 가르는 구조이다."
+   }
+  },
+  {
+   "id": "lab:term/softmax",
+   "type": "Term",
+   "label": {
+    "ko": "소프트맥스",
+    "en": "softmax"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "CNN의 출력을 부류별 확률로 바꿔 최종 분류에 쓰는 함수이다."
+   }
+  },
+  {
+   "id": "lab:concept/pixel-matrix",
+   "type": "Concept",
+   "label": {
+    "ko": "픽셀 행렬",
+    "en": "pixel matrix"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사진 한 장은 0~255 사이 숫자 수천 개가 모인 행렬이다."
+   }
+  },
+  {
+   "id": "lab:limitation/pixel-distance-trap",
+   "type": "Limitation",
+   "label": {
+    "ko": "픽셀 거리의 함정",
+    "en": "pixel distance trap"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "픽셀 값의 거리만으로 이미지를 비교하면 실제 내용과 다르게 판단할 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/low-vs-high-level-features",
+   "type": "Concept",
+   "label": {
+    "ko": "저수준·고수준 특징",
+    "en": "low-level vs high-level features"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "어두운 점 같은 저수준 특징은 치와와와 머핀에 속지만, 고수준 특징이 둘을 가른다."
+   }
+  },
+  {
+   "id": "lab:limitation/model-confusion",
+   "type": "Limitation",
+   "label": {
+    "ko": "모델의 한계",
+    "en": "model limitation"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "치와와와 머핀처럼 사람도 헷갈리는 쌍에서는 모델이 쉽게 속을 수 있다."
+   }
+  },
+  {
+   "id": "lab:topic/activation-function",
+   "type": "Topic",
+   "label": {
+    "ko": "활성화 함수",
+    "en": "Activation function"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/convolution",
+   "type": "Topic",
+   "label": {
+    "ko": "합성곱·가중치 공유",
+    "en": "Convolution and weight sharing"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/generalization",
+   "type": "Topic",
+   "label": {
+    "ko": "일반화·과적합",
+    "en": "Generalization and overfitting"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/knn",
+   "type": "Topic",
+   "label": {
+    "ko": "k-최근접 이웃",
+    "en": "k-nearest neighbors"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/normalization-layers",
+   "type": "Topic",
+   "label": {
+    "ko": "정규화 층",
+    "en": "Normalization layers"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/perceptron",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼셉트론",
+    "en": "Perceptron"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/sensory-processing",
+   "type": "Topic",
+   "label": {
+    "ko": "감각 처리",
+    "en": "Sensory processing"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/svm",
+   "type": "Topic",
+   "label": {
+    "ko": "서포트 벡터 머신",
+    "en": "Support vector machine"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/feature",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/perceptron",
+   "p": "lab:broader",
+   "o": "lab:topic/perceptron",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/svm",
+   "p": "lab:broader",
+   "o": "lab:topic/svm",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/standardization",
+   "p": "lab:broader",
+   "o": "lab:topic/normalization-layers",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/knn",
+   "p": "lab:broader",
+   "o": "lab:topic/knn",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/convolution",
+   "p": "lab:broader",
+   "o": "lab:topic/convolution",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/cnn-junior",
+   "p": "lab:broader",
+   "o": "lab:topic/convolution",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/softmax",
+   "p": "lab:broader",
+   "o": "lab:topic/activation-function",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/pixel-matrix",
+   "p": "lab:broader",
+   "o": "lab:topic/sensory-processing",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/pixel-distance-trap",
+   "p": "lab:broader",
+   "o": "lab:topic/knn",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/low-vs-high-level-features",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/model-confusion",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/standardization",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/knn",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/convolution",
+   "p": "lab:partOf",
+   "o": "lab:method/cnn-junior",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/perceptron",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/cnn-junior",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/pixel-matrix",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/convolution",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/softmax",
+   "p": "lab:partOf",
+   "o": "lab:method/cnn-junior",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/knn",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/pixel-distance-trap",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/cnn-junior",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/model-confusion",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/low-vs-high-level-features",
+   "p": "lab:contrastsWith",
+   "o": "lab:limitation/pixel-distance-trap",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/svm",
+   "p": "lab:appliesIn",
+   "o": "lab:term/classification",
+   "anchor": "#missions",
+   "confidence": "low"
+  }
+ ]
+}

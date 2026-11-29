@@ -1,0 +1,33 @@
+{
+ "title": "4-4 치와와 vs 머핀 — 저수준 특징과 고수준 특징, 그리고 모델의 한계 | AI는 이미지를 어떻게 구분할까?",
+ "number": "04",
+ "series": "AI는 이미지를 어떻게 구분할까? — 긴급 미션 네 개",
+ "date": "2026-11-24",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:metric/accuracy",
+  "lab:method/cnn-junior",
+  "lab:concept/prompt",
+  "lab:concept/softmax",
+  "lab:concept/data-augmentation"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/AI_image_classification/4-4_chihuahua_muffin.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 4-4 치와와 vs 머핀 — 저수준 특징과 고수준 특징, 그리고 모델의 한계 | AI는 이미지를 어떻게 구분할까?. AI는 이미지를 어떻게 구분할까? — 긴급 미션 네 개, v1.1."
+}

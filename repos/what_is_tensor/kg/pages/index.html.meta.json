@@ -1,0 +1,33 @@
+{
+ "title": "텐서 연구실 · 목차",
+ "number": "01",
+ "series": "텐서 연구실 · 목차",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/tensor",
+  "lab:concept/gradient",
+  "lab:concept/embedding",
+  "lab:method/einsum",
+  "lab:concept/vector"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/what_is_tensor/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 텐서 연구실 · 목차. 텐서 연구실 · 목차, v1.1."
+}

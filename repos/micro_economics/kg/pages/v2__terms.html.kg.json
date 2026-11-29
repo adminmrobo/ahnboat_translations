@@ -1,0 +1,665 @@
+{
+ "version": "1.0",
+ "page": "v2__terms",
+ "nodes": [
+  {
+   "id": "lab:concept/externality",
+   "type": "Concept",
+   "label": {
+    "ko": "외부성",
+    "en": "Externality"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-D62",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래에 참여하지 않은 제3자에게 미치는 이익·피해"
+   }
+  },
+  {
+   "id": "lab:concept/monopoly",
+   "type": "Concept",
+   "label": {
+    "ko": "독점",
+    "en": "monopoly"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-D11",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "공급자가 하나뿐이어서 시장 수요곡선을 마주하고 가격을 정하는 시장."
+   }
+  },
+  {
+   "id": "lab:concept/oligopoly",
+   "type": "Concept",
+   "label": {
+    "ko": "과점",
+    "en": "Oligopoly"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-C73",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/utility-maximization",
+   "type": "Method",
+   "label": {
+    "ko": "효용극대화",
+    "en": "utility maximization"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-D11",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "예산 제약 안에서 효용이 가장 큰 묶음을 고르는 문제. 해가 마셜(보통) 수요다."
+   }
+  },
+  {
+   "id": "lab:concept/intertemporal-choice",
+   "type": "Concept",
+   "label": {
+    "ko": "기간 간 선택",
+    "en": "Intertemporal choice"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-D15",
+   "level": 4,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/perfect-competition",
+   "type": "Concept",
+   "label": {
+    "ko": "완전경쟁",
+    "en": "Perfect competition"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-D41",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/asset",
+   "type": "Concept",
+   "label": {
+    "ko": "자산",
+    "en": "asset"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-D52",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "회사가 가진 경제적 자원. 현금, 받을 돈, 재고, 차량 등."
+   }
+  },
+  {
+   "id": "lab:concept/consumer-surplus",
+   "type": "Concept",
+   "label": {
+    "ko": "소비자잉여",
+    "en": "consumer surplus"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-D11",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "구매자의 지불용의에서 실제로 지불한 금액을 뺀 이득."
+   }
+  },
+  {
+   "id": "lab:method/cost-minimization",
+   "type": "Method",
+   "label": {
+    "ko": "비용최소화",
+    "en": "cost minimization"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-C61",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "정해진 산출을 가장 적은 비용으로 만드는 투입 묶음을 고르는 문제."
+   }
+  },
+  {
+   "id": "lab:concept/public-good",
+   "type": "Concept",
+   "label": {
+    "ko": "공공재",
+    "en": "public good"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-H41",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "비경합성과 비배제성을 가져 한번 공급되면 모두가 소비 혜택을 누리는 재화·서비스."
+   }
+  },
+  {
+   "id": "lab:concept/cost-function",
+   "type": "Concept",
+   "label": {
+    "ko": "비용함수(로그 손실)",
+    "en": "cost function (log loss)"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-C65",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "요소가격과 산출이 주어졌을 때의 최소비용."
+   }
+  },
+  {
+   "id": "lab:concept/demand",
+   "type": "Concept",
+   "label": {
+    "ko": "수요",
+    "en": "demand"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-C65",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "일정 기간 각 가격에서 살 의사와 능력이 있는 양의 관계."
+   }
+  },
+  {
+   "id": "lab:concept/public-goods",
+   "type": "Concept",
+   "label": {
+    "ko": "공공재",
+    "en": "Public goods"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-H41",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/repeated-games",
+   "type": "Concept",
+   "label": {
+    "ko": "반복 게임",
+    "en": "Repeated games"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-C73",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/market-structure",
+   "type": "Concept",
+   "label": {
+    "ko": "시장구조",
+    "en": "market structure"
+   },
+   "page": "v2__terms",
+   "anchor": "#jel-L11",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "기업 수와 제품 특성으로 나눈 시장의 형태."
+   }
+  },
+  {
+   "id": "lab:topic/externality",
+   "type": "Topic",
+   "label": {
+    "ko": "외부효과",
+    "en": "Externality"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/monopoly",
+   "type": "Topic",
+   "label": {
+    "ko": "독점",
+    "en": "Monopoly"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/oligopoly",
+   "type": "Topic",
+   "label": {
+    "ko": "과점",
+    "en": "Oligopoly"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/consumer-choice",
+   "type": "Topic",
+   "label": {
+    "ko": "소비자 선택(효용 극대화)",
+    "en": "Consumer choice"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/intertemporal-choice",
+   "type": "Topic",
+   "label": {
+    "ko": "기간 간 선택",
+    "en": "Intertemporal choice"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/perfect-competition",
+   "type": "Topic",
+   "label": {
+    "ko": "완전경쟁",
+    "en": "Perfect competition"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/fs-elements",
+   "type": "Topic",
+   "label": {
+    "ko": "재무제표 요소",
+    "en": "Elements of financial statements"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/economic-surplus",
+   "type": "Topic",
+   "label": {
+    "ko": "잉여",
+    "en": "Economic surplus"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/public-goods",
+   "type": "Topic",
+   "label": {
+    "ko": "공공재",
+    "en": "Public goods"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/demand-supply-curves",
+   "type": "Topic",
+   "label": {
+    "ko": "수요·공급 곡선",
+    "en": "Demand and supply curves"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/repeated-games",
+   "type": "Topic",
+   "label": {
+    "ko": "반복 게임",
+    "en": "Repeated games"
+   },
+   "page": "v2__terms",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/externality",
+   "p": "lab:broader",
+   "o": "lab:topic/externality",
+   "anchor": "#jel-D62",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/monopoly",
+   "p": "lab:broader",
+   "o": "lab:topic/monopoly",
+   "anchor": "#jel-D11",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/oligopoly",
+   "p": "lab:broader",
+   "o": "lab:topic/oligopoly",
+   "anchor": "#jel-C73",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/utility-maximization",
+   "p": "lab:broader",
+   "o": "lab:topic/consumer-choice",
+   "anchor": "#jel-D11",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/intertemporal-choice",
+   "p": "lab:broader",
+   "o": "lab:topic/intertemporal-choice",
+   "anchor": "#jel-D15",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/perfect-competition",
+   "p": "lab:broader",
+   "o": "lab:topic/perfect-competition",
+   "anchor": "#jel-D41",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/asset",
+   "p": "lab:broader",
+   "o": "lab:topic/fs-elements",
+   "anchor": "#jel-D52",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/consumer-surplus",
+   "p": "lab:broader",
+   "o": "lab:topic/economic-surplus",
+   "anchor": "#jel-D11",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/public-good",
+   "p": "lab:broader",
+   "o": "lab:topic/public-goods",
+   "anchor": "#jel-H41",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:broader",
+   "o": "lab:topic/demand-supply-curves",
+   "anchor": "#jel-C65",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/public-goods",
+   "p": "lab:broader",
+   "o": "lab:topic/public-goods",
+   "anchor": "#jel-H41",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/repeated-games",
+   "p": "lab:broader",
+   "o": "lab:topic/repeated-games",
+   "anchor": "#jel-C73",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/perfect-competition",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/monopoly",
+   "anchor": "#jel-D41",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/monopoly",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/oligopoly",
+   "anchor": "#jel-D11",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/market-structure",
+   "p": "lab:partOf",
+   "o": "lab:concept/perfect-competition",
+   "anchor": "#jel-L11",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/externality",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/public-good",
+   "anchor": "#jel-D62",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/oligopoly",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/externality",
+   "anchor": "#jel-C73",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/cost-function",
+   "p": "lab:partOf",
+   "o": "lab:method/cost-minimization",
+   "anchor": "#jel-C65",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/public-good",
+   "p": "lab:partOf",
+   "o": "lab:concept/externality",
+   "anchor": "#jel-H41",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

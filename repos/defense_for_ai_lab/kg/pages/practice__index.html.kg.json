@@ -1,0 +1,590 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:method/patch-printing",
+   "type": "Method",
+   "label": {
+    "ko": "패치 인쇄",
+    "en": "patch-printing"
+   },
+   "page": "practice/index",
+   "anchor": "#x-patch",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시험지에 AI의 추론을 방해하는 패치를 인쇄해 AI 경로로 정답이 새어 나갈 확률을 낮춘다."
+   }
+  },
+  {
+   "id": "lab:method/patch-rotation",
+   "type": "Method",
+   "label": {
+    "ko": "시험지마다 패치 바꾸기",
+    "en": "patch-rotation"
+   },
+   "page": "practice/index",
+   "anchor": "#x-rot",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시험지마다 패치를 바꿔 한 가지 패치에 맞춘 우회를 어렵게 하며, 패치가 있어야 효과가 있다."
+   }
+  },
+  {
+   "id": "lab:method/exam-notice",
+   "type": "Method",
+   "label": {
+    "ko": "시험 안내문",
+    "en": "exam-notice"
+   },
+   "page": "practice/index",
+   "anchor": "#x-notice",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시험 안내문으로 AI 앱의 시험 정책이 작동하도록 유도해 유출 확률을 줄인다."
+   }
+  },
+  {
+   "id": "lab:method/network-gate",
+   "type": "Method",
+   "label": {
+    "ko": "네트워크 관문",
+    "en": "network-gate"
+   },
+   "page": "practice/index",
+   "anchor": "#x-gate",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "예산 5가 드는 네트워크 관문으로 수험생이 쓰는 AI 경로를 차단해 정답 유출을 막는다."
+   }
+  },
+  {
+   "id": "lab:concept/budget-constrained-optimum",
+   "type": "Concept",
+   "label": {
+    "ko": "예산 제약 하의 최적 조합",
+    "en": "budget-constrained-optimum"
+   },
+   "page": "practice/index",
+   "anchor": "#s-exam",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "예산 6 안에서 방어 수단을 조합해 가중 평균 유출이 가장 낮은 선택을 찾는다."
+   }
+  },
+  {
+   "id": "lab:concept/weighted-average-leak",
+   "type": "Metric",
+   "label": {
+    "ko": "가중 평균 유출",
+    "en": "weighted-average-leak"
+   },
+   "page": "practice/index",
+   "anchor": "#xm",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "경로별 유출 확률을 해당 경로를 쓰는 수험생 비율로 가중해 평균한 값이다."
+   }
+  },
+  {
+   "id": "lab:concept/weakest-path",
+   "type": "Concept",
+   "label": {
+    "ko": "가장 약한 경로",
+    "en": "weakest-path"
+   },
+   "page": "practice/index",
+   "anchor": "#x-l",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "방어를 조합해도 유출 확률이 가장 높게 남는 경로로, 공격자가 노리는 곳이다."
+   }
+  },
+  {
+   "id": "lab:concept/cropped-photo-evasion",
+   "type": "Limitation",
+   "label": {
+    "ko": "가리거나 잘라 찍기",
+    "en": "cropped-photo-evasion"
+   },
+   "page": "practice/index",
+   "anchor": "#x-crop",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공격자가 패치를 가리거나 잘라 찍으면 같은 방어 조합에서도 유출이 늘어난다."
+   }
+  },
+  {
+   "id": "lab:concept/adversarial-example",
+   "type": "Concept",
+   "label": {
+    "ko": "적대적 예제",
+    "en": "adversarial-example"
+   },
+   "page": "practice/index",
+   "anchor": "#s-edge",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사람 눈에는 거의 티 나지 않게 입력을 조금 밀어 AI의 판단을 바꾸는 입력이다."
+   }
+  },
+  {
+   "id": "lab:concept/decision-boundary-push",
+   "type": "Concept",
+   "label": {
+    "ko": "경계 너머로 밀기",
+    "en": "decision-boundary-push"
+   },
+   "page": "practice/index",
+   "anchor": "#y-s",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "입력을 경계 너머로 얼마나 밀어야 판단이 뒤집히는지가 공격에 필요한 최소 미는 양이다."
+   }
+  },
+  {
+   "id": "lab:concept/perturbation-size",
+   "type": "Metric",
+   "label": {
+    "ko": "미는 양 ε",
+    "en": "perturbation-epsilon"
+   },
+   "page": "practice/index",
+   "anchor": "#y-e",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "입력을 미는 양 ε이 클수록 판단은 더 쉽게 뒤집히지만 사람 눈에 더 잘 띈다."
+   }
+  },
+  {
+   "id": "lab:concept/adversarial-transferability",
+   "type": "Limitation",
+   "label": {
+    "ko": "다른 AI에 대한 전이 한계",
+    "en": "adversarial-transferability"
+   },
+   "page": "practice/index",
+   "anchor": "#y-t",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "한 AI에 맞춘 조각은 다른 AI를 잘 뒤집지 못해, ε을 키워도 실패할 수 있다."
+   }
+  },
+  {
+   "id": "lab:method/ks-statistical-filter",
+   "type": "Method",
+   "label": {
+    "ko": "KS 통계 필터",
+    "en": "ks-statistical-filter"
+   },
+   "page": "practice/index",
+   "anchor": "#s-gate",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "입구에서 거래 묶음의 분포를 통계적으로 검사해 적대적 거래가 섞인 묶음을 막는 필터이다."
+   }
+  },
+  {
+   "id": "lab:concept/detection-vs-false-block",
+   "type": "Concept",
+   "label": {
+    "ko": "차단율과 오차단율의 교환",
+    "en": "detection-vs-false-block"
+   },
+   "page": "practice/index",
+   "anchor": "#z-a",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "유의수준을 엄격하게 하면 정상 묶음은 잘 통과하지만 공격 묶음을 놓치는 손해가 커진다."
+   }
+  },
+  {
+   "id": "lab:limitation/small-drop",
+   "type": "Limitation",
+   "label": {
+    "ko": "스몰 드롭",
+    "en": "small-drop"
+   },
+   "page": "practice/index",
+   "anchor": "#z-sh",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "crime"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "섞인 적대적 비율이 아주 낮아지면 묶음 단위 필터의 차단율이 급격히 떨어진다."
+   }
+  },
+  {
+   "id": "lab:topic/adaptive-evasion",
+   "type": "Topic",
+   "label": {
+    "ko": "적응형 탐지 회피",
+    "en": "Adaptive evasion"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/crime-anomaly-detection",
+   "type": "Topic",
+   "label": {
+    "ko": "범죄 이상 탐지",
+    "en": "Anomaly detection for crime"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/incentive-design",
+   "type": "Topic",
+   "label": {
+    "ko": "인센티브·디스인센티브 설계",
+    "en": "Incentive design"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/jailbreak-defense",
+   "type": "Topic",
+   "label": {
+    "ko": "탈옥과 방어",
+    "en": "Jailbreaks and defenses"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/layered-defense",
+   "type": "Topic",
+   "label": {
+    "ko": "다층 방어",
+    "en": "Layered defense"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/reasoning-limits",
+   "type": "Topic",
+   "label": {
+    "ko": "추론의 한계",
+    "en": "Limits of LLM reasoning"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/patch-printing",
+   "p": "lab:broader",
+   "o": "lab:topic/layered-defense",
+   "anchor": "#x-patch",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/patch-rotation",
+   "p": "lab:broader",
+   "o": "lab:topic/layered-defense",
+   "anchor": "#x-rot",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/exam-notice",
+   "p": "lab:broader",
+   "o": "lab:topic/layered-defense",
+   "anchor": "#x-notice",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/network-gate",
+   "p": "lab:broader",
+   "o": "lab:topic/layered-defense",
+   "anchor": "#x-gate",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/budget-constrained-optimum",
+   "p": "lab:broader",
+   "o": "lab:topic/incentive-design",
+   "anchor": "#s-exam",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/weighted-average-leak",
+   "p": "lab:broader",
+   "o": "lab:topic/layered-defense",
+   "anchor": "#xm",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/weakest-path",
+   "p": "lab:broader",
+   "o": "lab:topic/layered-defense",
+   "anchor": "#x-l",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/cropped-photo-evasion",
+   "p": "lab:broader",
+   "o": "lab:topic/adaptive-evasion",
+   "anchor": "#x-crop",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/adversarial-example",
+   "p": "lab:broader",
+   "o": "lab:topic/jailbreak-defense",
+   "anchor": "#s-edge",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/decision-boundary-push",
+   "p": "lab:broader",
+   "o": "lab:topic/jailbreak-defense",
+   "anchor": "#y-s",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/perturbation-size",
+   "p": "lab:broader",
+   "o": "lab:topic/jailbreak-defense",
+   "anchor": "#y-e",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/adversarial-transferability",
+   "p": "lab:broader",
+   "o": "lab:topic/reasoning-limits",
+   "anchor": "#y-t",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/ks-statistical-filter",
+   "p": "lab:broader",
+   "o": "lab:topic/crime-anomaly-detection",
+   "anchor": "#s-gate",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/detection-vs-false-block",
+   "p": "lab:broader",
+   "o": "lab:topic/crime-anomaly-detection",
+   "anchor": "#z-a",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/small-drop",
+   "p": "lab:broader",
+   "o": "lab:topic/crime-anomaly-detection",
+   "anchor": "#z-sh",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/patch-rotation",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/patch-printing",
+   "anchor": "#x-rot",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/patch-printing",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/cropped-photo-evasion",
+   "anchor": "#x-patch",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/weighted-average-leak",
+   "p": "lab:measuredBy",
+   "o": "lab:concept/budget-constrained-optimum",
+   "anchor": "#xm",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/perturbation-size",
+   "p": "lab:partOf",
+   "o": "lab:concept/decision-boundary-push",
+   "anchor": "#y-e",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/adversarial-example",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/adversarial-transferability",
+   "anchor": "#s-edge",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/ks-statistical-filter",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/adversarial-example",
+   "anchor": "#s-gate",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/small-drop",
+   "p": "lab:hasLimitation",
+   "o": "lab:method/ks-statistical-filter",
+   "anchor": "#z-sh",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/detection-vs-false-block",
+   "p": "lab:appliesIn",
+   "o": "lab:method/ks-statistical-filter",
+   "anchor": "#z-a",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "title": "마지막 장 · 실전 연습장 — 경제학 원론 연구실",
+ "number": "01",
+ "series": "경제학 원론 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/central-bank",
+  "lab:concept/demand",
+  "lab:term/policy-rate",
+  "lab:concept/deadweight-loss",
+  "lab:concept/government-spending"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/basic_economic_lab/practice/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 마지막 장 · 실전 연습장 — 경제학 원론 연구실. 경제학 원론 연구실, v1.1."
+}

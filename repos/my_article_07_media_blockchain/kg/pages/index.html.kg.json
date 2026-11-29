@@ -1,0 +1,482 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/volatility",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성",
+    "en": "volatility"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다."
+   }
+  },
+  {
+   "id": "lab:concept/blockchain",
+   "type": "Concept",
+   "label": {
+    "ko": "블록체인",
+    "en": "blockchain"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 기록을 블록 단위로 묶어 사슬처럼 이은 분산원장. 모든 참여자가 함께 저장·검증한다."
+   }
+  },
+  {
+   "id": "lab:concept/cryptocurrency",
+   "type": "Concept",
+   "label": {
+    "ko": "암호화폐",
+    "en": "cryptocurrency"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "블록체인 기술로 암호화돼 분산 발행되는 디지털 자산. 액면가와 기초자산이 없다."
+   }
+  },
+  {
+   "id": "lab:method/value-at-risk",
+   "type": "Method",
+   "label": {
+    "ko": "VaR (위험가치)",
+    "en": "value at risk"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "정한 확률(예: 95%)로 하루 손실이 이 금액을 넘지 않는다는 한도. 정규분포에서는 1.645σ."
+   }
+  },
+  {
+   "id": "lab:term/erc-20",
+   "type": "Term",
+   "label": {
+    "ko": "ERC-20",
+    "en": "ERC-20"
+   },
+   "page": "index",
+   "anchor": "#paper",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "이더리움 위에서 토큰을 만들 때 쓰는 공통 규격. 03·04편의 91개 토큰이 이 규격이다."
+   }
+  },
+  {
+   "id": "lab:concept/ledger",
+   "type": "Concept",
+   "label": {
+    "ko": "장부",
+    "en": "ledger"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래가 언제, 누구에서 누구에게, 얼마였는지 적어 두는 기록."
+   }
+  },
+  {
+   "id": "lab:concept/token-economics",
+   "type": "Concept",
+   "label": {
+    "ko": "토큰 경제",
+    "en": "Token economics"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/efficiency",
+   "type": "Concept",
+   "label": {
+    "ko": "효율성",
+    "en": "efficiency"
+   },
+   "page": "index",
+   "anchor": "#side",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "총잉여를 가장 크게 하는 자원 배분."
+   }
+  },
+  {
+   "id": "lab:concept/volatility-decomposition",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성 분해",
+    "en": "Volatility decomposition"
+   },
+   "page": "index",
+   "anchor": "#author",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/stock-market",
+   "type": "Concept",
+   "label": {
+    "ko": "주식시장",
+    "en": "Stock market"
+   },
+   "page": "index",
+   "anchor": "#author",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/volatility-models",
+   "type": "Topic",
+   "label": {
+    "ko": "변동성 모형(GARCH)",
+    "en": "Volatility models (GARCH)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/blockchain-consensus",
+   "type": "Topic",
+   "label": {
+    "ko": "합의 알고리즘",
+    "en": "Consensus algorithms"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/crypto-market-efficiency",
+   "type": "Topic",
+   "label": {
+    "ko": "가상자산 시장 효율성",
+    "en": "Crypto market efficiency"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/risk-measurement",
+   "type": "Topic",
+   "label": {
+    "ko": "위험 측정",
+    "en": "Risk measurement"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/smart-contracts",
+   "type": "Topic",
+   "label": {
+    "ko": "스마트 계약",
+    "en": "Smart contracts"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ledger-evolution",
+   "type": "Topic",
+   "label": {
+    "ko": "장부의 진화",
+    "en": "Evolution of ledgers"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/token-economics",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰 경제",
+    "en": "Token economics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/economic-surplus",
+   "type": "Topic",
+   "label": {
+    "ko": "잉여",
+    "en": "Economic surplus"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/volatility-decomposition",
+   "type": "Topic",
+   "label": {
+    "ko": "변동성 분해",
+    "en": "Volatility decomposition"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/stock-market",
+   "type": "Topic",
+   "label": {
+    "ko": "주식시장",
+    "en": "Stock market"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/volatility",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-models",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/blockchain",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/cryptocurrency",
+   "p": "lab:broader",
+   "o": "lab:topic/crypto-market-efficiency",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/value-at-risk",
+   "p": "lab:broader",
+   "o": "lab:topic/risk-measurement",
+   "anchor": "#missions",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/erc-20",
+   "p": "lab:broader",
+   "o": "lab:topic/smart-contracts",
+   "anchor": "#paper",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ledger",
+   "p": "lab:broader",
+   "o": "lab:topic/ledger-evolution",
+   "anchor": "#missions",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token-economics",
+   "p": "lab:broader",
+   "o": "lab:topic/token-economics",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/efficiency",
+   "p": "lab:broader",
+   "o": "lab:topic/economic-surplus",
+   "anchor": "#side",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/volatility-decomposition",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-decomposition",
+   "anchor": "#author",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/stock-market",
+   "p": "lab:broader",
+   "o": "lab:topic/stock-market",
+   "anchor": "#author",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/volatility",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/value-at-risk",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

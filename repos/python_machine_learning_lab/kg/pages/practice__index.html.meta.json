@@ -1,0 +1,33 @@
+{
+ "title": "지하 실전 연습장 · 파이썬 머신러닝 연구소",
+ "number": "02",
+ "series": "파이썬 머신러닝 연구소 — 파이썬 머신러닝 15층 연구실 해설",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/hidden-state",
+  "lab:concept/loss",
+  "lab:method/standardization",
+  "lab:method/knn",
+  "lab:concept/training-development"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/python_machine_learning_lab/practice/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 지하 실전 연습장 · 파이썬 머신러닝 연구소. 파이썬 머신러닝 연구소 — 파이썬 머신러닝 15층 연구실 해설, v1.1."
+}

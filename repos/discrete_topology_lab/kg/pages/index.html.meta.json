@@ -1,0 +1,33 @@
+{
+ "title": "이산위상 연구실 — 점 하나하나가 섬인 세상 · 오리엔테이션",
+ "number": "01",
+ "series": "이산위상 연구실 · 중학생도 따라오는 이산 위상 29장(활용 편 5장 포함) + 실전 연습장",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/discrete-topology",
+  "lab:concept/lattice-modular-group",
+  "lab:concept/dirichlet-domain",
+  "lab:concept/token",
+  "lab:concept/path-lifting"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/discrete_topology_lab/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 이산위상 연구실 — 점 하나하나가 섬인 세상 · 오리엔테이션. 이산위상 연구실 · 중학생도 따라오는 이산 위상 29장(활용 편 5장 포함) + 실전 연습장, v1.1."
+}

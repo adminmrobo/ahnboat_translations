@@ -1,0 +1,1053 @@
+{
+ "version": "1.0",
+ "page": "ontology",
+ "nodes": [
+  {
+   "id": "lab:concept/phishing",
+   "type": "Concept",
+   "label": {
+    "ko": "피싱",
+    "en": "Phishing"
+   },
+   "page": "ontology",
+   "anchor": "#a-social-engineering",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/resilience",
+   "type": "Concept",
+   "label": {
+    "ko": "회복력",
+    "en": "Resilience"
+   },
+   "page": "ontology",
+   "anchor": "#a-personal-defense",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "피해를 빨리 알아차리고 줄이고 되살리는 능력"
+   }
+  },
+  {
+   "id": "lab:concept/ontology",
+   "type": "Concept",
+   "label": {
+    "ko": "온톨로지",
+    "en": "Ontology"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "logic",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "개념·관계·속성·규칙을 명시적으로 정한 공유 가능한 지식 모델."
+   }
+  },
+  {
+   "id": "lab:concept/economics-of-crime",
+   "type": "Concept",
+   "label": {
+    "ko": "범죄경제학",
+    "en": "Economics of crime"
+   },
+   "page": "ontology",
+   "anchor": "#a-crime-economics",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범죄를 비용과 편익의 선택으로 분석하는 경제학"
+   }
+  },
+  {
+   "id": "lab:concept/social-engineering",
+   "type": "Concept",
+   "label": {
+    "ko": "사회공학",
+    "en": "Social engineering"
+   },
+   "page": "ontology",
+   "anchor": "#a-social-engineering",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "기술 대신 사람의 심리를 공격하는 기법"
+   }
+  },
+  {
+   "id": "lab:concept/institutions",
+   "type": "Concept",
+   "label": {
+    "ko": "제도",
+    "en": "Institutions"
+   },
+   "page": "ontology",
+   "anchor": "#a-institutions-policy",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/ai-surveillance",
+   "type": "Concept",
+   "label": {
+    "ko": "AI 감시",
+    "en": "AI surveillance"
+   },
+   "page": "ontology",
+   "anchor": "#a-surveillance-privacy",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/ai-crime-regulation",
+   "type": "Concept",
+   "label": {
+    "ko": "AI 범죄 규제",
+    "en": "Regulation of AI crime"
+   },
+   "page": "ontology",
+   "anchor": "#a-institutions-policy",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/ai-crime-features",
+   "type": "Concept",
+   "label": {
+    "ko": "AI 범죄의 특징",
+    "en": "Distinctive features of AI crime"
+   },
+   "page": "ontology",
+   "anchor": "#a-ai-crime-basics",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/xr-iot-threats",
+   "type": "Concept",
+   "label": {
+    "ko": "XR·IoT 위협",
+    "en": "XR and IoT threats"
+   },
+   "page": "ontology",
+   "anchor": "#a-future-threats",
+   "level": 4,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/liars-dividend",
+   "type": "Concept",
+   "label": {
+    "ko": "거짓말쟁이의 배당",
+    "en": "Liar's dividend"
+   },
+   "page": "ontology",
+   "anchor": "#a-synthetic-media",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "진짜 증거를 가짜라고 우기는 이득"
+   }
+  },
+  {
+   "id": "lab:concept/inspection-game",
+   "type": "Concept",
+   "label": {
+    "ko": "검사 게임",
+    "en": "Inspection game"
+   },
+   "page": "ontology",
+   "anchor": "#a-crime-games",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "감시자와 위반자의 혼합 전략 게임"
+   }
+  },
+  {
+   "id": "lab:concept/attack-automation",
+   "type": "Concept",
+   "label": {
+    "ko": "공격 자동화",
+    "en": "Attack automation"
+   },
+   "page": "ontology",
+   "anchor": "#a-automated-attacks",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/tech-neutrality-crime",
+   "type": "Concept",
+   "label": {
+    "ko": "기술 중립과 범죄의 세 조건",
+    "en": "Technology neutrality and conditions for crime"
+   },
+   "page": "ontology",
+   "anchor": "#a-ai-crime-basics",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/crime-opportunity-cost",
+   "type": "Concept",
+   "label": {
+    "ko": "기회비용과 범죄 참여",
+    "en": "Opportunity cost and participation"
+   },
+   "page": "ontology",
+   "anchor": "#a-crime-economics",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/layered-defense",
+   "type": "Concept",
+   "label": {
+    "ko": "다층 방어",
+    "en": "Layered defense"
+   },
+   "page": "ontology",
+   "anchor": "#a-personal-defense",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "여러 겹의 장치가 함께 작동하는 방어"
+   }
+  },
+  {
+   "id": "lab:concept/ransomware-economy",
+   "type": "Concept",
+   "label": {
+    "ko": "랜섬웨어 산업",
+    "en": "Ransomware economy"
+   },
+   "page": "ontology",
+   "anchor": "#a-financial-crime",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/identity-lock",
+   "type": "Concept",
+   "label": {
+    "ko": "명의 잠금",
+    "en": "Identity locks"
+   },
+   "page": "ontology",
+   "anchor": "#a-personal-defense",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/ransom-bargaining",
+   "type": "Concept",
+   "label": {
+    "ko": "몸값 협상",
+    "en": "Ransom bargaining"
+   },
+   "page": "ontology",
+   "anchor": "#a-crime-games",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/security-cooperation-dilemma",
+   "type": "Concept",
+   "label": {
+    "ko": "보안 협력의 딜레마",
+    "en": "Cooperation dilemma in security"
+   },
+   "page": "ontology",
+   "anchor": "#a-crime-games",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/bot-traffic",
+   "type": "Concept",
+   "label": {
+    "ko": "봇과 에이전트 트래픽",
+    "en": "Bot and agent traffic"
+   },
+   "page": "ontology",
+   "anchor": "#a-automated-attacks",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/incident-response",
+   "type": "Concept",
+   "label": {
+    "ko": "사고 대응",
+    "en": "Incident response"
+   },
+   "page": "ontology",
+   "anchor": "#a-personal-defense",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/scam-funnel",
+   "type": "Concept",
+   "label": {
+    "ko": "사기 퍼널",
+    "en": "Scam funnel"
+   },
+   "page": "ontology",
+   "anchor": "#a-social-engineering",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/phishing",
+   "type": "Topic",
+   "label": {
+    "ko": "피싱",
+    "en": "Phishing"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/resilience",
+   "type": "Topic",
+   "label": {
+    "ko": "회복력",
+    "en": "Resilience"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/expected-utility-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "범죄의 기대효용(베커 모형)",
+    "en": "Expected utility of crime (Becker model)"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/impersonation",
+   "type": "Topic",
+   "label": {
+    "ko": "사칭",
+    "en": "Impersonation"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/institutions",
+   "type": "Topic",
+   "label": {
+    "ko": "제도",
+    "en": "Institutions"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ai-surveillance",
+   "type": "Topic",
+   "label": {
+    "ko": "AI 감시",
+    "en": "AI surveillance"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ai-crime-regulation",
+   "type": "Topic",
+   "label": {
+    "ko": "AI 범죄 규제",
+    "en": "Regulation of AI crime"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ai-crime-features",
+   "type": "Topic",
+   "label": {
+    "ko": "AI 범죄의 특징",
+    "en": "Distinctive features of AI crime"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/xr-iot-threats",
+   "type": "Topic",
+   "label": {
+    "ko": "XR·IoT 위협",
+    "en": "XR and IoT threats"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/liars-dividend",
+   "type": "Topic",
+   "label": {
+    "ko": "거짓말쟁이의 배당",
+    "en": "Liar's dividend"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/inspection-game",
+   "type": "Topic",
+   "label": {
+    "ko": "검사 게임",
+    "en": "Inspection game"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/attack-automation",
+   "type": "Topic",
+   "label": {
+    "ko": "공격 자동화",
+    "en": "Attack automation"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tech-neutrality-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "기술 중립과 범죄의 세 조건",
+    "en": "Technology neutrality and conditions for crime"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/crime-opportunity-cost",
+   "type": "Topic",
+   "label": {
+    "ko": "기회비용과 범죄 참여",
+    "en": "Opportunity cost and participation"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ai-safety",
+   "type": "Topic",
+   "label": {
+    "ko": "안전성",
+    "en": "AI safety"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ransomware-economy",
+   "type": "Topic",
+   "label": {
+    "ko": "랜섬웨어 산업",
+    "en": "Ransomware economy"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/identity-lock",
+   "type": "Topic",
+   "label": {
+    "ko": "명의 잠금",
+    "en": "Identity locks"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ransom-bargaining",
+   "type": "Topic",
+   "label": {
+    "ko": "몸값 협상",
+    "en": "Ransom bargaining"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/security-cooperation-dilemma",
+   "type": "Topic",
+   "label": {
+    "ko": "보안 협력의 딜레마",
+    "en": "Cooperation dilemma in security"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/bot-traffic",
+   "type": "Topic",
+   "label": {
+    "ko": "봇과 에이전트 트래픽",
+    "en": "Bot and agent traffic"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/incident-response",
+   "type": "Topic",
+   "label": {
+    "ko": "사고 대응",
+    "en": "Incident response"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/scam-funnel",
+   "type": "Topic",
+   "label": {
+    "ko": "사기 퍼널",
+    "en": "Scam funnel"
+   },
+   "page": "ontology",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/phishing",
+   "p": "lab:broader",
+   "o": "lab:topic/phishing",
+   "anchor": "#a-social-engineering",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/resilience",
+   "p": "lab:broader",
+   "o": "lab:topic/resilience",
+   "anchor": "#a-personal-defense",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ontology",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/economics-of-crime",
+   "p": "lab:broader",
+   "o": "lab:topic/expected-utility-crime",
+   "anchor": "#a-crime-economics",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/social-engineering",
+   "p": "lab:broader",
+   "o": "lab:topic/impersonation",
+   "anchor": "#a-social-engineering",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/institutions",
+   "p": "lab:broader",
+   "o": "lab:topic/institutions",
+   "anchor": "#a-institutions-policy",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ai-surveillance",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-surveillance",
+   "anchor": "#a-surveillance-privacy",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ai-crime-regulation",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-crime-regulation",
+   "anchor": "#a-institutions-policy",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ai-crime-features",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-crime-features",
+   "anchor": "#a-ai-crime-basics",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/xr-iot-threats",
+   "p": "lab:broader",
+   "o": "lab:topic/xr-iot-threats",
+   "anchor": "#a-future-threats",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/liars-dividend",
+   "p": "lab:broader",
+   "o": "lab:topic/liars-dividend",
+   "anchor": "#a-synthetic-media",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/inspection-game",
+   "p": "lab:broader",
+   "o": "lab:topic/inspection-game",
+   "anchor": "#a-crime-games",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/attack-automation",
+   "p": "lab:broader",
+   "o": "lab:topic/attack-automation",
+   "anchor": "#a-automated-attacks",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/tech-neutrality-crime",
+   "p": "lab:broader",
+   "o": "lab:topic/tech-neutrality-crime",
+   "anchor": "#a-ai-crime-basics",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/crime-opportunity-cost",
+   "p": "lab:broader",
+   "o": "lab:topic/crime-opportunity-cost",
+   "anchor": "#a-crime-economics",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/layered-defense",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#a-personal-defense",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ransomware-economy",
+   "p": "lab:broader",
+   "o": "lab:topic/ransomware-economy",
+   "anchor": "#a-financial-crime",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/identity-lock",
+   "p": "lab:broader",
+   "o": "lab:topic/identity-lock",
+   "anchor": "#a-personal-defense",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ransom-bargaining",
+   "p": "lab:broader",
+   "o": "lab:topic/ransom-bargaining",
+   "anchor": "#a-crime-games",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/security-cooperation-dilemma",
+   "p": "lab:broader",
+   "o": "lab:topic/security-cooperation-dilemma",
+   "anchor": "#a-crime-games",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/bot-traffic",
+   "p": "lab:broader",
+   "o": "lab:topic/bot-traffic",
+   "anchor": "#a-automated-attacks",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/incident-response",
+   "p": "lab:broader",
+   "o": "lab:topic/incident-response",
+   "anchor": "#a-personal-defense",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/scam-funnel",
+   "p": "lab:broader",
+   "o": "lab:topic/scam-funnel",
+   "anchor": "#a-social-engineering",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/inspection-game",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/social-engineering",
+   "anchor": "#a-crime-games",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

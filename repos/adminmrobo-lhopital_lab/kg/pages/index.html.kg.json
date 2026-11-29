@@ -1,0 +1,454 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/lhopital-rule",
+   "type": "Theory",
+   "label": {
+    "ko": "로피탈의 정리",
+    "en": "L'Hôpital's rule"
+   },
+   "page": "index",
+   "anchor": "#three",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "0/0이나 ∞/∞ 꼴의 극한을 분자와 분모를 따로 미분해서 구하는 정리이며, 조건을 확인한 뒤에만 쓸 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/limit",
+   "type": "Concept",
+   "label": {
+    "ko": "극한",
+    "en": "Limit"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "x를 어떤 값에 넣지 않고 다가가기만 해도 식의 값이 어디로 가는지 알 수 있는 개념이다."
+   }
+  },
+  {
+   "id": "lab:term/indeterminate-form",
+   "type": "Term",
+   "label": {
+    "ko": "부정형 (0/0)",
+    "en": "Indeterminate form"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "분자와 분모가 모두 0으로 가서 극한이 하나로 정해지지 않는 꼴이다."
+   }
+  },
+  {
+   "id": "lab:concept/derivative",
+   "type": "Concept",
+   "label": {
+    "ko": "미분",
+    "en": "Derivative"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "곡선 위 한 점에서의 기울기를 극한으로 다루는 개념이다."
+   }
+  },
+  {
+   "id": "lab:concept/derivative-rules",
+   "type": "Method",
+   "label": {
+    "ko": "미분 공식",
+    "en": "Derivative rules"
+   },
+   "page": "index",
+   "anchor": "#tracks",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "미분 공식 7개만 알면 이 시리즈의 모든 계산을 따라올 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/tangent-line",
+   "type": "Concept",
+   "label": {
+    "ko": "접선",
+    "en": "Tangent line"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 점에서 동시에 0이 되는 두 함수는 그 점 근처에서 확대하면 직선처럼 보이며, 이 직선의 기울기 비가 함수값의 비와 같아진다."
+   }
+  },
+  {
+   "id": "lab:method/repeated-lhopital",
+   "type": "Method",
+   "label": {
+    "ko": "로피탈 반복 적용",
+    "en": "Repeated application"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "로피탈로 미분한 뒤에도 0/0이 나오면 다시 미분하고, 멈출 때를 판단한다."
+   }
+  },
+  {
+   "id": "lab:concept/infinity-over-infinity",
+   "type": "Concept",
+   "label": {
+    "ko": "∞/∞와 자라는 속도",
+    "en": "∞/∞ and growth rates"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "분자와 분모가 모두 끝없이 커질 때 그 비는 두 함수가 자라는 속도 비교로 정해진다."
+   }
+  },
+  {
+   "id": "lab:method/indeterminate-transform",
+   "type": "Method",
+   "label": {
+    "ko": "변신시켜 쓰기",
+    "en": "Transforming indeterminate forms"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "0·∞, 1^∞, ∞−∞ 꼴을 분수 꼴로 바꾸어 로피탈을 적용하는 방법이다."
+   }
+  },
+  {
+   "id": "lab:limitation/lhopital-misuse",
+   "type": "Limitation",
+   "label": {
+    "ko": "로피탈 오용",
+    "en": "Misuse of L'Hôpital"
+   },
+   "page": "index",
+   "anchor": "#three",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "조건을 무시하고 분수면 무조건 미분하면 그럴듯한 오답이 나오므로 오용 사례를 아는 것이 규칙만큼 중요하다."
+   }
+  },
+  {
+   "id": "lab:method/check-before-use",
+   "type": "Method",
+   "label": {
+    "ko": "대입 후 조건 점검",
+    "en": "Check conditions before use"
+   },
+   "page": "index",
+   "anchor": "#comic",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "로피탈은 외우는 공식이 아니라 먼저 대입해 보고 점검표로 조건을 확인한 뒤 쓰는 도구이다."
+   }
+  },
+  {
+   "id": "lab:concept/loss-function",
+   "type": "Concept",
+   "label": {
+    "ko": "AI 손실 함수의 0·log 0",
+    "en": "0·log 0 in loss functions"
+   },
+   "page": "index",
+   "anchor": "#three",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "AI 손실 함수의 0 · log 0처럼 다가갈 때의 값을 다루는 곳에서 이 극한 개념이 쓰인다."
+   }
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/lhopital-rule",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#three",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/limit",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/indeterminate-form",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/derivative",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/derivative-rules",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#tracks",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/tangent-line",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/repeated-lhopital",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/infinity-over-infinity",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/indeterminate-transform",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/lhopital-misuse",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#three",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/check-before-use",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#comic",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/loss-function",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#three",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/limit",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:term/indeterminate-form",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/derivative",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/lhopital-rule",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/tangent-line",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/lhopital-rule",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/indeterminate-form",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/lhopital-rule",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/lhopital-rule",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/lhopital-misuse",
+   "anchor": "#three",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/check-before-use",
+   "p": "lab:addressedBy",
+   "o": "lab:limitation/lhopital-misuse",
+   "anchor": "#comic",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/repeated-lhopital",
+   "p": "lab:derivedFrom",
+   "o": "lab:concept/lhopital-rule",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/indeterminate-transform",
+   "p": "lab:derivedFrom",
+   "o": "lab:concept/lhopital-rule",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/infinity-over-infinity",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/lhopital-rule",
+   "anchor": "#toc",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/lhopital-rule",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/loss-function",
+   "anchor": "#three",
+   "confidence": "low"
+  }
+ ]
+}

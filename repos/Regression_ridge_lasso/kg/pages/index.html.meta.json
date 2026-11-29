@@ -1,0 +1,32 @@
+{
+ "title": "릿지와 라쏘 · 목차",
+ "number": "01",
+ "series": "릿지와 라쏘 · 목차",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/overfitting",
+  "lab:concept/regularization",
+  "lab:concept/cross-validation",
+  "lab:concept/dashboards"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/Regression_ridge_lasso/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 릿지와 라쏘 · 목차. 릿지와 라쏘 · 목차, v1.1."
+}

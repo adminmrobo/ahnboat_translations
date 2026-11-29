@@ -1,0 +1,255 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "practice-room"
+   },
+   "page": "practice/index",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가상 사업장에서 일의 단계마다 라이브러리를 직접 골라 보며 선택 감각을 익히는 연습 공간이다."
+   }
+  },
+  {
+   "id": "lab:term/library",
+   "type": "Term",
+   "label": {
+    "ko": "라이브러리",
+    "en": "library"
+   },
+   "page": "practice/index",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "일의 각 단계에서 고르게 되는 파이썬 도구 묶음이다."
+   }
+  },
+  {
+   "id": "lab:concept/tool",
+   "type": "Concept",
+   "label": {
+    "ko": "도구",
+    "en": "tool"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사업장의 일을 해결하기 위해 고르는 수단으로, 가장 유명한 것이 아니라 사정에 맞는 것이 좋다."
+   }
+  },
+  {
+   "id": "lab:concept/data",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터",
+    "en": "data"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "도구 선택의 사정을 이루는 조건의 하나로, 그 크기를 함께 따져야 한다."
+   }
+  },
+  {
+   "id": "lab:metric/cost",
+   "type": "Metric",
+   "label": {
+    "ko": "비용",
+    "en": "cost"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "실제 프로젝트에서 팀의 경험, 보안 규정과 함께 도구를 고를 때 따지는 기준이다."
+   }
+  },
+  {
+   "id": "lab:term/score-function",
+   "type": "Term",
+   "label": {
+    "ko": "점수",
+    "en": "score"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "적합도·줄 수 등으로 도구 선택의 결과를 보여 주는 교육용 예시값이다."
+   }
+  },
+  {
+   "id": "lab:concept/site-conditions",
+   "type": "Concept",
+   "label": {
+    "ko": "사업장 사정",
+    "en": "site-conditions"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "데이터 크기, 실행 환경, 화면 필요 여부처럼 내가 바꿀 수 없는 조건이다."
+   }
+  },
+  {
+   "id": "lab:concept/selection-criteria",
+   "type": "Concept",
+   "label": {
+    "ko": "도구 선택 기준",
+    "en": "tool-selection-criteria"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "설치가 적고, 관리가 살아 있고, 할 일과 크기가 맞는 도구를 고르는 기준이다."
+   }
+  },
+  {
+   "id": "lab:method/ai-recommendation-check",
+   "type": "Method",
+   "label": {
+    "ko": "AI 추천 따져 보기",
+    "en": "verify-ai-recommendation"
+   },
+   "page": "practice/index",
+   "anchor": "#scene",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "AI에게 사정을 함께 알려 주고, 받은 답을 선택 기준으로 다시 따져 보는 방법이다."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/selection-criteria",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/library",
+   "p": "lab:partOf",
+   "o": "lab:concept/tool",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/site-conditions",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/selection-criteria",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data",
+   "p": "lab:partOf",
+   "o": "lab:concept/site-conditions",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/cost",
+   "p": "lab:partOf",
+   "o": "lab:concept/selection-criteria",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/selection-criteria",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/ai-recommendation-check",
+   "anchor": "#scene",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/score-function",
+   "p": "lab:evaluatedBy",
+   "o": "lab:concept/tool",
+   "anchor": "#scene",
+   "confidence": "low"
+  }
+ ]
+}

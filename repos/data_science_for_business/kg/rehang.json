@@ -1,0 +1,594 @@
+{
+ "version": "1.0",
+ "made": "2026-11-24",
+ "via": "rehang-2026-11-24",
+ "domains": [
+  "biz",
+  "ml",
+  "stats"
+ ],
+ "note": "분야 뼈대 주제에 다시 걸기(ai-lab-retrofit 15장). links는 자동 후보이며 틀린 줄은 지우면 된다. 빌드 스크립트가 있는 저장소는 빌드 끝에 rehang.apply_overlay()가 이 파일을 적용한다.",
+ "topics": {
+  "lab:topic/ab-testing": {
+   "ko": "A/B 테스트",
+   "en": "A/B testing",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/arima": {
+   "ko": "ARIMA",
+   "en": "ARIMA",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/autocorrelation": {
+   "ko": "자기상관",
+   "en": "Autocorrelation",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/chart-selection": {
+   "ko": "차트 고르기",
+   "en": "Choosing charts",
+   "domain": [
+    "data"
+   ],
+   "level": 1
+  },
+  "lab:topic/confounding": {
+   "ko": "교란",
+   "en": "Confounding",
+   "domain": [
+    "stats"
+   ],
+   "level": 4
+  },
+  "lab:topic/confusion-matrix": {
+   "ko": "혼동 행렬",
+   "en": "Confusion matrix",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/cross-validation": {
+   "ko": "교차검증",
+   "en": "Cross-validation",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/data-cleaning": {
+   "ko": "데이터 정제·결측치",
+   "en": "Data cleaning and missing values",
+   "domain": [
+    "data"
+   ],
+   "level": 2
+  },
+  "lab:topic/data-driven-management": {
+   "ko": "데이터 기반 경영",
+   "en": "Data-driven management",
+   "domain": [
+    "biz"
+   ],
+   "level": 3
+  },
+  "lab:topic/data-splitting": {
+   "ko": "훈련·검증·시험 분리",
+   "en": "Train/validation/test split",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 1
+  },
+  "lab:topic/decision-tree": {
+   "ko": "결정 트리",
+   "en": "Decision tree",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/deduction-induction-abduction": {
+   "ko": "연역·귀납·가추",
+   "en": "Deduction, induction and abduction",
+   "domain": [
+    "logic"
+   ],
+   "level": 2
+  },
+  "lab:topic/etl-elt": {
+   "ko": "ETL·ELT",
+   "en": "ETL and ELT",
+   "domain": [
+    "data"
+   ],
+   "level": 2
+  },
+  "lab:topic/feature-engineering": {
+   "ko": "특징 공학",
+   "en": "Feature engineering",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 1
+  },
+  "lab:topic/glm-logistic": {
+   "ko": "로지스틱 회귀(GLM)",
+   "en": "Logistic regression (GLM)",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/heuristics-biases": {
+   "ko": "휴리스틱과 편향",
+   "en": "Heuristics and biases",
+   "domain": [
+    "econ"
+   ],
+   "level": 3
+  },
+  "lab:topic/information-systems": {
+   "ko": "정보 시스템",
+   "en": "Information systems",
+   "domain": [
+    "biz"
+   ],
+   "level": 3
+  },
+  "lab:topic/interpretability": {
+   "ko": "설명 가능성·해석",
+   "en": "Interpretability",
+   "domain": [
+    "ai",
+    "crime"
+   ],
+   "level": 4
+  },
+  "lab:topic/knn": {
+   "ko": "k-최근접 이웃",
+   "en": "k-nearest neighbors",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/linear-regression": {
+   "ko": "선형 회귀",
+   "en": "Linear regression",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/mlp": {
+   "ko": "다층 퍼셉트론",
+   "en": "Multilayer perceptron",
+   "domain": [
+    "ai",
+    "dl"
+   ],
+   "level": 2
+  },
+  "lab:topic/precision-recall": {
+   "ko": "정밀도·재현율",
+   "en": "Precision and recall",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/privacy": {
+   "ko": "프라이버시",
+   "en": "Privacy",
+   "domain": [
+    "ai",
+    "crime"
+   ],
+   "level": 4
+  },
+  "lab:topic/randomization": {
+   "ko": "무작위화",
+   "en": "Randomization",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/reproducibility": {
+   "ko": "재현성",
+   "en": "Reproducibility",
+   "domain": [
+    "ai"
+   ],
+   "level": 4
+  },
+  "lab:topic/roc-auc": {
+   "ko": "ROC·AUC",
+   "en": "ROC and AUC",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/sample-size": {
+   "ko": "표본 크기 정하기",
+   "en": "Sample size determination",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/sampling-design": {
+   "ko": "표본 설계",
+   "en": "Sampling design",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/sampling-distribution-mean": {
+   "ko": "표본평균의 분포",
+   "en": "Sampling distribution of the mean",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/simpsons-paradox": {
+   "ko": "심슨의 역설",
+   "en": "Simpson's paradox",
+   "domain": [
+    "stats"
+   ],
+   "level": 2
+  },
+  "lab:topic/stationarity": {
+   "ko": "정상성",
+   "en": "Stationarity",
+   "domain": [
+    "stats"
+   ],
+   "level": 3
+  },
+  "lab:topic/supervised-learning": {
+   "ko": "지도 학습",
+   "en": "Supervised learning",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 1
+  },
+  "lab:topic/svm": {
+   "ko": "서포트 벡터 머신",
+   "en": "Support vector machine",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/time-series": {
+   "ko": "시계열 예측",
+   "en": "Time-series forecasting",
+   "domain": [
+    "ai",
+    "dl"
+   ],
+   "level": 3
+  },
+  "lab:topic/unsupervised-learning": {
+   "ko": "비지도 학습 개념",
+   "en": "Unsupervised learning (concept)",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 1
+  },
+  "lab:topic/value-based-pricing": {
+   "ko": "가치 기반 가격",
+   "en": "Value-based pricing",
+   "domain": [
+    "biz"
+   ],
+   "level": 2
+  }
+ },
+ "links": {
+  "lab:concept/autocorrelation": {
+   "topic": "lab:topic/autocorrelation",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "자기상관(ACF·PACF)"
+  },
+  "lab:concept/big-data-5v": {
+   "topic": "lab:topic/data-driven-management",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "빅데이터 3V·5V"
+  },
+  "lab:concept/business-data-science": {
+   "topic": "lab:topic/data-driven-management",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "비즈니스 데이터 과학"
+  },
+  "lab:concept/confirmation-bias": {
+   "topic": "lab:topic/heuristics-biases",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "확증 편향"
+  },
+  "lab:concept/confounder": {
+   "topic": "lab:topic/confounding",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "교란 변수"
+  },
+  "lab:concept/confusion-matrix": {
+   "topic": "lab:topic/confusion-matrix",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "혼동행렬"
+  },
+  "lab:concept/correlation-vs-causation": {
+   "topic": "lab:topic/confounding",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "상관과 인과"
+  },
+  "lab:concept/data-collection-method": {
+   "topic": "lab:topic/etl-elt",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "데이터 수집 방법"
+  },
+  "lab:concept/data-governance": {
+   "topic": "lab:topic/information-systems",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "데이터 거버넌스"
+  },
+  "lab:concept/data-lake": {
+   "topic": "lab:topic/etl-elt",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "데이터 레이크"
+  },
+  "lab:concept/data-quality-3": {
+   "topic": "lab:topic/data-cleaning",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "데이터 품질(정확성·완전성·일관성)"
+  },
+  "lab:concept/data-storytelling": {
+   "topic": "lab:topic/chart-selection",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "데이터 시각화와 스토리텔링"
+  },
+  "lab:concept/data-warehouse": {
+   "topic": "lab:topic/etl-elt",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "데이터 웨어하우스"
+  },
+  "lab:concept/deductive": {
+   "topic": "lab:topic/deduction-induction-abduction",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "전통적 분석(연역)"
+  },
+  "lab:concept/dynamic-pricing": {
+   "topic": "lab:topic/value-based-pricing",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "동적 요금"
+  },
+  "lab:concept/feature-engineering": {
+   "topic": "lab:topic/feature-engineering",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "특성공학(PolynomialFeatures)"
+  },
+  "lab:concept/inductive": {
+   "topic": "lab:topic/deduction-induction-abduction",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "데이터 과학(귀납)"
+  },
+  "lab:concept/interpretability": {
+   "topic": "lab:topic/interpretability",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "해석 가능성"
+  },
+  "lab:concept/privacy": {
+   "topic": "lab:topic/privacy",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "프라이버시·윤리 문제"
+  },
+  "lab:concept/random-assignment": {
+   "topic": "lab:topic/randomization",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "무작위 할당"
+  },
+  "lab:concept/recommender": {
+   "topic": "lab:topic/data-driven-management",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "개인화 추천 시스템"
+  },
+  "lab:concept/reproducibility": {
+   "topic": "lab:topic/reproducibility",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "재현성"
+  },
+  "lab:concept/sample-size": {
+   "topic": "lab:topic/sample-size",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "표본 크기"
+  },
+  "lab:concept/standard-error": {
+   "topic": "lab:topic/sampling-distribution-mean",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "표준오차"
+  },
+  "lab:concept/stationarity": {
+   "topic": "lab:topic/stationarity",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "정상성"
+  },
+  "lab:concept/supervised": {
+   "topic": "lab:topic/supervised-learning",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "지도 학습"
+  },
+  "lab:concept/survivorship-bias": {
+   "topic": "lab:topic/heuristics-biases",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "생존자 편향"
+  },
+  "lab:concept/unsupervised": {
+   "topic": "lab:topic/unsupervised-learning",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "비지도 학습"
+  },
+  "lab:method/ab-test": {
+   "topic": "lab:topic/ab-testing",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "A/B 테스트"
+  },
+  "lab:method/api": {
+   "topic": "lab:topic/etl-elt",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "Open API"
+  },
+  "lab:method/arima": {
+   "topic": "lab:topic/arima",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "AR·ARIMA"
+  },
+  "lab:method/cross-validation": {
+   "topic": "lab:topic/cross-validation",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "교차 검증(k겹)"
+  },
+  "lab:method/data-split": {
+   "topic": "lab:topic/data-splitting",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "훈련·검증·시험 분할"
+  },
+  "lab:method/decision-tree": {
+   "topic": "lab:topic/decision-tree",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "의사결정나무"
+  },
+  "lab:method/knn": {
+   "topic": "lab:topic/knn",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "KNN"
+  },
+  "lab:method/linear-regression": {
+   "topic": "lab:topic/linear-regression",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "선형 회귀(최소제곱)"
+  },
+  "lab:method/logistic-regression": {
+   "topic": "lab:topic/glm-logistic",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "로지스틱 회귀"
+  },
+  "lab:method/neural-network": {
+   "topic": "lab:topic/mlp",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "신경망(MLP)"
+  },
+  "lab:method/stratification": {
+   "topic": "lab:topic/simpsons-paradox",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "층별로 나눠 비교하기"
+  },
+  "lab:method/survey": {
+   "topic": "lab:topic/sampling-design",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "설문조사"
+  },
+  "lab:method/svm": {
+   "topic": "lab:topic/svm",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "SVM"
+  },
+  "lab:method/web-scraping": {
+   "topic": "lab:topic/etl-elt",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "웹 스크래핑·크롤링"
+  },
+  "lab:metric/precision-recall": {
+   "topic": "lab:topic/precision-recall",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "정밀도·재현율·F1"
+  },
+  "lab:metric/roc-auc": {
+   "topic": "lab:topic/roc-auc",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "ROC 곡선과 AUC"
+  },
+  "lab:task/decision-support": {
+   "topic": "lab:topic/data-driven-management",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "데이터 기반 경영 의사결정"
+  },
+  "lab:task/forecasting": {
+   "topic": "lab:topic/time-series",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "시계열 예측"
+  }
+ }
+}

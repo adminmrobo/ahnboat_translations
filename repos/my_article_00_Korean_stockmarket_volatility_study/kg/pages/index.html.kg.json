@@ -1,0 +1,565 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/volatility",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성",
+    "en": "volatility"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다."
+   }
+  },
+  {
+   "id": "lab:concept/volatility-decomposition",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성 분해",
+    "en": "Volatility decomposition"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/stock-market",
+   "type": "Concept",
+   "label": {
+    "ko": "주식시장",
+    "en": "Stock market"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/garch-m",
+   "type": "Method",
+   "label": {
+    "ko": "GARCH-M",
+    "en": "GARCH-in-mean"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "평균방정식에 조건부 분산을 넣어 시간가변적 위험 프리미엄을 측정하는 GARCH."
+   }
+  },
+  {
+   "id": "lab:concept/vkospi",
+   "type": "Concept",
+   "label": {
+    "ko": "VKOSPI",
+    "en": "vkospi"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "KOSPI200 옵션의 최근월·차근월 외가격 옵션으로 산출하는 한국의 변동성 지수. 2009년 4월 공시."
+   }
+  },
+  {
+   "id": "lab:concept/return-effect",
+   "type": "Concept",
+   "label": {
+    "ko": "수익률 효과",
+    "en": "return effect"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "시장 참여자의 시장에 대한 기대가 미래 수익률에 미치는 영향. 전기(t−1) 기대변수가 당기(t) 섹터 수익률에 주는 효과로 쟀다."
+   }
+  },
+  {
+   "id": "lab:concept/sector-index",
+   "type": "Concept",
+   "label": {
+    "ko": "섹터지수",
+    "en": "sector index"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "특정 업종 종목만 모아 만든 주가지수. KOSPI200 섹터지수는 KOSPI200 구성종목을 8개 업종으로 나눴다."
+   }
+  },
+  {
+   "id": "lab:concept/risk-premium",
+   "type": "Concept",
+   "label": {
+    "ko": "위험 프리미엄",
+    "en": "risk premium"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "흔들리는 보수를 받아들이게 하려고 더 줘야 하는 금액."
+   }
+  },
+  {
+   "id": "lab:method/garch",
+   "type": "Method",
+   "label": {
+    "ko": "GARCH 모형",
+    "en": "GARCH"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "오늘의 분산을 상수, 어제 충격 제곱, 어제 분산의 가중합으로 정하는 모형. Bollerslev(1986)."
+   }
+  },
+  {
+   "id": "lab:concept/descriptive-statistics",
+   "type": "Concept",
+   "label": {
+    "ko": "기초통계량",
+    "en": "descriptive statistics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "acct",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "자료의 모양을 몇 개의 숫자(평균, 표준편차, 왜도, 첨도 등)로 요약한 것."
+   }
+  },
+  {
+   "id": "lab:concept/volatility-clustering",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성 군집",
+    "en": "volatility clustering"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "큰 변동 뒤에 큰 변동이, 작은 변동 뒤에 작은 변동이 이어져 출렁임이 무리 지어 나타나는 현상."
+   }
+  },
+  {
+   "id": "lab:concept/correlation",
+   "type": "Concept",
+   "label": {
+    "ko": "상관",
+    "en": "Correlation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/time-series",
+   "type": "Concept",
+   "label": {
+    "ko": "시계열",
+    "en": "time series"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "시간 순서대로 쌓인 측정값."
+   }
+  },
+  {
+   "id": "lab:concept/risk-measurement",
+   "type": "Concept",
+   "label": {
+    "ko": "위험 측정",
+    "en": "Risk measurement"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/efficient-market-hypothesis",
+   "type": "Concept",
+   "label": {
+    "ko": "효율적 시장가설",
+    "en": "efficient market hypothesis"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가격이 이미 정보를 반영하고 있어서, 그 정보로는 남보다 더 벌 수 없다는 가설. 약형·준강형·강형으로 나뉜다."
+   }
+  },
+  {
+   "id": "lab:topic/volatility-models",
+   "type": "Topic",
+   "label": {
+    "ko": "변동성 모형(GARCH)",
+    "en": "Volatility models (GARCH)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/volatility-decomposition",
+   "type": "Topic",
+   "label": {
+    "ko": "변동성 분해",
+    "en": "Volatility decomposition"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/stock-market",
+   "type": "Topic",
+   "label": {
+    "ko": "주식시장",
+    "en": "Stock market"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/correlation",
+   "type": "Topic",
+   "label": {
+    "ko": "상관",
+    "en": "Correlation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/time-series",
+   "type": "Topic",
+   "label": {
+    "ko": "시계열 예측",
+    "en": "Time-series forecasting"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/risk-measurement",
+   "type": "Topic",
+   "label": {
+    "ko": "위험 측정",
+    "en": "Risk measurement"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/efficient-market-hypothesis",
+   "type": "Topic",
+   "label": {
+    "ko": "효율적 시장 가설(논쟁 표시)",
+    "en": "Efficient market hypothesis (contested)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/volatility",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-models",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/volatility-decomposition",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-decomposition",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/stock-market",
+   "p": "lab:broader",
+   "o": "lab:topic/stock-market",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/sector-index",
+   "p": "lab:broader",
+   "o": "lab:topic/stock-market",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/garch",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-models",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/volatility-clustering",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-models",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/correlation",
+   "p": "lab:broader",
+   "o": "lab:topic/correlation",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/time-series",
+   "p": "lab:broader",
+   "o": "lab:topic/time-series",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/risk-measurement",
+   "p": "lab:broader",
+   "o": "lab:topic/risk-measurement",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/efficient-market-hypothesis",
+   "p": "lab:broader",
+   "o": "lab:topic/efficient-market-hypothesis",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/garch",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/garch-m",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/risk-premium",
+   "p": "lab:partOf",
+   "o": "lab:method/garch-m",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/vkospi",
+   "p": "lab:evaluatedBy",
+   "o": "lab:concept/descriptive-statistics",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/efficient-market-hypothesis",
+   "p": "lab:evaluatedBy",
+   "o": "lab:concept/return-effect",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

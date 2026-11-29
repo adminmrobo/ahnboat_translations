@@ -1,0 +1,199 @@
+{
+ "version": "1.0",
+ "made": "2026-11-24",
+ "via": "rehang-2026-11-24",
+ "domains": [
+  "math",
+  "geom"
+ ],
+ "note": "분야 뼈대 주제에 다시 걸기(ai-lab-retrofit 15장). links는 자동 후보이며 틀린 줄은 지우면 된다. 빌드 스크립트가 있는 저장소는 빌드 끝에 rehang.apply_overlay()가 이 파일을 적용한다.",
+ "topics": {
+  "lab:topic/banach-space": {
+   "ko": "바나흐 공간",
+   "en": "Banach space",
+   "domain": [
+    "math"
+   ],
+   "level": 3
+  },
+  "lab:topic/hilbert-space": {
+   "ko": "힐베르트 공간",
+   "en": "Hilbert space",
+   "domain": [
+    "math"
+   ],
+   "level": 3
+  },
+  "lab:topic/inner-product-orthogonality": {
+   "ko": "내적과 직교",
+   "en": "Inner products and orthogonality",
+   "domain": [
+    "math"
+   ],
+   "level": 1
+  },
+  "lab:topic/matrix-decompositions": {
+   "ko": "행렬 분해(SVD 등)",
+   "en": "Matrix decompositions (SVD etc.)",
+   "domain": [
+    "math"
+   ],
+   "level": 1
+  },
+  "lab:topic/normed-spaces": {
+   "ko": "노름공간과 거리",
+   "en": "Normed spaces and metrics",
+   "domain": [
+    "math"
+   ],
+   "level": 3
+  },
+  "lab:topic/projections": {
+   "ko": "사영",
+   "en": "Projections",
+   "domain": [
+    "geom"
+   ],
+   "level": 1
+  },
+  "lab:topic/sequences-limits": {
+   "ko": "수열과 극한",
+   "en": "Sequences and limits",
+   "domain": [
+    "math"
+   ],
+   "level": 2
+  },
+  "lab:topic/series-convergence": {
+   "ko": "급수와 수렴",
+   "en": "Series and convergence",
+   "domain": [
+    "math"
+   ],
+   "level": 2
+  },
+  "lab:topic/svm": {
+   "ko": "서포트 벡터 머신",
+   "en": "Support vector machine",
+   "domain": [
+    "ai",
+    "ml"
+   ],
+   "level": 2
+  },
+  "lab:topic/vector-spaces": {
+   "ko": "벡터공간",
+   "en": "Vector spaces",
+   "domain": [
+    "math"
+   ],
+   "level": 1
+  }
+ },
+ "links": {
+  "lab:concept/cauchy-sequence": {
+   "topic": "lab:topic/sequences-limits",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "코시 수열"
+  },
+  "lab:concept/completeness": {
+   "topic": "lab:topic/banach-space",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "빈틈 없음(완비성)"
+  },
+  "lab:concept/fourier-series": {
+   "topic": "lab:topic/series-convergence",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "물결 조각(푸리에 급수)"
+  },
+  "lab:concept/function-inner-product": {
+   "topic": "lab:topic/inner-product-orthogonality",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "곡선의 겹침 점수"
+  },
+  "lab:concept/hilbert-basis": {
+   "topic": "lab:topic/hilbert-space",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "곡선 방의 자 세트(힐베르트 기저)"
+  },
+  "lab:concept/hilbert-projection": {
+   "topic": "lab:topic/projections",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "끝없는 방의 그림자"
+  },
+  "lab:concept/hilbert-space": {
+   "topic": "lab:topic/hilbert-space",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "힐베르트 공간"
+  },
+  "lab:concept/inner-product-space": {
+   "topic": "lab:topic/inner-product-orthogonality",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "내적 공간"
+  },
+  "lab:concept/kernel-method": {
+   "topic": "lab:topic/svm",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "커널 방(RKHS)"
+  },
+  "lab:concept/l2-function": {
+   "topic": "lab:topic/hilbert-space",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "곡선 방 L²"
+  },
+  "lab:concept/l2-sequence": {
+   "topic": "lab:topic/hilbert-space",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "끝없는 목록 방 ℓ²"
+  },
+  "lab:concept/norm": {
+   "topic": "lab:topic/normed-spaces",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "길이(노름)"
+  },
+  "lab:concept/orthogonality": {
+   "topic": "lab:topic/inner-product-orthogonality",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "직각(직교)"
+  },
+  "lab:concept/parseval": {
+   "topic": "lab:topic/hilbert-space",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "피타고라스의 확장(파스발 항등식)"
+  },
+  "lab:concept/vector-space": {
+   "topic": "lab:topic/vector-spaces",
+   "score": 3,
+   "why": "이름 같음",
+   "ko": "벡터 공간"
+  },
+  "lab:method/compression": {
+   "topic": "lab:topic/matrix-decompositions",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "큰 조각만 남기기(압축)"
+  }
+ },
+ "retag": {
+  "from": [
+   "ai"
+  ],
+  "to": [
+   "math"
+  ]
+ }
+}

@@ -1,0 +1,611 @@
+{
+ "version": "1.0",
+ "page": "workbook",
+ "nodes": [
+  {
+   "id": "lab:concept/pdf",
+   "type": "Concept",
+   "label": {
+    "ko": "확률밀도함수",
+    "en": "PDF"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/phishing",
+   "type": "Concept",
+   "label": {
+    "ko": "피싱",
+    "en": "Phishing"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/deepfake",
+   "type": "Concept",
+   "label": {
+    "ko": "딥페이크",
+    "en": "Deepfake"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "딥러닝으로 만든 합성 영상·음성"
+   }
+  },
+  {
+   "id": "lab:concept/economics-of-crime",
+   "type": "Concept",
+   "label": {
+    "ko": "범죄경제학",
+    "en": "Economics of crime"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범죄를 비용과 편익의 선택으로 분석하는 경제학"
+   }
+  },
+  {
+   "id": "lab:concept/social-engineering",
+   "type": "Concept",
+   "label": {
+    "ko": "사회공학",
+    "en": "Social engineering"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "기술 대신 사람의 심리를 공격하는 기법"
+   }
+  },
+  {
+   "id": "lab:concept/ai-surveillance",
+   "type": "Concept",
+   "label": {
+    "ko": "AI 감시",
+    "en": "AI surveillance"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/externality",
+   "type": "Concept",
+   "label": {
+    "ko": "외부성",
+    "en": "Externality"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래에 참여하지 않은 제3자에게 미치는 이익·피해"
+   }
+  },
+  {
+   "id": "lab:concept/resilience",
+   "type": "Concept",
+   "label": {
+    "ko": "회복력",
+    "en": "Resilience"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "피해를 빨리 알아차리고 줄이고 되살리는 능력"
+   }
+  },
+  {
+   "id": "lab:concept/arrest-probability",
+   "type": "Concept",
+   "label": {
+    "ko": "검거 확률 p",
+    "en": "Probability of apprehension p"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ",
+    "ai",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/expected-utility-crime",
+   "type": "Concept",
+   "label": {
+    "ko": "기대이익",
+    "en": "Expected gain from crime"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime",
+    "econ",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "확률을 곱해 평균적으로 남는 이익"
+   }
+  },
+  {
+   "id": "lab:concept/conversational-automated-crime",
+   "type": "Concept",
+   "label": {
+    "ko": "대화형 자동범죄",
+    "en": "Conversational automated crime"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI가 사람처럼 대화하며 수행하는 범죄"
+   }
+  },
+  {
+   "id": "lab:concept/deepfake-sexual-abuse-material",
+   "type": "Concept",
+   "label": {
+    "ko": "딥페이크 성착취물",
+    "en": "Deepfake sexual abuse material"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "합성 성적 영상물 범죄"
+   }
+  },
+  {
+   "id": "lab:theory/becker-model",
+   "type": "Theory",
+   "label": {
+    "ko": "베커 모형",
+    "en": "Becker model of crime"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "기대효용으로 범죄 선택을 설명하는 모형(1968)"
+   }
+  },
+  {
+   "id": "lab:concept/impersonation",
+   "type": "Concept",
+   "label": {
+    "ko": "사칭",
+    "en": "Impersonation"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/continuous-distributions",
+   "type": "Topic",
+   "label": {
+    "ko": "연속분포",
+    "en": "Continuous distributions"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/phishing",
+   "type": "Topic",
+   "label": {
+    "ko": "피싱",
+    "en": "Phishing"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deepfake-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "딥페이크 범죄",
+    "en": "Deepfake crime"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/expected-utility-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "범죄의 기대효용(베커 모형)",
+    "en": "Expected utility of crime (Becker model)"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/impersonation",
+   "type": "Topic",
+   "label": {
+    "ko": "사칭",
+    "en": "Impersonation"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ai-surveillance",
+   "type": "Topic",
+   "label": {
+    "ko": "AI 감시",
+    "en": "AI surveillance"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/externality",
+   "type": "Topic",
+   "label": {
+    "ko": "외부효과",
+    "en": "Externality"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/resilience",
+   "type": "Topic",
+   "label": {
+    "ko": "회복력",
+    "en": "Resilience"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/probability-statistics",
+   "type": "Topic",
+   "label": {
+    "ko": "확률·통계",
+    "en": "Probability and statistics"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ai-crime-features",
+   "type": "Topic",
+   "label": {
+    "ko": "AI 범죄의 특징",
+    "en": "Distinctive features of AI crime"
+   },
+   "page": "workbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/pdf",
+   "p": "lab:broader",
+   "o": "lab:topic/continuous-distributions",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/phishing",
+   "p": "lab:broader",
+   "o": "lab:topic/phishing",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/deepfake",
+   "p": "lab:broader",
+   "o": "lab:topic/deepfake-crime",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/economics-of-crime",
+   "p": "lab:broader",
+   "o": "lab:topic/expected-utility-crime",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/social-engineering",
+   "p": "lab:broader",
+   "o": "lab:topic/impersonation",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ai-surveillance",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-surveillance",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/externality",
+   "p": "lab:broader",
+   "o": "lab:topic/externality",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/resilience",
+   "p": "lab:broader",
+   "o": "lab:topic/resilience",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/arrest-probability",
+   "p": "lab:broader",
+   "o": "lab:topic/probability-statistics",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/expected-utility-crime",
+   "p": "lab:broader",
+   "o": "lab:topic/expected-utility-crime",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/conversational-automated-crime",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-crime-features",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/deepfake-sexual-abuse-material",
+   "p": "lab:broader",
+   "o": "lab:topic/deepfake-crime",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:theory/becker-model",
+   "p": "lab:broader",
+   "o": "lab:topic/expected-utility-crime",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/impersonation",
+   "p": "lab:broader",
+   "o": "lab:topic/impersonation",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/expected-utility-crime",
+   "p": "lab:partOf",
+   "o": "lab:concept/economics-of-crime",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/deepfake-sexual-abuse-material",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/conversational-automated-crime",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/arrest-probability",
+   "p": "lab:partOf",
+   "o": "lab:concept/expected-utility-crime",
+   "anchor": "#kg",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

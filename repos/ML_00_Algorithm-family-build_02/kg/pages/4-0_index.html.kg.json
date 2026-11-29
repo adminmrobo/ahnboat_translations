@@ -1,0 +1,598 @@
+{
+ "version": "1.0",
+ "page": "4-0_index",
+ "nodes": [
+  {
+   "id": "lab:framework/algorithm-family-tree",
+   "type": "Framework",
+   "label": {
+    "ko": "알고리즘 패밀리 조직도",
+    "en": "Algorithm Family Tree"
+   },
+   "page": "4-0_index",
+   "anchor": "#parts",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "인공지능 알고리즘을 가문·파·알고리즘의 관계로 묶어 보여 주는 조직도 형태의 구조이다."
+   }
+  },
+  {
+   "id": "lab:concept/supervised-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised Learning"
+   },
+   "page": "4-0_index",
+   "anchor": "#parts",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "세 부가 따라가는 순서(전체 → 지도 → 비지도 → 강화 → 앙상블)에서 두 번째로 다루는 가문이다."
+   }
+  },
+  {
+   "id": "lab:concept/unsupervised-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "비지도 학습",
+    "en": "Unsupervised Learning"
+   },
+   "page": "4-0_index",
+   "anchor": "#parts",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "세 부가 따라가는 순서에서 세 번째로 다루는 가문이다."
+   }
+  },
+  {
+   "id": "lab:method/reinforcement-learning",
+   "type": "Method",
+   "label": {
+    "ko": "강화학습",
+    "en": "Reinforcement Learning"
+   },
+   "page": "4-0_index",
+   "anchor": "#parts",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "세 부가 따라가는 순서에서 네 번째로 다루는 가문이며, 부록에서는 환경 나누기를 통해 평가를 다룬다."
+   }
+  },
+  {
+   "id": "lab:method/ensemble",
+   "type": "Method",
+   "label": {
+    "ko": "앙상블",
+    "en": "Ensemble"
+   },
+   "page": "4-0_index",
+   "anchor": "#parts",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "세 부가 따라가는 순서에서 마지막으로 다루는 연합 가문이다."
+   }
+  },
+  {
+   "id": "lab:method/data-splitting",
+   "type": "Method",
+   "label": {
+    "ko": "훈련·검증·시험 나누기",
+    "en": "Train/Validation/Test Split"
+   },
+   "page": "4-0_index",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "담판의 정확도와 점수가 어떤 데이터와 절차로 나왔는지 믿을 수 있도록 데이터를 훈련·검증·시험으로 나누는 것이다."
+   }
+  },
+  {
+   "id": "lab:method/cross-validation",
+   "type": "Method",
+   "label": {
+    "ko": "교차 검증",
+    "en": "Cross-Validation"
+   },
+   "page": "4-0_index",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "데이터를 나누어 번갈아 검증하며 결과를 믿을 수 있는지 확인하는 평가 절차이다."
+   }
+  },
+  {
+   "id": "lab:metric/cluster-metrics",
+   "type": "Metric",
+   "label": {
+    "ko": "군집 지표",
+    "en": "Clustering Metrics"
+   },
+   "page": "4-0_index",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "군집화 결과가 얼마나 좋은지 직접 재 보는 데 쓰는 지표이다."
+   }
+  },
+  {
+   "id": "lab:metric/accuracy",
+   "type": "Metric",
+   "label": {
+    "ko": "정확도",
+    "en": "Accuracy"
+   },
+   "page": "4-0_index",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "담판 결과를 판정하는 숫자로, 어떤 데이터와 절차로 나왔는지 함께 확인해야 하는 평가 값이다."
+   }
+  },
+  {
+   "id": "lab:concept/showdown-comparison",
+   "type": "Concept",
+   "label": {
+    "ko": "담판(방법 비교 실험)",
+    "en": "Showdown (Method Comparison)"
+   },
+   "page": "4-0_index",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "구역마다 두 세력이 같은 문제에 서로 다른 방법을 골라 겨루고, 승패는 브라우저가 계산한 숫자로 가려지는 비교 실험이다."
+   }
+  },
+  {
+   "id": "lab:concept/condition-change",
+   "type": "Concept",
+   "label": {
+    "ko": "조건 바꾸기",
+    "en": "Changing Conditions"
+   },
+   "page": "4-0_index",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "데이터 조건을 바꾸면 담판의 승패가 뒤집힐 수 있음을 보여 주는 장치이다."
+   }
+  },
+  {
+   "id": "lab:term/prompt",
+   "type": "Term",
+   "label": {
+    "ko": "프롬프트",
+    "en": "Prompt"
+   },
+   "page": "4-0_index",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "각 편 끝에 제공되는 AI 응용용 입력문으로, 학습한 내용을 AI에 적용해 볼 수 있게 한다."
+   }
+  },
+  {
+   "id": "lab:term/google-colab",
+   "type": "Term",
+   "label": {
+    "ko": "Colab",
+    "en": "Google Colab"
+   },
+   "page": "4-0_index",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "각 편 끝에서 그 편의 담판을 그대로 재현하는 코드를 직접 돌려 볼 수 있는 실행 환경이다."
+   }
+  },
+  {
+   "id": "lab:topic/ablation",
+   "type": "Topic",
+   "label": {
+    "ko": "절제 실험",
+    "en": "Ablation study"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/clustering",
+   "type": "Topic",
+   "label": {
+    "ko": "군집화",
+    "en": "Clustering"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/distribution-shift",
+   "type": "Topic",
+   "label": {
+    "ko": "분포 이동",
+    "en": "Distribution shift"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/reward",
+   "type": "Topic",
+   "label": {
+    "ko": "보상",
+    "en": "Reward"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/rule-vs-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "규칙 기반 vs 학습 기반",
+    "en": "Rule-based vs learned systems"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/stacking",
+   "type": "Topic",
+   "label": {
+    "ko": "스태킹",
+    "en": "Stacking"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/unsupervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "비지도 학습 개념",
+    "en": "Unsupervised learning (concept)"
+   },
+   "page": "4-0_index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:framework/algorithm-family-tree",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#parts",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/supervised-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#parts",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/unsupervised-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/unsupervised-learning",
+   "anchor": "#parts",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/reinforcement-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/reward",
+   "anchor": "#parts",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/ensemble",
+   "p": "lab:broader",
+   "o": "lab:topic/stacking",
+   "anchor": "#parts",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/data-splitting",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/cross-validation",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/cluster-metrics",
+   "p": "lab:broader",
+   "o": "lab:topic/clustering",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/accuracy",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/showdown-comparison",
+   "p": "lab:broader",
+   "o": "lab:topic/ablation",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/condition-change",
+   "p": "lab:broader",
+   "o": "lab:topic/distribution-shift",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/google-colab",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/data-splitting",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/cross-validation",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/data-splitting",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:metric/accuracy",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/showdown-comparison",
+   "p": "lab:measuredBy",
+   "o": "lab:metric/accuracy",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/cluster-metrics",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/unsupervised-learning",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/supervised-learning",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/unsupervised-learning",
+   "anchor": "#parts",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/ensemble",
+   "p": "lab:partOf",
+   "o": "lab:framework/algorithm-family-tree",
+   "anchor": "#parts",
+   "confidence": "low"
+  }
+ ]
+}

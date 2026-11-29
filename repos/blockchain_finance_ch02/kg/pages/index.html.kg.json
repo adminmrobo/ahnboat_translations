@@ -1,0 +1,367 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/block",
+   "type": "Concept",
+   "label": {
+    "ko": "블록",
+    "en": "block"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 기록을 묶어 저장하는 단위. 자기 데이터와 이전 블록의 해시를 함께 담는다."
+   }
+  },
+  {
+   "id": "lab:concept/hash-function",
+   "type": "Concept",
+   "label": {
+    "ko": "해시",
+    "en": "hash"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "임의 길이의 데이터를 고정 길이 문자열로 바꾸는 단방향 함수의 결과. 입력이 조금만 바뀌어도 전혀 다른 값이 나온다."
+   }
+  },
+  {
+   "id": "lab:concept/blockchain",
+   "type": "Concept",
+   "label": {
+    "ko": "블록체인",
+    "en": "blockchain"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 기록을 블록 단위로 묶어 사슬처럼 이은 분산원장. 모든 참여자가 함께 저장·검증한다."
+   }
+  },
+  {
+   "id": "lab:concept/mining",
+   "type": "Concept",
+   "label": {
+    "ko": "채굴",
+    "en": "mining"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "새 블록을 만들고 검증하는 계산 작업. 먼저 성공한 채굴자가 보상으로 비트코인을 받는다."
+   }
+  },
+  {
+   "id": "lab:concept/ledger",
+   "type": "Concept",
+   "label": {
+    "ko": "장부",
+    "en": "ledger"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래가 언제, 누구에서 누구에게, 얼마였는지 적어 두는 기록."
+   }
+  },
+  {
+   "id": "lab:method/database",
+   "type": "Method",
+   "label": {
+    "ko": "데이터베이스",
+    "en": "database"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "대량의 데이터를 중앙 시스템에서 효율적으로 저장·검색·수정하도록 관리하는 체계."
+   }
+  },
+  {
+   "id": "lab:term/sha-256",
+   "type": "Term",
+   "label": {
+    "ko": "SHA-256",
+    "en": "SHA-256"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "비트코인이 쓰는 해시 함수. 결과는 256비트(16진수 64자)."
+   }
+  },
+  {
+   "id": "lab:concept/dashboards",
+   "type": "Concept",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "dl",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:term/white-paper",
+   "type": "Term",
+   "label": {
+    "ko": "백서",
+    "en": "white paper"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "여기서는 사토시 나카모토의 논문 'Bitcoin: A Peer-to-Peer Electronic Cash System'을 가리킨다."
+   }
+  },
+  {
+   "id": "lab:topic/blockchain-consensus",
+   "type": "Topic",
+   "label": {
+    "ko": "합의 알고리즘",
+    "en": "Consensus algorithms"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ledger-evolution",
+   "type": "Topic",
+   "label": {
+    "ko": "장부의 진화",
+    "en": "Evolution of ledgers"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/relational-model",
+   "type": "Topic",
+   "label": {
+    "ko": "관계 모형",
+    "en": "Relational model"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dashboards",
+   "type": "Topic",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/bitcoin",
+   "type": "Topic",
+   "label": {
+    "ko": "비트코인",
+    "en": "Bitcoin"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/block",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/hash-function",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/blockchain",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mining",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ledger",
+   "p": "lab:broader",
+   "o": "lab:topic/ledger-evolution",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/database",
+   "p": "lab:broader",
+   "o": "lab:topic/relational-model",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/sha-256",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/dashboards",
+   "p": "lab:broader",
+   "o": "lab:topic/dashboards",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/white-paper",
+   "p": "lab:broader",
+   "o": "lab:topic/bitcoin",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/block",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/hash-function",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

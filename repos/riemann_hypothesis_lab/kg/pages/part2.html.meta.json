@@ -1,0 +1,33 @@
+{
+ "title": "2부 · 주판봇의 증명 나무 — Lean은 증명을 어떻게 검사하나",
+ "number": "01",
+ "series": "하루의 첫 브리핑 — 주판봇은 왜 리만 가설을 못 풀었나",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/top-statement",
+  "lab:concept/borrowed-theorem",
+  "lab:concept/mathlib",
+  "lab:method/lean-checker",
+  "lab:term/sorry-placeholder"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/riemann_hypothesis_lab/part2.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 하루의 첫 브리핑 — 주판봇은 왜 리만 가설을 못 풀었나."
+}

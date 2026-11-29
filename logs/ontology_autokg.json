@@ -1,0 +1,875 @@
+{
+ "machine_learning_in_3d": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ML_00_Algorithm-family-build_01": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ML_00_Algorithm-family-build_02": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ML_00_Algorithm-family-build_03": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "Fish_Market_Data_Machine_Learning": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "fish_market_learning_epoch_etc": {
+  "pages": 1,
+  "concepts": 10,
+  "edges": 16,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "AI_Model_Review_Fruit_fly_special": {
+  "pages": 2,
+  "concepts": 18,
+  "edges": 18,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "neuralink_animal_brain_ai": {
+  "pages": 1,
+  "concepts": 3,
+  "edges": 3,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "neuron_reaction": {
+  "pages": 2,
+  "concepts": 10,
+  "edges": 14,
+  "modified": 2,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "neural_network_atlas": {
+  "pages": 1,
+  "concepts": 6,
+  "edges": 6,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai_in_3d": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "what_is_tensor": {
+  "pages": 1,
+  "concepts": 12,
+  "edges": 11,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai_rendering": {
+  "pages": 3,
+  "concepts": 12,
+  "edges": 13,
+  "modified": 3,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "AI_image_classification": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "cnn_face_game_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai_text_read_ability": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "llm_memory_trilogy": {
+  "pages": 1,
+  "concepts": 6,
+  "edges": 7,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "LLM_evaluation": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "rulebase_to_agent": {
+  "pages": 1,
+  "concepts": 12,
+  "edges": 17,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "inference_engineering_study": {
+  "pages": 1,
+  "concepts": 7,
+  "edges": 7,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "my_article_04_adversarial_finance_attack": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "my_article_06_AI_effect_to_labor_demand": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "my_article_08_poll_reweighting_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "my_article_02_crypto_predict_model_analytics": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "my_article_07_media_blockchain": {
+  "pages": 1,
+  "concepts": 10,
+  "edges": 11,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "my_article_00_Korean_stockmarket_volatility_study": {
+  "pages": 4,
+  "concepts": 51,
+  "edges": 56,
+  "modified": 4,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "insurtech__case_regreesion_model_01": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "blockchain_finance_ch01": {
+  "pages": 1,
+  "concepts": 7,
+  "edges": 7,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "blockchain_finance_ch02": {
+  "pages": 1,
+  "concepts": 9,
+  "edges": 10,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "blockchain_finance_ch03": {
+  "pages": 1,
+  "concepts": 14,
+  "edges": 18,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "valuation_without_revenue": {
+  "pages": 1,
+  "concepts": 12,
+  "edges": 15,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "learn-python-by-doing_Korean": {
+  "pages": 9,
+  "concepts": 27,
+  "edges": 27,
+  "modified": 9,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "timeseries-trilogy": {
+  "pages": 2,
+  "concepts": 28,
+  "edges": 32,
+  "modified": 2,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "probability_distribution_dictionary": {
+  "pages": 1,
+  "concepts": 4,
+  "edges": 4,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "database_01of04": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "data_science_for_business": {
+  "pages": 3,
+  "concepts": 28,
+  "edges": 28,
+  "modified": 3,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "generative-ai-prompt-strategy": {
+  "pages": 1,
+  "concepts": 3,
+  "edges": 4,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "Gen_AI_strategy_ch05": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "Gen_AI_strategy_ch06": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "smart_product": {
+  "pages": 1,
+  "concepts": 4,
+  "edges": 4,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "AI_for_cement_produce": {
+  "pages": 2,
+  "concepts": 14,
+  "edges": 13,
+  "modified": 2,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai_for_cement_produce_07": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai_for_cement_produce_08": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "smart_factory_world": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "python-accounting-analytics": {
+  "pages": 2,
+  "concepts": 9,
+  "edges": 9,
+  "modified": 2,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "bayesian-statistics-for-data-scientists": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ahn_boat_lab_town": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "who_am_i": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "fruitfly-lab-expressions": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "Regression_ridge_lasso": {
+  "pages": 1,
+  "concepts": 4,
+  "edges": 4,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "inference_engineering_study_week_01_textbook_ch01": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "inference_engineering_study_week_02_article_01": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "inference_engineering_study_week_02_textbook_ch02_p1_p2": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "inference_engineering_study_week_03_article_01": {
+  "pages": 1,
+  "concepts": 3,
+  "edges": 3,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "fof-money-meridian-": {
+  "pages": 1,
+  "concepts": 10,
+  "edges": 8,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "how_to_make_ai_model_factory_version": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "hilbert_space_lab": {
+  "pages": 1,
+  "concepts": 5,
+  "edges": 5,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "moving_factory_dashboard": {
+  "pages": 1,
+  "concepts": 3,
+  "edges": 3,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai-nlp-data-analysis": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "data_base_design": {
+  "pages": 1,
+  "concepts": 14,
+  "edges": 14,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "fintech_data_analysis": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "minkowski_space_lab": {
+  "pages": 1,
+  "concepts": 6,
+  "edges": 8,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "micro_economics": {
+  "pages": 3,
+  "concepts": 32,
+  "edges": 34,
+  "modified": 3,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "statistics_note": {
+  "pages": 7,
+  "concepts": 51,
+  "edges": 55,
+  "modified": 7,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "llm_applied_lab": {
+  "pages": 1,
+  "concepts": 4,
+  "edges": 5,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai_game_lab": {
+  "pages": 1,
+  "concepts": 3,
+  "edges": 3,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "data_to_numbers_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai_crime_lab": {
+  "pages": 6,
+  "concepts": 68,
+  "edges": 76,
+  "modified": 6,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "math_for_ai_lab": {
+  "pages": 1,
+  "concepts": 5,
+  "edges": 6,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "riemann_hypothesis_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "basic_economic_lab": {
+  "pages": 2,
+  "concepts": 10,
+  "edges": 11,
+  "modified": 2,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "covariant_chase_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "LLM_summary_note": {
+  "pages": 1,
+  "concepts": 4,
+  "edges": 4,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "defense_for_ai_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "topology_ai_lab": {
+  "pages": 1,
+  "concepts": 5,
+  "edges": 3,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "Stochastic_labs": {
+  "pages": 1,
+  "concepts": 5,
+  "edges": 5,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "ai_cube_lab": {
+  "pages": 1,
+  "concepts": 4,
+  "edges": 3,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "labor_economics": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "adminmrobo-lhopital_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "Data_visuialization_lecture_lab": {
+  "pages": 2,
+  "concepts": 7,
+  "edges": 7,
+  "modified": 2,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "discrete_topology_lab": {
+  "pages": 1,
+  "concepts": 7,
+  "edges": 4,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "drawing_lab_05": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "graph_theory_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "knn_svc_svm_lab": {
+  "pages": 1,
+  "concepts": 8,
+  "edges": 10,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "python_machine_learning_lab": {
+  "pages": 3,
+  "concepts": 29,
+  "edges": 34,
+  "modified": 3,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "riemann_frontiers_lab": {
+  "pages": 1,
+  "concepts": 5,
+  "edges": 5,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "deep_learning_model_design_lab_01": {
+  "pages": 1,
+  "concepts": 4,
+  "edges": 4,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "drawing_lab_06": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "cost_theory_economic_view_lab": {
+  "pages": 2,
+  "concepts": 7,
+  "edges": 8,
+  "modified": 2,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "haru_3d_classic_learning_model_01_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "haru_3d_classic_learning_model_02_lab": {
+  "pages": 1,
+  "concepts": 5,
+  "edges": 7,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "haru_3d_optimization_01": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "haru_3d_fish_market_tuning_01_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "haru_3d_reinforcement_learning_01_lab": {
+  "pages": 1,
+  "concepts": 3,
+  "edges": 5,
+  "modified": 1,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "haru_3d_unsupervised_learning_01_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "numpy_basic_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ },
+ "python_library_lab": {
+  "pages": 0,
+  "concepts": 0,
+  "edges": 0,
+  "modified": 0,
+  "reverted": [],
+  "rc": 0,
+  "err": ""
+ }
+}

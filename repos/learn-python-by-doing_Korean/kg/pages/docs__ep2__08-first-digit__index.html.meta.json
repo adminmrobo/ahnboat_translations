@@ -1,0 +1,31 @@
+{
+ "title": "2-8 영수증 금액의 첫 자리 · CH-08 - 쉽게 따라 해 보면서 배우는 파이썬",
+ "number": "29",
+ "series": "쉽게 따라 해 보면서 배우는 파이썬 - 쉽게 따라 해 보면서 배우는 파이썬",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/mean",
+  "lab:term/index",
+  "lab:concept/contour-line"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/learn-python-by-doing_Korean/docs/ep2/08-first-digit/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 2-8 영수증 금액의 첫 자리 · CH-08 - 쉽게 따라 해 보면서 배우는 파이썬. 쉽게 따라 해 보면서 배우는 파이썬 - 쉽게 따라 해 보면서 배우는 파이썬, v1.1."
+}

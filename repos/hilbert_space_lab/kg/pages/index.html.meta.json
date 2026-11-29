@@ -1,0 +1,33 @@
+{
+ "title": "유클리드 공간 · 힐베르트 공간 — 연구실 복도의 방 탈출",
+ "number": "01",
+ "series": "유클리드 공간 · 힐베르트 공간 — 연구실 복도의 방 탈출",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/hilbert-space",
+  "lab:concept/euclidean-space",
+  "lab:concept/vector-2d",
+  "lab:concept/space-coordinates",
+  "lab:concept/attitude"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/hilbert_space_lab/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 유클리드 공간 · 힐베르트 공간 — 연구실 복도의 방 탈출. 유클리드 공간 · 힐베르트 공간 — 연구실 복도의 방 탈출, v1.1."
+}

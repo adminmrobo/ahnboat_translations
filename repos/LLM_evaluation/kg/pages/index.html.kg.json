@@ -1,0 +1,463 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/classification-evaluation",
+   "type": "Concept",
+   "label": {
+    "ko": "분류 모델 채점",
+    "en": "classification-evaluation"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "여러 선택지 중 하나를 고르는 모델은 시험셋을 나누고 혼동행렬과 정밀도·재현율로 채점한다."
+   }
+  },
+  {
+   "id": "lab:concept/regression-evaluation",
+   "type": "Concept",
+   "label": {
+    "ko": "회귀 모델 채점",
+    "en": "regression-evaluation"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자를 맞히는 모델은 MAE와 RMSE로 채점하고 교차검증으로 결과를 확인한다."
+   }
+  },
+  {
+   "id": "lab:metric/confusion-matrix",
+   "type": "Metric",
+   "label": {
+    "ko": "혼동행렬",
+    "en": "confusion-matrix"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "분류 모델이 어떤 답을 어떤 답으로 헷갈렸는지 표로 보여 주는 채점 도구이다."
+   }
+  },
+  {
+   "id": "lab:metric/precision-recall",
+   "type": "Metric",
+   "label": {
+    "ko": "정밀도·재현율",
+    "en": "precision-recall"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "분류 모델의 채점에 쓰는 두 가지 지표이다."
+   }
+  },
+  {
+   "id": "lab:metric/rmse",
+   "type": "Metric",
+   "label": {
+    "ko": "RMSE",
+    "en": "rmse"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자를 맞히는 회귀 모델의 오차를 재는 지표로, MAE와 함께 쓰인다."
+   }
+  },
+  {
+   "id": "lab:concept/mae",
+   "type": "Metric",
+   "label": {
+    "ko": "MAE",
+    "en": "mae"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자를 맞히는 회귀 모델의 오차를 재는 지표이다."
+   }
+  },
+  {
+   "id": "lab:concept/cross-validation",
+   "type": "Method",
+   "label": {
+    "ko": "교차검증",
+    "en": "cross-validation"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "회귀 모델을 채점할 때 한 번의 나눔에 기대지 않고 여러 번 나누어 확인하는 방법이다."
+   }
+  },
+  {
+   "id": "lab:metric/pass-at-k",
+   "type": "Metric",
+   "label": {
+    "ko": "pass@k",
+    "en": "pass-at-k"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "정답이 있는 긴 답을 여러 번 풀게 했을 때 점수가 얼마나 오르는지 나타내는 지표이다."
+   }
+  },
+  {
+   "id": "lab:metric/bradley-terry-score",
+   "type": "Metric",
+   "label": {
+    "ko": "Bradley-Terry 점수",
+    "en": "bradley-terry-score"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "정답 없는 답을 두 개씩 나란히 놓고 투표한 결과로 매기는 점수이다."
+   }
+  },
+  {
+   "id": "lab:concept/benchmark-contamination",
+   "type": "Limitation",
+   "label": {
+    "ko": "오염",
+    "en": "benchmark-contamination"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시험 문제가 공부 자료에 섞여 들어가 점수를 믿기 어렵게 만드는 문제이다."
+   }
+  },
+  {
+   "id": "lab:concept/bias",
+   "type": "Limitation",
+   "label": {
+    "ko": "AI 심판의 편향",
+    "en": "judge-bias"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "정답 없는 답을 AI 심판이 채점할 때 나타나는 편향이다."
+   }
+  },
+  {
+   "id": "lab:concept/test-set-protection",
+   "type": "Method",
+   "label": {
+    "ko": "시험지 지키기",
+    "en": "test-set-protection"
+   },
+   "page": "index",
+   "anchor": "#levels",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시험 문제가 공부 자료에 섞이지 않게 막고 점수에 오차막대를 달아 믿을 만한 점수를 만드는 일이다."
+   }
+  },
+  {
+   "id": "lab:topic/cross-validation",
+   "type": "Topic",
+   "label": {
+    "ko": "교차검증",
+    "en": "Cross-validation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/llm-as-judge",
+   "type": "Topic",
+   "label": {
+    "ko": "LLM 심사관",
+    "en": "LLM-as-a-judge"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/llm-benchmarks",
+   "type": "Topic",
+   "label": {
+    "ko": "벤치마크",
+    "en": "Benchmarks"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/classification-evaluation",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/regression-evaluation",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/confusion-matrix",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/precision-recall",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/rmse",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mae",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/cross-validation",
+   "p": "lab:broader",
+   "o": "lab:topic/cross-validation",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/pass-at-k",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/bradley-terry-score",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-as-judge",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/benchmark-contamination",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/bias",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-as-judge",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/test-set-protection",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/confusion-matrix",
+   "p": "lab:partOf",
+   "o": "lab:concept/classification-evaluation",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/precision-recall",
+   "p": "lab:partOf",
+   "o": "lab:concept/classification-evaluation",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mae",
+   "p": "lab:partOf",
+   "o": "lab:concept/regression-evaluation",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/rmse",
+   "p": "lab:partOf",
+   "o": "lab:concept/regression-evaluation",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/cross-validation",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/regression-evaluation",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/bradley-terry-score",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/bias",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/benchmark-contamination",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/test-set-protection",
+   "anchor": "#levels",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/classification-evaluation",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/regression-evaluation",
+   "anchor": "#levels",
+   "confidence": "low"
+  }
+ ]
+}

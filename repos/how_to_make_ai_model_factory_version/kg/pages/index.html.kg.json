@@ -1,0 +1,578 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/model-as-engine",
+   "type": "Concept",
+   "label": {
+    "ko": "엔진(모델)",
+    "en": "model-as-engine"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공장 비유에서 머신러닝 모델을 '엔진'으로 보아 도감에서 골라 벤치에 달아 쓰는 부품으로 설명한다."
+   }
+  },
+  {
+   "id": "lab:method/classification",
+   "type": "Method",
+   "label": {
+    "ko": "분류 모델",
+    "en": "classification-model"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "배터리 셀의 측정값을 보고 불량인지 아닌지를 가려내는 모델이다."
+   }
+  },
+  {
+   "id": "lab:method/regression",
+   "type": "Method",
+   "label": {
+    "ko": "회귀 모델",
+    "en": "regression-model"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "셀이 충·방전을 몇 번 견딜지처럼 연속적인 숫자를 맞히는 모델이다."
+   }
+  },
+  {
+   "id": "lab:method/neural-network",
+   "type": "Method",
+   "label": {
+    "ko": "신경망",
+    "en": "neural-network"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "엔진 도감의 한 종류로, 정비 작업장 10곳에서 손보며 조정하는 모델이다."
+   }
+  },
+  {
+   "id": "lab:concept/labeled-data",
+   "type": "Concept",
+   "label": {
+    "ko": "라벨 데이터",
+    "en": "labeled-data"
+   },
+   "page": "index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "셀마다 센서 값 18개가 라벨에 기록되며, 이 라벨로 엔진을 학습시킨다."
+   }
+  },
+  {
+   "id": "lab:concept/validation",
+   "type": "Concept",
+   "label": {
+    "ko": "검증",
+    "en": "validation"
+   },
+   "page": "index",
+   "anchor": "#testlab",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공장 밖 시료나 봉인해 둔 데이터로 실제 성능을 확인하는 과정이다."
+   }
+  },
+  {
+   "id": "lab:concept/over-prediction",
+   "type": "Concept",
+   "label": {
+    "ko": "과대예측 비용",
+    "en": "over-prediction-cost"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "회귀 모델이 값을 실제보다 크게 예측할 때 생기는 비용이다."
+   }
+  },
+  {
+   "id": "lab:method/control-chart",
+   "type": "Method",
+   "label": {
+    "ko": "관리도",
+    "en": "control-chart"
+   },
+   "page": "index",
+   "anchor": "#curriculum",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "데이터 분석 갈래에서 분포와 품질 지표를 살펴보는 데 쓰는 도구이다."
+   }
+  },
+  {
+   "id": "lab:concept/six-sigma",
+   "type": "Concept",
+   "label": {
+    "ko": "6시그마",
+    "en": "six-sigma"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "품질 관리 관점에서 태양광 셀 공장의 불량 판정 기준을 다루는 틀이다."
+   }
+  },
+  {
+   "id": "lab:concept/bottleneck",
+   "type": "Concept",
+   "label": {
+    "ko": "병목",
+    "en": "bottleneck"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "증산하면 공정 한 곳에 일이 몰려 재공품이 쌓이고 불량이 늘어나는 현상이다."
+   }
+  },
+  {
+   "id": "lab:concept/thermal-runaway",
+   "type": "Concept",
+   "label": {
+    "ko": "열폭주",
+    "en": "thermal-runaway"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "충전율이 높은 셀이 압착 등으로 고열과 화염 단계로 번지는 현상이다."
+   }
+  },
+  {
+   "id": "lab:concept/sensor-misrecording",
+   "type": "Concept",
+   "label": {
+    "ko": "센서 오기",
+    "en": "sensor-misrecording"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "24시간 가동으로 고열이 생기면 센서가 값을 잘못 기록하는 문제이다."
+   }
+  },
+  {
+   "id": "lab:concept/optimization",
+   "type": "Concept",
+   "label": {
+    "ko": "최적화",
+    "en": "optimization"
+   },
+   "page": "index",
+   "anchor": "#factories",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "증산, 불량, 전기료를 함께 따져 가장 좋은 운전 조건을 찾는 일이다."
+   }
+  },
+  {
+   "id": "lab:topic/anomaly-detection",
+   "type": "Topic",
+   "label": {
+    "ko": "이상 탐지",
+    "en": "Anomaly detection"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/capacity",
+   "type": "Topic",
+   "label": {
+    "ko": "생산 능력",
+    "en": "Capacity"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/continuous-improvement",
+   "type": "Topic",
+   "label": {
+    "ko": "지속적 개선",
+    "en": "Continuous improvement"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/control-charts",
+   "type": "Topic",
+   "label": {
+    "ko": "관리도",
+    "en": "Control charts"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-leakage",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "Data leakage"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/linear-regression",
+   "type": "Topic",
+   "label": {
+    "ko": "선형 회귀",
+    "en": "Linear regression"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/mlp",
+   "type": "Topic",
+   "label": {
+    "ko": "다층 퍼셉트론",
+    "en": "Multilayer perceptron"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/process-design",
+   "type": "Topic",
+   "label": {
+    "ko": "공정 설계",
+    "en": "Process design"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/model-as-engine",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/regression",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-regression",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/neural-network",
+   "p": "lab:broader",
+   "o": "lab:topic/mlp",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/labeled-data",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/validation",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#testlab",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/over-prediction",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/control-chart",
+   "p": "lab:broader",
+   "o": "lab:topic/control-charts",
+   "anchor": "#curriculum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/six-sigma",
+   "p": "lab:broader",
+   "o": "lab:topic/continuous-improvement",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/bottleneck",
+   "p": "lab:broader",
+   "o": "lab:topic/capacity",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/thermal-runaway",
+   "p": "lab:broader",
+   "o": "lab:topic/anomaly-detection",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/sensor-misrecording",
+   "p": "lab:broader",
+   "o": "lab:topic/data-leakage",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/optimization",
+   "p": "lab:broader",
+   "o": "lab:topic/process-design",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/labeled-data",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/classification",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/labeled-data",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/regression",
+   "anchor": "#map",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/classification",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/regression",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/neural-network",
+   "p": "lab:partOf",
+   "o": "lab:concept/model-as-engine",
+   "anchor": "#factories",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/bottleneck",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/optimization",
+   "anchor": "#factories",
+   "confidence": "low"
+  }
+ ]
+}

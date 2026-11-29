@@ -1,0 +1,33 @@
+{
+ "title": "인공지능을 위한 수학 — 실전 연습장",
+ "number": "01",
+ "series": "인공지능을 위한 수학 1부 — 숫자로 담고, 한 번에 풀기",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/loss",
+  "lab:concept/mean",
+  "lab:concept/dispersion",
+  "lab:metric/accuracy",
+  "lab:concept/distributions"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/math_for_ai_lab/practice/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 인공지능을 위한 수학 — 실전 연습장. 인공지능을 위한 수학 1부 — 숫자로 담고, 한 번에 풀기, v1.1."
+}

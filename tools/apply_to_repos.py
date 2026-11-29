@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""한 번에 올리기 — 이 저장소에 모아 둔 번역 메모리·온톨로지 색인으로 콘텐츠 저장소마다
+외국어판(en·zh·ja·ru·uz·vi)을 조립하고, 지식 색인(#kg)을 붙여 커밋·푸시한다.
+
+필요: git, python3 (외부 패키지 없음). 푸시 권한이 있는 GitHub 로그인(집 컴퓨터) 또는 토큰.
+
+  python3 tools/apply_to_repos.py                 # 전부 (이미 반영된 저장소는 바뀐 것이 없으면 건너뜀)
+  python3 tools/apply_to_repos.py --only a,b,c    # 몇 곳만
+  python3 tools/apply_to_repos.py --dry           # 커밋·푸시 없이 조립만 (work/ 아래에 결과)
+  python3 tools/apply_to_repos.py --token-env GH_TOKEN   # 토큰으로 푸시 (Actions)
+
+저장소마다 하는 일
+  1. git clone --depth 1
+  2. repos/<저장소>/kg/ 가 있으면 저장소 kg/ 로 복사하고 kg/reapply.py 로 원본(한국어) 페이지에 지식 색인을 붙임 (본문은 그대로)
+  3. 언어팩(tools/langpack)과 번역 메모리(repos/<저장소>/tm/<언어>.json)로 extract → merge
+  4. dist/ 결과(외국어판 6개·언어 전환이 붙은 한국어판·7개 언어 README)를 저장소에 덮어씀
+  5. 커밋 작성자·커미터 adminmrobo <sangsun.ahn@gmail.com>, 메시지 한 줄 → push
+결과 기록: work/apply_log.json (저장소별 상태·번역 없는 문장 수)
+"""
+import argparse, glob, json, os, shutil, subprocess, sys, datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+OWNER = 'adminmrobo'
+NAME, EMAIL = 'adminmrobo', 'sangsun.ahn@gmail.com'
+LANGS = ['en', 'zh', 'ja', 'ru', 'uz', 'vi']
+
+
+def run(cmd, cwd=None, check=True):
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    if check and r.returncode:
+        raise RuntimeError('%s\n%s' % (' '.join(cmd), (r.stdout + r.stderr)[-1500:]))
+    return r
+
+
+def git(args, cwd, check=True):
+    return run(['git', '-c', 'user.name=' + NAME, '-c', 'user.email=' + EMAIL] + args, cwd, check)
+
+
+def make_kgx(files):
+    """kg/kgx.js 의 한국어 화면 글을 tools/kgx_ui.json 사전으로 바꾼 언어별 사본을 만든다(조회 열쇠는 그대로)."""
+    sys.path.insert(0, os.path.join(HERE, 'langpack'))
+    os.environ.setdefault('LANGPACK_NO_CONFIG', '1')
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('lpfun', os.path.join(HERE, 'kgx_i18n.py'))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    ui = json.load(open(os.path.join(HERE, 'kgx_ui.json'), encoding='utf-8'))
+    for f in files:
+        src = open(f, encoding='utf-8').read()
+        for L in LANGS:
+            open(f[:-3] + '.%s.js' % L, 'w', encoding='utf-8').write(m.localize(src, ui.get(L, {}), L))
+
+
+def apply_one(name, work, token, dry):
+    pkg = os.path.join(ROOT, 'repos', name)
+    d = os.path.join(work, name)
+    if os.path.isdir(d):
+        shutil.rmtree(d)
+    url = 'https://github.com/%s/%s.git' % (OWNER, name)
+    if token:
+        url = 'https://x-access-token:%s@github.com/%s/%s.git' % (token, OWNER, name)
+    git(['clone', '-q', '--depth', '1', url, d], work)
+    did = []
+    # 2. 지식 색인
+    if os.path.isdir(os.path.join(pkg, 'kg')):
+        shutil.copytree(os.path.join(pkg, 'kg'), os.path.join(d, 'kg'), dirs_exist_ok=True)
+        run([sys.executable, 'kg/reapply.py', '.'], d)
+        did.append('지식 색인')
+    # 3. 외국어판
+    stat = {}
+    cfgp = os.path.join(pkg, 'config.json')
+    if os.path.exists(cfgp):
+        lp = os.path.join(d, 'langpack')
+        shutil.copytree(os.path.join(HERE, 'langpack'), lp)
+        shutil.copy(cfgp, os.path.join(lp, 'config.json'))
+        for L in LANGS:
+            t = os.path.join(pkg, 'tm', L + '.json')
+            if os.path.exists(t):
+                os.makedirs(os.path.join(lp, 'work', L), exist_ok=True)
+                shutil.copy(t, os.path.join(lp, 'work', L, 'tm.json'))
+        # 지식 색인 패널 화면 글(kg/kgx.js): 언어별 사본 kg/kgx.<언어>.js 를 만들고, 번역판이 그 사본을 읽게 한다
+        kgx_files = [f for f in glob.glob(os.path.join(d, '**', 'kg', 'kgx.js'), recursive=True) if '/langpack/' not in f]
+        if kgx_files:
+            make_kgx(kgx_files)
+            cfg = json.load(open(os.path.join(lp, 'config.json'), encoding='utf-8'))
+            pr = cfg.setdefault('postReplace', {})
+            for L in LANGS:
+                pr.setdefault(L, [])
+                if ['kg/kgx.js"', 'kg/kgx.%s.js"' % L] not in pr[L]:
+                    pr[L].append(['kg/kgx.js"', 'kg/kgx.%s.js"' % L])
+            json.dump(cfg, open(os.path.join(lp, 'config.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        run([sys.executable, 'langpack/langpack.py', 'extract'], d)
+        m = run([sys.executable, 'langpack/langpack.py', 'merge'], d)
+        for line in m.stdout.splitlines():
+            if line.startswith('merge ') and '번역 없음' in line:
+                p = line.split()
+                stat.setdefault(p[1], 0)
+                try:
+                    stat[p[1]] += int(line.split('번역 없음')[1].split()[0])
+                except ValueError:
+                    pass
+        dist = os.path.join(d, 'dist')
+        for f in glob.glob(os.path.join(dist, '**', '*'), recursive=True):
+            if os.path.isfile(f):
+                dst = os.path.join(d, os.path.relpath(f, dist))
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copy(f, dst)
+        shutil.rmtree(dist)
+        shutil.rmtree(lp)
+        did.append('외국어판 6개 언어')
+    if not git(['status', '--porcelain'], d).stdout.strip():
+        return {'state': '바뀐 것 없음', 'missing': stat}
+    if dry:
+        return {'state': '조립만(dry)', 'missing': stat, 'files': len(git(['status', '--porcelain'], d).stdout.splitlines())}
+    git(['add', '-A'], d)
+    git(['commit', '-q', '-m', ' · '.join(did) + ' 추가 (ahnboat_translations)'], d)
+    git(['push', '-q', 'origin', 'HEAD'], d)
+    sha = git(['rev-parse', '--short', 'HEAD'], d).stdout.strip()
+    shutil.rmtree(d)
+    return {'state': '올림', 'commit': sha, 'missing': stat}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--only')
+    ap.add_argument('--dry', action='store_true')
+    ap.add_argument('--token-env')
+    ap.add_argument('--work', default=os.path.join(ROOT, 'work'))
+    a = ap.parse_args()
+    token = os.environ.get(a.token_env) if a.token_env else None
+    os.makedirs(a.work, exist_ok=True)
+    names = sorted(os.listdir(os.path.join(ROOT, 'repos')))
+    if a.only:
+        want = set(a.only.split(','))
+        names = [n for n in names if n in want]
+    logp = os.path.join(a.work, 'apply_log.json')
+    log = json.load(open(logp, encoding='utf-8')) if os.path.exists(logp) else {}
+    for i, n in enumerate(names, 1):
+        try:
+            res = apply_one(n, a.work, token, a.dry)
+        except Exception as e:
+            res = {'state': '실패', 'error': str(e)[-800:]}
+        res['at'] = datetime.datetime.now().isoformat(timespec='seconds')
+        log[n] = res
+        json.dump(log, open(logp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print('[%d/%d] %s — %s' % (i, len(names), n, res['state']), flush=True)
+    c = {}
+    for v in log.values():
+        c[v['state']] = c.get(v['state'], 0) + 1
+    print('끝:', c, '— 기록', logp)
+
+
+if __name__ == '__main__':
+    main()

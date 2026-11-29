@@ -1,0 +1,295 @@
+{
+ "version": "1.0",
+ "page": "hair",
+ "nodes": [
+  {
+   "id": "lab:concept/hair-arrangement-vector",
+   "type": "Concept",
+   "label": {
+    "ko": "헤어 어레인지 벡터",
+    "en": "hair-arrangement-vector"
+   },
+   "page": "hair",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "여성 캐릭터 하루·시아·모아에게만 적용하는 네 번째 축으로, 머리 모양만 바꾸는 스타일 값의 묶음이다."
+   }
+  },
+  {
+   "id": "lab:concept/hair-style-set",
+   "type": "Concept",
+   "label": {
+    "ko": "헤어 스타일 20종",
+    "en": "hair-style-set"
+   },
+   "page": "hair",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "스타일은 정본 H00과 H01~H19를 합쳐 모두 20종이다."
+   }
+  },
+  {
+   "id": "lab:concept/canonical-hair-h00",
+   "type": "Concept",
+   "label": {
+    "ko": "H00 정본",
+    "en": "canonical-hair-h00"
+   },
+   "page": "hair",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "H를 정하지 않았을 때 기본으로 쓰이는 정본 헤어 스타일이다."
+   }
+  },
+  {
+   "id": "lab:concept/front-back-image-pair",
+   "type": "Concept",
+   "label": {
+    "ko": "앞·뒤 3/4 그림 한 쌍",
+    "en": "front-back-image-pair"
+   },
+   "page": "hair",
+   "anchor": "#grid",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "캐릭터마다 앞(3/4)과 뒤(3/4)에서 본 그림을 한 쌍씩 만든다."
+   }
+  },
+  {
+   "id": "lab:concept/identity-preservation",
+   "type": "Concept",
+   "label": {
+    "ko": "외형 고정(머리 모양만 변경)",
+    "en": "identity-preservation"
+   },
+   "page": "hair",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "스타일을 바꿔도 얼굴·눈·머리 색·의상은 그대로 유지된다."
+   }
+  },
+  {
+   "id": "lab:concept/feature-vector",
+   "type": "Concept",
+   "label": {
+    "ko": "벡터",
+    "en": "vector"
+   },
+   "page": "hair",
+   "anchor": "#rules",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "캐릭터의 속성을 축별 값으로 나타내는 묶음이며, 헤어 어레인지는 그중 네 번째 축이다."
+   }
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "hair",
+   "anchor": "#tabs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "셀카 시트를 만들 때 쓰는 생성 프롬프트이며 카드 아래 버튼으로 복사할 수 있다."
+   }
+  },
+  {
+   "id": "lab:topic/data-augmentation",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 증강",
+    "en": "Data augmentation"
+   },
+   "page": "hair",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/embedding-space",
+   "type": "Topic",
+   "label": {
+    "ko": "임베딩 공간",
+    "en": "Embedding space"
+   },
+   "page": "hair",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "hair",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "hair",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/hair-arrangement-vector",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hair-style-set",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/canonical-hair-h00",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/front-back-image-pair",
+   "p": "lab:broader",
+   "o": "lab:topic/data-augmentation",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/identity-preservation",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/feature-vector",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#tabs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hair-style-set",
+   "p": "lab:partOf",
+   "o": "lab:concept/hair-arrangement-vector",
+   "anchor": "#grid",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/canonical-hair-h00",
+   "p": "lab:partOf",
+   "o": "lab:concept/hair-style-set",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hair-arrangement-vector",
+   "p": "lab:derivedFrom",
+   "o": "lab:concept/feature-vector",
+   "anchor": "#rules",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hair-arrangement-vector",
+   "p": "lab:assumes",
+   "o": "lab:concept/identity-preservation",
+   "anchor": "#rules",
+   "confidence": "low"
+  }
+ ]
+}

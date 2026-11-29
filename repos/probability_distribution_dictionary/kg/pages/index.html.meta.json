@@ -1,0 +1,32 @@
+{
+ "title": "확률분포 딕셔너리와 분포표 연구실",
+ "number": "01",
+ "series": "확률분포 딕셔너리와 분포표 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/distributions",
+  "lab:concept/t-distribution",
+  "lab:concept/type-errors",
+  "lab:concept/independence"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/probability_distribution_dictionary/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 확률분포 딕셔너리와 분포표 연구실. 확률분포 딕셔너리와 분포표 연구실, v1.1."
+}

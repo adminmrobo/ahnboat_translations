@@ -1,0 +1,165 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/discrete-topology",
+   "type": "Concept",
+   "label": {
+    "ko": "이산 위상",
+    "en": "discrete topology"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 부분집합이 열린 집합인 위상. 모든 집합이 열리면서 닫혀 있고 경계는 항상 공집합이다."
+   }
+  },
+  {
+   "id": "lab:concept/points-at-infinity",
+   "type": "Concept",
+   "label": {
+    "ko": "무한 끝의 점 (자유 울트라필터)",
+    "en": "free ultrafilters as points at infinity"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "자연수의 자유 울트라필터 하나하나가 βℕ에 새로 붙는 「무한으로 가는 서로 다른 방법」에 해당하는 점이다."
+   }
+  },
+  {
+   "id": "lab:concept/indiscrete-topology",
+   "type": "Concept",
+   "label": {
+    "ko": "밀착 위상",
+    "en": "indiscrete topology"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "열린 집합이 공집합과 전체뿐인 위상. 서로 다른 점을 열린 집합으로 구별할 수 없다."
+   }
+  },
+  {
+   "id": "lab:concept/ultrafilter",
+   "type": "Concept",
+   "label": {
+    "ko": "울트라필터",
+    "en": "ultrafilter"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 부분집합 A에 대해 A 또는 그 여집합을 포함하는 극대 필터. 유한 집합의 울트라필터는 모두 주 울트라필터다."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "stats",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/discrete-topology",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/indiscrete-topology",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/ultrafilter",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/points-at-infinity",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

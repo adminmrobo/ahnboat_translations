@@ -1,0 +1,33 @@
+{
+ "title": "배터리 생산 공장 — 완전 자동화 라인 시뮬레이션과 최적화 실습 키트",
+ "number": "01",
+ "series": "배터리 불량품 판정기 ① 엔진부 제작 — 도감에서 엔진을 골라 장착하기",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/bottleneck",
+  "lab:concept/work-in-process",
+  "lab:concept/littles-law",
+  "lab:metric/utilization",
+  "lab:metric/defect-rate"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/build/factory.src.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 배터리 불량품 판정기 ① 엔진부 제작 — 도감에서 엔진을 골라 장착하기."
+}

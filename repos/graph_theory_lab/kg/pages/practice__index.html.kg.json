@@ -1,0 +1,367 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "practice-room"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "그래프 이론을 세 개의 사업장 시뮬레이터(배달 센터, 시간표 사무실, 물류 본부)에서 직접 적용해 보는 마지막 장이다."
+   }
+  },
+  {
+   "id": "lab:concept/graph-simulator",
+   "type": "Concept",
+   "label": {
+    "ko": "그래프 사업장 시뮬레이터",
+    "en": "graph-business-simulator"
+   },
+   "page": "practice/index",
+   "anchor": "#sim",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "배달 길찾기, 시험 시간표, 물류 관 증설이라는 세 사업장 상황을 그래프로 풀어 보는 연습 도구이다."
+   }
+  },
+  {
+   "id": "lab:concept/delivery-pathfinding",
+   "type": "Concept",
+   "label": {
+    "ko": "배달 길찾기",
+    "en": "delivery-pathfinding"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "배달 센터에서 그래프의 선 무게(이동 시간 등)를 따져 가장 좋은 경로를 찾는 문제이다."
+   }
+  },
+  {
+   "id": "lab:concept/exam-timetabling",
+   "type": "Concept",
+   "label": {
+    "ko": "시험 시간표 짜기",
+    "en": "exam-timetabling"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시간표 사무실에서 이웃 관계(과목 충돌)를 보며 색 수를 줄이는 방식으로 시험 시간을 배정하는 문제이다."
+   }
+  },
+  {
+   "id": "lab:concept/logistics-expansion",
+   "type": "Concept",
+   "label": {
+    "ko": "물류 관 증설",
+    "en": "logistics-pipe-expansion"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "물류 본부에서 관의 크기와 흐름, 가장 좁은 자르는 선을 보며 어디를 늘릴지 정하는 문제이다."
+   }
+  },
+  {
+   "id": "lab:term/relationship",
+   "type": "Term",
+   "label": {
+    "ko": "관계",
+    "en": "relationship"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "그래프에서 점과 점을 잇는 선으로 표현되는 대상 사이의 연결을 뜻한다."
+   }
+  },
+  {
+   "id": "lab:concept/measure-criterion",
+   "type": "Concept",
+   "label": {
+    "ko": "측정 기준에 따라 달라지는 최선의 답",
+    "en": "criterion-dependent-best-answer"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 그래프라도 걸음 수인가 시간인가처럼 무엇을 재느냐에 따라 가장 좋은 답이 달라진다."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "AI 결과를 판단하는 힘",
+    "en": "judging-ai-results"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "결과 숫자를 믿기 전에 그 숫자를 만든 기준을 먼저 확인하는 능력이다."
+   }
+  },
+  {
+   "id": "lab:limitation/illustrative-values",
+   "type": "Limitation",
+   "label": {
+    "ko": "교육용 예시값의 한계",
+    "en": "illustrative-values-limitation"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사업장의 숫자는 교육용 예시값이며 실제 계획에는 시간대, 비용, 사람의 선택 같은 더 많은 조건이 붙는다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/graph-simulator",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#sim",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/delivery-pathfinding",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/exam-timetabling",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/logistics-expansion",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/relationship",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/measure-criterion",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/illustrative-values",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/delivery-pathfinding",
+   "p": "lab:partOf",
+   "o": "lab:concept/graph-simulator",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/exam-timetabling",
+   "p": "lab:partOf",
+   "o": "lab:concept/graph-simulator",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/logistics-expansion",
+   "p": "lab:partOf",
+   "o": "lab:concept/graph-simulator",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/graph-simulator",
+   "p": "lab:partOf",
+   "o": "lab:concept/practice-room",
+   "anchor": "#sim",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/measure-criterion",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:term/judgment",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/graph-simulator",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/illustrative-values",
+   "anchor": "#sim",
+   "confidence": "low"
+  }
+ ]
+}

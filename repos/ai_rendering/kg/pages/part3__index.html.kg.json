@@ -1,0 +1,150 @@
+{
+ "version": "1.0",
+ "page": "part3__index",
+ "nodes": [
+  {
+   "id": "lab:method/frame-generation",
+   "type": "Method",
+   "label": {
+    "ko": "프레임 생성",
+    "en": "frame generation"
+   },
+   "page": "part3__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "렌더링한 프레임 사이에 AI가 프레임을 더 만들어 넣는 기술."
+   }
+  },
+  {
+   "id": "lab:method/dlss",
+   "type": "Method",
+   "label": {
+    "ko": "DLSS",
+    "en": "deep learning super sampling"
+   },
+   "page": "part3__index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "낮은 해상도로 그린 뒤 AI로 고해상도·추가 프레임을 만드는 NVIDIA 기술."
+   }
+  },
+  {
+   "id": "lab:metric/psnr",
+   "type": "Metric",
+   "label": {
+    "ko": "PSNR",
+    "en": "peak signal-to-noise ratio"
+   },
+   "page": "part3__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "두 이미지가 얼마나 같은지 나타내는 값(dB). 높을수록 원본과 같다."
+   }
+  },
+  {
+   "id": "lab:method/learned-denoiser",
+   "type": "Method",
+   "label": {
+    "ko": "배운 필터",
+    "en": "learned denoiser"
+   },
+   "page": "part3__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "픽셀마다 섞는 법을 정답 그림으로 배운 디노이저."
+   }
+  },
+  {
+   "id": "lab:method/accumulation",
+   "type": "Method",
+   "label": {
+    "ko": "시간 누적",
+    "en": "temporal accumulation"
+   },
+   "page": "part3__index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "기억(히스토리)에 새 점을 섞어 모은다."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/frame-generation",
+   "p": "lab:partOf",
+   "o": "lab:method/dlss",
+   "anchor": "#missions",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/dlss",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/psnr",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/accumulation",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/psnr",
+   "anchor": "#missions",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/learned-denoiser",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/psnr",
+   "anchor": "#missions",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

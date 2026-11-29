@@ -1,0 +1,373 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/processing-difficulty",
+   "type": "Concept",
+   "label": {
+    "ko": "처리 부담",
+    "en": "Processing difficulty"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "AI가 쓴 글이 읽는 사람에게 주는 이해·처리의 어려움을 가리키며, 이 해설의 핵심 질문입니다."
+   }
+  },
+  {
+   "id": "lab:concept/dependency-length",
+   "type": "Concept",
+   "label": {
+    "ko": "짝 거리",
+    "en": "Dependency length"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "글 속에서 서로 짝을 이루는 말 사이의 거리로, 처리 부담을 가늠하는 단서로 쓰입니다."
+   }
+  },
+  {
+   "id": "lab:method/round-trip",
+   "type": "Method",
+   "label": {
+    "ko": "왕복 번역",
+    "en": "Round-trip translation"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "글을 다른 언어로 옮겼다가 다시 되돌려 번역하면서 AI 글의 특징에 대한 증거를 찾는 방법입니다."
+   }
+  },
+  {
+   "id": "lab:method/length-penalty",
+   "type": "Method",
+   "label": {
+    "ko": "글자 벌금 λ",
+    "en": "Length penalty λ"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "글자 수에 벌금을 매기는 설정으로, 이것이 AI 글의 말투를 만든다고 설명하며 실험실에서 직접 조절해 봅니다."
+   }
+  },
+  {
+   "id": "lab:concept/post-training",
+   "type": "Concept",
+   "label": {
+    "ko": "사후 훈련",
+    "en": "Post-training"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사전학습 이후에 모델의 말투와 행동을 다듬는 훈련 단계입니다."
+   }
+  },
+  {
+   "id": "lab:method/always-short",
+   "type": "Method",
+   "label": {
+    "ko": "무조건 짧게",
+    "en": "Always short"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "맥락과 관계없이 항상 글을 짧게 쓰는 전략으로, 맥락에 따라 쓰는 방식과 대결하는 쪽입니다."
+   }
+  },
+  {
+   "id": "lab:concept/style-tone",
+   "type": "Concept",
+   "label": {
+    "ko": "말투",
+    "en": "Style and tone"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "AI 글에 많이 나타나는 여섯 가지 습관처럼 글의 어조와 표현 방식을 말합니다."
+   }
+  },
+  {
+   "id": "lab:term/context",
+   "type": "Term",
+   "label": {
+    "ko": "맥락",
+    "en": "Context"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "llm"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "글을 얼마나 짧게 쓸지 정할 때 고려하는 상황이며, 이 해설의 대결에서 한쪽 입장의 기준입니다."
+   }
+  },
+  {
+   "id": "lab:topic/hallucination",
+   "type": "Topic",
+   "label": {
+    "ko": "환각",
+    "en": "Hallucination"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/instruction-tuning",
+   "type": "Topic",
+   "label": {
+    "ko": "지시 튜닝",
+    "en": "Instruction tuning"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/llm-benchmarks",
+   "type": "Topic",
+   "label": {
+    "ko": "벤치마크",
+    "en": "Benchmarks"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/long-context",
+   "type": "Topic",
+   "label": {
+    "ko": "긴 문맥",
+    "en": "Long context"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/preference-optimization",
+   "type": "Topic",
+   "label": {
+    "ko": "선호 최적화(DPO 등)",
+    "en": "Preference optimization (DPO etc.)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/prompt-patterns",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프트 패턴",
+    "en": "Prompt patterns"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/system-prompts",
+   "type": "Topic",
+   "label": {
+    "ko": "시스템 지시문",
+    "en": "System prompts"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/processing-difficulty",
+   "p": "lab:broader",
+   "o": "lab:topic/hallucination",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/dependency-length",
+   "p": "lab:broader",
+   "o": "lab:topic/hallucination",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/round-trip",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/length-penalty",
+   "p": "lab:broader",
+   "o": "lab:topic/preference-optimization",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/post-training",
+   "p": "lab:broader",
+   "o": "lab:topic/instruction-tuning",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/always-short",
+   "p": "lab:broader",
+   "o": "lab:topic/prompt-patterns",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/style-tone",
+   "p": "lab:broader",
+   "o": "lab:topic/system-prompts",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/context",
+   "p": "lab:broader",
+   "o": "lab:topic/long-context",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/dependency-length",
+   "p": "lab:measuredBy",
+   "o": "lab:concept/processing-difficulty",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/post-training",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/length-penalty",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/length-penalty",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/style-tone",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/always-short",
+   "p": "lab:contrastsWith",
+   "o": "lab:term/context",
+   "anchor": "#list",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/round-trip",
+   "p": "lab:evaluatedBy",
+   "o": "lab:concept/style-tone",
+   "anchor": "#list",
+   "confidence": "low"
+  }
+ ]
+}

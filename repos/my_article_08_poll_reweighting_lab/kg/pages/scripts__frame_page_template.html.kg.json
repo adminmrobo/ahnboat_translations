@@ -1,0 +1,482 @@
+{
+ "version": "1.0",
+ "page": "scripts/frame_page_template",
+ "nodes": [
+  {
+   "id": "lab:framework/poststratification-table",
+   "type": "Framework",
+   "label": {
+    "ko": "사후층화 표",
+    "en": "poststratification-table"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#explore",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "연령·성별·시도 같은 칸마다 유권자 비율과 지난 투표 구성을 담아 여론조사를 보정하는 표이다."
+   }
+  },
+  {
+   "id": "lab:method/exit-poll-population-weighting",
+   "type": "Method",
+   "label": {
+    "ko": "출구조사 인구 가중",
+    "en": "exit-poll-population-weighting"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#gap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "출구조사의 연령·성별 득표를 인구 구성에 그대로 곱해 전체 득표를 추정하는 방식이다."
+   }
+  },
+  {
+   "id": "lab:metric/count-gap",
+   "type": "Metric",
+   "label": {
+    "ko": "개표 결과와의 차이",
+    "en": "count-gap"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#gap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "출구조사를 인구에 곱한 추정치와 실제 개표 결과 사이에 남는 3.6%p의 차이이다."
+   }
+  },
+  {
+   "id": "lab:method/calibration-to-national-result",
+   "type": "Method",
+   "label": {
+    "ko": "전국 결과에 맞추기",
+    "en": "calibration-to-national-result"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#gap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "v0은 개표 결과와의 차이를 모든 칸에 고르게 나눠 줄이는 방식으로 전국 결과에 맞춘다."
+   }
+  },
+  {
+   "id": "lab:concept/turnout-by-age-sex",
+   "type": "Concept",
+   "label": {
+    "ko": "성·연령별 투표율",
+    "en": "turnout-by-age-sex"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#assume",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "연령과 성별 칸마다 다른 투표율로, 3.6%p 차이의 원인일 가능성이 큰 자료이다."
+   }
+  },
+  {
+   "id": "lab:concept/past-vote-stratum",
+   "type": "Concept",
+   "label": {
+    "ko": "지난 투표 층",
+    "en": "past-vote-stratum"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#region",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "지난 선거에서 누구에게 투표했는지로 나눈 층으로, 시도별 득표·투표율에 맞춰져 있다."
+   }
+  },
+  {
+   "id": "lab:concept/regional-base-values",
+   "type": "Concept",
+   "label": {
+    "ko": "시도별 기준값",
+    "en": "regional-base-values"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#region",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시도별 득표와 투표율의 기준이 되는 값으로, 출처를 F·X·R·N 표시로 구분한다."
+   }
+  },
+  {
+   "id": "lab:dataset/virtual-korean-frame",
+   "type": "Dataset",
+   "label": {
+    "ko": "가상 한국인 데이터",
+    "en": "virtual-korean-frame"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#edu",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공식 인구 통계에 학력 축을 더해 주는 표이며, 정치 성향 변수는 들어 있지 않다."
+   }
+  },
+  {
+   "id": "lab:concept/age-education-relation",
+   "type": "Concept",
+   "label": {
+    "ko": "연령×학력 관계",
+    "en": "age-education-relation"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#edu",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "연령별 학력 구성의 관계로, 감사 결과 공식 통계와 잘 맞았다."
+   }
+  },
+  {
+   "id": "lab:limitation/weak-region-education-link",
+   "type": "Limitation",
+   "label": {
+    "ko": "시도×학력 관계의 약함",
+    "en": "weak-region-education-link"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#edu",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가상 한국인 표에는 시도와 학력의 관계가 약하게만 들어 있다."
+   }
+  },
+  {
+   "id": "lab:limitation/no-political-variable",
+   "type": "Limitation",
+   "label": {
+    "ko": "정치 성향 변수 없음",
+    "en": "no-political-variable"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#assume",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가상 한국인 데이터에 정치 성향 변수가 없어 지난 투표 층을 시도별 득표와 출구조사로 추정해야 한다."
+   }
+  },
+  {
+   "id": "lab:limitation/provisional-table-scope",
+   "type": "Limitation",
+   "label": {
+    "ko": "임시판 쓰임의 범위",
+    "en": "provisional-table-scope"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#assume",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "이 표는 보정 방법 연구용 임시판이므로 만든 수치를 실제 여론조사 결과처럼 공표해서는 안 된다."
+   }
+  },
+  {
+   "id": "lab:topic/contingency-table",
+   "type": "Topic",
+   "label": {
+    "ko": "분할표",
+    "en": "Contingency table"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/nonresponse-adjustment",
+   "type": "Topic",
+   "label": {
+    "ko": "무응답 보정",
+    "en": "Nonresponse adjustment"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/poll-calibration",
+   "type": "Topic",
+   "label": {
+    "ko": "여론조사 보정",
+    "en": "Poll calibration"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/sampling-design",
+   "type": "Topic",
+   "label": {
+    "ko": "표본 설계",
+    "en": "Sampling design"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/stratified-cluster",
+   "type": "Topic",
+   "label": {
+    "ko": "층화·군집 추출",
+    "en": "Stratified and cluster sampling"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/survey-weights",
+   "type": "Topic",
+   "label": {
+    "ko": "가중치",
+    "en": "Survey weights"
+   },
+   "page": "scripts/frame_page_template",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:framework/poststratification-table",
+   "p": "lab:broader",
+   "o": "lab:topic/poll-calibration",
+   "anchor": "#explore",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/exit-poll-population-weighting",
+   "p": "lab:broader",
+   "o": "lab:topic/survey-weights",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/count-gap",
+   "p": "lab:broader",
+   "o": "lab:topic/poll-calibration",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/calibration-to-national-result",
+   "p": "lab:broader",
+   "o": "lab:topic/poll-calibration",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/turnout-by-age-sex",
+   "p": "lab:broader",
+   "o": "lab:topic/nonresponse-adjustment",
+   "anchor": "#assume",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/past-vote-stratum",
+   "p": "lab:broader",
+   "o": "lab:topic/stratified-cluster",
+   "anchor": "#region",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/regional-base-values",
+   "p": "lab:broader",
+   "o": "lab:topic/poll-calibration",
+   "anchor": "#region",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:dataset/virtual-korean-frame",
+   "p": "lab:broader",
+   "o": "lab:topic/sampling-design",
+   "anchor": "#edu",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/age-education-relation",
+   "p": "lab:broader",
+   "o": "lab:topic/contingency-table",
+   "anchor": "#edu",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/weak-region-education-link",
+   "p": "lab:broader",
+   "o": "lab:topic/contingency-table",
+   "anchor": "#edu",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/no-political-variable",
+   "p": "lab:broader",
+   "o": "lab:topic/poll-calibration",
+   "anchor": "#assume",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/provisional-table-scope",
+   "p": "lab:broader",
+   "o": "lab:topic/poll-calibration",
+   "anchor": "#assume",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/exit-poll-population-weighting",
+   "p": "lab:hasLimitation",
+   "o": "lab:metric/count-gap",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/calibration-to-national-result",
+   "p": "lab:solves",
+   "o": "lab:metric/count-gap",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/turnout-by-age-sex",
+   "p": "lab:addressedBy",
+   "o": "lab:framework/poststratification-table",
+   "anchor": "#assume",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:framework/poststratification-table",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/no-political-variable",
+   "anchor": "#explore",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:dataset/virtual-korean-frame",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/weak-region-education-link",
+   "anchor": "#edu",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/regional-base-values",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/past-vote-stratum",
+   "anchor": "#region",
+   "confidence": "low"
+  }
+ ]
+}

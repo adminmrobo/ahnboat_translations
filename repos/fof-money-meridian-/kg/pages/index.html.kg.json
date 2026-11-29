@@ -1,0 +1,317 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/overdraft-loan",
+   "type": "Concept",
+   "label": {
+    "ko": "마이너스통장",
+    "en": "Overdraft credit line"
+   },
+   "page": "index",
+   "anchor": "#reports",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/arrears-amount",
+   "type": "Concept",
+   "label": {
+    "ko": "연체액",
+    "en": "Amount in arrears"
+   },
+   "page": "index",
+   "anchor": "#reports",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/detailed-fof",
+   "type": "Concept",
+   "label": {
+    "ko": "상세자금순환표",
+    "en": "detailed (from-whom-to-whom) flow of funds"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "누가 누구에게 자금을 댔는지까지 보여 주는 자금순환표. 한국은행이 2026년 1월부터 연간 공표."
+   }
+  },
+  {
+   "id": "lab:concept/flow-of-funds",
+   "type": "Concept",
+   "label": {
+    "ko": "자금순환표",
+    "en": "flow of funds accounts"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "경제 부문 사이의 금융거래(금융거래표)와 금융자산·부채 잔액(잔액표)을 체계적으로 기록한 표."
+   }
+  },
+  {
+   "id": "lab:indicator/delinquency-rate",
+   "type": "Indicator",
+   "label": {
+    "ko": "연체율",
+    "en": "Delinquency rate"
+   },
+   "page": "index",
+   "anchor": "#intro2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/valuation-change",
+   "type": "Concept",
+   "label": {
+    "ko": "평가 변동",
+    "en": "valuation change (other changes in volume and revaluation)"
+   },
+   "page": "index",
+   "anchor": "#intro2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "잔액 증가 가운데 거래가 아닌 가격·환율 변화로 생긴 몫. 기업 재무제표의 미실현 평가손익(공정가치 재측정)과 닮았다."
+   }
+  },
+  {
+   "id": "lab:theory/circular-flow",
+   "type": "Theory",
+   "label": {
+    "ko": "경제순환모형",
+    "en": "circular flow model"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가계·기업·정부·해외 사이에 재화·노동과 돈이 반대 방향으로 도는 모습을 그린 기본 모형."
+   }
+  },
+  {
+   "id": "lab:identity/sectoral-balances",
+   "type": "Identity",
+   "label": {
+    "ko": "부문수지 항등식",
+    "en": "sectoral balances identity"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "국내 각 부문의 저축 − 투자(순자금운용) 합은 국외 부문 순자금운용의 반대이며, 자본수지를 무시하면 경상수지와 같다."
+   }
+  },
+  {
+   "id": "lab:concept/leveraged-investing",
+   "type": "Concept",
+   "label": {
+    "ko": "빚투(빚내서 투자)",
+    "en": "Debt-financed investing"
+   },
+   "page": "index",
+   "anchor": "#intro2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:indicator/interconnectedness",
+   "type": "Indicator",
+   "label": {
+    "ko": "상호연계비율",
+    "en": "interconnectedness ratio"
+   },
+   "page": "index",
+   "anchor": "#list",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "두 주체가 서로에게 보유한 채권액의 합을 금융자산 총액으로 나눈 비율. 한국은행 상세자금순환표 보도 지표."
+   }
+  },
+  {
+   "id": "lab:topic/gdp",
+   "type": "Topic",
+   "label": {
+    "ko": "국내총생산",
+    "en": "Gross domestic product"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/risk-return",
+   "type": "Topic",
+   "label": {
+    "ko": "위험과 수익",
+    "en": "Risk and return"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:theory/circular-flow",
+   "p": "lab:broader",
+   "o": "lab:topic/gdp",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/leveraged-investing",
+   "p": "lab:broader",
+   "o": "lab:topic/risk-return",
+   "anchor": "#intro2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:identity/sectoral-balances",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/flow-of-funds",
+   "anchor": "#list",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/valuation-change",
+   "p": "lab:partOf",
+   "o": "lab:concept/flow-of-funds",
+   "anchor": "#intro2",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:indicator/interconnectedness",
+   "p": "lab:measuredBy",
+   "o": "lab:concept/detailed-fof",
+   "anchor": "#list",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/overdraft-loan",
+   "p": "lab:measuredBy",
+   "o": "lab:indicator/delinquency-rate",
+   "anchor": "#reports",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/arrears-amount",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:indicator/delinquency-rate",
+   "anchor": "#reports",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/leveraged-investing",
+   "p": "lab:partOf",
+   "o": "lab:concept/overdraft-loan",
+   "anchor": "#intro2",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

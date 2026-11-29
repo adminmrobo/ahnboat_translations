@@ -1,0 +1,559 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/ledger",
+   "type": "Concept",
+   "label": {
+    "ko": "장부",
+    "en": "ledger"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래가 언제, 누구에서 누구에게, 얼마였는지 적어 두는 기록."
+   }
+  },
+  {
+   "id": "lab:concept/blockchain",
+   "type": "Concept",
+   "label": {
+    "ko": "블록체인",
+    "en": "blockchain"
+   },
+   "page": "index",
+   "anchor": "#prog",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 기록을 블록 단위로 묶어 사슬처럼 이은 분산원장. 모든 참여자가 함께 저장·검증한다."
+   }
+  },
+  {
+   "id": "lab:concept/bitcoin",
+   "type": "Concept",
+   "label": {
+    "ko": "비트코인",
+    "en": "Bitcoin"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "블록체인 기술을 바탕으로 한 디지털 화폐. 2008년 논문으로 소개되고 2009년 처음 발행됐다."
+   }
+  },
+  {
+   "id": "lab:concept/pseudonymity",
+   "type": "Concept",
+   "label": {
+    "ko": "익명성",
+    "en": "pseudonymity"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "ai",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 내역은 공개되지만 그 주소가 누구인지는 드러나지 않는 성질. 엄밀히는 가명성에 가깝다."
+   }
+  },
+  {
+   "id": "lab:concept/mining-farm",
+   "type": "Concept",
+   "label": {
+    "ko": "채굴장",
+    "en": "mining farm"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수천 대의 채굴기를 한 곳에서 운영하는 대규모 시설."
+   }
+  },
+  {
+   "id": "lab:metric/hash-rate",
+   "type": "Metric",
+   "label": {
+    "ko": "계산력",
+    "en": "hash rate"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "채굴에 쓰는 장비가 1초에 계산하는 해시의 수. 블록을 먼저 찾을 확률은 계산력 몫에 비례한다."
+   }
+  },
+  {
+   "id": "lab:concept/supply-cap",
+   "type": "Concept",
+   "label": {
+    "ko": "발행 한도",
+    "en": "supply cap"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "비트코인의 총 발행량 상한. 약 2,100만 BTC이며, 정확히는 그보다 조금 적다."
+   }
+  },
+  {
+   "id": "lab:concept/volatility",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성",
+    "en": "volatility"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다."
+   }
+  },
+  {
+   "id": "lab:term/satoshi",
+   "type": "Term",
+   "label": {
+    "ko": "사토시",
+    "en": "satoshi"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "비트코인의 가장 작은 단위. 1 BTC = 1억 사토시."
+   }
+  },
+  {
+   "id": "lab:concept/mining",
+   "type": "Concept",
+   "label": {
+    "ko": "채굴",
+    "en": "mining"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "새 블록을 만들고 검증하는 계산 작업. 먼저 성공한 채굴자가 보상으로 비트코인을 받는다."
+   }
+  },
+  {
+   "id": "lab:concept/block",
+   "type": "Concept",
+   "label": {
+    "ko": "블록",
+    "en": "block"
+   },
+   "page": "index",
+   "anchor": "#prog",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 기록을 묶어 저장하는 단위. 자기 데이터와 이전 블록의 해시를 함께 담는다."
+   }
+  },
+  {
+   "id": "lab:method/proof-of-work",
+   "type": "Method",
+   "label": {
+    "ko": "작업증명",
+    "en": "Proof of Work"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "계산 작업을 해냈다는 증거(목표보다 작은 해시)로 블록 생성 권한을 정하는 합의 방식."
+   }
+  },
+  {
+   "id": "lab:method/proof-of-stake",
+   "type": "Method",
+   "label": {
+    "ko": "지분증명",
+    "en": "Proof of Stake"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "보유한 암호화폐의 양과 기간에 따라 블록을 검증할 사람을 뽑는 합의 방식. 계산 경쟁이 없어 에너지가 적게 든다."
+   }
+  },
+  {
+   "id": "lab:concept/dashboards",
+   "type": "Concept",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "dl",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/ledger-evolution",
+   "type": "Topic",
+   "label": {
+    "ko": "장부의 진화",
+    "en": "Evolution of ledgers"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/blockchain-consensus",
+   "type": "Topic",
+   "label": {
+    "ko": "합의 알고리즘",
+    "en": "Consensus algorithms"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/bitcoin",
+   "type": "Topic",
+   "label": {
+    "ko": "비트코인",
+    "en": "Bitcoin"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/privacy",
+   "type": "Topic",
+   "label": {
+    "ko": "프라이버시",
+    "en": "Privacy"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/volatility-models",
+   "type": "Topic",
+   "label": {
+    "ko": "변동성 모형(GARCH)",
+    "en": "Volatility models (GARCH)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dashboards",
+   "type": "Topic",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/ledger",
+   "p": "lab:broader",
+   "o": "lab:topic/ledger-evolution",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/blockchain",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#prog",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/bitcoin",
+   "p": "lab:broader",
+   "o": "lab:topic/bitcoin",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/pseudonymity",
+   "p": "lab:broader",
+   "o": "lab:topic/privacy",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/supply-cap",
+   "p": "lab:broader",
+   "o": "lab:topic/bitcoin",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/volatility",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-models",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/satoshi",
+   "p": "lab:broader",
+   "o": "lab:topic/bitcoin",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mining",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/block",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#prog",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/proof-of-work",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/proof-of-stake",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/dashboards",
+   "p": "lab:broader",
+   "o": "lab:topic/dashboards",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/bitcoin",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/blockchain",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/proof-of-work",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/proof-of-stake",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:metric/hash-rate",
+   "p": "lab:partOf",
+   "o": "lab:method/proof-of-work",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/bitcoin",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/proof-of-work",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/proof-of-work",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/mining-farm",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/bitcoin",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/supply-cap",
+   "anchor": "#top",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

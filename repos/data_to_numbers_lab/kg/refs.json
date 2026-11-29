@@ -1,0 +1,1114 @@
+[
+ {
+  "id": "dosovitskiy2021image",
+  "type": "paper-conference",
+  "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+  "author": [
+   {
+    "family": "Dosovitskiy",
+    "given": "Alexey"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2010.11929",
+  "container-title": "ICLR 2021",
+  "lab": {
+   "work": "lab:work/dosovitskiy2021image",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "arnab2021vivit",
+  "type": "paper-conference",
+  "title": "ViViT: A Video Vision Transformer",
+  "author": [
+   {
+    "family": "Arnab",
+    "given": "Anurag"
+   },
+   {
+    "literal": "et al."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2103.15691",
+  "container-title": "ICCV 2021",
+  "lab": {
+   "work": "lab:work/arnab2021vivit",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "sennrich2016neural",
+  "type": "paper-conference",
+  "title": "Neural Machine Translation of Rare Words with Subword Units",
+  "author": [
+   {
+    "family": "Sennrich",
+    "given": "Rico"
+   },
+   {
+    "family": "Haddow",
+    "given": "Barry"
+   },
+   {
+    "family": "Birch",
+    "given": "Alexandra"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1508.07909",
+  "container-title": "ACL 2016",
+  "lab": {
+   "work": "lab:work/sennrich2016neural",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "mikolov2013efficient",
+  "type": "article-journal",
+  "title": "Efficient Estimation of Word Representations in Vector Space",
+  "author": [
+   {
+    "family": "Mikolov",
+    "given": "Tomas"
+   },
+   {
+    "family": "Chen",
+    "given": "Kai"
+   },
+   {
+    "family": "Corrado",
+    "given": "Greg"
+   },
+   {
+    "family": "Dean",
+    "given": "Jeffrey"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1301.3781",
+  "container-title": "arXiv",
+  "lab": {
+   "work": "lab:work/mikolov2013efficient",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "baevski2020wav2vec",
+  "type": "paper-conference",
+  "title": "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations",
+  "author": [
+   {
+    "family": "Baevski",
+    "given": "Alexei"
+   },
+   {
+    "family": "Zhou",
+    "given": "Henry"
+   },
+   {
+    "family": "Mohamed",
+    "given": "Abdelrahman"
+   },
+   {
+    "family": "Auli",
+    "given": "Michael"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2006.11477",
+  "container-title": "NeurIPS 2020",
+  "lab": {
+   "work": "lab:work/baevski2020wav2vec",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "gong2021ast",
+  "type": "paper-conference",
+  "title": "AST: Audio Spectrogram Transformer",
+  "author": [
+   {
+    "family": "Gong",
+    "given": "Yuan"
+   },
+   {
+    "family": "Chung",
+    "given": "Yu-An"
+   },
+   {
+    "family": "Glass",
+    "given": "James"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2104.01778",
+  "container-title": "Interspeech 2021",
+  "lab": {
+   "work": "lab:work/gong2021ast",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "schroff2015facenet",
+  "type": "paper-conference",
+  "title": "FaceNet: A Unified Embedding for Face Recognition and Clustering",
+  "author": [
+   {
+    "family": "Schroff",
+    "given": "Florian"
+   },
+   {
+    "family": "Kalenichenko",
+    "given": "Dmitry"
+   },
+   {
+    "family": "Philbin",
+    "given": "James"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1503.03832",
+  "container-title": "CVPR 2015",
+  "lab": {
+   "work": "lab:work/schroff2015facenet",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "han2016deep",
+  "type": "paper-conference",
+  "title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+  "author": [
+   {
+    "family": "Han",
+    "given": "Song"
+   },
+   {
+    "family": "Mao",
+    "given": "Huizi"
+   },
+   {
+    "family": "Dally",
+    "given": "William J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1510.00149",
+  "container-title": "ICLR 2016",
+  "lab": {
+   "work": "lab:work/han2016deep",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "radford2021learning",
+  "type": "paper-conference",
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "author": [
+   {
+    "family": "Radford",
+    "given": "Alec"
+   },
+   {
+    "family": "Kim",
+    "given": "Jong Wook"
+   },
+   {
+    "family": "Hallacy",
+    "given": "Chris"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2103.00020",
+  "container-title": "ICML 2021",
+  "lab": {
+   "work": "lab:work/radford2021learning",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "chen2020simple",
+  "type": "paper-conference",
+  "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+  "author": [
+   {
+    "family": "Chen",
+    "given": "Ting"
+   },
+   {
+    "family": "Kornblith",
+    "given": "Simon"
+   },
+   {
+    "family": "Norouzi",
+    "given": "Mohammad"
+   },
+   {
+    "family": "Hinton",
+    "given": "Geoffrey"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2002.05709",
+  "container-title": "ICML 2020",
+  "lab": {
+   "work": "lab:work/chen2020simple",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "snyder2018xvectors",
+  "type": "paper-conference",
+  "title": "X-Vectors: Robust DNN Embeddings for Speaker Recognition",
+  "author": [
+   {
+    "family": "Snyder",
+    "given": "David"
+   },
+   {
+    "family": "Garcia-Romero",
+    "given": "Daniel"
+   },
+   {
+    "family": "Sell",
+    "given": "Gregory"
+   },
+   {
+    "family": "Povey",
+    "given": "Daniel"
+   },
+   {
+    "family": "Khudanpur",
+    "given": "Sanjeev"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://danielpovey.com/files/2018_icassp_xvectors.pdf",
+  "container-title": "ICASSP 2018",
+  "lab": {
+   "work": "lab:work/snyder2018xvectors",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "li2023trocr",
+  "type": "paper-conference",
+  "title": "TrOCR: Transformer-based Optical Character Recognition with Pre-trained Models",
+  "author": [
+   {
+    "family": "Li",
+    "given": "Minghao"
+   },
+   {
+    "family": "Lv",
+    "given": "Tengchao"
+   },
+   {
+    "family": "Chen",
+    "given": "Jingye"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2109.10282",
+  "container-title": "AAAI 2023",
+  "lab": {
+   "work": "lab:work/li2023trocr",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "reimers2019sentence",
+  "type": "paper-conference",
+  "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+  "author": [
+   {
+    "family": "Reimers",
+    "given": "Nils"
+   },
+   {
+    "family": "Gurevych",
+    "given": "Iryna"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1908.10084",
+  "container-title": "EMNLP 2019",
+  "lab": {
+   "work": "lab:work/reimers2019sentence",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "cao2017realtime",
+  "type": "paper-conference",
+  "title": "Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields",
+  "author": [
+   {
+    "family": "Cao",
+    "given": "Zhe"
+   },
+   {
+    "family": "Simon",
+    "given": "Tomas"
+   },
+   {
+    "family": "Wei",
+    "given": "Shih-En"
+   },
+   {
+    "family": "Sheikh",
+    "given": "Yaser"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1611.08050",
+  "container-title": "CVPR 2017",
+  "lab": {
+   "work": "lab:work/cao2017realtime",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "carreira2017quo",
+  "type": "paper-conference",
+  "title": "Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset",
+  "author": [
+   {
+    "family": "Carreira",
+    "given": "Joao"
+   },
+   {
+    "family": "Zisserman",
+    "given": "Andrew"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1705.07750",
+  "container-title": "CVPR 2017",
+  "lab": {
+   "work": "lab:work/carreira2017quo",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "hendrycks2019benchmarking",
+  "type": "paper-conference",
+  "title": "Benchmarking Neural Network Robustness to Common Corruptions and Perturbations",
+  "author": [
+   {
+    "family": "Hendrycks",
+    "given": "Dan"
+   },
+   {
+    "family": "Dietterich",
+    "given": "Thomas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1903.12261",
+  "container-title": "ICLR 2019",
+  "lab": {
+   "work": "lab:work/hendrycks2019benchmarking",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "koh2021wilds",
+  "type": "paper-conference",
+  "title": "WILDS: A Benchmark of in-the-Wild Distribution Shifts",
+  "author": [
+   {
+    "family": "Koh",
+    "given": "Pang Wei"
+   },
+   {
+    "family": "Sagawa",
+    "given": "Shiori"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2012.07421",
+  "container-title": "ICML 2021",
+  "lab": {
+   "work": "lab:work/koh2021wilds",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "goodfellow2015explaining",
+  "type": "paper-conference",
+  "title": "Explaining and Harnessing Adversarial Examples",
+  "author": [
+   {
+    "family": "Goodfellow",
+    "given": "Ian J."
+   },
+   {
+    "family": "Shlens",
+    "given": "Jonathon"
+   },
+   {
+    "family": "Szegedy",
+    "given": "Christian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1412.6572",
+  "container-title": "ICLR 2015",
+  "lab": {
+   "work": "lab:work/goodfellow2015explaining",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "carlini2018audio",
+  "type": "paper-conference",
+  "title": "Audio Adversarial Examples: Targeted Attacks on Speech-to-Text",
+  "author": [
+   {
+    "family": "Carlini",
+    "given": "Nicholas"
+   },
+   {
+    "family": "Wagner",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1801.01944",
+  "container-title": "IEEE S&P Workshops 2018",
+  "lab": {
+   "work": "lab:work/carlini2018audio",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "jin2020bert",
+  "type": "paper-conference",
+  "title": "Is BERT Really Robust? A Strong Baseline for Natural Language Attack on Text Classification and Entailment",
+  "author": [
+   {
+    "family": "Jin",
+    "given": "Di"
+   },
+   {
+    "family": "Jin",
+    "given": "Zhijing"
+   },
+   {
+    "family": "Zhou",
+    "given": "Joey Tianyi"
+   },
+   {
+    "family": "Szolovits",
+    "given": "Peter"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1907.11932",
+  "container-title": "AAAI 2020",
+  "lab": {
+   "work": "lab:work/jin2020bert",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "greshake2023not",
+  "type": "paper-conference",
+  "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+  "author": [
+   {
+    "family": "Greshake",
+    "given": "Kai"
+   },
+   {
+    "family": "Abdelnabi",
+    "given": "Sahar"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2302.12173",
+  "container-title": "AISec 2023",
+  "lab": {
+   "work": "lab:work/greshake2023not",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "rossler2019faceforensics",
+  "type": "paper-conference",
+  "title": "FaceForensics++: Learning to Detect Manipulated Facial Images",
+  "author": [
+   {
+    "family": "Rössler",
+    "given": "Andreas"
+   },
+   {
+    "family": "Cozzolino",
+    "given": "Davide"
+   },
+   {
+    "family": "Verdoliva",
+    "given": "Luisa"
+   },
+   {
+    "family": "Riess",
+    "given": "Christian"
+   },
+   {
+    "family": "Thies",
+    "given": "Justus"
+   },
+   {
+    "family": "Nießner",
+    "given": "Matthias"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1901.08971",
+  "container-title": "ICCV 2019",
+  "lab": {
+   "work": "lab:work/rossler2019faceforensics",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "madry2018towards",
+  "type": "paper-conference",
+  "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+  "author": [
+   {
+    "family": "Madry",
+    "given": "Aleksander"
+   },
+   {
+    "family": "Makelov",
+    "given": "Aleksandar"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1706.06083",
+  "container-title": "ICLR 2018",
+  "lab": {
+   "work": "lab:work/madry2018towards",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "jacob2018quantization",
+  "type": "paper-conference",
+  "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+  "author": [
+   {
+    "family": "Jacob",
+    "given": "Benoit"
+   },
+   {
+    "family": "Kligys",
+    "given": "Skirmantas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1712.05877",
+  "container-title": "CVPR 2018",
+  "lab": {
+   "work": "lab:work/jacob2018quantization",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "hinton2015distilling",
+  "type": "paper-conference",
+  "title": "Distilling the Knowledge in a Neural Network",
+  "author": [
+   {
+    "family": "Hinton",
+    "given": "Geoffrey"
+   },
+   {
+    "family": "Vinyals",
+    "given": "Oriol"
+   },
+   {
+    "family": "Dean",
+    "given": "Jeff"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1503.02531",
+  "container-title": "NIPS 2014 Deep Learning Workshop",
+  "lab": {
+   "work": "lab:work/hinton2015distilling",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "howard2017mobilenets",
+  "type": "paper-conference",
+  "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+  "author": [
+   {
+    "family": "Howard",
+    "given": "Andrew G."
+   },
+   {
+    "family": "Zhu",
+    "given": "Menglong"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1704.04861",
+  "container-title": "arXiv",
+  "lab": {
+   "work": "lab:work/howard2017mobilenets",
+   "role": "primary",
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 초록 페이지·학회 페이지와 대조 (2026-11-21)",
+   "checkedSource": "external"
+  }
+ }
+]

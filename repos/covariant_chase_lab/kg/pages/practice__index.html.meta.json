@@ -1,0 +1,33 @@
+{
+ "title": "마지막 장 · 실전 연습장 — 주판봇의 초파리 추적 대작전 ①·②",
+ "number": "01",
+ "series": "주판봇의 초파리 추적 대작전",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/polar-coordinates",
+  "lab:concept/distance",
+  "lab:concept/mc-noise",
+  "lab:concept/dimension",
+  "lab:term/spherical-earth-model"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/covariant_chase_lab/practice/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 주판봇의 초파리 추적 대작전."
+}

@@ -1,0 +1,696 @@
+{
+ "version": "1.0",
+ "page": "build/testlab.src",
+ "nodes": [
+  {
+   "id": "lab:concept/data-splitting",
+   "type": "Concept",
+   "label": {
+    "ko": "훈련·검증·실제 테스트 분리",
+    "en": "train-validation-test-split"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#sum",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "시료를 훈련, 검증(교차검증), 실제 테스트로 나누어 각각 파라미터 학습, 장비 선택, 최종 성적 보고에 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/sealed-test-set",
+   "type": "Concept",
+   "label": {
+    "ko": "봉인 시료(실제 테스트)",
+    "en": "sealed-test-set"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#sum",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "개발에 한 번도 쓰지 않은 시료를 끝까지 봉인했다가 고르는 일이 끝난 뒤 맨 마지막에 한 번만 사용한다."
+   }
+  },
+  {
+   "id": "lab:method/cross-validation",
+   "type": "Method",
+   "label": {
+    "ko": "5겹 교차검증",
+    "en": "cross-validation"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#build",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "개발용 시료 안에서 5겹으로 나누어 검증하며 엔진, 설정값, 입력 변수를 고르는 랩 점수를 매긴다."
+   }
+  },
+  {
+   "id": "lab:concept/data-leakage",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "data-leakage"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#gap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "늘린 시료는 원본을 조금씩 흔든 형제여서 훈련과 검증에 나뉘어 들어가면 문제를 미리 본 셈이 되어 점수가 부풀어 오른다."
+   }
+  },
+  {
+   "id": "lab:limitation/selection-bias",
+   "type": "Limitation",
+   "label": {
+    "ko": "선택 편향",
+    "en": "selection-bias"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#gap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "장비 34대 중 점수가 가장 높은 1등을 고르면 그 점수에 운이 섞여 실제보다 높게 나온다."
+   }
+  },
+  {
+   "id": "lab:concept/data-augmentation",
+   "type": "Concept",
+   "label": {
+    "ko": "시료 증강",
+    "en": "data-augmentation"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#sample",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "원본 158마리를 닮게 늘려 1,422마리를 더한 개발용 시료로, 봉인한 원본과도 닮아 시험이 쉬워질 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/multiclass-classification",
+   "type": "Concept",
+   "label": {
+    "ko": "다중 분류",
+    "en": "multiclass-classification"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#sample",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "길이, 대각선, 높이, 두께 같은 입력으로 7개 어종 중 하나를 고르는 문제다."
+   }
+  },
+  {
+   "id": "lab:dataset/fish-market",
+   "type": "Dataset",
+   "label": {
+    "ko": "Fish Market 데이터",
+    "en": "fish-market-dataset"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#sample",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "핀란드 어시장 물고기 159마리를 잰 데이터로, 무게 0g으로 잘못 잰 1마리를 빼면 158마리다."
+   }
+  },
+  {
+   "id": "lab:method/standardization",
+   "type": "Method",
+   "label": {
+    "ko": "표준화",
+    "en": "standardization"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#build",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모든 엔진 앞에 StandardScaler를 달아 입력 변수의 크기를 맞춘다."
+   }
+  },
+  {
+   "id": "lab:concept/hyperparameter",
+   "type": "Concept",
+   "label": {
+    "ko": "하이퍼파라미터(설정값)",
+    "en": "hyperparameter"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#build",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "엔진 종류와 C, k 같은 설정값, 입력 변수 구성을 바꿔 가며 장비 34대를 조립하고 비교한다."
+   }
+  },
+  {
+   "id": "lab:method/logistic-regression",
+   "type": "Method",
+   "label": {
+    "ko": "로지스틱 회귀",
+    "en": "logistic-regression"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#build",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "이 랩실에서 쓰는 분류 엔진 중 하나로, 입력을 보고 어종별 확률을 계산한다."
+   }
+  },
+  {
+   "id": "lab:method/knn",
+   "type": "Method",
+   "label": {
+    "ko": "KNN",
+    "en": "knn"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#build",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "이 랩실의 분류 엔진 중 하나로, 설정값 k를 바꿔 가며 비교한다."
+   }
+  },
+  {
+   "id": "lab:method/svc",
+   "type": "Method",
+   "label": {
+    "ko": "SVC(직선·곡선 경계)",
+    "en": "svc"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#build",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "직선 경계(linear)와 곡선 경계(rbf) 두 가지로 쓰는 서포트 벡터 분류 엔진이다."
+   }
+  },
+  {
+   "id": "lab:concept/confusion-matrix",
+   "type": "Concept",
+   "label": {
+    "ko": "혼동 행렬",
+    "en": "confusion-matrix"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#test",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "줄은 실제 어종, 칸은 장비가 고른 어종으로 두어 대각선은 맞힌 수, 나머지는 다른 라인으로 간 수를 보여 준다."
+   }
+  },
+  {
+   "id": "lab:metric/log-loss",
+   "type": "Metric",
+   "label": {
+    "ko": "로그 손실",
+    "en": "log-loss"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#test",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "자신 있게 틀린 판정을 크게 벌하는 지표로, 정확도가 같아도 작은 장비가 애매한 물고기를 사람 검수로 넘기기 좋다."
+   }
+  },
+  {
+   "id": "lab:metric/confidence-surface",
+   "type": "Metric",
+   "label": {
+    "ko": "판정 확신도 지형",
+    "en": "decision-confidence-surface"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#terrain",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "입력 두 개로 줄인 장비에서 가장 높은 어종 확률을 높이로 세운 3D 지도이며, 오답은 두 어종 확률이 비슷한 골짜기 근처에 모인다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/confusion-matrix",
+   "type": "Topic",
+   "label": {
+    "ko": "혼동 행렬",
+    "en": "Confusion matrix"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-augmentation",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 증강",
+    "en": "Data augmentation"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-leakage",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 누수",
+    "en": "Data leakage"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/generalization",
+   "type": "Topic",
+   "label": {
+    "ko": "일반화·과적합",
+    "en": "Generalization and overfitting"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/knn",
+   "type": "Topic",
+   "label": {
+    "ko": "k-최근접 이웃",
+    "en": "k-nearest neighbors"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/logistic-regression",
+   "type": "Topic",
+   "label": {
+    "ko": "로지스틱 회귀",
+    "en": "Logistic regression"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/svm",
+   "type": "Topic",
+   "label": {
+    "ko": "서포트 벡터 머신",
+    "en": "Support vector machine"
+   },
+   "page": "build/testlab.src",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/data-splitting",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#sum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/sealed-test-set",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#sum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/cross-validation",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-leakage",
+   "p": "lab:broader",
+   "o": "lab:topic/data-leakage",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/selection-bias",
+   "p": "lab:broader",
+   "o": "lab:topic/generalization",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-augmentation",
+   "p": "lab:broader",
+   "o": "lab:topic/data-augmentation",
+   "anchor": "#sample",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/multiclass-classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#sample",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:dataset/fish-market",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#sample",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/standardization",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hyperparameter",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/logistic-regression",
+   "p": "lab:broader",
+   "o": "lab:topic/logistic-regression",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/knn",
+   "p": "lab:broader",
+   "o": "lab:topic/knn",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/svc",
+   "p": "lab:broader",
+   "o": "lab:topic/svm",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/confusion-matrix",
+   "p": "lab:broader",
+   "o": "lab:topic/confusion-matrix",
+   "anchor": "#test",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/log-loss",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#test",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/confidence-surface",
+   "p": "lab:broader",
+   "o": "lab:topic/logistic-regression",
+   "anchor": "#terrain",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-augmentation",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/data-leakage",
+   "anchor": "#sample",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/data-leakage",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/cross-validation",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/cross-validation",
+   "p": "lab:partOf",
+   "o": "lab:concept/data-splitting",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/sealed-test-set",
+   "p": "lab:partOf",
+   "o": "lab:concept/data-splitting",
+   "anchor": "#sum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/selection-bias",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/sealed-test-set",
+   "anchor": "#gap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/cross-validation",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/data-leakage",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hyperparameter",
+   "p": "lab:evaluatedBy",
+   "o": "lab:method/cross-validation",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/svc",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/knn",
+   "anchor": "#build",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/confusion-matrix",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/multiclass-classification",
+   "anchor": "#test",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/multiclass-classification",
+   "p": "lab:measuredBy",
+   "o": "lab:metric/log-loss",
+   "anchor": "#sample",
+   "confidence": "low"
+  }
+ ]
+}

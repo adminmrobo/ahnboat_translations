@@ -1,0 +1,203 @@
+{
+ "version": "1.0",
+ "page": "design_handoff_expression_library/index",
+ "nodes": [
+  {
+   "id": "lab:term/library",
+   "type": "Term",
+   "label": {
+    "ko": "표정 라이브러리",
+    "en": "expression-library"
+   },
+   "page": "design_handoff_expression_library/index",
+   "anchor": "#main",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "캐릭터 4명이 공통으로 가진 표정 24종의 이미지를 모아 둔 라이브러리이다."
+   }
+  },
+  {
+   "id": "lab:term/expression-id",
+   "type": "Term",
+   "label": {
+    "ko": "표정 ID(E01~E24)",
+    "en": "expression-id"
+   },
+   "page": "design_handoff_expression_library/index",
+   "anchor": "#main",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "각 표정 이미지에 붙는 E01~E24 형식의 고유 번호로, 이미지와 명세 문서를 연결하는 기준이다."
+   }
+  },
+  {
+   "id": "lab:term/spec-md",
+   "type": "Term",
+   "label": {
+    "ko": "표정 명세 MD",
+    "en": "expression-spec-md"
+   },
+   "page": "design_handoff_expression_library/index",
+   "anchor": "#dlgBody",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 ID의 이미지와 1:1로 연결된 마크다운 문서로, 바로 쓸 수 있는 생성 프롬프트가 들어 있다."
+   }
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "생성 프롬프트",
+    "en": "generation-prompt"
+   },
+   "page": "design_handoff_expression_library/index",
+   "anchor": "#dlgBody",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "표정 이미지를 만들어 내기 위해 명세에 적어 둔, 바로 쓸 수 있는 지시문이다."
+   }
+  },
+  {
+   "id": "lab:term/one-to-one-mapping",
+   "type": "Term",
+   "label": {
+    "ko": "이미지-명세 1:1 연결",
+    "en": "image-spec-mapping"
+   },
+   "page": "design_handoff_expression_library/index",
+   "anchor": "#main",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모든 이미지가 같은 ID의 명세 문서와 하나씩 짝지어지도록 하는 연결 규칙이다."
+   }
+  },
+  {
+   "id": "lab:term/readme",
+   "type": "Term",
+   "label": {
+    "ko": "README 안내",
+    "en": "readme"
+   },
+   "page": "design_handoff_expression_library/index",
+   "anchor": "#main",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "표정 ID 체계와 연결 규칙, 저장소 구성을 설명하는 안내 문서이다."
+   }
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "design_handoff_expression_library/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#dlgBody",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/spec-md",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#dlgBody",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/expression-id",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:term/one-to-one-mapping",
+   "anchor": "#main",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/one-to-one-mapping",
+   "p": "lab:relatedTo",
+   "o": "lab:term/spec-md",
+   "anchor": "#main",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/spec-md",
+   "p": "lab:partOf",
+   "o": "lab:term/library",
+   "anchor": "#dlgBody",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:partOf",
+   "o": "lab:term/spec-md",
+   "anchor": "#dlgBody",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/readme",
+   "p": "lab:relatedTo",
+   "o": "lab:term/expression-id",
+   "anchor": "#main",
+   "confidence": "low"
+  }
+ ]
+}

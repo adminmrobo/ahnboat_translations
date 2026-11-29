@@ -1,0 +1,388 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:concept/limit",
+   "type": "Concept",
+   "label": {
+    "ko": "극한",
+    "en": "Limit"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "수학의 극한은 값이 다가가는 방향을 알려 주지만, 실제 계산이 그 값과 같은지는 따로 확인해야 한다."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "Practice room"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "드론 속도계 공장, 복리 은행, AI 채점실이라는 세 사업장에서 극한을 직접 시뮬레이션해 보는 마지막 장이다."
+   }
+  },
+  {
+   "id": "lab:concept/numerical-instability-small-h",
+   "type": "Limitation",
+   "label": {
+    "ko": "h가 너무 작을 때의 수치 오류",
+    "en": "Numerical breakdown for tiny h"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "속도계에서 h를 0에 다가가게 하다가 너무 작아지면 계산된 숫자가 망가졌다."
+   }
+  },
+  {
+   "id": "lab:concept/compound-interest-limit-e",
+   "type": "Concept",
+   "label": {
+    "ko": "복리의 극한과 e",
+    "en": "Compound interest limit and e"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "이자를 끝없이 자주 붙여도 결과가 e라는 벽을 넘지 못했다."
+   }
+  },
+  {
+   "id": "lab:concept/zero-times-log-zero",
+   "type": "Concept",
+   "label": {
+    "ko": "0·log 0의 극한값 약속",
+    "en": "0·log 0 as a limit convention"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "AI 채점실에서 0·log 0을 극한값 0으로 약속해야 학습이 멈추지 않았다."
+   }
+  },
+  {
+   "id": "lab:concept/drone-speedometer",
+   "type": "Concept",
+   "label": {
+    "ko": "드론 속도계 시뮬레이션",
+    "en": "Drone speedometer simulation"
+   },
+   "page": "practice/index",
+   "anchor": "#sim",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "h를 0에 다가가게 해 속도를 구해 보는 사업장으로, 극한과 실제 계산의 차이를 보여 준다."
+   }
+  },
+  {
+   "id": "lab:concept/ai-grading-room",
+   "type": "Concept",
+   "label": {
+    "ko": "AI 채점실",
+    "en": "AI grading room"
+   },
+   "page": "practice/index",
+   "anchor": "#sim",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "AI 확률 계산에서 0·log 0 같은 극한 상황을 어떻게 다루는지 보여 주는 사업장이다."
+   }
+  },
+  {
+   "id": "lab:limitation/educational-model",
+   "type": "Limitation",
+   "label": {
+    "ko": "교육용 모형의 한계",
+    "en": "Limits of the educational model"
+   },
+   "page": "practice/index",
+   "anchor": "#wrap",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "드론 고도, 센서 단위, 이율, AI 확률은 교육용 예시값이라 실제 설계·금융·AI 학습에는 훨씬 많은 조건이 붙는다."
+   }
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/information-theory",
+   "type": "Topic",
+   "label": {
+    "ko": "정보 이론",
+    "en": "Information theory"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/limit",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/numerical-instability-small-h",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/compound-interest-limit-e",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/zero-times-log-zero",
+   "p": "lab:broader",
+   "o": "lab:topic/information-theory",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/drone-speedometer",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#sim",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/ai-grading-room",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#sim",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/educational-model",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/limit",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:term/judgment",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/limit",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/numerical-instability-small-h",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/drone-speedometer",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/limit",
+   "anchor": "#sim",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/compound-interest-limit-e",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/limit",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/zero-times-log-zero",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/limit",
+   "anchor": "#wrap",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/ai-grading-room",
+   "p": "lab:partOf",
+   "o": "lab:concept/practice-room",
+   "anchor": "#sim",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/drone-speedometer",
+   "p": "lab:partOf",
+   "o": "lab:concept/practice-room",
+   "anchor": "#sim",
+   "confidence": "low"
+  }
+ ]
+}

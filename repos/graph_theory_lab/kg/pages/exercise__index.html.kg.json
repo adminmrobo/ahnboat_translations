@@ -1,0 +1,498 @@
+{
+ "version": "1.0",
+ "page": "exercise/index",
+ "nodes": [
+  {
+   "id": "lab:term/degree",
+   "type": "Term",
+   "label": {
+    "ko": "차수",
+    "en": "degree"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex01",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "한 점에 이어진 선의 개수이며, 모든 점의 차수를 더하면 선 수의 두 배가 된다."
+   }
+  },
+  {
+   "id": "lab:concept/adjacency-representation",
+   "type": "Concept",
+   "label": {
+    "ko": "인접 행렬과 인접 리스트",
+    "en": "adjacency matrix and list"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex02",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "같은 그래프를 행렬이나 리스트로 적을 수 있고, 방향 없는 그래프에서는 선 하나가 두 자리에 적혀 저장량이 달라진다."
+   }
+  },
+  {
+   "id": "lab:concept/connected",
+   "type": "Concept",
+   "label": {
+    "ko": "연결",
+    "en": "connectivity"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex03",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "점 n개를 한 덩어리로 잇는 데는 최소 n−1개의 선이 필요하고, 덩어리가 k개면 n−k개가 필요하다."
+   }
+  },
+  {
+   "id": "lab:concept/tree",
+   "type": "Concept",
+   "label": {
+    "ko": "트리",
+    "en": "tree"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex04",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "사이클 없이 모든 점이 이어진 그래프로, 점이 n개면 선은 항상 n−1개이다."
+   }
+  },
+  {
+   "id": "lab:method/kruskal-mst",
+   "type": "Method",
+   "label": {
+    "ko": "최소 신장 트리(크루스칼)",
+    "en": "Kruskal minimum spanning tree"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex04",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "선을 싼 순서대로 고르되 사이클을 만드는 선은 건너뛰어 모든 점을 가장 싸게 잇는다."
+   }
+  },
+  {
+   "id": "lab:concept/euler-trail",
+   "type": "Concept",
+   "label": {
+    "ko": "오일러 트레일",
+    "en": "Euler trail"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex05",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모든 선을 한 번씩만 지나는 한붓그리기로, 홀수 차수 점이 0개 또는 2개일 때 가능하다."
+   }
+  },
+  {
+   "id": "lab:concept/hamiltonian-cycle",
+   "type": "Concept",
+   "label": {
+    "ko": "해밀턴 순회",
+    "en": "Hamiltonian cycle"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex05",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "모든 점을 한 번씩 들르고 돌아오는 경로이며, 점이 늘면 경우의 수가 폭발적으로 커진다."
+   }
+  },
+  {
+   "id": "lab:theory/euler-formula",
+   "type": "Theory",
+   "label": {
+    "ko": "오일러 공식",
+    "en": "Euler's formula"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex06",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "연결된 평면 그래프에서 점 − 선 + 면(바깥 포함) = 2가 성립한다."
+   }
+  },
+  {
+   "id": "lab:concept/planar-graph",
+   "type": "Concept",
+   "label": {
+    "ko": "평면 그래프",
+    "en": "planar graph"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex06",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "선이 겹치지 않게 평면에 그릴 수 있는 그래프로, 선 수는 3V−6을 넘지 못한다."
+   }
+  },
+  {
+   "id": "lab:concept/flow-conservation",
+   "type": "Concept",
+   "label": {
+    "ko": "흐름 보존",
+    "en": "flow conservation"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex07",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "중간 점에서는 들어온 흐름의 양과 나가는 흐름의 양이 같아야 한다."
+   }
+  },
+  {
+   "id": "lab:theory/max-flow-min-cut",
+   "type": "Theory",
+   "label": {
+    "ko": "최대 흐름-최소 절단",
+    "en": "max-flow min-cut"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex07",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "출발점에서 도착점까지의 최대 흐름은 가장 작은 자르는 선의 용량과 같다."
+   }
+  },
+  {
+   "id": "lab:method/shortest-path",
+   "type": "Method",
+   "label": {
+    "ko": "최단 경로(다익스트라)",
+    "en": "shortest path (Dijkstra)"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex08",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "가까운 점부터 차례로 꺼내며 거리를 갱신해, 구간 수가 아니라 총 이동 시간이 가장 적은 길을 찾는다."
+   }
+  },
+  {
+   "id": "lab:method/bfs",
+   "type": "Method",
+   "label": {
+    "ko": "너비 우선 탐색",
+    "en": "breadth-first search"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex08",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "출발점에서 한 걸음씩 퍼져 나가며 각 점에 처음 닿는 걸음 수로 최소 걸음을 구한다."
+   }
+  },
+  {
+   "id": "lab:term/eigenvalue",
+   "type": "Term",
+   "label": {
+    "ko": "고윳값(스펙트럼)",
+    "en": "eigenvalue (spectrum)"
+   },
+   "page": "exercise/index",
+   "anchor": "#ex09",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "인접 행렬의 고윳값은 그래프의 숫자 지문 역할을 하며, 그 합은 0이고 제곱의 합은 선 수의 두 배이다."
+   }
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "exercise/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/linear-algebra",
+   "type": "Topic",
+   "label": {
+    "ko": "선형대수",
+    "en": "Linear algebra"
+   },
+   "page": "exercise/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/degree",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex01",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/adjacency-representation",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#ex02",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/connected",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex03",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/tree",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex04",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/kruskal-mst",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex04",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/euler-trail",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex05",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/hamiltonian-cycle",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex05",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:theory/euler-formula",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex06",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/planar-graph",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex06",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/flow-conservation",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex07",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:theory/max-flow-min-cut",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex07",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/shortest-path",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex08",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/bfs",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#ex08",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/eigenvalue",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#ex09",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/connected",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/tree",
+   "anchor": "#ex03",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/tree",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/kruskal-mst",
+   "anchor": "#ex04",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/flow-conservation",
+   "p": "lab:partOf",
+   "o": "lab:theory/max-flow-min-cut",
+   "anchor": "#ex07",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/euler-trail",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/hamiltonian-cycle",
+   "anchor": "#ex05",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/bfs",
+   "p": "lab:relatedTo",
+   "o": "lab:method/shortest-path",
+   "anchor": "#ex08",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/degree",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/euler-trail",
+   "anchor": "#ex01",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:theory/euler-formula",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/planar-graph",
+   "anchor": "#ex06",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/eigenvalue",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/adjacency-representation",
+   "anchor": "#ex09",
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/inference-engineering",
+   "type": "Concept",
+   "label": {
+    "ko": "추론 엔지니어링",
+    "en": "Inference Engineering"
+   },
+   "page": "index",
+   "anchor": "#order",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "추론 서빙을 최대화가 아닌 균형의 관점에서 최적화하고, 속도와 비용을 장부로 증명하는 접근이다."
+   }
+  },
+  {
+   "id": "lab:concept/break-even",
+   "type": "Concept",
+   "label": {
+    "ko": "손익분기점",
+    "en": "Break-even"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공유 API 비용과 전용 GPU 비용이 같아지는 트래픽 규모로, 이 페이지에서는 월 $780 대 $3,600 비교에서 하루 1,200만 토큰이 기준으로 제시된다."
+   }
+  },
+  {
+   "id": "lab:concept/deployment",
+   "type": "Concept",
+   "label": {
+    "ko": "배포",
+    "en": "Deployment"
+   },
+   "page": "index",
+   "anchor": "#order",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "어느 트래픽 규모부터 공유 API 대신 전용 GPU로 배포하는 것이 이득인지를 판단하는 문제이다."
+   }
+  },
+  {
+   "id": "lab:method/fine-tuning",
+   "type": "Method",
+   "label": {
+    "ko": "도메인 파인튜닝",
+    "en": "Domain Fine-tuning"
+   },
+   "page": "index",
+   "anchor": "#order",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "특정 도메인에 맞게 모델을 추가로 학습시키는 방법으로, 이 시리즈의 실습 주제 중 하나이다."
+   }
+  },
+  {
+   "id": "lab:method/distillation",
+   "type": "Method",
+   "label": {
+    "ko": "증류",
+    "en": "Distillation"
+   },
+   "page": "index",
+   "anchor": "#order",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "큰 모델의 능력을 작은 모델로 옮겨 서빙 비용을 줄이는 방법으로, 이 시리즈의 실습 주제 중 하나이다."
+   }
+  },
+  {
+   "id": "lab:metric/ttft",
+   "type": "Metric",
+   "label": {
+    "ko": "TTFT",
+    "en": "Time To First Token"
+   },
+   "page": "index",
+   "anchor": "#order",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "추론 서빙 성능을 재는 3개 기둥 지표 중 하나로, 첫 토큰이 나오기까지의 응답 속도를 나타낸다."
+   }
+  },
+  {
+   "id": "lab:metric/tps",
+   "type": "Metric",
+   "label": {
+    "ko": "TPS",
+    "en": "Tokens Per Second"
+   },
+   "page": "index",
+   "anchor": "#order",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "추론 서빙 성능을 재는 3개 기둥 지표 중 하나로, 초당 처리하는 토큰 수를 나타낸다."
+   }
+  },
+  {
+   "id": "lab:metric/p99",
+   "type": "Metric",
+   "label": {
+    "ko": "P99 지연시간",
+    "en": "P99 Latency"
+   },
+   "page": "index",
+   "anchor": "#order",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "추론 서빙 성능을 재는 3개 기둥 지표 중 하나로, 꼬리 지연시간을 보여주며 큐잉 시뮬레이터로 실습한다."
+   }
+  },
+  {
+   "id": "lab:metric/cost",
+   "type": "Metric",
+   "label": {
+    "ko": "비용",
+    "en": "Cost"
+   },
+   "page": "index",
+   "anchor": "#missions",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공유 API와 전용 GPU 배포를 비교할 때 장부로 계산하는 핵심 기준으로, 비용 곡선 실습으로 확인한다."
+   }
+  },
+  {
+   "id": "lab:concept/benchmark",
+   "type": "Concept",
+   "label": {
+    "ko": "도메인 벤치마크",
+    "en": "Domain Benchmark"
+   },
+   "page": "index",
+   "anchor": "#kit",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "작은 모델이 도메인 작업에서 무엇을 할 수 있는지 직접 확인하는 실습용 벤치마크이다."
+   }
+  },
+  {
+   "id": "lab:concept/ledger",
+   "type": "Concept",
+   "label": {
+    "ko": "장부",
+    "en": "Ledger"
+   },
+   "page": "index",
+   "anchor": "#log",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "속도와 비용을 수치로 기록해 주장을 증명하는 방식으로, 실시간 시뮬레이터로 제공된다."
+   }
+  },
+  {
+   "id": "lab:concept/trade-off",
+   "type": "Concept",
+   "label": {
+    "ko": "트레이드오프",
+    "en": "Trade-off"
+   },
+   "page": "index",
+   "anchor": "#log",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "추론 서빙 최적화의 핵심은 무언가를 최대화하는 것이 아니라 여러 지표 사이의 균형을 맞추는 것이다."
+   }
+  },
+  {
+   "id": "lab:theory/goodharts-law",
+   "type": "Theory",
+   "label": {
+    "ko": "굿하트의 법칙",
+    "en": "Goodhart's Law"
+   },
+   "page": "index",
+   "anchor": "#ref",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "참고 문헌으로 제시된 법칙으로, 하나의 지표만 최적화하면 그 지표가 더 이상 좋은 척도가 되지 못한다는 관점과 이어진다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/deployment",
+   "type": "Topic",
+   "label": {
+    "ko": "배포",
+    "en": "Deployment"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/monitoring",
+   "type": "Topic",
+   "label": {
+    "ko": "모니터링",
+    "en": "Monitoring"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/transfer-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "전이 학습·파인튜닝",
+    "en": "Transfer learning and fine-tuning"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/inference-engineering",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/break-even",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/deployment",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/fine-tuning",
+   "p": "lab:broader",
+   "o": "lab:topic/transfer-learning",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/distillation",
+   "p": "lab:broader",
+   "o": "lab:topic/transfer-learning",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/ttft",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/tps",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/p99",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/cost",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/benchmark",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#kit",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/ledger",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#log",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/trade-off",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#log",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:theory/goodharts-law",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#ref",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/break-even",
+   "p": "lab:measuredBy",
+   "o": "lab:metric/cost",
+   "anchor": "#missions",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/deployment",
+   "p": "lab:measuredBy",
+   "o": "lab:concept/break-even",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/inference-engineering",
+   "p": "lab:partOf",
+   "o": "lab:concept/trade-off",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/ttft",
+   "p": "lab:relatedTo",
+   "o": "lab:metric/tps",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/ledger",
+   "p": "lab:measuredBy",
+   "o": "lab:metric/cost",
+   "anchor": "#log",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/distillation",
+   "p": "lab:addressedBy",
+   "o": "lab:metric/cost",
+   "anchor": "#order",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/benchmark",
+   "p": "lab:evaluatedBy",
+   "o": "lab:method/fine-tuning",
+   "anchor": "#kit",
+   "confidence": "low"
+  }
+ ]
+}

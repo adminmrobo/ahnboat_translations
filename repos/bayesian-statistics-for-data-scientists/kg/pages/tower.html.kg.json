@@ -1,0 +1,331 @@
+{
+ "version": "1.0",
+ "page": "tower",
+ "nodes": [
+  {
+   "id": "lab:method/monte-carlo-simulation",
+   "type": "Method",
+   "label": {
+    "ko": "몬테카를로 시뮬레이션",
+    "en": "Monte Carlo simulation"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "공급망·전략기획실이 8회차에서 다루는, 복잡한 문제의 해법으로 쓰이는 시뮬레이션 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/bayesian-network",
+   "type": "Method",
+   "label": {
+    "ko": "베이지안 네트워크",
+    "en": "Bayesian network"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "고객경험 인과분석실이 9회차에서 다루는, 변수 사이의 인과관계를 찾는 데 쓰는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/nlp",
+   "type": "Method",
+   "label": {
+    "ko": "자연어 처리",
+    "en": "Natural language processing"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "글로벌 VOC센터가 10회차에서 다루는, 텍스트 데이터를 베이지안 방식으로 분석하는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/hierarchical-bayesian-model",
+   "type": "Method",
+   "label": {
+    "ko": "계층적 베이지안 모델",
+    "en": "Hierarchical Bayesian model"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "글로벌 매장운영본부가 12회차에서 기업 데이터 분석에 활용하는 베이지안 모델이다."
+   }
+  },
+  {
+   "id": "lab:concept/prior-and-evidence",
+   "type": "Concept",
+   "label": {
+    "ko": "사전 믿음과 증거",
+    "en": "Prior and evidence"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "처음 믿음(Prior)에 증거(Evidence)를 더해 결정을 고친다는 것이 이 건물을 쓰는 회사의 핵심 발상이다."
+   }
+  },
+  {
+   "id": "lab:concept/causation",
+   "type": "Concept",
+   "label": {
+    "ko": "인과",
+    "en": "Causation"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "고객경험 인과분석실이 베이지안 네트워크로 찾으려는 변수 사이의 인과관계이다."
+   }
+  },
+  {
+   "id": "lab:term/voc",
+   "type": "Term",
+   "label": {
+    "ko": "VOC",
+    "en": "VOC (voice of customer)"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "글로벌 VOC센터가 텍스트 분석의 대상으로 삼는 고객의 소리이다."
+   }
+  },
+  {
+   "id": "lab:method/bayesian-computer-vision",
+   "type": "Method",
+   "label": {
+    "ko": "베이지안 컴퓨터 비전",
+    "en": "Bayesian computer vision"
+   },
+   "page": "tower",
+   "anchor": "#tower",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "stats"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "미디어·비전 AI랩이 11회차에서 이미지와 미디어 데이터를 다룰 때 쓰는 베이지안 접근이다."
+   }
+  },
+  {
+   "id": "lab:topic/conditional-probability",
+   "type": "Topic",
+   "label": {
+    "ko": "조건부확률",
+    "en": "Conditional probability"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/hierarchical-models",
+   "type": "Topic",
+   "label": {
+    "ko": "계층 모형",
+    "en": "Hierarchical models"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/mcmc",
+   "type": "Topic",
+   "label": {
+    "ko": "계산(MCMC)",
+    "en": "Computation (MCMC)"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/potential-outcomes",
+   "type": "Topic",
+   "label": {
+    "ko": "잠재 결과",
+    "en": "Potential outcomes"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/prior-posterior",
+   "type": "Topic",
+   "label": {
+    "ko": "사전·사후분포",
+    "en": "Prior and posterior distributions"
+   },
+   "page": "tower",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/monte-carlo-simulation",
+   "p": "lab:broader",
+   "o": "lab:topic/mcmc",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/bayesian-network",
+   "p": "lab:broader",
+   "o": "lab:topic/conditional-probability",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/nlp",
+   "p": "lab:broader",
+   "o": "lab:topic/prior-posterior",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/hierarchical-bayesian-model",
+   "p": "lab:broader",
+   "o": "lab:topic/hierarchical-models",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/prior-and-evidence",
+   "p": "lab:broader",
+   "o": "lab:topic/prior-posterior",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/causation",
+   "p": "lab:broader",
+   "o": "lab:topic/potential-outcomes",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/voc",
+   "p": "lab:broader",
+   "o": "lab:topic/prior-posterior",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/bayesian-computer-vision",
+   "p": "lab:broader",
+   "o": "lab:topic/prior-posterior",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/prior-and-evidence",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/hierarchical-bayesian-model",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/bayesian-network",
+   "p": "lab:solves",
+   "o": "lab:concept/causation",
+   "anchor": "#tower",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/voc",
+   "p": "lab:appliesIn",
+   "o": "lab:method/nlp",
+   "anchor": "#tower",
+   "confidence": "low"
+  }
+ ]
+}

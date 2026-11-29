@@ -1,0 +1,424 @@
+{
+ "version": "1.0",
+ "page": "digitmap/index",
+ "nodes": [
+  {
+   "id": "lab:method/autoencoder",
+   "type": "Method",
+   "label": {
+    "ko": "오토인코더",
+    "en": "Autoencoder"
+   },
+   "page": "digitmap/index",
+   "anchor": "#bMethod",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "스스로 배우는 방법으로 숫자 이미지를 적은 수의 값으로 줄였다가 다시 복원하도록 학습하는 신경망이다."
+   }
+  },
+  {
+   "id": "lab:concept/pca",
+   "type": "Method",
+   "label": {
+    "ko": "주성분 분석",
+    "en": "Principal Component Analysis"
+   },
+   "page": "digitmap/index",
+   "anchor": "#bMethod",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "곧은 자로 줄이는 방법으로, 직선(선형) 방향을 따라 숫자 64개를 2개로 줄이는 차원 축소 기법이다."
+   }
+  },
+  {
+   "id": "lab:term/principal-component",
+   "type": "Term",
+   "label": {
+    "ko": "주성분",
+    "en": "Principal Component"
+   },
+   "page": "digitmap/index",
+   "anchor": "#bMethod",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "주성분 분석이 데이터를 줄일 때 기준으로 삼는 곧은 방향(축)이다."
+   }
+  },
+  {
+   "id": "lab:method/encoder",
+   "type": "Method",
+   "label": {
+    "ko": "인코더",
+    "en": "Encoder"
+   },
+   "page": "digitmap/index",
+   "anchor": "#bMethod",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자 이미지 64개 값을 지도 위의 2개 좌표로 줄여 주는 부분이다."
+   }
+  },
+  {
+   "id": "lab:concept/dimensionality-reduction",
+   "type": "Concept",
+   "label": {
+    "ko": "차원 축소",
+    "en": "Dimensionality Reduction"
+   },
+   "page": "digitmap/index",
+   "anchor": "#stage",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "숫자 64개로 이루어진 글자 데이터를 2개(또는 3개)의 값으로 줄여 3차원 지도 위의 점으로 나타내는 일이다."
+   }
+  },
+  {
+   "id": "lab:concept/embedding-map",
+   "type": "Concept",
+   "label": {
+    "ko": "숫자 지도(임베딩 공간)",
+    "en": "Embedding Map"
+   },
+   "page": "digitmap/index",
+   "anchor": "#stage",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "줄여진 값을 좌표로 삼아 글자마다 점을 찍은 3차원 공간으로, 끌어 돌리고 확대하며 살펴볼 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/generating-from-empty-space",
+   "type": "Concept",
+   "label": {
+    "ko": "빈 자리 글자 상상하기",
+    "en": "Imagining Digits from Empty Space"
+   },
+   "page": "digitmap/index",
+   "anchor": "#hint",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "지도의 빈 바닥을 눌러 그 자리에 해당하는 글자를 디코더가 만들어 보게 하는 기능이다."
+   }
+  },
+  {
+   "id": "lab:concept/color-by-digit",
+   "type": "Concept",
+   "label": {
+    "ko": "숫자별 색 표시",
+    "en": "Color by Digit"
+   },
+   "page": "digitmap/index",
+   "anchor": "#bColor",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "점을 숫자별로 색칠해 같은 숫자끼리 모이는지 보게 하며, 색을 끄면 기계가 본 그대로 볼 수 있다."
+   }
+  },
+  {
+   "id": "lab:concept/training",
+   "type": "Concept",
+   "label": {
+    "ko": "학습",
+    "en": "Training"
+   },
+   "page": "digitmap/index",
+   "anchor": "#stage",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "이 지도의 값은 미리 만든 것이 아니라 직접 학습해 계산한 결과이다."
+   }
+  },
+  {
+   "id": "lab:concept/test-digits",
+   "type": "Dataset",
+   "label": {
+    "ko": "시험 글자 540장",
+    "en": "Test Digits (540)"
+   },
+   "page": "digitmap/index",
+   "anchor": "#stage",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-11-29",
+   "definition": {
+    "ko": "지도에 찍힌 점들은 학습에 쓰지 않은 시험 글자 540장이다."
+   }
+  },
+  {
+   "id": "lab:topic/autoencoder",
+   "type": "Topic",
+   "label": {
+    "ko": "오토인코더",
+    "en": "Autoencoder"
+   },
+   "page": "digitmap/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "digitmap/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/embedding-space",
+   "type": "Topic",
+   "label": {
+    "ko": "임베딩 공간",
+    "en": "Embedding space"
+   },
+   "page": "digitmap/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/pca",
+   "type": "Topic",
+   "label": {
+    "ko": "주성분 분석",
+    "en": "Principal component analysis"
+   },
+   "page": "digitmap/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "digitmap/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  },
+  {
+   "id": "lab:topic/unsupervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "비지도 학습 개념",
+    "en": "Unsupervised learning (concept)"
+   },
+   "page": "digitmap/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-11-29"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/autoencoder",
+   "p": "lab:broader",
+   "o": "lab:topic/autoencoder",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/pca",
+   "p": "lab:broader",
+   "o": "lab:topic/pca",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/principal-component",
+   "p": "lab:broader",
+   "o": "lab:topic/pca",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/encoder",
+   "p": "lab:broader",
+   "o": "lab:topic/autoencoder",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/dimensionality-reduction",
+   "p": "lab:broader",
+   "o": "lab:topic/unsupervised-learning",
+   "anchor": "#stage",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/embedding-map",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#stage",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/generating-from-empty-space",
+   "p": "lab:broader",
+   "o": "lab:topic/autoencoder",
+   "anchor": "#hint",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/color-by-digit",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#bColor",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/training",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#stage",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/test-digits",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#stage",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/encoder",
+   "p": "lab:partOf",
+   "o": "lab:method/autoencoder",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/principal-component",
+   "p": "lab:partOf",
+   "o": "lab:concept/pca",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/autoencoder",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/pca",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/pca",
+   "p": "lab:solves",
+   "o": "lab:concept/dimensionality-reduction",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/autoencoder",
+   "p": "lab:solves",
+   "o": "lab:concept/dimensionality-reduction",
+   "anchor": "#bMethod",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/dimensionality-reduction",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/embedding-map",
+   "anchor": "#stage",
+   "confidence": "low"
+  }
+ ]
+}

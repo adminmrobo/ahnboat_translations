@@ -1,0 +1,149 @@
+{
+ "version": "1.0",
+ "page": "pandas-cashflow-lab__generator",
+ "nodes": [
+  {
+   "id": "lab:concept/cash-flow-statement",
+   "type": "Concept",
+   "label": {
+    "ko": "현금흐름표",
+    "en": "statement of cash flows"
+   },
+   "page": "pandas-cashflow-lab__generator",
+   "anchor": "#dl",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한 기간 동안 현금및현금성자산이 어디서 들어오고 어디로 나갔는지 영업·투자·재무 세 활동으로 나눠 보여 주는 재무제표."
+   }
+  },
+  {
+   "id": "lab:concept/income-statement",
+   "type": "Concept",
+   "label": {
+    "ko": "손익계산서",
+    "en": "income statement"
+   },
+   "page": "pandas-cashflow-lab__generator",
+   "anchor": "#t-pl",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한 기간의 수익·비용·이익을 보여 주는 표."
+   }
+  },
+  {
+   "id": "lab:concept/balance-sheet",
+   "type": "Concept",
+   "label": {
+    "ko": "재무상태표",
+    "en": "balance sheet"
+   },
+   "page": "pandas-cashflow-lab__generator",
+   "anchor": "#t-bs",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한 시점의 자산·부채·자본 잔액을 보여 주는 표."
+   }
+  },
+  {
+   "id": "lab:topic/cf-activities",
+   "type": "Topic",
+   "label": {
+    "ko": "영업·투자·재무 활동",
+    "en": "Operating, investing and financing activities"
+   },
+   "page": "pandas-cashflow-lab__generator",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/income-statement",
+   "type": "Topic",
+   "label": {
+    "ko": "포괄손익계산서",
+    "en": "Statement of comprehensive income"
+   },
+   "page": "pandas-cashflow-lab__generator",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/balance-sheet",
+   "type": "Topic",
+   "label": {
+    "ko": "재무상태표",
+    "en": "Statement of financial position"
+   },
+   "page": "pandas-cashflow-lab__generator",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/cash-flow-statement",
+   "p": "lab:broader",
+   "o": "lab:topic/cf-activities",
+   "anchor": "#dl",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/income-statement",
+   "p": "lab:broader",
+   "o": "lab:topic/income-statement",
+   "anchor": "#t-pl",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/balance-sheet",
+   "p": "lab:broader",
+   "o": "lab:topic/balance-sheet",
+   "anchor": "#t-bs",
+   "confidence": "medium"
+  }
+ ]
+}

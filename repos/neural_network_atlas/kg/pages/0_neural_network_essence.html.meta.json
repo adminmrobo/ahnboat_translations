@@ -1,0 +1,33 @@
+{
+ "title": "신경망 구조 도감 · 엣센스",
+ "number": "01",
+ "series": "신경망 구조 도감 · 초파리 로봇 대전",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:term/transformer",
+  "lab:method/gan",
+  "lab:method/svm",
+  "lab:concept/reconstruction",
+  "lab:concept/neural-network-architecture"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 신경망 구조 도감 · 엣센스. 신경망 구조 도감 · 초파리 로봇 대전, v1.1."
+}

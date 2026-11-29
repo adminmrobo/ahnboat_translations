@@ -1,0 +1,291 @@
+{
+ "version": "1.0",
+ "page": "pandas-cashflow-lab__index",
+ "nodes": [
+  {
+   "id": "lab:concept/cash-flow-statement",
+   "type": "Concept",
+   "label": {
+    "ko": "현금흐름표",
+    "en": "statement of cash flows"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#cover",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한 기간 동안 현금및현금성자산이 어디서 들어오고 어디로 나갔는지 영업·투자·재무 세 활동으로 나눠 보여 주는 재무제표."
+   }
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#cover",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI에게 무엇을 만들지 알려 주는 글."
+   }
+  },
+  {
+   "id": "lab:method/indirect-method",
+   "type": "Method",
+   "label": {
+    "ko": "간접법",
+    "en": "indirect method"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#cflow-h",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "당기순이익에서 출발해 현금이 오가지 않은 손익과 영업 관련 자산·부채 변동을 되돌려 영업활동 현금흐름을 구하는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/income-statement",
+   "type": "Concept",
+   "label": {
+    "ko": "손익계산서",
+    "en": "income statement"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#cover",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한 기간의 수익·비용·이익을 보여 주는 표."
+   }
+  },
+  {
+   "id": "lab:concept/balance-sheet",
+   "type": "Concept",
+   "label": {
+    "ko": "재무상태표",
+    "en": "balance sheet"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#cover",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한 시점의 자산·부채·자본 잔액을 보여 주는 표."
+   }
+  },
+  {
+   "id": "lab:concept/training-development",
+   "type": "Concept",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#chw-h",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "acct",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/cf-activities",
+   "type": "Topic",
+   "label": {
+    "ko": "영업·투자·재무 활동",
+    "en": "Operating, investing and financing activities"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/direct-indirect-method",
+   "type": "Topic",
+   "label": {
+    "ko": "직접법·간접법",
+    "en": "Direct and indirect methods"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/income-statement",
+   "type": "Topic",
+   "label": {
+    "ko": "포괄손익계산서",
+    "en": "Statement of comprehensive income"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/balance-sheet",
+   "type": "Topic",
+   "label": {
+    "ko": "재무상태표",
+    "en": "Statement of financial position"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/training-development",
+   "type": "Topic",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "pandas-cashflow-lab__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/cash-flow-statement",
+   "p": "lab:broader",
+   "o": "lab:topic/cf-activities",
+   "anchor": "#cover",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#cover",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/indirect-method",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-indirect-method",
+   "anchor": "#cflow-h",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/income-statement",
+   "p": "lab:broader",
+   "o": "lab:topic/income-statement",
+   "anchor": "#cover",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/balance-sheet",
+   "p": "lab:broader",
+   "o": "lab:topic/balance-sheet",
+   "anchor": "#cover",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/training-development",
+   "p": "lab:broader",
+   "o": "lab:topic/training-development",
+   "anchor": "#chw-h",
+   "confidence": "medium"
+  }
+ ]
+}

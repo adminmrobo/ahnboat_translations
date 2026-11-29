@@ -1,0 +1,33 @@
+{
+ "title": "3부 · 초파리의 세 전선 — 리만 가설은 어디까지 와 있었나",
+ "number": "01",
+ "series": "초파리의 세 전선 — 리만 가설 연구실 해설 3부",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/riemann-hypothesis",
+  "lab:concept/dashboards",
+  "lab:concept/energy-function",
+  "lab:concept/mean",
+  "lab:term/eigenvalue"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/riemann_frontiers_lab/frontiers.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 3부 · 초파리의 세 전선 — 리만 가설은 어디까지 와 있었나. 초파리의 세 전선 — 리만 가설 연구실 해설 3부, v1.1."
+}

@@ -1,7 +1,6 @@
 {
  "projectDir": "..",
  "pages": [
-  "05_startup_prompt.html",
   "index.html"
  ],
  "distDir": "dist",

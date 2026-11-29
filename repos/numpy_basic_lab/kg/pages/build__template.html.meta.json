@@ -1,0 +1,33 @@
+{
+ "title": "보면서 배우는 NumPy — 하루·시아·모아의 배열 수업",
+ "number": "01",
+ "series": "보면서 배우는 NumPy — 하루·시아·모아의 배열 수업",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/numpy-array",
+  "lab:concept/numpy",
+  "lab:method/import-numpy-as-np",
+  "lab:method/np-array-creation",
+  "lab:term/variable-assignment"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/numpy_basic_lab/build/template.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 보면서 배우는 NumPy — 하루·시아·모아의 배열 수업."
+}

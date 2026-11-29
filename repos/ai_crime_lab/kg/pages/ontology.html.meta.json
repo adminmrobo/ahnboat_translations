@@ -1,0 +1,33 @@
+{
+ "title": "AI 범죄학 온톨로지 지도 · AI 범죄 연구실",
+ "number": "03",
+ "series": "AI 범죄 연구실 — 범죄자의 계산서를 뒤집어라",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/phishing",
+  "lab:concept/resilience",
+  "lab:concept/ontology",
+  "lab:concept/economics-of-crime",
+  "lab:concept/social-engineering"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ai_crime_lab/ontology.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). AI 범죄학 온톨로지 지도 · AI 범죄 연구실. AI 범죄 연구실 — 범죄자의 계산서를 뒤집어라, v1.1."
+}

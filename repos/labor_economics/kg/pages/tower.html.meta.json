@@ -1,0 +1,33 @@
+{
+ "title": "장터 보기 — 노동시장 일자리 장터 · 노동경제학 연구실",
+ "number": "01",
+ "series": "노동경제학 연구실",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/labor-market",
+  "lab:concept/supply",
+  "lab:concept/demand",
+  "lab:concept/market-equilibrium",
+  "lab:concept/compensating-differential"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/labor_economics/tower.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 노동경제학 연구실."
+}

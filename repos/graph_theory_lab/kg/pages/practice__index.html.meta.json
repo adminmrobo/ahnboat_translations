@@ -1,0 +1,33 @@
+{
+ "title": "마지막 장 · 실전 연습장 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법",
+ "number": "01",
+ "series": "그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/practice-room",
+  "lab:concept/graph-simulator",
+  "lab:concept/delivery-pathfinding",
+  "lab:concept/exam-timetabling",
+  "lab:concept/logistics-expansion"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/graph_theory_lab/practice/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션."
+}

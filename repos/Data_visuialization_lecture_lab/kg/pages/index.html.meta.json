@@ -1,0 +1,31 @@
+{
+ "title": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
+ "number": "01",
+ "series": "데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/dashboards",
+  "lab:concept/prompt",
+  "lab:concept/mean"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설. 데이터 시각화 디자인 연구실 — 데이터 시각화 15주 연구실 해설, v1.1."
+}

@@ -1,0 +1,33 @@
+{
+ "title": "확률해석 교실 — 불확실한 세상의 미적분 · 오리엔테이션",
+ "number": "01",
+ "series": "확률해석 교실 · 중학생도 따라오는 확률해석 13장 + 실전 연습장",
+ "date": "2026-11-29",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/random-variable",
+  "lab:concept/ito-formula",
+  "lab:concept/chain-rule",
+  "lab:concept/stochastic-processes",
+  "lab:concept/mean"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/Stochastic_labs/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 확률해석 교실 — 불확실한 세상의 미적분 · 오리엔테이션. 확률해석 교실 · 중학생도 따라오는 확률해석 13장 + 실전 연습장, v1.1."
+}
