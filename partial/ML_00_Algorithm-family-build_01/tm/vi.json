@@ -2688,5 +2688,13 @@
 "<span class=\"who\">주판봇</span>몰빵의 대가가 이거였군. 다음 구역 앙상블 연합에선 위원 스물다섯 명으로 분산 투자한다.": "<span class=\"who\">AbaBot</span>Hóa ra đây là cái giá của việc dồn hết vốn. Ở khu tiếp theo, liên minh tổ hợp, mình sẽ đầu tư phân tán với hai mươi lăm ủy viên.",
 "문제 2,000개를 푼다. 위원은 저마다 정답률 60%이고, 서로 독립적으로 판단한다(문제마다 따로 동전을 던지듯 틀린다). 한 명에게 맡길까, 스물다섯 명의 다수결에 맡길까?": "Giải 2,000 bài toán. Mỗi ủy viên có tỷ lệ đúng 60% và phán đoán độc lập với nhau (sai như thể tung đồng xu riêng cho từng bài). Giao cho một người, hay giao cho đa số phiếu của hai mươi lăm người?",
 "스물다섯 명의 다수결": "Đa số phiếu của hai mươi lăm người",
-", 스물다섯 명 다수결은 ": ", đa số phiếu của hai mươi lăm người là "
+", 스물다섯 명 다수결은 ": ", đa số phiếu của hai mươi lăm người là ",
+"[분류] 정확도 0.750   기준선(늘 많은 쪽) 0.675\\n[회귀] 평균 오차 6.93만 원   기준선(늘 평균) 15.03만 원\\n       배운 식: 매출 ≈ 49.5 + 6.31 × 광고비 + 22.7 × 주말\\n[회귀 → 분류] 정확도 0.775\\n목표를 넘은 날의 비율: 0.33": "[Phân loại] Độ chính xác 0.750   Mốc cơ sở (luôn chọn nhóm nhiều hơn) 0.675\\n[Hồi quy] Sai số trung bình 6.93 vạn won   Mốc cơ sở (luôn đoán trung bình) 15.03 vạn won\\n       Công thức đã học: Doanh thu ≈ 49.5 + 6.31 × Chi quảng cáo + 22.7 × Cuối tuần\\n[Hồi quy → Phân loại] Độ chính xác 0.775\\nTỉ lệ ngày vượt mục tiêu: 0.33",
+"개": "nhánh",
+"개 · 잎 ": "nhánh · lá ",
+"개 (최대 2<sup>": "nhánh (tối đa 2<sup>",
+"에서 ": "thành ",
+"에서 <b>": "thành <b>",
+"번은 동전 던지기보다 못했다. 훈련 데이터 밖에서는 트리의 칼집이 근거 없이 답을 정하기 때문이다. 그래서 \"조금 다른 데이터\"가 들어올 서비스라면 훈련 점수를 조금 더 올리는 욕심보다, 단순한 모델을 고르고 들어오는 데이터가 바뀌었는지 살피는 일이 먼저다.</p>": "lần còn tệ hơn tung đồng xu. Vì ngoài vùng dữ liệu huấn luyện, các đường cắt của cây đưa ra đáp án không có căn cứ. Vì vậy với dịch vụ sẽ nhận \"dữ liệu hơi khác\", việc đầu tiên là chọn mô hình đơn giản và kiểm tra xem dữ liệu đầu vào có thay đổi hay không, thay vì tham điểm huấn luyện.</p>",
+"개예요.": "điểm."
 }

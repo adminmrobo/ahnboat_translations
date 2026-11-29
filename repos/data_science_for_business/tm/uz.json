@@ -7975,5 +7975,17 @@
 "\"한 마리 +600g 오기\"를 켜면 MAE는 600 ÷ 14 ≈ 43g만큼만 오르지만, MSE는 600² ÷ 14 ≈ 25,700만큼 뛰어오릅니다.": "\"Bitta baliq +600 g xato\"ni yoqsak, MAE 600 ÷ 14 ≈ 43 g ga oshadi, MSE esa 600² ÷ 14 ≈ 25 700 ga sakrab chiqadi.",
 "Yₜ = 0.8 × Yₜ₋₁(우연 없음)이고 처음 값이 100이면 → 80 → 64 → 51.2. 한 시점 전과는 0.8, 두 시점 전과는 0.8² = 0.64만큼 닮아 ACF가 <b>서서히</b> 줄고, PACF는 1시차 뒤에 <b>뚝</b> 끊깁니다.": "Yₜ = 0,8 × Yₜ₋₁ (tasodifsiz) va boshlang'ich qiymat 100 bo'lsa → 80 → 64 → 51,2. Bir davr oldingisiga 0,8, ikki davr oldingisiga 0,8² = 0,64 ga o'xshash bo'lib, ACF <b>asta-sekin</b> kamayadi, PACF esa 1-lagdan keyin <b>keskin</b> uziladi.",
 "만 원)": "ming so'm)",
-"만 원이었어요. 다음 달 1,000건 중 ": "ming so'm edi. Keyingi oy 1 000 ta mijozdan "
+"만 원이었어요. 다음 달 1,000건 중 ": "ming so'm edi. Keyingi oy 1 000 ta mijozdan ",
+"6년(72개월)치 월매출 예시 데이터를 만들었어요. 해마다 조금씩 오르고, 12월에 가장 많이 팔려요.": "6 yillik (72 oylik) oylik savdo namunaviy ma’lumotini yaratdik. Har yili bir oz oshadi, dekabrda eng ko‘p sotiladi.",
+"어느 12월: 매출 120 = 추세 100 + 계절성 15 + 불규칙 5. 이 달이 잘된 이유의 대부분(15)은 연말 성수기이고, 진짜로 좋아진 몫은 불규칙 5뿐입니다.": "Biror dekabr: savdo 120 = trend 100 + mavsumiylik 15 + tasodifiy 5. Bu oy yaxshi bo‘lishining asosiy qismi (15) yil oxiri mavsumiga tegishli, haqiqatan yaxshilanish esa faqat tasodifiy 5 dir.",
+"월매출 72개월이에요. 해마다 늘고, 12월마다 솟고, 가끔 튀어요.": "72 oylik oylik savdo. Har yili oshadi, har dekabrda ko‘tariladi, ba’zan keskin sakraydi.",
+"추세를 음수로 하면 매출이 줄어드는 사업입니다. 계절성은 그대로 12월에 솟습니다. 추세와 계절성은 서로 다른 정보입니다.": "Trend manfiy bo‘lsa, savdo kamayadigan biznes bo‘ladi. Mavsumiylik esa baribir dekabrda ko‘tariladi. Trend va mavsumiylik — bir-biridan farqli ma’lumotlar.",
+"분해해서 얻은 계절 지수는 \"12월에는 평소보다 약 몇 만큼 더 판다\"로 바로 재고 계획에 씁니다.": "Parchalab olingan mavsum indeksi “dekabrda odatdagidan taxminan necha birlik ko‘proq sotiladi” deganini bildiradi — bu to‘g‘ridan-to‘g‘ri zaxira rejasiga ishlatiladi.",
+"\"12월은 12월끼리. 기록 한 줄이면 돼.\"": "“Dekabrni dekabr bilan solishtiring. Bitta yozuv yetarli.”",
+"조건 메모: 예시 월매출은 12월에 뚜렷이 솟도록(계절성) 만들었습니다. 계절성이 약하거나, 계절까지 함께 보는 모델(SARIMA)을 쓰면 결과가 달라질 수 있습니다.": "Shart eslatmasi: namunaviy oylik savdo dekabrda aniq ko‘tarilishi (mavsumiylik) uchun yaratilgan. Mavsumiylik kuchsiz bo‘lsa yoki mavsumni ham hisobga oladigan model (SARIMA) ishlatilsa, natija o‘zgarishi mumkin.",
+"12월은 12월끼리! 기록 한 줄이 이렇게 셀 줄이야.": "Dekabrni dekabr bilan! Bitta yozuv shunchalik hisoblashga yordam berishini kim bilardi.",
+"추세 + 12월 정점 계절성 + AR(1) 잡음. 설명용.": "Trend + dekabrda cho‘qqisi bo‘lgan mavsumiylik + AR(1) shovqin. Tushuntirish uchun.",
+", 1, 0): 추세는 따라가지만 12월 계절성은 ": ", 1, 0): trendga ergashadi, lekin dekabr mavsumiyligini ",
+")을 더했어요. 마지막 12월(실제 ": ") qo‘shdi. Oxirgi dekabr (haqiqiy ",
+"다섯 번째 월급을 1,000에서 3,000으로 올리면 평균은 450 → 850만 원으로 뛰지만 중앙값은 350만 원 그대로입니다.<sup>[1]</sup>": "Beshinchi oylikni 1 000 dan 3 000 gacha oshirsangiz, o‘rtacha 450 → 850 mingga sakraydi, mediana esa 350 mingda qoladi.<sup>[1]</sup>"
 }

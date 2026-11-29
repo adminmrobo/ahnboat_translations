@@ -5160,5 +5160,15 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"種類\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"検索結果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"選んだ項目と隣接関係のグラフ\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>",
+"이번엔 고객이 이렇게 물었습니다. \"프리미엄 화질로 보려면 인터넷이 얼마나 빨라야 해요?\" 답은 두 문서에 나뉘어 있습니다. 요금제 안내에 \"프리미엄 = 4K\", 화질 안내에 \"4K = 초당 25메가비트\".": "今度はお客様がこう尋ねました。「プレミアム画質で見るには、インターネットがどれくらい速い必要がありますか？」答えは2つの文書に分かれています。料金案内に「プレミアム = 4K」、画質案内に「4K = 毎秒25メガビット」。",
+"<b>문제 상황</b> 답이 \"프리미엄 → 4K → 25메가비트\"처럼 사실 두 개를 이어야 나옵니다.": "<b>問題の状況</b> 答えは「プレミアム → 4K → 25メガビット」のように、事実2つをつなげないと出てきません。",
+"닿는 곳. 예: 4K": "たどり着く先。例: 4K",
+"<b>숫자로 한 번 해 보기</b> (프리미엄, 지원 화질, 4K)와 (4K, 필요 속도, 초당 25메가비트)를 이으면 → 프리미엄은 <b>초당 25메가비트</b>가 필요합니다. 이 연구실 그래프는 점 45개, 사실 37개입니다.": "<b>数字で一度やってみよう</b> (プレミアム, 対応画質, 4K)と(4K, 必要速度, 毎秒25メガビット)をつなぐと → プレミアムは<b>毎秒25メガビット</b>が必要です。この研究室のグラフは点45個、事実37個です。",
+"프리미엄 → 4K → 25메가비트. 두 걸음이요!": "プレミアム → 4K → 25メガビット。2ステップです！",
+"아래 3D 그래프에서 \"프리미엄\"을 눌러 봐. 이어진 선의 이름을 읽고, \"4K\"를 이어서 눌러 봐.": "下の3Dグラフで「プレミアム」を押してみて。つながった線の名前を読んで、「4K」をつないで押してみて。",
+"시아, 질문에 \"4K\"와 \"다운로드\"가 있으면 그래프의 어디서 출발하면 될까?": "シア、質問に「4K」と「ダウンロード」があったら、グラフのどこから出発すればいい？",
+"\"4K\" 점과 \"다운로드\" 점이요. 거기서 선을 따라가면 둘 다 이어진 요금제가 나와요!": "「4K」の点と「ダウンロード」の点です。そこから線をたどると、両方につながった料金プランが出てきますよ！",
+"\"프리미엄 → 4K → 25메가비트\"를 잇는 것은?": "「プレミアム → 4K → 25メガビット」をつなぐのは？",
+"4K → 프리미엄 → 다운로드 → 가격, 여러 걸음 관계입니다. 입구는 좌표로 찾습니다.": "4K → プレミアム → ダウンロード → 価格、複数ステップの関係です。入口は座標で見つけます。"
 }

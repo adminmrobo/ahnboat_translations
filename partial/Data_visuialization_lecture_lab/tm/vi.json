@@ -5184,5 +5184,7 @@
 "<b>박사의 상황 질문</b> P3에서 받은 첫 차트: 시간대별 평균 통행량 선 그래프. 저녁 6시가 가장 높습니다. 그런데 월요일과 금요일이 섞여 있습니다. 요일 차이는 어디서 볼 수 있을까요?": "<b>Câu hỏi tình huống của Tiến sĩ</b> Biểu đồ đầu tiên nhận được ở P3: đường gấp khúc lưu lượng trung bình theo khung giờ. 6 giờ chiều cao nhất. Nhưng thứ Hai và thứ Sáu bị trộn lẫn. Có thể thấy sự khác biệt giữa các thứ ở đâu?",
 "“방금 만든 차트를 이렇게 고쳐 줘. 1. 제목을 질문에 답하는 문장으로(예: 저녁 6시가 가장 붐빈다) 2. 세로축에 ‘통행량(대)’ 3. 가장 높은 점에 주석. 나머지는 그대로.”": "“Hãy sửa biểu đồ vừa tạo như sau. 1. Tiêu đề là câu trả lời cho câu hỏi (ví dụ: 6 giờ chiều là đông nhất) 2. Trục dọc ghi ‘Lưu lượng (xe)’ 3. Chú thích ở điểm cao nhất. Giữ nguyên phần còn lại.”",
 "“금요일 저녁 6시에 강남 구간 통행량이 평소보다 30% 늘었다”에서 “얼마나”에 해당하는 것은?": "Trong câu “Lúc 6 giờ chiều thứ Sáu, lưu lượng đoạn Gangnam tăng 30% so với bình thường”, phần nào ứng với “bao nhiêu”?",
-"금요일 저녁 6시": "6 giờ chiều thứ Sáu"
+"금요일 저녁 6시": "6 giờ chiều thứ Sáu",
+"MSCI와 S&P가 만든 세계 산업 분류. 섹터 11, 산업그룹 25, 산업 74, 하위산업 163.": "Phân loại ngành thế giới do MSCI và S&P xây dựng. 11 khu vực, 25 nhóm ngành, 74 ngành, 163 ngành con.",
+"원 → 만 원. 3,767,400원 → 376.7만 원": "won → triệu won. 3.767.400 won = 376,7 vạn won"
 }

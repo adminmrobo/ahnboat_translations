@@ -3193,5 +3193,7 @@
 "<b>초파리의 흔한 실수</b> — 18억(20의 10% 감소)이라고 답해요. 오른 것은 영업이익이 아니라 급여예요.": "<b>A common mistake of the fruit fly</b> — answering that it falls by 1.8 billion (a 10% drop from 20) is wrong. What rose is salaries, not operating profit.",
 "<code>(ind[&#x27;영업이익&#x27;] / ind[&#x27;매출&#x27;] * 100).round(1)</code>": "<code>(ind[&#x27;Operating profit&#x27;] / ind[&#x27;Revenue&#x27;] * 100).round(1)</code>",
 "<code>cost.groupby(&#x27;기능&#x27;)[&#x27;금액&#x27;].sum()</code>": "<code>cost.groupby(&#x27;Function&#x27;)[&#x27;Amount&#x27;].sum()</code>",
-"<code>cost.groupby(&#x27;행태&#x27;)[&#x27;금액&#x27;].sum()</code>": "<code>cost.groupby(&#x27;Behavior&#x27;)[&#x27;Amount&#x27;].sum()</code>"
+"<code>cost.groupby(&#x27;행태&#x27;)[&#x27;금액&#x27;].sum()</code>": "<code>cost.groupby(&#x27;Behavior&#x27;)[&#x27;Amount&#x27;].sum()</code>",
+"<b>30초 복습 — 현재가치</b><br>1년 뒤의 1억 원은 오늘의 1억 원보다 가치가 작아요. 이자율이 10%면 오늘 약 0.909억 원을 은행에 넣으면 1년 뒤 1억 원이 되니까, 1년 뒤 1억 원의 오늘 가치는 1 ÷ 1.1 ≈ 0.909억 원이에요.": "<b>30-second review — present value</b><br>100 million won one year from now is worth less than 100 million won today. At a 10% interest rate, putting about 90.9 million won in the bank today yields 100 million won in one year, so today's value of 100 million won received one year from now is 1 ÷ 1.1 ≈ 90.9 million won.",
+"만 원": "10,000 won"
 }

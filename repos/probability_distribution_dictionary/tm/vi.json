@@ -2035,5 +2035,6 @@
 "효과가 전혀 없는 세계(Y = 0)에서 같은 실험을 1,000번 하면, 표에서 찾은 경계를 넘는 실험이 약 1,000 × α번 나옵니다. α = 0.001(z 경계 ±3.29)처럼 아주 엄격하게 잡아도 1,000번에 한 번꼴로 뚫립니다. 그 한 번만 보면 “p &lt; 0.001, 매우 유의”로 보입니다.": "Trong thế giới không có hiệu ứng (Y = 0), nếu làm cùng thí nghiệm 1.000 lần, khoảng khoảng 1.000 × α thí nghiệm sẽ vượt ranh giới tra trong bảng. Ngay cả khi đặt α = 0,001 rất nghiêm ngặt (ranh giới z ±3,29), cứ khoảng 1.000 lần thì lọt một lần. Nếu chỉ nhìn riêng lần đó, sẽ thấy \"p &lt; 0,001, rất có ý nghĩa\".",
 "친구 <b>3명</b>이 피자값 <b>3만 원</b>을 나눠 냅니다. 첫 번째 친구는 “나는 8천 원”, 두 번째 친구는 “나는 1만 5천 원”이라고 마음대로 정했습니다.": "<b>3 người</b> bạn chia nhau tiền pizza <b>30.000 won</b>. Người bạn thứ nhất tự quyết định “mình trả 8.000 won”, người bạn thứ hai thì “mình trả 15.000 won”.",
 "<label>{0}번 (자유)<input type=\"range\" min=\"0\" max=\"20\" step=\"1\" value=\"{1}\" data-i=\"{2}\" aria-label=\"{3}번 숫자\"><b class=\"val\" id=\"fv{4}\">{5}</b></label>": "<label>Câu {0} (tự do)<input type=\"range\" min=\"0\" max=\"20\" step=\"1\" value=\"{1}\" data-i=\"{2}\" aria-label=\"Số câu {3}\"><b class=\"val\" id=\"fv{4}\">{5}</b></label>",
-"<span class=\"cl\" title=\"닫힘 관계가 있음\">↻</span>": "<span class=\"cl\" title=\"Có mối quan hệ đóng\">↻</span>"
+"<span class=\"cl\" title=\"닫힘 관계가 있음\">↻</span>": "<span class=\"cl\" title=\"Có mối quan hệ đóng\">↻</span>",
+"<b>4</b><span>만나는 값 2.262 → 구간 x̄ ± <b>2.262</b> × s/√n.</span>": "<b>4</b><span>Giá trị tương ứng 2.262 → khoảng x̄ ± <b>2.262</b> × s/√n.</span>"
 }

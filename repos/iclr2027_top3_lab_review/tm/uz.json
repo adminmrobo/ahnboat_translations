@@ -1414,5 +1414,10 @@
 "ICLR 2027 초록 등록 62,000편 이상": "ICLR 2027 ga qisqacha mazmun ro‘yxatga olish 62 000 tadan ortiq",
 "ICLR 2027 초록 등록 62,000편 이상, 전년 19,500편의 세 배": "ICLR 2027 ga qisqacha mazmun ro‘yxatga olish 62 000 tadan ortiq, o‘tgan yildagi 19 500 tadan uch baravar",
 "ICLR 2026 유효 제출 19,525편, 리뷰어 18,054명·리뷰 76,139개": "ICLR 2026 yaroqli topshiruv 19 525 ta, sharhlovchi 18 054 nafar, sharh 76 139 ta",
-"ICLR 2027 만점 논문 세 편을 AI를 몰라도 읽히게.": "ICLR 2027 da toʻliq ball olgan uchta maqolani sun'iy intellekt bilmasdan ham tushunarli qilib."
+"ICLR 2027 만점 논문 세 편을 AI를 몰라도 읽히게.": "ICLR 2027 da toʻliq ball olgan uchta maqolani sun'iy intellekt bilmasdan ham tushunarli qilib.",
+"전원 4점·43K편 수치는 리뷰 원문과 같은가": "To'rt ball va 43K maqola raqamlari sharh asliga mos keladimi",
+"ICLR2027에 제출된 43K편의 논문 중 올만점(4)을 받은 ONLY": "ICLR2027ga topshirilgan 43K maqoladan faqat 3 tasi barcha hakamlardan eng yuqori bahoni (4) olgan",
+"ICLR2027에 제출된 43K편의 논문 중 올만점(4)을 받은 ONLY 3편 (사용자 제공 게시글)": "ICLR2027ga topshirilgan 43K maqoladan faqat 3 tasi barcha hakamlardan eng yuqori bahoni (4) olgan (foydalanuvchi bergan post)",
+"43K편 중 전원 4점(만점) 3편, 논문 3편 목록과 OpenReview 링크": "43K maqoladan barcha hakamlardan 4 ball (eng yuqori) olgan 3 ta maqola, maqolalar ro'yxati va OpenReview havolalari",
+"모델 크기. 70억(B) · 7천만(M) 개의 조절 손잡이(파라미터)": "Model hajmi. 7 mlrd (B) · 70 mln (M) boshqaruv tugmasi (parametr)"
 }

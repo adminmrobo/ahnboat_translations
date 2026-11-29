@@ -1392,5 +1392,10 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Виды\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Результаты поиска\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"График выбранного пункта и его соседей\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Выбор области и формата</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Область\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Скачать ZIP-архив</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Выбор области и формата</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Область\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Скачать ZIP-архив</button><span class=\"note zc\"></span></div>",
+"데이터 실습 준비 · Windows 기준 · 2026년 11월 확인": "Подготовка к практике по данным · Windows · проверено в ноябре 2026",
+"<b>② 버전</b> — 이름 옆에 LTS라고 적힌 것을 고른다. 2026년 11월 현재 최신 LTS는 12.3이다.": "<b>② Версия</b> — выберите ту, рядом с названием которой написано LTS. По состоянию на ноябрь 2026 года последняя версия LTS — 12.3.",
+"<b>버전</b> — 내려받기 화면의 Windows용 기본 설치 파일을 받는다. 2026년 11월 현재 3.40.0이다.": "<b>Версия</b> — скачайте стандартный установочный файл для Windows со страницы загрузки. По состоянию на ноябрь 2026 года это 3.40.0.",
+"2026년 11월 현재 MariaDB의 최신 LTS는 12.3이다": "По состоянию на ноябрь 2026 года последняя версия MariaDB LTS — 12.3",
+"2026년 11월 현재 Orange의 최신 버전은 3.40.0이다": "По состоянию на ноябрь 2026 года последняя версия Orange — 3.40.0"
 }

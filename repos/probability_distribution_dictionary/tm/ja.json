@@ -2036,5 +2036,6 @@
 "소득 100만, 1,000만, 1억은 로그로 보면 같은 간격으로 늘어선 값이 됩니다.": "所得 100万、1,000万、1億は、対数で見ると等間隔に並ぶ値になります。",
 "<span class=\"cl\" title=\"닫힘 관계가 있음\">↻</span>": "<span class=\"cl\" title=\"Closed relation exists\">↻</span>",
 "서로 독립인 표준정규 Z를 k개 제곱해 더하면 <b>χ²(k) = Z₁² + … + Z<sub>k</sub>²</b>입니다. 평균은 k, 분산은 2k. 적합도·독립성 검정, 모분산의 신뢰구간에 씁니다. 표본분산과는 (n − 1)s²/σ² ~ χ²(n − 1)로 이어집니다.": "互いに独立な標準正規Zをk個二乗して足すと<b>χ²(k) = Z₁² + … + Z<sub>k</sub>²</b>になります。平均はk、分散は2kです。適合度検定や独立性検定、母分散の信頼区間に使います。標本分散とは(n − 1)s²/σ² ~ χ²(n − 1)でつながります。",
-"<label>{0}번 (자유)<input type=\"range\" min=\"0\" max=\"20\" step=\"1\" value=\"{1}\" data-i=\"{2}\" aria-label=\"{3}번 숫자\"><b class=\"val\" id=\"fv{4}\">{5}</b></label>": "<label>{0}番（自由）<input type=\"range\" min=\"0\" max=\"20\" step=\"1\" value=\"{1}\" data-i=\"{2}\" aria-label=\"{3}番の数字\"><b class=\"val\" id=\"fv{4}\">{5}</b></label>"
+"<label>{0}번 (자유)<input type=\"range\" min=\"0\" max=\"20\" step=\"1\" value=\"{1}\" data-i=\"{2}\" aria-label=\"{3}번 숫자\"><b class=\"val\" id=\"fv{4}\">{5}</b></label>": "<label>{0}番（自由）<input type=\"range\" min=\"0\" max=\"20\" step=\"1\" value=\"{1}\" data-i=\"{2}\" aria-label=\"{3}番の数字\"><b class=\"val\" id=\"fv{4}\">{5}</b></label>",
+"<b>4</b><span>만나는 값 2.262 → 구간 x̄ ± <b>2.262</b> × s/√n.</span>": "<b>4</b><span>交わる値 2.262 → 区間 x̄ ± <b>2.262</b> × s/√n。</span>"
 }

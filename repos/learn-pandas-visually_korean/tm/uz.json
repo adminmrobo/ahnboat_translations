@@ -1599,5 +1599,6 @@
 "다시 읽으면 상품이 보통 열로 돌아온다. 3줄, 숫자가 그대로인지 확인한다.": "Qayta oʻqisak, mahsulot odatda yana ustun boʻlib qaytadi. 3 qator, raqamlar oʻzgarmaganini tekshiramiz.",
 "<a href=\"#cover\" title=\"표지로\">보면서 배우는 pandas</a>": "<a href=\"#cover\" title=\"Muqovaga\">Koʻrib oʻrganing: pandas</a>",
 "막대마다 시작 높이(bottom)와 길이(height). 사용(Used)은 11.5 에서 시작해 16.5 만큼 올라간다.": "Har bir ustunning boshlanish balandligi (bottom) va uzunligi (height). Ishlatilgan (Used) 11.5 dan boshlanib 16.5 ga koʻtariladi.",
-"1~2분 뒤 `https://<계정>.github.io/<repo>/` 에서 열립니다.": "1–2 daqiqadan soʻng `https://<계정>.github.io/<repo>/` manzilida ochiladi."
+"1~2분 뒤 `https://<계정>.github.io/<repo>/` 에서 열립니다.": "1–2 daqiqadan soʻng `https://<계정>.github.io/<repo>/` manzilida ochiladi.",
+"같은 줄끼리 뺀다. 판매는 +, 지출은 − 가 된다. 8줄을 다 더하면 -3.6 천원.": "Bir xil qatorlar ayriladi. Sotuv +, xarajat − bo'ladi. 8 qatorning hammasi qo'shilsa -3.6 ming won."
 }

@@ -2035,5 +2035,6 @@
 "<label>{0}번 (자유)<input type=\"range\" min=\"0\" max=\"20\" step=\"1\" value=\"{1}\" data-i=\"{2}\" aria-label=\"{3}번 숫자\"><b class=\"val\" id=\"fv{4}\">{5}</b></label>": "<label>No. {0} (free)<input type=\"range\" min=\"0\" max=\"20\" step=\"1\" value=\"{1}\" data-i=\"{2}\" aria-label=\"No. {3} value\"><b class=\"val\" id=\"fv{4}\">{5}</b></label>",
 "개": "pcs",
 "명": "people",
-"<span class=\"cl\" title=\"닫힘 관계가 있음\">↻</span>": "<span class=\"cl\" title=\"Has a closed relationship\">↻</span>"
+"<span class=\"cl\" title=\"닫힘 관계가 있음\">↻</span>": "<span class=\"cl\" title=\"Has a closed relationship\">↻</span>",
+"<b>4</b><span>만나는 값 2.262 → 구간 x̄ ± <b>2.262</b> × s/√n.</span>": "<b>4</b><span>The critical value is 2.262, so the interval is x̄ ± <b>2.262</b> × s/√n.</span>"
 }

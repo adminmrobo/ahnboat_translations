@@ -2966,5 +2966,16 @@
 "단어 4,096개 → 4096×4096 ≈ 1,678만 칸": "4,096 words → 4096×4096 ≈ 16.78 million cells",
 "<small>umT5 · 4,096칸 벡터</small>": "<small>umT5 · 4,096-cell vector</small>",
 "에 완성": "is complete",
-"원 · 1,000개면 ": "KRW · 1,000 units cost "
+"원 · 1,000개면 ": "KRW · 1,000 units cost ",
+"<b>슬라이딩 윈도우</b> 가까운 8K–32K개만 보기 <span class=\"chip book\">책</span><br><b>맘바</b> 요약 메모 한 장을 계속 고쳐 쓰기": "<b>Sliding window</b>: look only at the nearest 8K–32K items <span class=\"chip book\">book</span><br><b>Mamba</b>: keep rewriting a one-page summary note",
+"어쭈…! 4K까지?! 인정. <b>⑤ 명예의 전당</b>에 기록을 올려 보세요. <span class=\"stars\" style=\"color:#E0A12E\">": "Whoa…! All the way to 4K?! Respect. Post your record in <b>⑤ Hall of Fame</b>. <span class=\"stars\" style=\"color:#E0A12E\">",
+"Wh</span><br><span class=\"small\">교재 2.3.3: 영상 모델은 GPU 8장 노드에서도 배치 1로 돈다 — 4K가 얼마나 무거운지 시간으로 확인했어요.</span>": "Wh</span><br><span class=\"small\">Textbook 2.3.3: even on an 8-GPU node, a video model runs at batch size 1 — you've seen with your own clock how heavy 4K is.</span>",
+"가장 빠른 4K": "Fastest 4K",
+"전기를 가장 적게 쓴 4K": "4K with the least electricity used",
+"16GB 이하 카드로 가장 빠른 4K": "Fastest 4K on a card with 16GB or less",
+"마지막은 <b>도전 모드</b>! 360p에서 성공하면 사용자가 <b>\"어쭈!\"</b> 하며 해상도를 올려요. 4K까지 가 보세요. 별 3개 조건은 <b>완성 · 오프로딩 없음(창고 하나로 끝!) · 열 제한 없음</b>. 힌트: 1.3B 모델, FlashAttention, 강한 냉각. 깬 기록은 <b>⑤ 명예의 전당</b>에 올려 순위를 겨뤄요.": "The last one is <b>Challenge Mode</b>! Succeed at 360p and the user says <b>\"Whoa!\"</b> and raises the resolution. Try going all the way to 4K. The three-star conditions are <b>complete · no offloading (one warehouse does it all!) · no thermal limits</b>. Hints: the 1.3B model, FlashAttention, strong cooling. Post your record in <b>⑤ Hall of Fame</b> to compete for rank.",
+"직전 w개만 봄. O(N²) → O(Nw), w는 흔히 8K–32K": "Looks only at the last w items. O(N²) → O(Nw), with w typically 8K–32K",
+"슬라이딩 윈도우(w = 8K)로 긴 계약서를 요약할 때 생길 수 있는 문제는? 훈련 때부터 쓰는 것이 왜 중요할까?": "When summarizing a long contract with a sliding window (w = 8K), what problems can arise? Why does it matter to use it from the start of training?",
+"해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Incidents to try: out of VRAM (OOM) · deadlock · thermal limit (83°C, clock −15%) · the assistant's patience explodes after 3 hours · remedies (FlashAttention, FP8, fewer steps) · compare 10 GPU models · Challenge Mode (\"Whoa!\" 360p → 4K)",
+"춤 이벤트 6칸(프롬프트 → 텍스트 인코더 → 동작 생성 → 포즈 맵 → 포즈 기반 생성 → 영상), GPU 실물(팬·열·전력)과 구조도(SM·L2·메모리 칩·PCIe, 실행 중인 커널과 병목), 도전 모드(성공하면 \"어쭈!\" 하며 360p → 4K), <b>조수의 인내심</b>(시뮬레이션 3시간 분노 게이지, 칸마다 걸린 시간·병목을 맞춰 \"범인\" 표시, 3시간을 넘으면 폭발과 GAME OVER), 공장 공정도": "Six dance-event cells (prompt → text encoder → motion generation → pose map → pose-conditioned generation → video), real GPU hardware (fan, heat, power) and a structure diagram (SM, L2, memory chips, PCIe, with the running kernel and bottleneck), Challenge Mode (\"Whoa!\" 360p → 4K on success), <b>the assistant's patience</b> (a 3-hour anger gauge in the simulation, marking the \"culprit\" by matching the time spent and bottleneck per cell; exceeding 3 hours causes an explosion and GAME OVER), and a factory process diagram"
 }

@@ -82,3 +82,7 @@ uz,uz_001,1,61,2027,1,claude-haiku-5-5,api-batch,2026-11-29,172,93,0,1762
 zh,zh_001,4,244,2249,1,claude-sonnet-5-5,api-batch,2026-11-29,402,219,0,1628
 ru,ru_001,3,184,2207,1,claude-sonnet-5-5,api-batch,2026-11-29,320,197,0,1690
 uz,uz_001,1,61,2045,1,claude-sonnet-5-5,api-batch,2026-11-29,172,111,0,1762
+zh,zh_001,4,244,2228,1,claude-haiku-5-5,api-batch,2026-11-29,402,198,0,1628
+ru,ru_001,3,184,2201,1,claude-haiku-5-5,api-batch,2026-11-29,320,191,0,1690
+zh,zh_r001,4,244,2235,1,claude-haiku-5-5,api-batch,2026-11-29,402,205,0,1628
+ru,ru_r001,3,184,2207,1,claude-haiku-5-5,api-batch,2026-11-29,320,197,0,1690

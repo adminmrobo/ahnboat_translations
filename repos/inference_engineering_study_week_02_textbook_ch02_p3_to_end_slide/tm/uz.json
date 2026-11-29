@@ -2966,5 +2966,16 @@
 "명</div>": "kishi</div>",
 "분류는 답 <b>하나</b>를 고름. 디노이저는 밑그림과 <b>같은 크기의 숫자판</b>(잡음 지도)을 칸마다 맞힘. 학습 손실도 −log가 아니라 차이의 제곱 평균": "Tasniflash javobni <b>bittasini</b> tanlaydi. Denoyzer esa chizma bilan <b>bir xil oʻlchamdagi raqamlar jadvalini</b> (shovqin xaritasi) katakma-katak topadi. Oʻqitishdagi yoʻqotish ham −log emas, farqning kvadrati oʻrtachasi.",
 "원 · 1,000개면 ": "soʻm · 1 000 ta boʻlsa ",
-"<small>umT5 · 4,096칸 벡터</small>": "<small>umT5 · 4096 katakli vektor</small>"
+"<small>umT5 · 4,096칸 벡터</small>": "<small>umT5 · 4096 katakli vektor</small>",
+"<b>슬라이딩 윈도우</b> 가까운 8K–32K개만 보기 <span class=\"chip book\">책</span><br><b>맘바</b> 요약 메모 한 장을 계속 고쳐 쓰기": "<b>Sirpanuvchi oyna</b> faqat yaqin 8K–32K tokenga qarash <span class=\"chip book\">kitob</span><br><b>Mamba</b> xulosa eslatmasini doim qayta yozib borish",
+"어쭈…! 4K까지?! 인정. <b>⑤ 명예의 전당</b>에 기록을 올려 보세요. <span class=\"stars\" style=\"color:#E0A12E\">": "Voy…! 4K gacha?! Tan olaman. <b>⑤ Shon-shuhrat zali</b>ga natijangizni yozing. <span class=\"stars\" style=\"color:#E0A12E\">",
+"Wh</span><br><span class=\"small\">교재 2.3.3: 영상 모델은 GPU 8장 노드에서도 배치 1로 돈다 — 4K가 얼마나 무거운지 시간으로 확인했어요.</span>": "Wh</span><br><span class=\"small\">Darslik 2.3.3: video modeli 8 ta GPU tugunida ham batch 1 bilan ishlaydi — 4K qanchalik og‘irligini vaqt bilan ko‘rdingiz.</span>",
+"가장 빠른 4K": "Eng tez 4K",
+"전기를 가장 적게 쓴 4K": "Eng kam elektr sarflagan 4K",
+"16GB 이하 카드로 가장 빠른 4K": "16GB dan kam kartada eng tez 4K",
+"마지막은 <b>도전 모드</b>! 360p에서 성공하면 사용자가 <b>\"어쭈!\"</b> 하며 해상도를 올려요. 4K까지 가 보세요. 별 3개 조건은 <b>완성 · 오프로딩 없음(창고 하나로 끝!) · 열 제한 없음</b>. 힌트: 1.3B 모델, FlashAttention, 강한 냉각. 깬 기록은 <b>⑤ 명예의 전당</b>에 올려 순위를 겨뤄요.": "Oxirgisi — <b>jang rejimi</b>! 360p da muvaffaqiyatga erishsangiz, foydalanuvchi <b>\"Voy!\"</b> deb aytadi va aniqlikni oshiradi. 4K gacha boring. 3 yulduz shartlari: <b>tugallangan · offloadsiz (bitta omborda!) · issiqlik cheklovisiz</b>. Maslahat: 1.3B model, FlashAttention, kuchli sovutish. Yutgan natijangizni <b>⑤ Shon-shuhrat zali</b>ga yozing va reyting uchun kurashing.",
+"직전 w개만 봄. O(N²) → O(Nw), w는 흔히 8K–32K": "Faqat oldingi w ta tokenga qaraydi. O(N²) → O(Nw), w odatda 8K–32K",
+"슬라이딩 윈도우(w = 8K)로 긴 계약서를 요약할 때 생길 수 있는 문제는? 훈련 때부터 쓰는 것이 왜 중요할까?": "8K li sirpanuvchi oyna bilan uzun shartnomani xulosalashda qanday muammo chiqishi mumkin? Nega uni o‘qitish paytidan boshlab ishlatish muhim?",
+"해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Boshdan kechirish mumkin bo‘lgan voqealar: VRAM yetishmasligi (OOM) · deadlock · issiqlik cheklovi (83°C, chastota −15%) · 3 soatdan oshsa portlaydigan yordamchining sabr-toqati · dorilar (FlashAttention·FP8·kam qadam) · 10 turdagi GPU taqqoslash · jang rejimi (\"Voy!\" 360p → 4K)",
+"춤 이벤트 6칸(프롬프트 → 텍스트 인코더 → 동작 생성 → 포즈 맵 → 포즈 기반 생성 → 영상), GPU 실물(팬·열·전력)과 구조도(SM·L2·메모리 칩·PCIe, 실행 중인 커널과 병목), 도전 모드(성공하면 \"어쭈!\" 하며 360p → 4K), <b>조수의 인내심</b>(시뮬레이션 3시간 분노 게이지, 칸마다 걸린 시간·병목을 맞춰 \"범인\" 표시, 3시간을 넘으면 폭발과 GAME OVER), 공장 공정도": "Raqs voqeasi 6 katak (so‘rov → matn kodlovchi → harakat generatsiyasi → poza xaritasi → poza asosidagi generatsiya → video), GPU jismoniy ko‘rinishi (fan·issiqlik·quvvat) va sxema (SM·L2·xotira chiplari·PCIe, ishlayotgan yadro va tor joy), jang rejimi (muvaffaqiyatda \"Voy!\" deb 360p → 4K), <b>yordamchining sabr-toqati</b> (simulyatsiya 3 soatlik g‘azab o‘lchagichi, har katakda sarflangan vaqt va tor joy «aybdor» sifatida belgilanadi, 3 soatdan oshsa portlash va GAME OVER), zavod jarayon sxemasi"
 }

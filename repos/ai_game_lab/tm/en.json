@@ -3313,5 +3313,10 @@
 "에서 멈췄어요… 어느 자리를 바꿔도 벌점이 안 줄어요. 작은 웅덩이에 갇혔나 봐요.": "stopped at… no cell change lowers the penalty. It seems to be stuck in a small basin.",
 "걸음에 바닥 도착! 막힐 때 흔들어 준 덕분이에요.": "steps to reach the bottom! The shake when stuck helped.",
 "걸음)": "steps)",
-"번 → ": "times → "
+"번 → ": "times → ",
+"자리 81개에서 두 자리를 고르는 짝이 3,240개, 짝마다 숫자 짝 9 × 9 = 81개 항목의 표 → 3,240 × 81 = 262,440개. 자리마다 숫자 9개의 기본 점수 729개를 더하면 263,169개, 논문 표 1의 263K와 같습니다.": "There are 3,240 pairs of cells you can choose from 81 cells, and for each pair a table of 9 × 9 = 81 number-pair entries → 3,240 × 81 = 262,440. Adding the 729 baseline scores (9 numbers in each of 81 cells) gives 263,169, matching the 263K in Table 1 of the paper.",
+"<b>문제 상황</b>: 주사위가 10개면 6을 열 번 곱한 6천만 가지가 넘습니다. 카드 게임, 날씨, 주식처럼 경우가 끝없이 많은 문제도 있습니다.": "<b>The problem</b>: with 10 dice you get over 60 million outcomes (6 multiplied by itself ten times). Some problems, like card games, weather, and stocks, have endlessly many cases.",
+"UCB는 20번 중 <b>": "Out of 20 tries, UCB found the <b>",
+"번</b> 몽글이를 찾아냈습니다. ε-탐욕은 ": "</b> mole. ε-greedy found ",
+"숫자를 규칙대로 채우는 게임, 스도쿠. 사람은 빈자리를 하나씩 따져 가며 풉니다. 그런데 2026년 11월에 나온 한 AI는 이 게임을 <b>그릇 모양</b>으로 바꿔 놓고, <b>공을 굴리듯</b> 풀었습니다 [1].": "Sudoku is a game of filling numbers by rule. People solve it by checking the empty cells one at a time. But in November 2026 an AI turned this game into a <b>bowl shape</b> and solved it by <b>rolling a ball</b> through it [1]."
 }

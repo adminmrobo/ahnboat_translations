@@ -37,6 +37,28 @@ def git(args, cwd, check=True):
     return run(['git', '-c', 'user.name=' + NAME, '-c', 'user.email=' + EMAIL] + args, cwd, check)
 
 
+# 번역판 전용 줄바꿈 보정 — 긴 외국어 낱말이 휴대폰 화면 밖으로 밀리지 않게 (한국어 원본에는 넣지 않음)
+WRAP_CSS = ('<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}'
+            'img,svg,canvas,video,iframe{max-width:100%}'
+            '@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
+            'nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}'
+            'body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style>')
+
+
+def make_ext(d, ext):
+    """바깥 스크립트(assets/*.js)의 한국어 화면 글을 사전(ext_ui.json)으로 바꾼 언어별 사본 이름.<언어>.js 를 만든다."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('kgxi', os.path.join(HERE, 'kgx_i18n.py'))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    for js in ext.get('files', []):
+        f = os.path.join(d, js)
+        if not os.path.exists(f):
+            continue
+        src = open(f, encoding='utf-8').read()
+        for L in LANGS:
+            open(f[:-3] + '.%s.js' % L, 'w', encoding='utf-8').write(m.localize(src, ext.get('dict', {}).get(L, {})))
+
+
 def make_kgx(files):
     """kg/kgx.js 의 한국어 화면 글을 tools/kgx_ui.json 사전으로 바꾼 언어별 사본을 만든다(조회 열쇠는 그대로)."""
     sys.path.insert(0, os.path.join(HERE, 'langpack'))
@@ -82,16 +104,31 @@ def apply_one(name, work, token, dry):
                 os.makedirs(os.path.join(lp, 'work', L), exist_ok=True)
                 shutil.copy(t, os.path.join(lp, 'work', L, 'tm.json'))
         # 지식 색인 패널 화면 글(kg/kgx.js): 언어별 사본 kg/kgx.<언어>.js 를 만들고, 번역판이 그 사본을 읽게 한다
-        kgx_files = [f for f in glob.glob(os.path.join(d, '**', 'kg', 'kgx.js'), recursive=True) if '/langpack/' not in f]
+        kgx_files = [f for f in glob.glob(os.path.join(d, '**', 'kgx.js'), recursive=True) if '/langpack/' not in f and '/.lp_tmp/' not in f]
         if kgx_files:
             make_kgx(kgx_files)
             cfg = json.load(open(os.path.join(lp, 'config.json'), encoding='utf-8'))
             pr = cfg.setdefault('postReplace', {})
             for L in LANGS:
                 pr.setdefault(L, [])
-                if ['kg/kgx.js"', 'kg/kgx.%s.js"' % L] not in pr[L]:
-                    pr[L].append(['kg/kgx.js"', 'kg/kgx.%s.js"' % L])
+                if ['kgx.js"', 'kgx.%s.js"' % L] not in pr[L]:
+                    pr[L].append(['kgx.js"', 'kgx.%s.js"' % L])
             json.dump(cfg, open(os.path.join(lp, 'config.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        # 번역판 전용 보정: (1) 줄바꿈 스타일 (2) 바깥 스크립트 언어별 사본
+        cfg = json.load(open(os.path.join(lp, 'config.json'), encoding='utf-8'))
+        pr = cfg.setdefault('postReplace', {})
+        ext = json.load(open(os.path.join(pkg, 'ext_ui.json'), encoding='utf-8')) if os.path.exists(os.path.join(pkg, 'ext_ui.json')) else {}
+        if ext:
+            make_ext(d, ext)
+        for L in LANGS:
+            pr.setdefault(L, [])
+            if ['</head>', WRAP_CSS + '</head>'] not in pr[L]:
+                pr[L].append(['</head>', WRAP_CSS + '</head>'])
+            for js in ext.get('files', []):
+                pair = [os.path.basename(js) + '"', os.path.basename(js)[:-3] + '.%s.js"' % L]
+                if pair not in pr[L]:
+                    pr[L].append(pair)
+        json.dump(cfg, open(os.path.join(lp, 'config.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         run([sys.executable, '.lp_tmp/langpack.py', 'extract'], d)
         m = run([sys.executable, '.lp_tmp/langpack.py', 'merge'], d)
         for line in m.stdout.splitlines():

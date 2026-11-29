@@ -4649,5 +4649,10 @@
 "개는 훈련 손실 ": "units, training loss ",
 "개가 쌓였습니다(7일 끝). 주판봇이 비상정지 버튼을 눌렀어요!": "units piled up (day 7 ended). AbaBot hit the emergency stop button!",
 "시)보다 ": ") by ",
-"로 흔들립니다. 한 시드만 보고 판정하지 않습니다.": ". We don't judge from a single seed."
+"로 흔들립니다. 한 시드만 보고 판정하지 않습니다.": ". We don't judge from a single seed.",
+"장": "units",
+"하루 전기료 (만 원)": "Daily electricity cost (10,000 KRW)",
+"2026년 11월 16일 MBC 뉴스데스크가 서울소방재난본부의 실험을 보도했습니다[1]. 이 페이지는 기사 문장이 아니라 실험 조건과 결과만 사례로 씁니다.": "On November 16, 2026, MBC News Desk reported on an experiment by the Seoul Fire & Disaster Headquarters[1]. This page uses only the experimental conditions and results as examples, not the article's sentences.",
+"번 높았어요.": "times higher.",
+"원.": "."
 }

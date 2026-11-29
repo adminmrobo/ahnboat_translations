@@ -1988,5 +1988,8 @@
 "로 더하면 숫자 ": "Summing along axis= gives ",
 "개 정답 — ": "out of  correct — ",
 "에서 실행 확인)\\n": "run and verified)\\n",
-"와 ": "and "
+"와 ": "and ",
+"<div><div class=\"kpis\" id=\"k\"></div><div class=\"charts\"><div class=\"panel\"><h4>메뉴 × 요일 매출 표 (만 원)</h4><div id=\"h\"></div></div><div class=\"panel\"><h4>요일별 매출 = sum(axis=0) (만 원)</h4><div id=\"b\"></div></div></div>": "<div><div class=\"kpis\" id=\"k\"></div><div class=\"charts\"><div class=\"panel\"><h4>Menu × weekday sales table (10k KRW)</h4><div id=\"h\"></div></div><div class=\"panel\"><h4>Sales by weekday = sum(axis=0) (10k KRW)</h4><div id=\"b\"></div></div></div>",
+"개": "pcs",
+"개로 계산해서 평균 ": "pcs, so the average is "
 }

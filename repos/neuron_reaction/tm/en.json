@@ -2492,5 +2492,11 @@
 "분이 가장 좋아요.": "min is best.",
 "씩 곱해져 첫 층에는 ": "multiplied at each step, so the first layer keeps only ",
 "개를 하나씩 재느라 ": "Checking each of the ",
-"개라 하나씩 흔들기는 한 걸음에 ": ", so nudging one at a time uses "
+"개라 하나씩 흔들기는 한 걸음에 ": ", so nudging one at a time uses ",
+"만큼 남았어요. 신호가 잘 전해집니다.": "remains. The signal passes through well.",
+"걸음밖에 못 갔어요.": "steps only.",
+"개일 때 ": "when ",
+"층": "layers",
+"층, ": "layers, ",
+"걸음 갔어요. 같은 예산의 역전파는 손실 ": "steps. With the same budget, backpropagation gives a loss of "
 }

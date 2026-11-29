@@ -6365,5 +6365,12 @@
 "보고서에 \"5년 뒤 45억\"이라고만 쓰면 안 돼요?": "Hisobotga faqat «5 yildan keyin 4.5 mlrd» deb yozsam boʻlmaydimi?",
 "44억 하나만 쓰면 \"틀렸다\"로 끝나지만, 범위와 대응을 쓰면 \"P10 쪽으로 가고 있으니 계획 B\"처럼 행동이 이어지네요.": "Faqat 4.4 mlrd yozilsa, «xato chiqdi» deb tugaydi, lekin oraliq va chorani yozsak, «P10 tomonga ketyapmiz, B rejaga oʻtamiz» kabi harakat davom etadi.",
 "1만 번 시뮬레이션의 \"평균 60억, 중앙값 45억\"의 의미는?": "10 ming marta simulyatsiyadagi «oʻrtacha 6 mlrd, mediana 4.5 mlrd» nimani anglatadi?",
-"45억 아래는 없다": "4.5 mlrd dan pasti yoʻq"
+"45억 아래는 없다": "4.5 mlrd dan pasti yoʻq",
+"천 명에게 물어본 결과로 5천만 명의 생각을 말해도 될까?": "Ming kishidan so‘ragan natijalar bilan 50 million kishining fikrini aytish mumkinmi?",
+"천 명으로 5천만 명을 안다고? 일단 의심부터 할게.": "Ming kishi bilan 50 million kishini bilaman deysizmi? Avval shubhalanib ko‘ray.",
+"5천만 명 모두에게 묻는 것은 비용과 시간 때문에 불가능해요. 표본이 답입니다.": "Barcha 50 million kishidan so‘rash xarajat va vaqt jihatidan imkonsiz. Namuna shu vazifani bajaradi.",
+"5천만 유권자 전체의 지지율을 알고 싶은데, 모두에게 물을 수는 없어요.": "50 million saylovchining umumiy qo‘llab-quvvatlash ko‘rsatkichini bilmoqchimiz, lekin hammasidan so‘rab bo‘lmaydi.",
+"모집단은 알고 싶은 대상 전체(유권자 5천만 명), 표본은 실제로 조사한 일부(1,000명)예요. 표본의 비율(통계량)로 모집단의 비율(모수)을 어림합니다.": "Populyatsiya — qiziqtirgan butun guruh (50 million saylovchi), namuna — haqiqatda so‘ralgan qism (1,000 kishi). Namunadagi nisbat (statistika) bilan populyatsiyadagi nisbat (parametr) baholanadi.",
+"최악 10% 해 (자산1만)": "Eng yomon 10% yechim (aktiv 10 mln)",
+"<a href=\"01_what_is_statistics.html\"><span class=\"ct th-01\" aria-hidden=\"true\"></span><b>01회차 · 평균과 흩어짐, 표본과 오차, 위험 나누기</b><strong>통계학이 뭐죠? — 일상 속 데이터 이야기</strong><small>천 명에게 물어본 결과로 5천만 명의 생각을 말해도 될까?</small>": "<a href=\"01_what_is_statistics.html\"><span class=\"ct th-01\" aria-hidden=\"true\"></span><b>1-dars · O‘rtacha va tarqalish, namuna va xato, xavfni taqsimlash</b><strong>Statistika nima? — kundalik ma’lumotlar hikoyasi</strong><small>Ming kishidan so‘ragan natijalar bilan 50 million kishining fikrini aytish mumkinmi?</small>"
 }

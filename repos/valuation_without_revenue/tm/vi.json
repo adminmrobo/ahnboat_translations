@@ -2280,5 +2280,20 @@
 "원 자료 그대로: 2020 영업이익 1,278,840원(0.5%), 2022년 298,533,962원(42.6%).": "Nguyên văn tài liệu gốc: lợi nhuận hoạt động 2020 là 1.278.840 won (0,5%), năm 2022 là 298.533.962 won (42,6%).",
 "2,400만 × 0.1 × 0.2 = 48만 명.": "24 triệu × 0,1 × 0,2 = 480 nghìn người.",
 "20억 원": "2 tỷ won",
-"강의 자료 「매출이 없어도 기업가치는 만들 수 있다 — 페르미 추정 → 트래픽 KPI → 추정손익계산서 → 투자유치」 1부·2부 (PDF, 2026-11-05). 사례 A의 통계는 과학기술정보통신부 무선통신서비스 통계(2019.08)와 인구통계(2019.09), 사례 B의 모수는 금융투자협회(2013)·거래소(2014)를 원 자료에서 인용했다. 2부의 모형은 Ohlson(1995), Feltham &amp; Ohlson(1995), Preinreich(1938) 등을 원 자료에서 인용했다. 편마다 바닥글에 출처 표와 확인 필요 항목이 있다.": "Tài liệu bài giảng \"Không có doanh thu vẫn tạo ra được giá trị doanh nghiệp — Ước tính Fermi → KPI lưu lượng → Báo cáo kết quả kinh doanh dự kiến → Gọi vốn\" Phần 1·Phần 2 (PDF, 2026-11-05). Thống kê của Trường hợp A trích từ thống kê dịch vụ viễn thông không dây của Bộ Khoa học và Công nghệ Thông tin và Truyền thông (2019.08) và thống kê dân số (2019.09); tổng thể của Trường hợp B trích từ Hiệp hội Đầu tư Tài chính (2013)·Sở Giao dịch (2014) trong tài liệu gốc. Các mô hình ở Phần 2 trích từ Ohlson (1995), Feltham &amp; Ohlson (1995), Preinreich (1938), v.v. trong tài liệu gốc. Chân trang mỗi bài có bảng nguồn và các mục cần kiểm tra."
+"강의 자료 「매출이 없어도 기업가치는 만들 수 있다 — 페르미 추정 → 트래픽 KPI → 추정손익계산서 → 투자유치」 1부·2부 (PDF, 2026-11-05). 사례 A의 통계는 과학기술정보통신부 무선통신서비스 통계(2019.08)와 인구통계(2019.09), 사례 B의 모수는 금융투자협회(2013)·거래소(2014)를 원 자료에서 인용했다. 2부의 모형은 Ohlson(1995), Feltham &amp; Ohlson(1995), Preinreich(1938) 등을 원 자료에서 인용했다. 편마다 바닥글에 출처 표와 확인 필요 항목이 있다.": "Tài liệu bài giảng \"Không có doanh thu vẫn tạo ra được giá trị doanh nghiệp — Ước tính Fermi → KPI lưu lượng → Báo cáo kết quả kinh doanh dự kiến → Gọi vốn\" Phần 1·Phần 2 (PDF, 2026-11-05). Thống kê của Trường hợp A trích từ thống kê dịch vụ viễn thông không dây của Bộ Khoa học và Công nghệ Thông tin và Truyền thông (2019.08) và thống kê dân số (2019.09); tổng thể của Trường hợp B trích từ Hiệp hội Đầu tư Tài chính (2013)·Sở Giao dịch (2014) trong tài liệu gốc. Các mô hình ở Phần 2 trích từ Ohlson (1995), Feltham &amp; Ohlson (1995), Preinreich (1938), v.v. trong tài liệu gốc. Chân trang mỗi bài có bảng nguồn và các mục cần kiểm tra.",
+" (1인 3천만)": " (30 triệu won mỗi người/năm)",
+" (B는 마케팅비 항목이 없어 연 5천만 원 추가로 가정)": " (B không có khoản chi phí marketing nên giả định thêm 50 triệu won mỗi năm)",
+"추정손익계산서는 세 재무제표 중 하나일 뿐이다. 사례 B의 감가상각비 1천만 원(2016년 구입 전산장치 5천만 원, 5년 정액상각)은 손익계산서에서 이익을 줄이지만 그해 현금은 나가지 않는다. 장치를 산 2016년에 현금 5천만 원이 이미 나갔다.": "Báo cáo kết quả kinh doanh ước tính chỉ là một trong ba báo cáo tài chính. Khấu hao 10 triệu won của Trường hợp B (thiết bị máy tính mua năm 2016 trị giá 50 triệu won, khấu hao đường thẳng 5 năm) làm giảm lợi nhuận trên báo cáo kết quả nhưng không làm tiền thực chi ra trong năm đó. Tiền 50 triệu won đã chi ra từ năm mua thiết bị 2016.",
+"<b>5,621만</b><span>무선 가입 회선(법인 제외)<sup>[1]</sup></span>": "<b>56,210,000</b><span>Số hồi quy đăng ký không dây (không tính doanh nghiệp)<sup>[1]</sup></span>",
+"<b>176만 명</b><span>사례 A 초기 시장(SOM)</span>": "<b>1,760,000 người</b><span>Thị trường ban đầu của Trường hợp A (SOM)</span>",
+"<b>879만 명</b><span>사례 A 확장 시장(TAM)</span>": "<b>8,790,000 người</b><span>Thị trường mở rộng của Trường hợp A (TAM)</span>",
+"<b>530만 명</b><span>사례 B 개인투자자 모수<sup>[3]</sup></span>": "<b>5,300,000 người</b><span>Tập người đầu tư của Trường hợp B<sup>[3]</sup></span>",
+"개인 주식투자자 530만 명": "5,300,000 nhà đầu tư cổ phiếu cá nhân",
+"대상 인구 — A: 가입자 수, B: 투자인구 530만": "Dân số mục tiêu — A: số thuê bao, B: 5,300,000 người đầu tư",
+"20·30대 (175만)": "Nhóm 20–30 tuổi (1,750,000)",
+"40대 (185만)": "Nhóm 40 tuổi (1,850,000)",
+"50대 이상 (170만)": "Nhóm 50 tuổi trở lên (1,700,000)",
+"개인 주식투자인구 530만 (금투협)": "Dân số đầu tư cổ phiếu cá nhân 5,300,000 người (Hiệp hội đầu tư)",
+"서울 10–39세 SKT 176만 명": "Nam nữ 10–39 tuổi ở Seoul, 1,760,000 người SKT",
+"전국 개인투자자 530만 명": "5,300,000 nhà đầu tư cá nhân toàn quốc"
 }

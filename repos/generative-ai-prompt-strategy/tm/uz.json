@@ -3245,5 +3245,9 @@
 "기본값은 하루 80명, 월 손익 약 151만원이에요. 좌석을 늘려도 지금은 그대로예요. 좌석이 아니라 들어오는 사람 수가 매출을 정하거든요.": "Asosiy qiymat: kuniga 80 mijoz, oylik sof foyda taxminan 1 510 000 soʻm. Oʻrindiqlarni koʻpaytirsangiz ham hozircha oʻzgarmaydi — savdoni oʻrindiq emas, kelgan mijozlar soni belgilaydi.",
 "예시 매출: 6,500원 × 80명 × 26일 = 1,352만원 (교안과 같습니다).": "Namunaviy savdo: 6 500 soʻm × 80 mijoz × 26 kun = 13 520 000 soʻm (darsnomadagidek).",
 "교안 표를 다시 더하니 평균 월 손익이 <span id=\"sayProfit\">약 151만원</span>이에요. 손익분기 손님은 하루 <span id=\"sayBE\">67명</span>이고요.": "Jadvaldagi xarajatlarni qayta qoʻshib chiqqanimizda oʻrtacha oylik sof foyda <span id=\"sayProfit\">taxminan 1 510 000 soʻm</span> boʻldi. Başabaş mijozlar soni kuniga <span id=\"sayBE\">67 ta</span>.",
-"예시 월 매출 6,500원 × 80명 × 26일 ≈ 1,352만원": "Namunaviy oylik savdo 6 500 soʻm × 80 mijoz × 26 kun ≈ 13 520 000 soʻm"
+"예시 월 매출 6,500원 × 80명 × 26일 ≈ 1,352만원": "Namunaviy oylik savdo 6 500 soʻm × 80 mijoz × 26 kun ≈ 13 520 000 soʻm",
+"<b>K</b> (켈빈) — 빛의 색을 재는 단위. 3200K는 노란 실내등, 5500K는 맑은 낮빛.": "<b>K</b> (kelvin) — yorugʻlik rangini oʻlchash birligi. 3200K sariq xona chirogʻi, 5500K toza kunduzgi rang.",
+"조명의 색온도(3200K 노란 실내, 5500K 흰 낮빛)와 밝기 비율도 같은 역할을 합니다. 언제 만들어도 같은 분위기를 냅니다.": "Yorugʻlikning rang harorati (3200K sariq xona, 5500K oq kunduzgi rang) va yorugʻlik nisbati ham shu vazifani bajaradi. Qachon yaratilmasin, bir xil kayfiyat beradi.",
+"빛의 색을 켈빈(K)으로 나타낸 값. 3200K는 노랗고, 5500K는 하얗다.": "Yorugʻlik rangini kelvinda (K) ifodalovchi qiymat. 3200K sariq, 5500K oq.",
+"제7장의 숫자는 교안 프롬프트 예제의 값(미소 8%, 5500K, 주광 100%·보조광 60%·역광 30% 등)을 빼면 모두 설명용으로 정한 값입니다.": "7-bobdagi raqamlar prompt misolidagi qiymatlar (soya 8%, 5500K, asosiy yorugʻlik 100%, yordamchi 60%, orqa yorugʻlik 30% va boshqalar)dan tashqari hammasi tushuntirish uchun belgilangan."
 }

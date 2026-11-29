@@ -6330,5 +6330,20 @@
 "위험 15%짜리 두 자산을 반반 섞으면 위험은 얼마가 될까요?": "If you split equally between two assets each with 15% risk, what is the risk?",
 "사용자를 동전 던지듯 A·B로 반반": "Split users randomly into A and B, like a coin toss",
 "명 중)": "people)",
-"일": "days"
+"일": "days",
+"천 명에게 물어본 결과로 5천만 명의 생각을 말해도 될까?": "Can we speak for 50 million people based on what 1,000 of them said?",
+"천 명으로 5천만 명을 안다고? 일단 의심부터 할게.": "Claim to know 50 million from 1,000? Let me start by doubting that.",
+"5천만 명 모두에게 묻는 것은 비용과 시간 때문에 불가능해요. 표본이 답입니다.": "Asking all 50 million people is impossible given the cost and time. A sample is the answer.",
+"5천만 유권자 전체의 지지율을 알고 싶은데, 모두에게 물을 수는 없어요.": "You want the support rate of all 50 million voters, but you can't ask all of them.",
+"모집단은 알고 싶은 대상 전체(유권자 5천만 명), 표본은 실제로 조사한 일부(1,000명)예요. 표본의 비율(통계량)로 모집단의 비율(모수)을 어림합니다.": "The population is the whole group you care about (50 million voters); the sample is the part you actually surveyed (1,000 people). You estimate the population proportion (parameter) from the sample proportion (statistic).",
+"평균 판매량(만 개)": "Average sales (10k units)",
+"연간 대상 사용자(만 명)": "Annual target users (10k people)",
+"<a href=\"01_what_is_statistics.html\"><span class=\"ct th-01\" aria-hidden=\"true\"></span><b>01회차 · 평균과 흩어짐, 표본과 오차, 위험 나누기</b><strong>통계학이 뭐죠? — 일상 속 데이터 이야기</strong><small>천 명에게 물어본 결과로 5천만 명의 생각을 말해도 될까?</small>": "<a href=\"01_what_is_statistics.html\"><span class=\"ct th-01\" aria-hidden=\"true\"></span><b>Episode 01 · Averages and spread, samples and error, dividing up risk</b><strong>What is statistics? — A story of data in everyday life</strong><small>Can we speak for 50 million people based on what 1,000 of them said?</small>",
+"를 덜 삽니다.": "less often.",
+"가 1위예요. 누가 가리켰는지가 중요합니다.": "ranks first. What matters is who pointed to it.",
+"원": "won",
+"번</b> 예측 → 평균 = 예측값, <em>표준편차</em> = 모델이 모르는 정도 (평균±1.96×표준편차 ≈ 95% 범위)": "</b> prediction → the mean is the predicted value, and <em>standard deviation</em> is how unsure the model is (mean ± 1.96 × standard deviation ≈ a 95% range)",
+"명 사이를 오가는 것이 자연스럽습니다.": "people is a natural way to put it.",
+"만 원, 주판봇이 고른 고객 A(분기 8만 원, 유지율 55%) ": "0,000 won, while AbaBot's pick, Customer A (80,000 won per quarter, 55% retention), ",
+"만 원이에요.": "0,000 won."
 }

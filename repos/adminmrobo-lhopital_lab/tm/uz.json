@@ -3371,5 +3371,6 @@
 "영수증은 계산을 다시 하는 게 아니라 「이상한 숫자」를 찾는 용도예요. 3,000원짜리가 30,000원으로 찍혔으면 바로 보여요.": "Chekni qayta hisoblash uchun emas, balki «gʻalati raqam»ni topish uchun ishlatiladi. 3,000 soʻmlik narx 30,000 deb yozilgan boʻlsa, darhol koʻrinadi.",
 "AI 답변: x = 10일 때 x⁵ = 100,000이고 e¹⁰ ≈ 22,026이므로 x⁵가 더 빨리 자랍니다. 따라서 lim (x→∞) x⁵/eˣ = ∞입니다.": "AI javobi: x = 10 boʻlganda x⁵ = 100,000, e¹⁰ ≈ 22,026, shuning uchun x⁵ tezroq oʻsadi. Demak lim (x→∞) x⁵/eˣ = ∞.",
 "n을 1부터 1,000,000까지 올려 보세요. 막대가 초록 점선을 넘나요?": "n ni 1 dan 1,000,000 gacha oshirib koʻring. Ustun yashil nuqtali chiziqdan oshadimi?",
-"2에서 0.1, 0.01, 0.001만큼 떨어진 곳에 넣으면 3.9, 3.99, 3.999와 4.1, 4.01, 4.001.": "2 dan 0.1, 0.01, 0.001 uzoqlikdagi joylarga qoʻysak, 3.9, 3.99, 3.999 va 4.1, 4.01, 4.001 hosil boʻladi."
+"2에서 0.1, 0.01, 0.001만큼 떨어진 곳에 넣으면 3.9, 3.99, 3.999와 4.1, 4.01, 4.001.": "2 dan 0.1, 0.01, 0.001 uzoqlikdagi joylarga qoʻysak, 3.9, 3.99, 3.999 va 4.1, 4.01, 4.001 hosil boʻladi.",
+"2026년 11월 28일 토요일": "2026-yil 28-noyabr, shanba"
 }

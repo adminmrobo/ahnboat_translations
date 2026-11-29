@@ -2992,5 +2992,6 @@
 "반지름 2인 원에서 각도 1(라디안)만큼 돌면 실제로 <b>2</b>만큼 걸음 → 각도 기울기를 2로 나눠야 거리 기울기": "Radiusi 2 bo‘lgan aylanada 1 radian burilsa, haqiqatda <b>2</b> birlik yo‘l yuriladi → burchak nishabini masofa nishabiga aylantirish uchun 2 ga bo‘linadi",
 "각도 1만큼 움직인 거리는 r. 각도 기울기를 거리 기울기로 바꾸려면 r로 나눈다": "Burchak 1 ga o‘zgarganda masofa r bo‘ladi. Burchak nishabini masofa nishabiga o‘tkazish uchun r ga bo‘linadi",
 "x를 0.01 늘리면 y는 약 8 × 0.01만큼 변합니다(x = 1).": "x ni 0,01 ga oshirsak, y taxminan 8 × 0,01 ga o‘zgaradi (x = 1).",
-"<b>말로 먼저:</b> 놓치면 4만큼, 잘못 의심하면 1만큼 손해라면, 비쌀 확률이 20%만 넘어도 \"비싸다\"고 보는 편이 손해가 적습니다.": "<b>Avval so‘z bilan:</b> agar o‘tkazib yuborish 4 birlik, noto‘g‘ri shubhalanish esa 1 birlik zarar keltirsa, ehtimollik 20% dan oshsa ham \"qimmat\" deb hisoblash kamroq zarar keltiradi."
+"<b>말로 먼저:</b> 놓치면 4만큼, 잘못 의심하면 1만큼 손해라면, 비쌀 확률이 20%만 넘어도 \"비싸다\"고 보는 편이 손해가 적습니다.": "<b>Avval so‘z bilan:</b> agar o‘tkazib yuborish 4 birlik, noto‘g‘ri shubhalanish esa 1 birlik zarar keltirsa, ehtimollik 20% dan oshsa ham \"qimmat\" deb hisoblash kamroq zarar keltiradi.",
+"생산 = L × K, &nbsp; 비용 L + 2K = 12 → ∇(LK) = λ∇(L + 2K)": "Ishlab chiqarish = L × K, &nbsp; xarajat L + 2K = 12 → ∇(LK) = λ∇(L + 2K)"
 }

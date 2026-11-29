@@ -1569,5 +1569,10 @@
 "핵심 질문: 손실이 581억 원인데, 현금은 왜 186억 원 늘었을까?": "Key question: the net loss is 58.1 billion won, so why did cash rise 18.6 billion won?",
 "선급비용 차이의 큰 부분(4.04억)은 어디서 왔나?": "Where did the large part of the prepaid expense difference (404 million KRW) come from?",
 "2026.2 시리즈G 300": "2026.2 Series G 300",
-"재무상태표만 본 AI 초안(−507.5억) vs 공시 대조 검산(−511.6억)": "AI draft based only on the balance sheet (−50.75 billion) vs cross-check against published figures (−51.16 billion)"
+"재무상태표만 본 AI 초안(−507.5억) vs 공시 대조 검산(−511.6억)": "AI draft based only on the balance sheet (−50.75 billion) vs cross-check against published figures (−51.16 billion)",
+"<b>−581.2억</b><small>당기순손실 <sup>[1]</sup></small>": "<b>−58.12 billion</b><small>Net loss <sup>[1]</sup></small>",
+"<b>−511.6억</b><small>영업활동 현금흐름 <sup>[1]</sup></small>": "<b>−51.16 billion</b><small>Operating cash flow <sup>[1]</sup></small>",
+"<b>+786.2억</b><small>재무활동 현금흐름 <sup>[1]</sup></small>": "<b>+78.62 billion</b><small>Financing cash flow <sup>[1]</sup></small>",
+"<b>+186.4억</b><small>현금및현금성자산 증가 <sup>[1]</sup></small>": "<b>+18.64 billion</b><small>Net increase in cash and cash equivalents <sup>[1]</sup></small>",
+"순손실 581.2억, 영업현금 −511.6억, 재무 +786.2억": "Net loss 58.12 billion, operating cash −51.16 billion, financing +78.62 billion"
 }

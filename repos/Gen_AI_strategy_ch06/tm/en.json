@@ -1632,5 +1632,16 @@
 "명": "people",
 "원</em> · 교재 최종 추천 6,800~7,500원": "</em> · Final textbook recommendation 6,800–7,500 KRW",
 "바퀴 · ": "wheel · ",
-"바퀴</b> 생각: ": "wheel</b> thought: "
+"바퀴</b> 생각: ": "wheel</b> thought: ",
+"초기 투자금(만 원)": "Initial investment (10K KRW)",
+"<table class=\"tb\" style=\"min-width:0\"><thead><tr><th>항목</th><th style=\"text-align:right\">금액(만 원)</th></tr></thead><tbody>": "<table class=\"tb\" style=\"min-width:0\"><thead><tr><th>Item</th><th style=\"text-align:right\">Amount (10K KRW)</th></tr></thead><tbody>",
+"</b><span>제약 없는 원안 (만 원)</span></div><div class=\"kpi g\"><b>": "</b><span>Unconstrained original plan (10K KRW)</span></div><div class=\"kpi g\"><b>",
+"</b><span>제안 합계 (만 원)</span></div><div class=\"kpi ": "</b><span>Proposed total (10K KRW)</span></div><div class=\"kpi ",
+"</i>만 원  (우선순위: 필수 → 예비비 → 간판 → 광고 → 테라스 → 가구)": "</i> 10K KRW (priority: essentials → reserve → signage → ads → terrace → furniture)",
+"</em>만 원  (예산 <i>": "</em> 10K KRW (budget <i>",
+"</i>만 원은 반영되지 않음)": "</i> 10K KRW is not applied)",
+"에 약 ": "for about ",
+"개 항목은 \"최소-최대 접근\"의 2·3단계 후보가 됩니다.</p>": "items become the 2nd and 3rd candidates of the \"min-max access\".</p>",
+"원 · 신뢰</span><input type=\"range\" min=\"0\" max=\"5\" step=\"1\" value=\"1\" aria-label=\"": "won · trust</span><input type=\"range\" min=\"0\" max=\"5\" step=\"1\" value=\"1\" aria-label=\"",
+"예산 5,000만 원, 필수 항목 합 4,800만 원. 남은 돈으로 더 넣을 수 있는 것은? (간판 200, 예비비 600)": "Budget 50 million won, required items total 48 million won. What can be added with the remaining money? (Signboard 2 million, contingency 6 million)"
 }

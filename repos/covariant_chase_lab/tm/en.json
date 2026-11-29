@@ -2632,5 +2632,10 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Search results\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbors\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download ZIP bundle</button><span class=\"note zc\"></span></div>",
-"와 달라요. ": "differs from "
+"와 달라요. ": "differs from ",
+"회예요.": "times.",
+"초, 점수 ": "seconds, score ",
+"초가 걸려요. 초파리는 ": "seconds to pass. The fruit fly ",
+"초면 달아납니다.": "seconds and it runs away.",
+"<b class=\"t\">GenCast</b><span class=\"yr\">구글 딥마인드 · Nature (2024년 12월 공개)</span>": "<b class=\"t\">GenCast</b><span class=\"yr\">Google DeepMind · Nature (published December 2024)</span>"
 }

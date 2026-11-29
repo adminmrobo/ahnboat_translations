@@ -1414,5 +1414,12 @@
 "ICLR 2027 초록 등록 62,000편 이상, 전년 19,500편의 세 배": "ICLR 2027 abstract registrations: over 62,000, triple last year's 19,500",
 "ICLR 2026 유효 제출 19,525편, 리뷰어 18,054명·리뷰 76,139개": "ICLR 2026: 19,525 valid submissions, 18,054 reviewers, 76,139 reviews",
 "알리바바가 공개한 언어모델 계열. 9B는 파라미터 90억 개라는 뜻.": "A family of language models released by Alibaba. 9B means 9 billion parameters.",
-"ICLR 2027 만점 논문 세 편을 AI를 몰라도 읽히게.": "Three perfect-score ICLR 2027 papers, explained so you can follow them without knowing AI."
+"ICLR 2027 만점 논문 세 편을 AI를 몰라도 읽히게.": "Three perfect-score ICLR 2027 papers, explained so you can follow them without knowing AI.",
+"모델 크기. 70억(B) · 7천만(M) 개의 조절 손잡이(파라미터)": "Model size: 7 billion (B) or 70 million (M) adjustable knobs (parameters)",
+"\"43K편 중 전원 만점 3편\"과 4점 척도는 게시글 기준입니다. 리뷰 원문은 OpenReview에서 확인하세요.": "\"3 papers out of 43K with all-perfect scores\" and the 4-point scale are based on the post. Check the original reviews on OpenReview.",
+"전원 4점·43K편 수치는 리뷰 원문과 같은가": "Do the all-4 and 43K figures match the original reviews?",
+"ICLR2027에 제출된 43K편의 논문 중 올만점(4)을 받은 ONLY": "Only the 3 papers out of the 43K submitted to ICLR 2027 that received perfect scores (4) from every reviewer",
+"ICLR2027에 제출된 43K편의 논문 중 올만점(4)을 받은 ONLY 3편 (사용자 제공 게시글)": "Only the 3 papers out of the 43K submitted to ICLR 2027 that received perfect scores (4) from every reviewer (from the user-provided post)",
+"43K편 중 전원 4점(만점) 3편, 논문 3편 목록과 OpenReview 링크": "3 papers out of 43K with all-perfect scores (4 from every reviewer), with the paper list and OpenReview links",
+"모델 안의 조절 손잡이(숫자). 70M은 7천만 개, 7B는 70억 개. 많을수록 큰 모델이다.": "The adjustable knobs (numbers) inside a model. 70M means 70 million, 7B means 7 billion. The larger the number, the bigger the model."
 }

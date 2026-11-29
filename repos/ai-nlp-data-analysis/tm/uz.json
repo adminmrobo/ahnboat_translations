@@ -7440,5 +7440,14 @@
 "도 똑같이 무관(코사인 0)해요. 뜻의 가까움을 담지 못합니다.": "nuqtayi nazardan ham bir xil, ya'ni uzoqlik (kosinus 0). Ma'nodagi yaqinlikni ifodalay olmaydi.",
 "AI 분석 보고서가 \"고객이 가장 많이 말한 단어: 정말(312회), ㅋㅋ(250회)\"라고 정리했다. 무엇부터 확인할까?": "AI tahlil hisoboti «Mijozlar eng koʻp aytgan soʻzlar: juda (312 marta), kkk (250 marta)» deb jamladi. Avval nimani tekshiramiz?",
 "<span class=\"lvtag g\">흐름: 규칙 → 통계 → 신경망 → 트랜스포머(2017) → 대규모 언어모델</span><span class=\"lvtag\">GPT: 1.17억 → 15억 → 1,750억 파라미터 → 멀티모달</span>": "<span class=\"lvtag g\">Yoʻnalish: qoidalar → statistika → neyron tarmoq → Transformer (2017) → yirik til modellari</span><span class=\"lvtag\">GPT: 117 mln → 1.5 mlrd → 175 mlrd parametr → multimodal</span>",
-"15억": "1.5 mlrd"
+"15억": "1.5 mlrd",
+"품질이 너무 좋아요 ㅋㅋㅋㅋ": "Sifat juda yaxshi ekan, ha-ha-ha-ha!",
+"배송이 늦어요 ㅠㅠ": "Yetkazib berish kech bo‘ldi :(",
+"<br>배송 빨라요 ㅋㅋㅋ": "<br>Yetkazib berish tez, ha-ha-ha!",
+"배송 정말 빨라요 ㅋㅋ": "Yetkazib berish haqiqatan tez, ha-ha!",
+"가격 너무 저렴해요 ㅎㅎ": "Narxi juda arzon, he-he!",
+"품질 좋아요 ㅋㅋㅋ": "Sifat yaxshi, ha-ha-ha!",
+"ㅋㅋ": "ha-ha",
+"ㅎㅎ": "he-he",
+"ㅠㅠ": ":("
 }

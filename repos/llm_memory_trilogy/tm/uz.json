@@ -5319,5 +5319,11 @@
 "NarrativeQA에서 전부 넣기 대비 약 4,212배 적은 문서 토큰(67,385 → 16)을 쓴 것으로 보고됐다": "NarrativeQA da to‘liq sig‘dirishga nisbatan taxminan 4,212 baravar kam hujjat tokenlari (67,385 → 16) ishlatilgani xabar qilingan",
 "문서 토큰 3,200개를 기억 토큰 16개로 바꾸면 몇 배 줄…": "3,200 ta hujjat tokenini 16 ta xotira tokeniga almashtirsak, necha baravar kamayadi…",
 "문서 토큰 3,200개를 기억 토큰 16개로 바꾸면 몇 배 줄어든 것일까?": "3,200 ta hujjat tokenini 16 ta xotira tokeniga almashtirsak, necha baravar kamayadi?",
-"2,000배": "2,000 baravar"
+"2,000배": "2,000 baravar",
+"<b>앞 방법의 한계</b> · 가장 쉬운 방법은 “내일도 오늘만큼”이다. 그런데 이 가게는 요일마다 매출이 다르다. 오늘 값만 보면 요일 흐름을 놓친다. 검증 50일에서 평균 5.72만 원씩 빗나갔다.": "<b>Oldingi usulning cheklovi</b> · Eng oson usul “ertaga ham bugungidek” deyishdir. Biroq bu doʻkonda savdo kunlarga qarab har xil. Faqat bugungi qiymatga qaralsa, hafta kunlari tendentsiyasi yoʻqoladi. 50 kunlik tekshiruvda oʻrtacha 5,72 mln soʻm adashildi.",
+"<b>해법</b> · 지난 며칠을 펼쳐 놓고, 날마다 정해 둔 비율을 곱해 더한다(자기회귀, AR). 7일을 펼치면 빗나감이 평균 3.60만 원으로 준다.": "<b>Yechim</b> · Oʻtgan bir necha kunni yozib, har biriga belgilangan koeffitsiyent koʻpaytirib qoʻshamiz (avtoregressiya, AR). 7 kunni yoyib qoʻyilsa, adashish oʻrtacha 3,60 mln soʻmgacha kamayadi.",
+"보고드려요. 검증 오차는 28일 창에서 2.74, 80일 창에서 3.52, 100일 창에서 11.90만 원이었어요. 훈련 오차는 100일에서 0이 됐고요.": "Xabar beraman. Tekshiruv xatosi 28 kunli oynada 2,74, 80 kunli oynada 3,52, 100 kunli oynada 11,90 mln soʻm boʻldi. Oʻquv xatosi esa 100-kunda 0 boʻldi.",
+"100일 창에서는 문제(100개)보다 숫자(101개)가 많다. 훈련 오차는 0, 검증 오차는 11.90만 원이다.": "100 kunli oynada masalalar (100 ta) dan raqamlar (101 ta) koʻp. Oʻquv xatosi 0, tekshiruv xatosi 11,90 mln soʻm.",
+"“작년 같은 달” “지난주 같은 요일”처럼 달력으로 설명되는 부분을 먼저 떼어 낸다. 그러고 남은 부분이 며칠이나 이어지는지 본다. 이 순서만 지켜도 필요 없이 긴 과거를 넣는 일이 준다. 이 기록에서는 요일 평균표와 어제 값 하나로 검증 오차가 <b id=\"sumBest\"></b>만 원이었다. 1-1의 28일 창(2.74만 원)보다 낮다.": "“Oʻtgan yili shu oy” yoki “oʻtgan hafta shu kun” kabi taqvimga bogʻliq qismlarni avval ajratib olamiz. Qolgan qism necha kun davom etishini koʻramiz. Shu tartibga rioya qilsak, keraksiz uzoq oʻtmishni kiritish kamayadi. Bu yozuvda hafta kunlari oʻrtacha jadvali va kechagi bitta qiymat bilan tekshiruv xatosi <b id=\"sumBest\"></b> mln soʻm boʻldi. Bu 1-1 dagi 28 kunli oynadagidan (2,74 mln soʻm) past.",
+"<b>숫자로 한 번 해 보기</b> · 창이 2일이라고 하자. 기본값 20, 어제 비율 0.5, 그제 비율 0.3이다. 어제 매출이 100만 원, 그제가 110만 원이었다.": "<b>Raqamlar bilan bir marta sinab koʻring</b> · Oyna 2 kun boʻlsin deylik. Standart 20, kechagi koeffitsient 0,5, o‘tgan kungi 0,3. Kechagi savdo 1 000 000 won, oʻtgan kungi 1 100 000 won boʻlgan."
 }

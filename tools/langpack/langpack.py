@@ -44,6 +44,7 @@ DIST = os.path.join(PROJ, CFG.get('distDir', 'dist'))
 LANGS = CFG.get('langs', ['en', 'zh', 'ja', 'ru', 'uz', 'vi'])
 HANGUL = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 INLINE = set('b i em strong span sup sub a br small code u mark abbr q s del ins kbd var'.split())
+JSON_ATTRS = CFG.get('jsonAttrs', ['data-q', 'data-fx', 'data-rl'])
 ATTRS = CFG.get('attrs', ['alt', 'aria-label', 'placeholder', 'title', 'content', 'data-tip'])
 DATA_IDS = CFG.get('dataBlocks', {'kg': 'kg-raw', 'meta': 'page-meta'})
 SKIP_JSON_IDS = set(CFG.get('skipJsonIds', ['kg-ld', 'refs-csl']))
@@ -222,6 +223,21 @@ def extract_page(text, U):
                 nm = re.match(r'</?\s*([a-zA-Z0-9-]+)', t); nm = nm.group(1).lower() if nm else ''
                 inline = nm in INLINE
                 if not inline: flush(); skip[0] = 'data-i18n-skip' in t   # 표시한 요소의 글은 다음 블록 태그까지 건너뜀
+                if 'data-i18n-skip' not in t and not inline:
+                    # (ahnboat_translations 패치) JSON 을 담은 data 속성(퀴즈 data-q 등): 한글 문자열 값만 옮긴다
+                    for am in re.finditer(r"\s(%s)='([^']*)'" % '|'.join(map(re.escape, JSON_ATTRS)), t):
+                        raw = am.group(2)
+                        if not HANGUL.search(raw): continue
+                        try: obj = json.loads(raw.replace('&quot;', '"').replace('&#39;', "'").replace('&lt;', '<').replace('&gt;', '>').replace('&amp;', '&'))
+                        except ValueError: continue
+                        def walk(x):
+                            if isinstance(x, str):
+                                if HANGUL.search(x) and x not in skip_chars: U.add(x, 'json')
+                            elif isinstance(x, list):
+                                for y in x: walk(y)
+                            elif isinstance(x, dict):
+                                for y in x.values(): walk(y)
+                        walk(obj); spans.append([s + am.start(2), s + am.end(2), 'jattr', None, None])
                 if 'data-i18n-skip' not in t:
                     for at in ATTRS:
                         for am in re.finditer(r'\s%s="([^"]*)"' % re.escape(at), t):
@@ -343,6 +359,17 @@ def apply(text, spans, U, T, lang, page):
                 return x
             obj = tw(json.loads(out[s:e]))
             out = out[:s] + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + out[e:]; continue
+        if kind == 'jattr':
+            if lang in (None, '__rt'): continue
+            jsid = {u['t']: u['id'] for u in U.list() if u['ctx'] == 'json'}
+            def tw(x):
+                if isinstance(x, str): return T.get(jsid.get(x), x) if HANGUL.search(x) else x
+                if isinstance(x, list): return [tw(y) for y in x]
+                if isinstance(x, dict): return {k: tw(v) for k, v in x.items()}
+                return x
+            raw = out[s:e].replace('&quot;', '"').replace('&#39;', "'").replace('&lt;', '<').replace('&gt;', '>').replace('&amp;', '&')
+            enc = json.dumps(tw(json.loads(raw)), ensure_ascii=False).replace('&', '&amp;').replace('"', '&quot;').replace("'", '&#39;')
+            out = out[:s] + enc + out[e:]; continue
         if kind == 'data':
             if lang in (None, '__rt'): continue
             obj = json.loads(out[s:e])
@@ -504,7 +531,7 @@ def seed():
 
 # ---------- 검사 ----------
 KMUL = re.compile(r'(\d+(?:\.\d+)?)\s*만(?!큼|약|일|에|족|점)(?:\s*(\d+)\s*천)?|(\d+)\s*천(?!천)')
-TMUL = [(r'k\b|K\b|thousand|тыс\.?|тысяч\w*|ming\b|nghìn|ngàn|千', 1000), (r'million\w*|mln\.?|млн\.?|миллион\w*|triệu|百万', 1000000),
+TMUL = [(r'k\b|thousand|тыс\.?|тысяч\w*|ming\b|nghìn|ngàn|千', 1000), (r'million\w*|mln\.?|млн\.?|миллион\w*|triệu|百万', 1000000),
         (r'billion\w*|mlrd\.?|млрд\.?|миллиард\w*|tỷ', 1000000000), (r'万|萬', 10000), (r'億|亿', 100000000)]
 def nums(s, ko=False):
     s = re.sub(r'<[^>]+>', ' ', s); s = re.sub(r'\{\d+\}', ' ', s)
@@ -545,6 +572,20 @@ def check_one(src, tr, L, ctx=''):
     if a != b:
         ra = [x for x in a if x not in b]; rb = [x for x in b if x not in a]
         big = lambda xs: [x for x in xs if not (x.isdigit() and int(x) <= 10)]   # 1~10을 낱말로 쓴 경우 허용
+        # (ahnboat_translations 패치) 만·억·천 단위 환산: '(만 원)' → '(×10,000 won)', '6만 원' → '6 (×10,000 won)'
+        if re.search(r'[만억천조]', src):
+            P10 = {'1000', '10000', '100000000', '1000000000000'}
+            rb = [x for x in rb if x not in P10]
+            fl = lambda x: float(x) if re.fullmatch(r'\d+(\.\d+)?', x) else None
+            def scaled(x, pool):
+                v = fl(x)
+                return v is not None and any(fl(y) and fl(y) > 0 and round(v / fl(y), 6) in (1e3, 1e4, 1e8, 1e-3, 1e-4, 1e-8) for y in pool)
+            if re.search(r'×|10[,.\s\u202f]?000|万|萬|億|亿|million|thousand|тыс|млн|nghìn|ngàn|triệu|ming|mln', tr, re.I):
+                ra2 = [x for x in ra if not scaled(x, rb)]
+                rb = [x for x in rb if not scaled(x, ra)]
+                ra = ra2
+        # (ahnboat_translations 패치) 달 이름: '12월' → 'December' 처럼 숫자가 낱말이 되는 경우 허용
+        ra = [x for x in ra if not (x in ('11', '12') and re.search(r'(?<!\d)%s\s*월' % x, src))]
         if big(ra) or big(rb): errs.append('숫자 %s→%s' % (ra, rb))
     return errs
 

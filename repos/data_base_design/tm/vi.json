@@ -6534,5 +6534,6 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Kết quả tìm kiếm\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Đồ thị mối quan hệ giữa mục đã chọn và các mục lân cận\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải xuống gói ZIP</button><span class=\"note zc\"></span></div>",
-"와 연결": "và liên kết với"
+"와 연결": "và liên kết với",
+"“한 달이면 몇 행?”을 KPI로 확인하고, 엑셀 한 시트(약 104만 행)에 몇 달이 들어가는지 말해 보기": "Xem \"Một tháng có bao nhiêu dòng?\" như một KPI, và nói xem một sheet Excel (khoảng 1.040.000 dòng) chứa được bao nhiêu tháng."
 }

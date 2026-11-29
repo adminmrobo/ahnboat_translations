@@ -54,3 +54,7 @@ zh,zh_001,1,3,1782,1,claude-haiku-5-5,api-batch,2026-11-29,132,22,0,1628
 ja,ja_001,2,34,1885,1,claude-haiku-5-5,api-batch,2026-11-29,167,48,0,1670
 zh,zh_001,1,3,1782,1,claude-sonnet-5-5,api-batch,2026-11-29,132,22,0,1628
 ja,ja_001,2,34,1885,1,claude-sonnet-5-5,api-batch,2026-11-29,167,48,0,1670
+zh,zh_001,1,3,1782,1,claude-haiku-5-5,api-batch,2026-11-29,132,22,0,1628
+ja,ja_001,2,34,1888,1,claude-haiku-5-5,api-batch,2026-11-29,167,51,0,1670
+zh,zh_r001,1,3,1782,1,claude-haiku-5-5,api-batch,2026-11-29,132,22,0,1628
+ja,ja_r001,2,34,1887,1,claude-haiku-5-5,api-batch,2026-11-29,167,50,0,1670

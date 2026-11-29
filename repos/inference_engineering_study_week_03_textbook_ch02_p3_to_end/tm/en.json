@@ -1862,5 +1862,13 @@
 "1,048,576과 16,384를 비교해 보세요.": "Compare 1,048,576 with 16,384.",
 "입력 131,072 토큰, 창 8,192일 때 전체 어텐션은 슬라이딩 윈도우보다 몇 배 많은 쌍을 계산할까요?": "With 131,072 input tokens and a window of 8,192, how many times more pairs does full attention compute than sliding window attention?",
 "픽셀 수: 1024 × 1024 = 1,048,576 (100만 개 남짓)": "Pixel count: 1024 × 1024 = 1,048,576 (a bit over 1 million)",
-"개": "items"
+"개": "items",
+"<b class=\"num\">8K–32K</b><span>슬라이딩 윈도우 어텐션의 흔한 창 크기 <sup>[8]</sup></span>": "<b class=\"num\">8K–32K</b><span>Typical window size for sliding-window attention <sup>[8]</sup></span>",
+"<b>도전 모드</b>성공하면 \"어쭈!\" 360p → 4K": "<b>Challenge mode</b>If you succeed, you get \"Ooh!\" 360p → 4K",
+"직전 w개 토큰의 어텐션만 계산, O(N²) → O(Nw), w는 흔히 8K–32K": "Attention only over the last w tokens, O(N²) → O(Nw), w typically 8K–32K",
+"책의 수치(30–50단계, 순전파 100, 128×128, 989 TFLOPS, 3.35 TB/s, 295, 62, 8K–32K, 80–90%, 3–5배, 10–100배)는 원문 그대로 옮겼습니다. 이 페이지는 2026-11-06에 만들었습니다. 각 주차 페이지는 따로 읽도록 만든 독립된 편입니다.": "The book's figures (30–50 steps, 100 forward passes, 128×128, 989 TFLOPS, 3.35 TB/s, 295, 62, 8K–32K, 80–90%, 3–5×, 10–100×) are kept as written. This page was made on 2026-11-06. Each weekly page is meant to be read on its own.",
+"직전 w개 토큰만 봐서 O(N²)을 O(Nw)로. w는 흔히 8K–32K.": "Look only at the last w tokens, turning O(N²) into O(Nw). w is typically 8K–32K.",
+"직전 w개 토큰만 보므로 O(N²)이 O(Nw)가 됩니다. w는 흔히 8K–32K입니다.": "Because only the last w tokens are looked at, O(N²) becomes O(Nw). w is typically 8K–32K.",
+"해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Events you can run into: out of VRAM (OOM) · deadlock · heat limit (83°C, clock −15%) · the assistant's patience blowing up after 3 hours · remedies (FlashAttention, FP8, fewer steps) · comparing 10 GPUs · challenge mode (\"Ooh!\" 360p → 4K)",
+"슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Sliding window (8K–32K window), linear attention, Mamba"
 }

@@ -1838,5 +1838,6 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"種類\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"検索結果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"選んだ項目と隣接関係のグラフ\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>",
+"쉽게 말하면 — 만 원을 들고 장을 볼 때, 만 원 안에서 가장 알찬 장바구니를 고르는 것과 같습니다.": "簡単に言うと——1万円を持って買い物に行くとき、1万円の中で最も充実した買い物カゴを選ぶのと同じです。"
 }

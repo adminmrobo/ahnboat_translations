@@ -3513,5 +3513,8 @@
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>",
 "<span class=\"tagq\">상황</span> 동네 상점가에서 손님 한 명이 만 원을 쓰면, 그 만 원은 몇 번이나 다시 쓰일까요? 그리고 누군가 그 돈을 금고에 넣어 버리면 어떻게 될까요?": "<span class=\"tagq\">状況</span> 町の商店街で客が一万ウォンを使うと、そのお金は何回ほど再び使われるでしょうか。そして誰かがそのお金を金庫にしまい込んでしまったら、どうなるでしょうか。",
 "<span class=\"step\">④ 수식</span>아래 식은 \"한 해에 나가는 돈을 열두 달로 나누고, 늦어진 달 수만큼 곱한다\"는 뜻입니다. 이 리포트가 설명하려고 단순하게 만든 식입니다.<span class=\"tag-own\">설명용 식</span>": "<span class=\"step\">④ 数式</span>以下の式は「一年に出ていくお金を十二か月で割り、遅れた月数だけ掛ける」という意味です。このレポートの説明のために単純化した式です。<span class=\"tag-own\">説明用の式</span>",
-"와이 빼기 육백이십오": "ワイ マイナス 六百二十五"
+"와이 빼기 육백이십오": "ワイ マイナス 六百二十五",
+"<b>하루</b> 금리가 그대로였다면 50 × 2.5 = 125 늘었을 텐데, 62.5만 늘었어요. 금리가 올라 민간 투자가 밀려난 만큼 덜 커진 거군요.": "<b>ハル</b>金利がそのままだったら50 × 2.5 = 125増えていたはずですが、増えたのは62.5だけです。金利が上がって民間投資が押し出された分、成長が小さくなったんですね。",
+"「머스크, “네오클라우드의 &#x27;죽음과 통합&#x27; 예측”하며 부채 시장이 문 닫자」, TIKR, 2026-11-02. <span class=\"small\">(투자 정보 회사의 분석 글. 6월 말 재무 수치는 TIKR 집계)</span> <a href=\"https://www.tikr.com/ko/blog/musk-predicts-death-and-consolidation-for-neoclouds-as-debt-markets-shut-off\" rel=\"noopener\">링크</a>": "「マスク、「ネオクラウドの&#x27;死と統合&#x27;を予測」し債務市場が閉じると」、TIKR、2026-11-02。<span class=\"small\">（投資情報会社の分析記事。6月末の財務数値はTIKR集計）</span> <a href=\"https://www.tikr.com/ko/blog/musk-predicts-death-and-consolidation-for-neoclouds-as-debt-markets-shut-off\" rel=\"noopener\">リンク</a>",
+"50 ÷ (1 − 0.6) = 125. 실제 모형에서는 금리가 올라 62.5만 늘어납니다.": "50 ÷ (1 − 0.6) = 125。実際のモデルでは金利が上がり、62.5万増えます。"
 }

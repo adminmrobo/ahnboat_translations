@@ -1414,5 +1414,12 @@
 "ICLR 2027 초록 등록 62,000편 이상, 전년 19,500편의 세 배": "Hơn 62.000 bản tóm tắt đăng ký ICLR 2027, gấp ba con số 19.500 của năm trước",
 "ICLR 2026 유효 제출 19,525편, 리뷰어 18,054명·리뷰 76,139개": "ICLR 2026: 19.525 bài nộp hợp lệ, 18.054 người đánh giá, 76.139 đánh giá",
 "알리바바가 공개한 언어모델 계열. 9B는 파라미터 90억 개라는 뜻.": "Họ mô hình ngôn ngữ do Alibaba công khai. 9B nghĩa là 9 tỷ tham số.",
-"ICLR 2027 만점 논문 세 편을 AI를 몰라도 읽히게.": "Ba bài báo đạt điểm tối đa của ICLR 2027, giải thích dễ hiểu ngay cả khi bạn không biết AI."
+"ICLR 2027 만점 논문 세 편을 AI를 몰라도 읽히게.": "Ba bài báo đạt điểm tối đa của ICLR 2027, giải thích dễ hiểu ngay cả khi bạn không biết AI.",
+"모델 크기. 70억(B) · 7천만(M) 개의 조절 손잡이(파라미터)": "Kích thước mô hình. 7 tỷ (B) · 70 triệu (M) tham số (núm điều chỉnh)",
+"\"43K편 중 전원 만점 3편\"과 4점 척도는 게시글 기준입니다. 리뷰 원문은 OpenReview에서 확인하세요.": "\"3 bài trong số 43K được điểm tối đa từ tất cả reviewer\" và thang 4 điểm dựa trên bài đăng. Xem bản gốc các review trên OpenReview.",
+"전원 4점·43K편 수치는 리뷰 원문과 같은가": "Các con số \"tất cả 4 điểm\" và 43K có khớp với bản gốc review không?",
+"ICLR2027에 제출된 43K편의 논문 중 올만점(4)을 받은 ONLY": "Chỉ 3 bài trong số 43K bài nộp cho ICLR2027 được điểm tối đa (4)",
+"ICLR2027에 제출된 43K편의 논문 중 올만점(4)을 받은 ONLY 3편 (사용자 제공 게시글)": "Chỉ 3 bài trong số 43K bài nộp cho ICLR2027 được điểm tối đa (4) (bài đăng do người dùng cung cấp)",
+"43K편 중 전원 4점(만점) 3편, 논문 3편 목록과 OpenReview 링크": "3 bài trong số 43K được điểm tối đa (4) từ mọi reviewer, danh sách 3 bài và liên kết OpenReview",
+"모델 안의 조절 손잡이(숫자). 70M은 7천만 개, 7B는 70억 개. 많을수록 큰 모델이다.": "Các núm điều chỉnh (số) bên trong mô hình. 70M là 70 triệu, 7B là 7 tỷ. Số càng lớn thì mô hình càng lớn."
 }

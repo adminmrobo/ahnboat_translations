@@ -7601,5 +7601,7 @@
 "좋은 특성 하나가 모델 교체보다 큰 차이를 낸다. &quot;흡연이면서 비만&quot;처럼 두 특성이 함께 있을 때의 효과는 곱(교호작용) 특성으로만 표현된다.": "Bitta yaxshi belgi modelni almashtirishdan kattaroq farq beradi. &quot;Chekadigan va semiz&quot; kabi ikki belgi birga boʻlgandagi taʼsir faqat koʻpaytma (oʻzaro taʼsir) belgisi bilan ifodalanadi.",
 "<b>③ AR 모델</b> — 시간 순서대로 나눠 AR을 예측하고 &quot;어제 그대로&quot;와 비교 <span class=\"muted\">(남은 한계: 주가는 단순 기준도 못 이김)</span>": "<b>③ AR modeli</b> — vaqt tartibida boʻlib AR ni bashorat qilish va &quot;kechagidek qoldirish&quot; bilan solishtirish <span class=\"muted\">(qolgan cheklov: aksiya narxi oddiy mezonni ham yenga olmadi)</span>",
 "오른쪽 꼬리가 긴(왜도 &gt; 0) 분포에서는 소수의 큰 값이 평균을 끌어올려, 평균이 중앙값보다 크고 &quot;보통&quot;을 대표하지 못한다.": "Oʻng dumi uzun (assimetriya &gt; 0) taqsimotda oz sonli katta qiymatlar oʻrtachani yuqoriga tortadi, shuning uchun oʻrtacha medianadan katta boʻladi va &quot;odatiy&quot;ni ifodalay olmaydi.",
-"<b>X1</b> 받자마자 건강검진(info)을 하고, 검진표가 놓친 &quot;?&quot;를 따로 셌어요.": "<b>X1</b> Olishi bilanoq tibbiy koʻrik (info) oʻtkazdi va koʻrik varaqasi oʻtkazib yuborgan &quot;?&quot;larni alohida sanadi."
+"<b>X1</b> 받자마자 건강검진(info)을 하고, 검진표가 놓친 &quot;?&quot;를 따로 셌어요.": "<b>X1</b> Olishi bilanoq tibbiy koʻrik (info) oʻtkazdi va koʻrik varaqasi oʻtkazib yuborgan &quot;?&quot;larni alohida sanadi.",
+"숫자처럼 보이지만 \\\"$40K - $60K\\\" 같은 글자 범주예요. \\\"Unknown\\\" 1,112명.": "Raqamga oʻxshaydi, lekin \\\"$40K - $60K\\\" kabi matn toifasi. \\\"Unknown\\\" — 1 112 kishi.",
+"은행 데이터는 isna()가 0이지만 \"Unknown\"이 3천 명 넘게 숨어 있었어요.": "Bank ma'lumotida isna() 0 koʻrsatadi, lekin 3 mingdan ortiq \"Unknown\" yashirin edi."
 }

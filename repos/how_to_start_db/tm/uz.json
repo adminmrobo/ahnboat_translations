@@ -1392,5 +1392,10 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Turi\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Qidiruv natijalari\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va uning qo'shnilari grafigi\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Qamrov va formatni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Qamrov\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Paketni ZIP sifatida yuklab olish</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Qamrov va formatni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Qamrov\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Paketni ZIP sifatida yuklab olish</button><span class=\"note zc\"></span></div>",
+"데이터 실습 준비 · Windows 기준 · 2026년 11월 확인": "Ma'lumot amaliyoti tayyorgarligi · Windows uchun · 2026-yil noyabr holatiga ko'ra tekshirilgan",
+"<b>② 버전</b> — 이름 옆에 LTS라고 적힌 것을 고른다. 2026년 11월 현재 최신 LTS는 12.3이다.": "<b>② Versiya</b> — nomi yonida LTS yozilgan versiyani tanlang. 2026-yil noyabr holatiga ko'ra eng so'nggi LTS 12.3 hisoblanadi.",
+"<b>버전</b> — 내려받기 화면의 Windows용 기본 설치 파일을 받는다. 2026년 11월 현재 3.40.0이다.": "<b>Versiya</b> — yuklab olish sahifasidagi Windows uchun standart o'rnatish faylini yuklab oling. 2026-yil noyabr holatiga ko'ra u 3.40.0.",
+"2026년 11월 현재 MariaDB의 최신 LTS는 12.3이다": "2026-yil noyabr holatiga ko'ra MariaDB'ning eng so'nggi LTS versiyasi 12.3 hisoblanadi",
+"2026년 11월 현재 Orange의 최신 버전은 3.40.0이다": "2026-yil noyabr holatiga ko'ra Orange'ning eng so'nggi versiyasi 3.40.0 hisoblanadi"
 }

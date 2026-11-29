@@ -1863,5 +1863,13 @@
 "<b>TB/s(테라바이트/초).</b> 1초에 1조 바이트를 옮김. H100은 3.35 TB/s입니다 <sup>[5]</sup>.": "<b>TB/s (terabyte/giây).</b> Chuyển 1 nghìn tỷ byte mỗi giây. H100 là 3,35 TB/s <sup>[5]</sup>.",
 "1,048,576과 16,384를 비교해 보세요.": "Hãy so sánh 1.048.576 với 16.384.",
 "입력 131,072 토큰, 창 8,192일 때 전체 어텐션은 슬라이딩 윈도우보다 몇 배 많은 쌍을 계산할까요?": "Với 131.072 token đầu vào và cửa sổ 8.192, full attention tính nhiều hơn sliding window bao nhiêu lần số cặp?",
-"은 능선 295보다 높아요. 속도 향상은 초파리 쪽 ": "Vượt trên đường mái 295 nhiều. Phần tăng tốc thuộc về phía ruồi giấm "
+"은 능선 295보다 높아요. 속도 향상은 초파리 쪽 ": "Vượt trên đường mái 295 nhiều. Phần tăng tốc thuộc về phía ruồi giấm ",
+"<b class=\"num\">8K–32K</b><span>슬라이딩 윈도우 어텐션의 흔한 창 크기 <sup>[8]</sup></span>": "<b class=\"num\">8K–32K</b><span>Kích thước cửa sổ thường gặp của attention cửa sổ trượt <sup>[8]</sup></span>",
+"<b>도전 모드</b>성공하면 \"어쭈!\" 360p → 4K": "<b>Chế độ thử thách</b>Nếu thành công, \"Ồ!\" 360p → 4K",
+"직전 w개 토큰의 어텐션만 계산, O(N²) → O(Nw), w는 흔히 8K–32K": "Chỉ tính attention trên w token gần nhất, O(N²) → O(Nw), w thường là 8K–32K",
+"책의 수치(30–50단계, 순전파 100, 128×128, 989 TFLOPS, 3.35 TB/s, 295, 62, 8K–32K, 80–90%, 3–5배, 10–100배)는 원문 그대로 옮겼습니다. 이 페이지는 2026-11-06에 만들었습니다. 각 주차 페이지는 따로 읽도록 만든 독립된 편입니다.": "Các con số trong sách (30–50 bước, lan truyền xuôi 100, 128×128, 989 TFLOPS, 3,35 TB/s, 295, 62, 8K–32K, 80–90%, 3–5 lần, 10–100 lần) được giữ nguyên như bản gốc. Trang này được tạo vào 2026-11-06. Mỗi trang tuần được viết để đọc độc lập.",
+"직전 w개 토큰만 봐서 O(N²)을 O(Nw)로. w는 흔히 8K–32K.": "Chỉ nhìn w token gần nhất nên O(N²) thành O(Nw). w thường là 8K–32K.",
+"직전 w개 토큰만 보므로 O(N²)이 O(Nw)가 됩니다. w는 흔히 8K–32K입니다.": "Vì chỉ nhìn w token gần nhất nên O(N²) thành O(Nw). w thường là 8K–32K.",
+"해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Các sự cố có thể gặp: thiếu VRAM (OOM) · deadlock · giới hạn nhiệt (83°C, xung nhịp −15%) · sự kiên nhẫn của trợ lý cạn kiệt sau 3 giờ · cách khắc phục (FlashAttention·FP8·ít bước hơn) · so sánh 10 loại GPU · chế độ thử thách (\"Ồ!\" 360p → 4K)",
+"슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Cửa sổ trượt (cửa sổ 8K–32K), attention tuyến tính, Mamba"
 }

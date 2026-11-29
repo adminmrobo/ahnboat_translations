@@ -2841,5 +2841,7 @@
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)": "[Ko‘rish](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)": "[Ko‘rish](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[Ko‘rish](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
-"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Ko‘rish](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)"
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Ko‘rish](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)",
+"<b>하루 얼굴</b> · 8×8칸 · 숫자 64개<br><span class=\"small muted\">설명용 모형 · 실제 데이터 아님. 0과 1만 쓴 점 얼굴</span>": "<b>Haru yuzi</b> · 8×8 katak · 64 ta raqam<br><span class=\"small muted\">Tushuntirish modeli · haqiqiy maʼlumot emas. Faqat 0 va 1 bilan yozilgan nuqtali yuz</span>",
+"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — 2012-yilgi ImageNet musobaqasi gʻolibi, oʻqitish qatlamlari 8 ta, parametrlari taxminan 60 million"
 }

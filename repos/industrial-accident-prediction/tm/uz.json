@@ -2682,5 +2682,6 @@
 "보상액의 0은 \\\"보상 없음\\\"이지만, 코드가 1·2뿐인 변수의 0은 없던 새 범주가 됩니다.": "Kompensatsiya summasidagi 0 \\\"kompensatsiya yo'q\\\" degani, lekin kodi faqat 1 va 2 bo'lgan o'zgaruvchida 0 mavjud bo'lmagan yangi toifa bo'lib qoladi.",
 "\\\"장해 없음\\\"에 더 큰 번호가 붙어 있어서": "\\\"Nogironlik yo'q\\\" ga kattaroq raqam berilgan bo'lgani uchun",
 "\\\"미이용\\\" 판정자를 목록에서 뺀다": "\\\"foydalanmagan\\\" deb topilganlarni ro'yxatdan chiqaramiz",
-"\\\"이용 ≠ 필요\\\"가 뜻하는 것은?": "\\\"Foydalanish ≠ ehtiyoj\\\" nimani anglatadi?"
+"\\\"이용 ≠ 필요\\\"가 뜻하는 것은?": "\\\"Foydalanish ≠ ehtiyoj\\\" nimani anglatadi?",
+"3-1 K-이웃 분류(KNN)": "3-1 K-qo‘shni tasnifi (KNN)"
 }

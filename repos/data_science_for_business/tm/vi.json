@@ -8019,5 +8019,8 @@
 "450만 원": "4.5 triệu won",
 "정렬한 다섯 값의 가운데. 평균은 450만 원.": "Giá trị ở giữa của năm giá trị đã sắp xếp. Trung bình là 4.5 triệu won.",
 "<p class=\"r\">점 하나(사용 62회, 240만 원)가 상관계수를 ": "<p class=\"r\">Chỉ một điểm (dùng 62 lần, 2.4 triệu won) đã đổi hệ số tương quan thành ",
-"<small>12주차 · 숫자의 얼굴</small>&quot;평균 월급 450만 원&quot;의 얼굴": "<small>Tuần 12 · Gương mặt của con số</small>Gương mặt của &quot;lương trung bình 4.5 triệu won&quot;"
+"<small>12주차 · 숫자의 얼굴</small>&quot;평균 월급 450만 원&quot;의 얼굴": "<small>Tuần 12 · Gương mặt của con số</small>Gương mặt của &quot;lương trung bình 4.5 triệu won&quot;",
+"<b>4개 산업</b><span>금융·제조·소매·플랫폼<sup>[1]</sup></span>": "<b>4 ngành</b><span>tài chính·sản xuất·bán lẻ·nền tảng<sup>[1]</sup></span>",
+"노란 점선 밑줄 낱말에 손가락이나 마우스를 올리면 뜻이 나옵니다. 월급 다섯 명(200·300·350·400·1,000만 원), A·B 회사 연봉의 평균·표준편차, 자산 배분 비율(40·30·15·10·5%)은 교안의 예이고, 그 밖의 분포·산점도·결제액은 예시 데이터입니다.": "Đưa chuột hoặc ngón tay lên từ được gạch chân nét đứt màu vàng để xem nghĩa. Năm mức lương (200·300·350·400·10.000.000 won), trung bình và độ lệch chuẩn lương công ty A·B, tỷ lệ phân bổ tài sản (40·30·15·10·5%) là ví dụ trong giáo trình; các phân phối, biểu đồ phân tán và số tiền thanh toán khác là dữ liệu minh họa.",
+"<span class=\"lvtag g\">교안 예: 200 · 300 · 350 · 400 · 1,000만 원</span><span class=\"lvtag\">최빈값: 범주형 데이터에 유용</span>": "<span class=\"lvtag g\">Ví dụ giáo trình: 200 · 300 · 350 · 400 · 10.000.000 won</span><span class=\"lvtag\">Mốt: hữu ích với dữ liệu phân loại</span>"
 }

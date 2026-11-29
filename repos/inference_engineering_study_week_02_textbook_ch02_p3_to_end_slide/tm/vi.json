@@ -2966,5 +2966,16 @@
 "건 · 순위 ": "bản ghi · xếp hạng ",
 "명": "người",
 "건 제외": "bản ghi bị loại",
-"에 완성": "hoàn thành"
+"에 완성": "hoàn thành",
+"<b>슬라이딩 윈도우</b> 가까운 8K–32K개만 보기 <span class=\"chip book\">책</span><br><b>맘바</b> 요약 메모 한 장을 계속 고쳐 쓰기": "<b>Cửa sổ trượt</b> chỉ xem khoảng 8K–32K gần nhất <span class=\"chip book\">sách</span><br><b>Mamba</b> viết đi viết lại một ghi chú tóm tắt duy nhất",
+"어쭈…! 4K까지?! 인정. <b>⑤ 명예의 전당</b>에 기록을 올려 보세요. <span class=\"stars\" style=\"color:#E0A12E\">": "Ồ…! Tới cả 4K cơ à?! Chịu thật. Hãy ghi kết quả lên <b>⑤ Bảng vinh danh</b>. <span class=\"stars\" style=\"color:#E0A12E\">",
+"Wh</span><br><span class=\"small\">교재 2.3.3: 영상 모델은 GPU 8장 노드에서도 배치 1로 돈다 — 4K가 얼마나 무거운지 시간으로 확인했어요.</span>": "Wh</span><br><span class=\"small\">Giáo trình 2.3.3: mô hình video chạy với batch 1 ngay cả trên nút 8 GPU — bạn đã thấy 4K nặng đến mức nào qua thời gian chạy.</span>",
+"가장 빠른 4K": "4K nhanh nhất",
+"전기를 가장 적게 쓴 4K": "4K tiết kiệm điện nhất",
+"16GB 이하 카드로 가장 빠른 4K": "4K nhanh nhất với card từ 16GB trở xuống",
+"마지막은 <b>도전 모드</b>! 360p에서 성공하면 사용자가 <b>\"어쭈!\"</b> 하며 해상도를 올려요. 4K까지 가 보세요. 별 3개 조건은 <b>완성 · 오프로딩 없음(창고 하나로 끝!) · 열 제한 없음</b>. 힌트: 1.3B 모델, FlashAttention, 강한 냉각. 깬 기록은 <b>⑤ 명예의 전당</b>에 올려 순위를 겨뤄요.": "Cuối cùng là <b>Chế độ thử thách</b>! Nếu thành công ở 360p, người dùng sẽ kêu <b>\"Ồ!\"</b> và tăng độ phân giải. Hãy thử đến tận 4K. Điều kiện 3 sao là <b>hoàn thành · không offload (gói gọn trong một kho!) · không giới hạn nhiệt</b>. Gợi ý: mô hình 1.3B, FlashAttention, làm mát mạnh. Kỷ lục đã phá có thể ghi lên <b>⑤ Bảng vinh danh</b> để thi đấu thứ hạng.",
+"직전 w개만 봄. O(N²) → O(Nw), w는 흔히 8K–32K": "Chỉ nhìn w token gần nhất. O(N²) → O(Nw), w thường là 8K–32K",
+"슬라이딩 윈도우(w = 8K)로 긴 계약서를 요약할 때 생길 수 있는 문제는? 훈련 때부터 쓰는 것이 왜 중요할까?": "Khi tóm tắt hợp đồng dài bằng cửa sổ trượt (w = 8K), có thể xảy ra vấn đề gì? Vì sao việc dùng nó ngay từ lúc huấn luyện lại quan trọng?",
+"해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Các sự cố có thể gặp: thiếu VRAM (OOM) · deadlock · giới hạn nhiệt (83°C, xung nhịp −15%) · sự kiên nhẫn của trợ lý phát nổ sau 3 giờ · phương án xử lý (FlashAttention·FP8·ít bước hơn) · so sánh 10 loại GPU · Chế độ thử thách (\"Ồ!\" 360p → 4K)",
+"춤 이벤트 6칸(프롬프트 → 텍스트 인코더 → 동작 생성 → 포즈 맵 → 포즈 기반 생성 → 영상), GPU 실물(팬·열·전력)과 구조도(SM·L2·메모리 칩·PCIe, 실행 중인 커널과 병목), 도전 모드(성공하면 \"어쭈!\" 하며 360p → 4K), <b>조수의 인내심</b>(시뮬레이션 3시간 분노 게이지, 칸마다 걸린 시간·병목을 맞춰 \"범인\" 표시, 3시간을 넘으면 폭발과 GAME OVER), 공장 공정도": "6 ô sự kiện nhảy (prompt → bộ mã hóa văn bản → sinh chuyển động → bản đồ tư thế → sinh theo tư thế → video), GPU thực tế (quạt·nhiệt·công suất) và sơ đồ cấu trúc (SM·L2·chip bộ nhớ·PCIe, kernel đang chạy và nút thắt), Chế độ thử thách (thành công thì \"Ồ!\" và 360p → 4K), <b>sự kiên nhẫn của trợ lý</b> (đồng hồ giận dữ mô phỏng 3 giờ, đánh dấu \"thủ phạm\" khớp với thời gian và nút thắt của từng ô, vượt 3 giờ thì phát nổ và GAME OVER), sơ đồ quy trình nhà máy"
 }

@@ -3504,5 +3504,7 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"类型\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"搜索结果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"所选项目及其邻接关系图\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围和格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载套件 ZIP</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围和格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载套件 ZIP</button><span class=\"note zc\"></span></div>",
+"<b>하루</b> 금리가 그대로였다면 50 × 2.5 = 125 늘었을 텐데, 62.5만 늘었어요. 금리가 올라 민간 투자가 밀려난 만큼 덜 커진 거군요.": "<b>小哈</b>如果利率不变，应增加 50 × 2.5 = 125，实际只增加了 62.5。利率上升挤压了民间投资，所以增幅变小了。",
+"50 ÷ (1 − 0.6) = 125. 실제 모형에서는 금리가 올라 62.5만 늘어납니다.": "50 ÷ (1 − 0.6) = 125。实际模型中利率上升，因此增加62.5万。"
 }

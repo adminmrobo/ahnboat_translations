@@ -2841,5 +2841,7 @@
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)",
-"ResNet — 건너뛰는 연결, 50·101·152층, ResNet-50 파라미터 약 2,560만 (arXiv 공개 2015)": "ResNet — kết nối nhảy cóc, 50·101·152 lớp, ResNet-50 có khoảng 25.6 triệu tham số (công bố trên arXiv năm 2015)"
+"ResNet — 건너뛰는 연결, 50·101·152층, ResNet-50 파라미터 약 2,560만 (arXiv 공개 2015)": "ResNet — kết nối nhảy cóc, 50·101·152 lớp, ResNet-50 có khoảng 25.6 triệu tham số (công bố trên arXiv năm 2015)",
+"<b>하루 얼굴</b> · 8×8칸 · 숫자 64개<br><span class=\"small muted\">설명용 모형 · 실제 데이터 아님. 0과 1만 쓴 점 얼굴</span>": "<b>Khuôn mặt Haru</b> · 8×8 ô · 64 số<br><span class=\"small muted\">Mô hình minh họa · không phải dữ liệu thật. Khuôn mặt chấm chỉ gồm số 0 và 1</span>",
+"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — vô địch cuộc thi ImageNet năm 2012, 8 lớp học, khoảng 60 triệu tham số"
 }

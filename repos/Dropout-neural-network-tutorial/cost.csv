@@ -44,3 +44,5 @@ vi,vi_001,1,65,1949,1,claude-haiku-5-5,api-batch,2026-11-29,158,57,0,1734
 en,en_001,1,32,1788,1,claude-haiku-5-5,api-batch,2026-11-29,125,30,0,1633
 en,en_001,1,32,1787,1,claude-haiku-5-5,api-batch,2026-11-29,125,29,0,1633
 en,en_001,1,32,1787,1,claude-sonnet-5-5,api-batch,2026-11-29,125,29,0,1633
+en,en_001,1,32,1787,1,claude-haiku-5-5,api-batch,2026-11-29,125,29,0,1633
+en,en_r001,1,32,1788,1,claude-haiku-5-5,api-batch,2026-11-29,125,30,0,1633

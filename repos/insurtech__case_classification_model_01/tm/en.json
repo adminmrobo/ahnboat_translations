@@ -2373,5 +2373,7 @@
 "건</b>입니다. 업무 기준은 1,239건. 가중치를 키워도 IQR은 실제로 가능한 값을 수천 건씩 잡아냅니다.": "</b> records. By business rules it is 1,239 records. Even when the weight is increased, the IQR catches thousands of values that are actually possible.",
 "명": "claims",
 "명)": "claims)",
-"개": "rules"
+"개": "rules",
+"개 → 교차검증 충실도 <b>": "rules → cross-validated fidelity <b>",
+"개 · 충실도 ": "rules · fidelity "
 }

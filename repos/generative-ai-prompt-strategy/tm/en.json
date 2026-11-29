@@ -3242,5 +3242,16 @@
 "\"손님을 더 데려와.\" <br>광고비 월 3,500만 → 4,000만원. 광고 반응 탄력성 0.5, 새 손님의 전환 품질 70% (예시값).": "\"Bring in more customers.\" <br>Ad spend goes from 35 million to 40 million KRW a month. Ad response elasticity 0.5, conversion quality of new customers 70% (example values).",
 "③칸 유동인구 4,000명, 포장 40%, 좌석 20석, 회전율 4회 — 예시값. 객단가 6,500원·80명·26일·임대 350·인건 280·원재료 30%·공과금·기타는 교안 표 5-5의 예시": "Box ③: foot traffic 4,000 people, takeout 40%, 20 seats, turnover 4 times — example values. Average spend 6,500 KRW, 80 customers, 26 days, rent 350, labor 280, ingredients 30%, utilities, and other are examples from lesson plan Table 5-5",
 "예시 월 매출 6,500원 × 80명 × 26일 ≈ 1,352만원": "Example monthly revenue 6,500 KRW × 80 customers × 26 days ≈ 13.52 million KRW",
-"500만원 대결": "5 million KRW Showdown"
+"500만원 대결": "5 million KRW Showdown",
+"<b>K</b> (켈빈) — 빛의 색을 재는 단위. 3200K는 노란 실내등, 5500K는 맑은 낮빛.": "<b>K</b> (kelvin) — the unit that measures the color of light. 3200K is a warm indoor light; 5500K is a clear daylight white.",
+"조명의 색온도(3200K 노란 실내, 5500K 흰 낮빛)와 밝기 비율도 같은 역할을 합니다. 언제 만들어도 같은 분위기를 냅니다.": "Color temperature (3200K warm indoor, 5500K daylight white) and brightness ratios play the same role. Set them once and you get the same mood every time.",
+"빛의 색을 켈빈(K)으로 나타낸 값. 3200K는 노랗고, 5500K는 하얗다.": "The color of light expressed in kelvin (K). 3200K looks yellow, and 5500K looks white.",
+"<b>1,352만</b><span>카페 예시 월 매출(원, 예시값)<sup>[1]</sup></span>": "<b>13,520,000</b><span>Example monthly sales for a café (KRW, example value)<sup>[1]</sup></span>",
+"제7장의 숫자는 교안 프롬프트 예제의 값(미소 8%, 5500K, 주광 100%·보조광 60%·역광 30% 등)을 빼면 모두 설명용으로 정한 값입니다.": "Apart from the values in the course prompt examples (such as 8% smile, 5500K, and 100% main light / 60% fill / 30% back light), all the numbers in Chapter 7 are values set for illustration.",
+"비용: 임대 350 + 인건 280 + 원재료 30%(약 406) + 공과금 30~50 + 기타 100~150 = 약 1,165~1,236만원.": "Costs: rent 350 + labor 280 + raw materials 30% (about 406) + utilities 30–50 + miscellaneous 100–150 = about 1,165–1,236 (10,000 won).",
+"그래서 월 손익은 약 <b>116~187만원</b>입니다. 원자료(교안 표 5-5)의 월 손익 \"100~300만원\"을 이 페이지에서는 같은 표의 비용을 그대로 다시 더한 <b>116~187만원</b>으로 바꿉니다.": "So the monthly profit/loss is about <b>116–187 (10,000 won)</b>. Where the source (textbook table 5-5) gives a monthly profit/loss of \"100–300 (10,000 won)\", this page recalculates it by adding the same table's costs back up, giving <b>116–187 (10,000 won)</b>.",
+"원자료(교안 표 5-5)의 고정비 \"700~800만원\"을 이 페이지에서는 임대·인건·공과금·기타를 더한 <b>760~830만원</b>으로 바꿉니다. 매출과 상관없이 매달 나가는 돈을 모두 고정비로 봅니다.": "Where the source (textbook table 5-5) gives fixed costs of \"700–800 (10,000 won)\", this page uses <b>760–830 (10,000 won)</b>, the sum of rent, labor, utilities, and miscellaneous. All money that goes out every month regardless of sales is treated as fixed cost.",
+"평균 시나리오 월 손익 100~300만원(교안 추정)": "Average scenario monthly profit/loss 100–300 (10,000 won) (textbook estimate)",
+"원자료의 100~300만원을 이 페이지에서는 같은 표의 비용을 다시 더한 116~187만원으로 바꾼다.": "The source's 100–300 (10,000 won) is replaced on this page with 116–187 (10,000 won), recalculated from the same table's costs.",
+"**원자료와 바꾼 곳:** 표 5-5의 월 손익 \"100~300만원\"을 같은 표의 비용을 다시 더한 116~187만원으로, 고정비 \"700~800만원\"을 760~830만원으로 바꿈": "**Where this differs from the source:** The monthly profit/loss \"100–300 (10,000 won)\" in table 5-5 is replaced with 116–187 (10,000 won), recalculated from the same table's costs, and the fixed costs \"700–800 (10,000 won)\" are replaced with 760–830 (10,000 won)."
 }

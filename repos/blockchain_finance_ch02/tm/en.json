@@ -2577,5 +2577,6 @@
 "줄을 읽어요.": "lines are read.",
 "조회 1,000번에 읽은 줄은 초파리 쪽 ": "Lines read across 1,000 lookups: the fruit fly approach ",
 "개, 초파리 ": ", the fruit fly side ",
-"개, 주판봇 쪽 ": ", AbaBot's side "
+"개, 주판봇 쪽 ": ", AbaBot's side ",
+"k번째 조회(10k건이 쌓인 뒤)에서 초파리는 10k줄을 읽는다. 모두 합하면 10 × (1 + 2 + … + 1000) = 5,005,000줄. 주판봇은 조회마다 1줄, 모두 1,000줄.": "On the k-th query (after 10k records have accumulated), the fruit fly reads 10k lines. Summed together, that's 10 × (1 + 2 + … + 1000) = 5,005,000 lines. AbaBot reads 1 line per query, 1,000 lines total."
 }

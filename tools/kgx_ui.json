@@ -141,7 +141,14 @@
   "항등식": "Identity",
   "해결 과제": "Task to resolve",
   "해결됨": "Resolved",
-  "확률분포": "Probability distribution"
+  "확률분포": "Probability distribution",
+  " 미확인 (빈칸으로 둠)": " Unverified (left blank)",
+  "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">Body</a>",
+  "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>Cite this page</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">Plain sentence</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">Copy</button></div><pre class=\"cite pc\"></pre>",
+  "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>Study order — linking what to learn first with the limits</h3><div class=\"path ladder\"></div>",
+  "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">To combine bundles from several pages and check them against the area map → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
+  "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">This page has no prerequisite chain.</span>",
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": " source location(s) (page/figure numbers) — the loc column in provenance.csv is empty"
  },
  "zh": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (临时) · 骨架主题(lab:topic/*)为作者草稿</p>",
@@ -285,7 +292,14 @@
   "항등식": "恒等式",
   "해결 과제": "待解决课题",
   "해결됨": "已解决",
-  "확률분포": "概率分布"
+  "확률분포": "概率分布",
+  " 미확인 (빈칸으로 둠)": " 未确认(留空)",
+  "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">正文</a>",
+  "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>引用本页</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">普通句子</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">复制</button></div><pre class=\"cite pc\"></pre>",
+  "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>学习顺序 — 先修知识与局限之间的联系</h3><div class=\"path ladder\"></div>",
+  "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">要将多页的合集与领域地图对照查看 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
+  "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">本页没有先修知识链。</span>",
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "个原文位置(页·图编号) — provenance.csv 的 loc 列为空"
  },
  "ja": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (暫定) · 骨格トピック(lab:topic/*)は作成者の草稿です</p>",
@@ -429,7 +443,14 @@
   "항등식": "恒等式",
   "해결 과제": "解決すべき課題",
   "해결됨": "解決済み",
-  "확률분포": "確率分布"
+  "확률분포": "確率分布",
+  " 미확인 (빈칸으로 둠)": " 未確認 (空欄のまま)",
+  "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">本文</a>",
+  "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>このページを引用する</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">通常の文章</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">コピー</button></div><pre class=\"cite pc\"></pre>",
+  "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>学習の順序 — 先に知っておくべきことと限界のつながり</h3><div class=\"path ladder\"></div>",
+  "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">複数のページの束をまとめて領域マップと照らし合わせるには → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
+  "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">このページには前提の連鎖がありません。</span>",
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "件の原文位置(ページ・図番号) — provenance.csvのlocの欄が空になっています"
  },
  "ru": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (provisional) · Skeleton topics (lab:topic/*) are the author's draft</p>",
@@ -573,7 +594,14 @@
   "항등식": "Identity",
   "해결 과제": "Resolves task",
   "해결됨": "Resolved",
-  "확률분포": "Probability distribution"
+  "확률분포": "Probability distribution",
+  " 미확인 (빈칸으로 둠)": " 미확인 (빈칸으로 둠)",
+  "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>",
+  "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>",
+  "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>",
+  "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
+  "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">이 페이지에는 prerequisite chain이 없다.</span>",
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음"
  },
  "uz": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (vaqtinchalik) · Asosiy mavzular (lab:topic/*) muallif qoralamasi</p>",
@@ -717,7 +745,14 @@
   "항등식": "Ayniyat",
   "해결 과제": "Hal qilinadigan vazifa",
   "해결됨": "Hal qilingan",
-  "확률분포": "Ehtimollik taqsimoti"
+  "확률분포": "Ehtimollik taqsimoti",
+  " 미확인 (빈칸으로 둠)": " noma'lum (bo'sh qoldirilgan)",
+  "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">matn</a>",
+  "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>Bu sahifani keltirish</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">Oddiy gap</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">Nusxalash</button></div><pre class=\"cite pc\"></pre>",
+  "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>O'rganish ketma-ketligi — avval bilish kerak bo'lganlar va chegaralarning bog'lanishi</h3><div class=\"path ladder\"></div>",
+  "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">Bir nechta sahifa to'plamini birlashtirib, soha xaritasi bilan solishtirish uchun → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
+  "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">Bu sahifada prerequisite chain yo'q.</span>",
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "ta asl matn o'rni (sahifa·rasm raqami) — provenance.csv dagi loc ustuni bo'sh"
  },
  "vi": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (provisional) · Skeleton topics (lab:topic/*) are the author's draft</p>",
@@ -861,6 +896,13 @@
   "항등식": "Identity",
   "해결 과제": "Resolved task",
   "해결됨": "Resolved",
-  "확률분포": "Probability distribution"
+  "확률분포": "Probability distribution",
+  " 미확인 (빈칸으로 둠)": " 미확인 (빈칸으로 둠)",
+  "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">Bản văn</a>",
+  "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>Trích dẫn trang này</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">Câu văn thông thường</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">Sao chép</button></div><pre class=\"cite pc\"></pre>",
+  "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>Thứ tự học — liên kết giữa những điều cần biết trước và giới hạn</h3><div class=\"path ladder\"></div>",
+  "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">Để gộp các gói từ nhiều trang và đối chiếu với bản đồ lĩnh vực → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
+  "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">Trang này không có chuỗi điều kiện tiên quyết.</span>",
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "vị trí nguyên bản (số trang·hình) — ô loc trong provenance.csv đang trống"
  }
 }

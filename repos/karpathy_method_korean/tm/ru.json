@@ -1657,5 +1657,19 @@
 "★ 0.55만": "★ 5,500",
 "★ 3.14만": "★ 31,400",
 "<b>부정 쪽</b> · 낭 쓰 딴 깝 돈 증 ㅡ 냐 엉 졸 뭐 싫 망 …": "<b>Негативная сторона</b> · нуж дон ме ас ... (неразборчиво, искажено)",
-"배 차이예요. 토큰 하나에 담긴 글자는 minbpe ": "раза. Токен, обученный minbpe, содержит столько символов, сколько "
+"배 차이예요. 토큰 하나에 담긴 글자는 minbpe ": "раза. Токен, обученный minbpe, содержит столько символов, сколько ",
+"<code>github.com/karpathy/micrograd</code><span>별 약 1.87만개</span><span>· 엔진 94줄 + 신경망 60줄</span>": "<code>github.com/karpathy/micrograd</code><span>около 18,7 тыс. звёзд</span><span>· движок 94 строки + нейросеть 60 строк</span>",
+"<code>github.com/karpathy/makemore</code><span>별 약 0.43만개</span><span>· 파일 하나 719줄</span>": "<code>github.com/karpathy/makemore</code><span>около 4,3 тыс. звёзд</span><span>· один файл на 719 строк</span>",
+"<code>github.com/karpathy/minbpe</code><span>별 약 1.09만개</span><span>· 핵심 파일 3개</span>": "<code>github.com/karpathy/minbpe</code><span>около 10,9 тыс. звёзд</span><span>· 3 ключевых файла</span>",
+"<code>github.com/karpathy/nanoGPT</code><span>별 약 6.44만개</span><span>· model.py 약 300줄 + train.py 약 300줄</span>": "<code>github.com/karpathy/nanoGPT</code><span>около 64,4 тыс. звёзд</span><span>· model.py около 300 строк + train.py около 300 строк</span>",
+"<code>github.com/karpathy/build-nanogpt</code><span>별 약 0.55만개</span><span>· train_gpt2.py 521줄</span>": "<code>github.com/karpathy/build-nanogpt</code><span>около 5,5 тыс. звёзд</span><span>· train_gpt2.py 521 строка</span>",
+"<code>github.com/karpathy/llm.c</code><span>별 약 3.14만개</span><span>· train_gpt2.c 1,182줄</span>": "<code>github.com/karpathy/llm.c</code><span>около 31,4 тыс. звёзд</span><span>· train_gpt2.c 1 182 строки</span>",
+"1.87만": "1,87 тыс.",
+"0.43만": "0,43 тыс.",
+"6.44만": "6,44 тыс.",
+"0.55만": "0,55 тыс.",
+"3.14만": "3,14 тыс.",
+"<b>업무에서는</b> · 단, 2025년 11월부터 설명서가 \"오래된 저장소, 지원 종료\"라며 nanochat을 쓰라고 안내합니다.": "<b>На работе</b> · Однако с ноября 2025 года в документации написано «старое хранилище, поддержка прекращена» и рекомендуется nanochat.",
+"nanoGPT 설명서는 2025년 11월부터 지원 종료를 알리고 nanochat을 안내한다": "Документация nanoGPT с ноября 2025 года сообщает о прекращении поддержки и рекомендует nanochat",
+"1.09만": "10,9 тыс."
 }

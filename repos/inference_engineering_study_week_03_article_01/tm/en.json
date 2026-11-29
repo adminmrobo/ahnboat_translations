@@ -1531,5 +1531,15 @@
 "GPT-2 medium 설정(길이 1024, d=64, 머리 16 × 배치 64 = 1,024개)에서 표준 어텐션부터 시작해 기술을 <b>하나씩</b> 더한다. 한 번에 하나만 바꾼다.": "Starting from the GPT-2 medium setup (length 1024, d=64, 16 heads × batch 64 = 1,024 instances), the authors add the techniques <b>one at a time</b>. Only one thing changes per step.",
 "행씩 담는다. Q를 ": "Load one row at a time. Q is ",
 "N = 1024이면 <span data-g=\"어텐션 행렬\">어텐션 행렬</span> S 하나가 약 100만(1,048,576) 칸이다. 머리(head) 하나, 문장 하나에.": "With N = 1024, a single <span data-g=\"어텐션 행렬\">attention matrix</span> S has about 1 million (1,048,576) cells. For one head, on one sentence.",
-"까지 처리. 새 블록의 최댓값이 더 크면 앞의 합계를 e<sup>m−m<sup>new</sup></sup>만큼 줄여 적는다.": "processed so far. If the new block's maximum is larger, the earlier total is scaled down by e<sup>m−m<sup>new</sup></sup> and rewritten."
+"까지 처리. 새 블록의 최댓값이 더 크면 앞의 합계를 e<sup>m−m<sup>new</sup></sup>만큼 줄여 적는다.": "processed so far. If the new block's maximum is larger, the earlier total is scaled down by e<sup>m−m<sup>new</sup></sup> and rewritten.",
+"<b>61.4%</b><span>Path-X(길이 16K) 정확도 — 트랜스포머 첫 우연 이상 [4]</span>": "<b>61.4%</b><span>Path-X (16K length) accuracy — first above-chance result for a Transformer [4]</span>",
+"GPT-2 small, 문맥 4K (표 4)": "GPT-2 small, context 4K (Table 4)",
+"퍼플렉서티 17.5, 3.6일 — Megatron-LM 문맥 1K(18.2, 4.7일)보다 0.7 좋고 30% 빠름": "Perplexity 17.5, 3.6 days — 0.7 better than Megatron-LM at 1K context (18.2, 4.7 days) and 30% faster",
+"Path-X, 길이 16K (표 6)": "Path-X, length 16K (Table 6)",
+"Path-256, 길이 64K (표 6)": "Path-256, length 64K (Table 6)",
+"언어 모델의 문맥 창이 길어지려면 N²의 메모리 벽을 넘어야 한다. 이 논문은 GPT-2의 문맥을 1K에서 4K로 늘리고도 Megatron-LM 1K보다 빨리 학습했다(표 4). 코드도 공개했다(github.com/HazyResearch/flash-attention).": "For language models to have longer context windows, the memory wall of N² must be overcome. This paper increased GPT-2's context from 1K to 4K and still trained faster than Megatron-LM at 1K (Table 4). The code is also released (github.com/HazyResearch/flash-attention).",
+"흑백 그림의 두 점이 이어졌는지 한 픽셀씩 읽어 맞히는 긴 문맥 과제(16K, 64K).": "A long-context task (16K and 64K) where the model reads one pixel at a time from a black-and-white image and judges whether two points are connected.",
+"긴 문맥 트랜스포머를 비교하는 벤치마크 (길이 1K~4K 다섯 과제).": "A benchmark comparing long-context Transformers (five tasks, lengths 1K to 4K).",
+"문맥 4K, 퍼플렉서티 0.7 개선": "Context 4K, 0.7 perplexity improvement",
+"GPT-2 small 문맥 4K가 Megatron 1K보다 30% 빠르고 퍼플렉서티 17.5 vs 18.2.": "GPT-2 small at 4K context is 30% faster than Megatron at 1K, with perplexity 17.5 vs. 18.2."
 }

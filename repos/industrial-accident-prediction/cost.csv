@@ -92,3 +92,11 @@ zh,zh_001,15,604,3155,1,claude-sonnet-5-5,api-batch,2026-11-29,979,548,0,1628
 ja,ja_001,17,715,3402,1,claude-sonnet-5-5,api-batch,2026-11-29,1041,691,0,1670
 ru,ru_001,17,670,3490,1,claude-sonnet-5-5,api-batch,2026-11-29,1065,735,0,1690
 uz,uz_001,1,16,1994,1,claude-sonnet-5-5,api-batch,2026-11-29,199,33,0,1762
+en,en_001,2,78,1979,1,claude-haiku-5-5,api-batch,2026-11-29,257,89,0,1633
+zh,zh_001,15,604,3148,1,claude-haiku-5-5,api-batch,2026-11-29,979,541,0,1628
+ja,ja_001,17,715,3420,1,claude-haiku-5-5,api-batch,2026-11-29,1041,709,0,1670
+ru,ru_001,17,670,3521,1,claude-haiku-5-5,api-batch,2026-11-29,1065,766,0,1690
+uz,uz_001,1,16,1994,1,claude-haiku-5-5,api-batch,2026-11-29,199,33,0,1762
+zh,zh_r001,15,604,3128,1,claude-haiku-5-5,api-batch,2026-11-29,979,521,0,1628
+ja,ja_r001,17,715,3433,1,claude-haiku-5-5,api-batch,2026-11-29,1041,722,0,1670
+ru,ru_r001,17,670,3458,1,claude-haiku-5-5,api-batch,2026-11-29,1065,703,0,1690

@@ -890,5 +890,6 @@
 "설치 없이 쓰려면 <a href=\"tools/google_news_rss_colab.ipynb\">Colab 노트북판</a>을 여세요. 예시 결과는 <a href=\"samples/news_20261124_0148.md\">2026-11-24 수집본(98건)</a>입니다.": "Чтобы использовать без установки, откройте <a href=\"tools/google_news_rss_colab.ipynb\">версию в блокноте Colab</a>. Пример результата: <a href=\"samples/news_20261124_0148.md\">сбор от 2026-11-24 (98 записей)</a>.",
 "뉴스 분석편입니다. <code>[목표]</code> 자리만 내 말로 바꾸면 됩니다.": "Это выпуск с анализом новостей. Просто замените <code>[цель]</code> на свои слова.",
 "<p align=\"center\"><img src=\"images/G01_cover_text.png\" width=\"420\" alt=\"LLM의 마법 주문서 표지 — 두루마리를 든 하루\"></p>": "<p align=\"center\"><img src=\"images/G01_cover_text.png\" width=\"420\" alt=\"Обложка «Магический свиток LLM» — Хару с свитком\"></p>",
-"<p align=\"center\"><img src=\"images/G09_demo_compare.png\" width=\"640\" alt=\"주문서 없이 쏟아내는 AI와 질문 하나를 건네는 하루 비교\"></p>": "<p align=\"center\"><img src=\"images/G09_demo_compare.png\" width=\"640\" alt=\"Сравнение: ИИ, который выдаёт всё подряд без свитка, и Хару, которая задаёт один вопрос\"></p>"
+"<p align=\"center\"><img src=\"images/G09_demo_compare.png\" width=\"640\" alt=\"주문서 없이 쏟아내는 AI와 질문 하나를 건네는 하루 비교\"></p>": "<p align=\"center\"><img src=\"images/G09_demo_compare.png\" width=\"640\" alt=\"Сравнение: ИИ, который выдаёт всё подряд без свитка, и Хару, которая задаёт один вопрос\"></p>",
+"수집 예시 — 키워드 \"인공지능\", 최근 1일, 98건": "Пример сборки — ключевое слово «искусственный интеллект», за последний 1 день, 98 записей"
 }

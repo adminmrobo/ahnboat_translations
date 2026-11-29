@@ -2456,5 +2456,11 @@
 "보상  누적 보상(평균, 최저~최고)   청소된 칸(평균)\\n1번    39.00 (39.00~39.00)        25%\\n2번     7.60 (7.60~7.60)        100%\\n3번    39.00 (39.00~39.00)        25%": "Phần thưởng  Tổng phần thưởng (trung bình, thấp nhất~cao nhất)   Ô đã dọn (trung bình)\\nLượt 1    39.00 (39.00~39.00)        25%\\nLượt 2     7.60 (7.60~7.60)        100%\\nLượt 3    39.00 (39.00~39.00)        25%",
 "%p뿐이에요. 그런데 사기 10건 중 주판봇 쪽은 ": "%p thôi. Nhưng trong 10 vụ lừa đảo, bên AbaBot bắt được ",
 "개까지 바뀌어요. 실루엣은 원래 8차원 거리로 재니까 설정과 상관없이 ": ". Silhouette vốn đo bằng khoảng cách 8 chiều nên bất kể cài đặt nào thì ",
-"%p예요. 대신 예측 1건에 앙상블은 ": "%p. Đổi lại, với mỗi lần dự đoán, tổ hợp mất "
+"%p예요. 대신 예측 1건에 앙상블은 ": "%p. Đổi lại, với mỗi lần dự đoán, tổ hợp mất ",
+"건을 잡아 재현율 ": "đúng ",
+"건 중 진짜 사기가 ": "vụ là gian lận thật. ",
+"µs, 로지스틱은 ": "µs, còn hồi quy logistic là ",
+"µs로 약 ": "µs, nhanh hơn khoảng ",
+"ms 대 ": "ms so với ",
+"ms예요. 로지스틱은 숫자 9개로 이유를 설명하지만, 앙상블은 질문·잎이 ": "ms. Hồi quy logistic giải thích lý do bằng 9 con số, còn tổ hợp thì cần thêm công cụ giải thích riêng vì có "
 }

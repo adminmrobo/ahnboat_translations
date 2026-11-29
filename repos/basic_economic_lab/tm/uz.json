@@ -6516,5 +6516,15 @@
 "로 서로 일탈(": "bilan bir-biridan chetga chiqish (",
 "개면 각자 남의 생산량을 보고 최선의 양을 고른 결과, 가격이 독점보다 낮아져요.": "ta bo‘lsa, har biri boshqalarning ishlab chiqarishini ko‘rib o‘z eng yaxshi miqdorini tanlaydi, shuning uchun narx monopoliyadagidan past bo‘ladi.",
 "보다 앞으로 잃을 협조의 가치가 커요.": "dan ko‘ra kelajakda yo‘qotiladigan hamkorlik qiymati kattaroq.",
-"보다 낮으면 미래를 가볍게 보는 셈이라 일탈이 이득이에요.": "dan past bo‘lsa, kelajakni yengil ko‘rgan bo‘lasiz, shuning uchun chetga chiqish foydali."
+"보다 낮으면 미래를 가볍게 보는 셈이라 일탈이 이득이에요.": "dan past bo‘lsa, kelajakni yengil ko‘rgan bo‘lasiz, shuning uchun chetga chiqish foydali.",
+"월 300만 원을 버는 모델이 1년에 3천만 원이 남는 쇼핑몰을 차리면 이득일까?": "Oyiga 3 mln so‘m topadigan model 1 yilda 30 mln so‘m qoldiradigan do‘kon ochsa foydalimi?",
+"주판봇 조교! 1년에 3천만 원 남는 사업이면 무조건 해야지!": "AbaBot yordamchi! 1 yilda 30 mln so‘m qoldiradigan biznes bo‘lsa, albatta qilish kerak!",
+"회계상 남는 돈이 3천만 원이면 창업이 이득일까요?": "Hisobdagi qoldiq 30 mln so‘m bo‘lsa, biznes foydalimi?",
+"회계상으로는 3천만 원 이익인데 포기한 월급을 넣으면 600만 원 손해군요. 숫자가 뒤집혔어요!": "Hisob bo‘yicha 30 mln so‘m foyda, lekin voz kechilgan maoshni qo‘shsak 6 mln so‘m zarar chiqadi. Raqamlar teskari bo‘ldi!",
+"회사에서 \"이 사업은 3천만 원 남습니다\"라는 보고를 받았어요. 무엇을 더 물어봐야 할까요?": "Kompaniyada \"bu biznes 30 mln so‘m qoldiradi\" degan hisobot oldingiz. Yana nimani so‘rash kerak?",
+"3천만 원 남는다니까! 바로 창업이야!": "30 mln so‘m qoladi deyapman-ku! Darhol ochamiz!",
+"3천만 원이나 남는데 왜 망설여!": "30 mln so‘m qolar ekan, nega ikkilanasiz!",
+"회계상 3천만 원이 남는다고 다 이익이 아니구나… 비용 항목을 다시 볼게.": "Hisobda 30 mln so‘m qolgani foyda degani emas ekan… Xarajat moddalarini qayta ko‘rib chiqaman.",
+"원자료의 \"최계생계소득\"은 \"최저생계소득\"의 오기로 보고 바꿉니다.": "Asl matndagi \"eng kam hayot daromadi\" atamasi \"eng kam yashash daromadi\" deb tuzatildi.",
+"<a href=\"01_ten_principles.html\"><span class=\"ct th-01\" aria-hidden=\"true\"></span><b>CH01 · 경제학의 10대 원리</b><strong>CH01 경제학의 10대 원리 — 부족하니까 고른다</strong><small>월 300만 원을 버는 모델이 1년에 3천만 원이 남는 쇼핑몰을 차리면 이득일까?</small>": "<a href=\"01_ten_principles.html\"><span class=\"ct th-01\" aria-hidden=\"true\"></span><b>1-BOB · Iqtisodiyotning 10 ta tamoyili</b><strong>1-bob Iqtisodiyotning 10 ta tamoyili — cheklangan bo‘lgani uchun tanlaymiz</strong><small>Oyiga 3 mln so‘m topadigan model 1 yilda 30 mln so‘m qoldiradigan do‘kon ochsa foydalimi?</small>"
 }

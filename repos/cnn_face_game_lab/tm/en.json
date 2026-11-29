@@ -2842,5 +2842,7 @@
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)": "[Open it](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[Open it](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Open it](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)",
-"사진 100만 장이 넘는 대회(ImageNet)에서 2012년에 우승했습니다. ReLU와 그래픽 카드(GPU) 학습을 썼습니다<sup class=\"fn\"><a href=\"#ref\">[6]</a></sup>.": "It won the 2012 ImageNet competition, which has over 1 million photos. It used ReLU and graphics card (GPU) training<sup class=\"fn\"><a href=\"#ref\">[6]</a></sup>."
+"사진 100만 장이 넘는 대회(ImageNet)에서 2012년에 우승했습니다. ReLU와 그래픽 카드(GPU) 학습을 썼습니다<sup class=\"fn\"><a href=\"#ref\">[6]</a></sup>.": "It won the 2012 ImageNet competition, which has over 1 million photos. It used ReLU and graphics card (GPU) training<sup class=\"fn\"><a href=\"#ref\">[6]</a></sup>.",
+"<b>하루 얼굴</b> · 8×8칸 · 숫자 64개<br><span class=\"small muted\">설명용 모형 · 실제 데이터 아님. 0과 1만 쓴 점 얼굴</span>": "<b>Haru's face</b> · 8×8 cells · 64 numbers<br><span class=\"small muted\">Illustrative model · not real data. A dot face using only 0s and 1s</span>",
+"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — won the 2012 ImageNet competition, 8 learned layers, about 60 million parameters"
 }

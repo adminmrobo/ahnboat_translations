@@ -5097,5 +5097,7 @@
 "<b>30초 복습</b> — 5장에서 모델을 줄이는 두 손잡이를 봤습니다. 숫자 하나를 덜 정밀하게 적는 <span class=\"jt\" data-tip=\"양자화\">양자화</span>(비트 수 줄이기), 작은 숫자를 지우는 <span class=\"jt\" data-tip=\"가지치기\">가지치기</span>. 지운 뒤에는 남은 가중치를 다시 학습해야 정확도가 돌아왔습니다.": "<b>Ôn nhanh 30 giây</b> — ở chương 5 bạn đã thấy hai cần gạt làm mô hình nhỏ lại: <span class=\"jt\" data-tip=\"lượng tử hóa\">lượng tử hóa</span> (giảm số bit, ghi mỗi số kém chính xác hơn) và <span class=\"jt\" data-tip=\"cắt tỉa\">cắt tỉa</span> (xóa các số nhỏ). Sau khi xóa, phải huấn luyện lại các trọng số còn lại thì độ chính xác mới trở lại.",
 "바이트 (원본 1,024바이트의 ": "byte (so với 1.024 byte gốc, bằng ",
 "분의 1).": "phần).",
-"%, 크기는 32비트의 ": "%, độ lớn của 32 bit là "
+"%, 크기는 32비트의 ": "%, độ lớn của 32 bit là ",
+"% 크기입니다. 크기가 아니라 방향이 판정을 흔듭니다.": "% độ lớn. Không phải độ lớn mà chính hướng mới làm lệch phán định.",
+"변조는 그림에 원래 섞인 자연 잡음(0.15)의 ": "Việc biến đổi làm thay đổi ảnh gốc khoảng 0,15 "
 }

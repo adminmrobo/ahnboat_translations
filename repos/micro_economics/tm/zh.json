@@ -13643,5 +13643,10 @@
 "<a class=\"dn\" href=\"16_oligopoly.html\" title=\"CH16 과점\">▼ 18F 대형마트 3사</a><a class=\"lob\" href=\"index.html\">로비 · 목차</a><a class=\"up\" href=\"17_exchange.html\" title=\"CH17 교환\">▲ 20F 물물교환 장터</a>": "<a class=\"dn\" href=\"16_oligopoly.html\" title=\"CH16 寡头\">▼ 18F 大型超市三巨头</a><a class=\"lob\" href=\"index.html\">大厅 · 目录</a><a class=\"up\" href=\"17_exchange.html\" title=\"CH17 交换\">▲ 20F 以物易物集市</a>",
 "<a class=\"dn\" href=\"21_equilibrium_analysis.html\" title=\"CH21 균형분석\">▼ 24F 시장 관리소</a><a class=\"lob\" href=\"index.html\">로비 · 목차</a><a class=\"up\" href=\"22_welfare.html\" title=\"CH22 후생\">▲ 26F 시민 광장</a>": "<a class=\"dn\" href=\"21_equilibrium_analysis.html\" title=\"CH21 均衡分析\">▼ 24F 市场管理处</a><a class=\"lob\" href=\"index.html\">大厅 · 目录</a><a class=\"up\" href=\"22_welfare.html\" title=\"CH22 福利\">▲ 26F 市民广场</a>",
 "<a class=\"dn\" href=\"25_information.html\" title=\"CH25 정보\">▼ 29F 품질 인증센터</a><a class=\"lob\" href=\"index.html\">로비 · 목차</a><a class=\"up\" href=\"26_mathematics.html\" title=\"CH26 수학\">▲ 31F 설계 사무소</a>": "<a class=\"dn\" href=\"25_information.html\" title=\"CH25 信息\">▼ 29F 质量认证中心</a><a class=\"lob\" href=\"index.html\">大厅 · 目录</a><a class=\"up\" href=\"26_mathematics.html\" title=\"CH26 数学\">▲ 31F 设计事务所</a>",
-"<b>q_W = 80</b><span>k = 2, w = 1/2 가중합 기준의 A 배분</span>": "<b>q_W = 80</b><span>A's allocation under the weighted sum with k = 2, w = 1/2</span>"
+"<b>q_W = 80</b><span>k = 2, w = 1/2 가중합 기준의 A 배분</span>": "<b>q_W = 80</b><span>A's allocation under the weighted sum with k = 2, w = 1/2</span>",
+"q = L<sup>0.6</sup>K<sup>0.6</sup>인 공장을 사람·장비 모두 1.5배로 늘리면 산출은 몇 배? (소수 둘째 자리)": "若将 q = L<sup>0.6</sup>K<sup>0.6</sup> 工厂的劳动与设备都增加到 1.5 倍，产量变为多少倍？（保留小数点后两位）",
+"q = L<sup>0.5</sup>K<sup>0.5</sup>에서 L과 K를 모두 3배로 하면 산출은?": "q = L<sup>0.5</sup>K<sup>0.5</sup>中若 L 与 K 都变为 3 倍，产量是多少？",
+"q = L<sup>0.8</sup>K<sup>0.8</sup>, 처음 L = K = 4. 사람과 장비를 모두 2배로 늘린 산출을 예측해요. 판정은 실제 산출(같은 생산함수로 계산)과의 절대오차, 작을수록 이겨요.": "q = L<sup>0.8</sup>K<sup>0.8</sup>，初始 L = K = 4。预测劳动与设备都增加 2 倍后的产量。判定依据是实际产量（用同一生产函数计算）的绝对误差，越小越好。",
+"<b>44 ≥ 43.2</b><span>K̄ = 4 단기비용 vs 장기비용</span>": "<b>44 ≥ 43.2</b><span>K̄ = 4 短期成本 与 长期成本</span>",
+"단골 열 명에게 1만 원에 팔던 걸, 한 명 더 오게 하려고 9천 원으로 내리면 단골 열 명에게서도 천 원씩 덜 받아요.": "原本对十位老顾客卖 1 万元，若为了多招一位客人降到 9 千元，十位老顾客每人也要少收 1 千元。"
 }

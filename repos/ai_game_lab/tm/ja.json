@@ -3313,5 +3313,6 @@
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"選んだ項目と隣接関係のグラフ\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">まとめZIPをダウンロード</button><span class=\"note zc\"></span></div>",
 "<span class=\"glabel\">시작 개수</span><span class=\"tabs\" id=\"pl-n\" role=\"group\" aria-label=\"시작 개수\"></span>": "<span class=\"glabel\">開始の数</span><span class=\"tabs\" id=\"pl-n\" role=\"group\" aria-label=\"開始の数\"></span>",
-"<span class=\"glabel\">먼저 두는 쪽</span><span class=\"tabs\" id=\"pl-first\" role=\"group\" aria-label=\"먼저 두는 쪽\"></span>": "<span class=\"glabel\">先に置く側</span><span class=\"tabs\" id=\"pl-first\" role=\"group\" aria-label=\"先に置く側\"></span>"
+"<span class=\"glabel\">먼저 두는 쪽</span><span class=\"tabs\" id=\"pl-first\" role=\"group\" aria-label=\"먼저 두는 쪽\"></span>": "<span class=\"glabel\">先に置く側</span><span class=\"tabs\" id=\"pl-first\" role=\"group\" aria-label=\"先に置く側\"></span>",
+"<b>문제 상황</b>: 주사위가 10개면 6을 열 번 곱한 6천만 가지가 넘습니다. 카드 게임, 날씨, 주식처럼 경우가 끝없이 많은 문제도 있습니다.": "<b>問題の状況</b>：さいころが10個になると、6を10回掛けた6000万通り以上になります。カードゲーム、天気、株価のように、場合が無限に近いほど多い問題もあります。"
 }

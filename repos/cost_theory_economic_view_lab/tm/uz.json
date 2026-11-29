@@ -3169,5 +3169,7 @@
 "약 +5.4억": "taxminan +0.54 mlrd",
 "<b>문제 2.</b> 매출 120억, 매출원가 18억, 판매비와관리비 82.2억인 방역 서비스 회사의 영업이익률은 몇 %일까요?": "<b>Masala 2.</b> Sotuv 12 mlrd, tannarx 1.8 mlrd, sotuv va maʼmuriy xarajat 8.22 mlrd boʻlgan dezinfeksiya xizmati kompaniyasining operatsion foyda marjasi necha foiz?",
 "= 16억 (영업이익 −20%)": "= 1.6 mlrd (operatsion foyda −20%)",
-"<b>초파리의 흔한 실수</b> — 18억(20의 10% 감소)이라고 답해요. 오른 것은 영업이익이 아니라 급여예요.": "<b>Mevalar pashshasi xatosi</b> — 1.8 mlrd (20ning 10% kamayishi)ni deb javob beradi. Oshgan narsa operatsion foyda emas, ish haqi."
+"<b>초파리의 흔한 실수</b> — 18억(20의 10% 감소)이라고 답해요. 오른 것은 영업이익이 아니라 급여예요.": "<b>Mevalar pashshasi xatosi</b> — 1.8 mlrd (20ning 10% kamayishi)ni deb javob beradi. Oshgan narsa operatsion foyda emas, ish haqi.",
+"<code>d = pd.DataFrame({&#x27;영업이익&#x27;: [19, 19.8, 14, 5.4, 11.6, 32.8], &#x27;급여&#x27;: [45, 62, 12, 15, 28, 85], &#x27;감가상각&#x27;: [6.5, 4.5, 1.8, 1.2, 2.5, 10]}, index=[&#x27;제조&#x27;, &#x27;서비스&#x27;, &#x27;유통&#x27;, &#x27;요식&#x27;, &#x27;베이커리&#x27;, &#x27;IT&#x27;])</code>": "<code>d = pd.DataFrame({&#x27;operatsion foyda&#x27;: [19, 19.8, 14, 5.4, 11.6, 32.8], &#x27;ish haqi&#x27;: [45, 62, 12, 15, 28, 85], &#x27;amortizatsiya&#x27;: [6.5, 4.5, 1.8, 1.2, 2.5, 10]}, index=[&#x27;ishlab chiqarish&#x27;, &#x27;xizmat&#x27;, &#x27;savdo&#x27;, &#x27;ovqatlanish&#x27;, &#x27;nonvoyxona&#x27;, &#x27;IT&#x27;])</code>",
+"늘어난 급여 = 40 × 0.10 = 4억": "Oshgan ish haqi = 40 × 0.10 = 4 milliard"
 }

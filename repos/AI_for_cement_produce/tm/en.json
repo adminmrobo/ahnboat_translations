@@ -4885,5 +4885,6 @@
 "분</button>": "min</button>",
 "줄 · 공부 ": "rows · study ",
 "점이에요. 주판봇 모델은 3월 4일 19:00 그림자 줄(실제 14.5점)을 51.6점으로 예측해 37점이나 빗나갔어요. 그림자 두 줄을 빼고 보면 ": "points. AbaBot's model predicted the March 4, 19:00 shadow row (actual 14.5 points) as 51.6 points, missing by 37 points. Without those two shadow rows, it is ",
-"점이에요.": "points."
+"점이에요.": "points.",
+"개는 아래에 있어요.</p></div></div>": "The dog is below.</p></div></div>"
 }

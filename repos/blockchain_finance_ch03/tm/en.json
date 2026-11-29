@@ -2612,5 +2612,16 @@
 "%만 늘고, 미리 정확히 그릴 수 있어요. 정책에 따라 갈라지는 띠가 없어요.": "% only, and it can be drawn precisely in advance. No band splits by policy.",
 "개를 거쳐도 확인 지점이 없다가, 현금화 창구에서 1곳이 생겨요. 거기서 공개 장부를 거슬러 올라가 앞선 이동을 이어 볼 수 있어요(①칸).": "Even after several hops there is no identity checkpoint, and then one appears at a cash-out point. From there you can trace back through the public ledger and reconstruct the earlier transfers (box ①).",
 "곳 (담합)": "places (collusion)",
-"곳이 손잡으면 몫은 ": "places join, the share is "
+"곳이 손잡으면 몫은 ": "places join, the share is ",
+"건": "transactions",
+"건이 함께 드러났어요.": "transactions were revealed together.",
+"번 고쳤고, ": "times, and ",
+"일은 거래가 미뤄졌어요.": "days the transaction was delayed.",
+"번, 주판봇 쪽 ": "times, and AbaBot's side ",
+"번이에요. 같은 시드, 다른 변동 폭(0.1% 대 4%, 예시값)이에요.": "times. Same seed, different volatility (0.1% vs 4%, example values).",
+"홉)": "hops)",
+"홉까지 따라가니 20갈래 중 ": "hops, 20 branches were followed, and ",
+"갈래, 주판봇 쪽 ": "branches, and AbaBot's side ",
+"갈래예요. 같은 20갈래, 같은 확인 지점 비율(모형 가정)이에요.": "branches. Same 20 branches, same identity-checkpoint ratio (model assumption).",
+"과 ": "and "
 }

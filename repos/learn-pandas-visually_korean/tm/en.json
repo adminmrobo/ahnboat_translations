@@ -1596,5 +1596,8 @@
 "청바지": "Jeans",
 "다시 읽으면 상품이 보통 열로 돌아온다. 3줄, 숫자가 그대로인지 확인한다.": "When you read it back, the item column usually comes back as a regular column. Check that there are 3 rows and the numbers are unchanged.",
 "<a href=\"#cover\" title=\"표지로\">보면서 배우는 pandas</a>": "<a href=\"#cover\" title=\"Back to cover\">Learning pandas with examples</a>",
-"막대마다 시작 높이(bottom)와 길이(height). 사용(Used)은 11.5 에서 시작해 16.5 만큼 올라간다.": "Each bar has a start height (bottom) and a length (height). Used starts at 11.5 and rises by 16.5."
+"막대마다 시작 높이(bottom)와 길이(height). 사용(Used)은 11.5 에서 시작해 16.5 만큼 올라간다.": "Each bar has a start height (bottom) and a length (height). Used starts at 11.5 and rises by 16.5.",
+"같은 줄끼리 뺀다. 판매는 +, 지출은 − 가 된다. 8줄을 다 더하면 -3.6 천원.": "Subtract within the same row. Sales become +, expenses become −. Summing all 8 rows gives −3.6 thousand won.",
+"행 이름이 시(0~23)다. 막대 하나가 4주 동안 그 시간대에 팔린 금액 합계(만원).": "The row labels are the hours (0–23). Each bar is the total sales amount (10,000 won) at that hour over 4 weeks.",
+"격자 칸마다 같은 식을 계산한다(만원). 원두 1000원, 커피 4500원 칸이 정확히 0 — 손익분기다.": "Each grid cell computes the same formula (10,000 won). The cell with 1,000 won beans and a 4,500 won coffee is exactly 0 — the break-even point."
 }

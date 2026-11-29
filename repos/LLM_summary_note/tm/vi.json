@@ -2772,5 +2772,6 @@
 "[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.uz.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.uz.html)",
 "[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.ru.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.vi.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.vi.html)",
-"정답 개체는 다섯입니다. 모아(사람), 2026년 3월 5일(날짜), 서울(장소), M랩(조직), 300만 원(금액).": "Có năm thực thể đúng: Moa (người), ngày 5 tháng 3 năm 2026 (ngày), Seoul (địa điểm), M-lab (tổ chức), 3 triệu won (số tiền)."
+"정답 개체는 다섯입니다. 모아(사람), 2026년 3월 5일(날짜), 서울(장소), M랩(조직), 300만 원(금액).": "Có năm thực thể đúng: Moa (người), ngày 5 tháng 3 năm 2026 (ngày), Seoul (địa điểm), M-lab (tổ chức), 3 triệu won (số tiền).",
+"\"품질 좋아요 가격 안 비싸요\"와 \"품질 안 좋아요 가격 비싸요\". 낱말만 세면 두 후기는 같은 후기일까요, 다른 후기일까요?": "\"Chất lượng tốt giá không đắt\" và \"Chất lượng không tốt giá đắt\". Nếu chỉ đếm từ, hai đánh giá này là cùng một đánh giá hay là hai đánh giá khác nhau?"
 }

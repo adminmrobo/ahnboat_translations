@@ -5357,5 +5357,7 @@
 "<b>숫자로 한 번 해 보기</b> · 0.9를 두 번 곱하면 0.81이다. 열 번이면 0.35, 쉰 번이면 0.005다. 처음 신호의 200분의 1이다. 거꾸로 1.1을 쉰 번 곱하면 117이 된다.": "<b>Thử làm bằng số</b> · Nhân 0,9 hai lần được 0,81. Mười lần được 0,35, năm mươi lần được 0,005. Đó là 1/200 của tín hiệu ban đầu. Ngược lại, nhân 1,1 năm mươi lần được 117.",
 "<b>약 4,212배</b><span>NarrativeQA에서 줄인 문서 토큰 (67,385 → 16)</span>": "<b>Khoảng 4.212 lần</b><span>Token tài liệu đã rút gọn trên NarrativeQA (67.385 → 16)</span>",
 "<b>숫자로 한 번 해 보기</b> · 67,385 ÷ 16 = 4,211.6이다. 반올림해서 약 4,212배다. 꺼내 읽기로 50장을 넣는 방식(RAG-50)은 같은 시험에서 3,612개를 썼다. 3,612 ÷ 16 = 약 226배다.": "<b>Thử làm bằng số</b> · 67.385 ÷ 16 = 4.211,6. Làm tròn ra khoảng 4.212 lần. Cách đưa 50 trang bằng cách truy xuất (RAG-50) dùng 3.612 mục trong cùng bài kiểm tra. 3.612 ÷ 16 = khoảng 226 lần.",
-"NarrativeQA에서 전부 넣기 대비 약 4,212배 적은 문서 토큰(67,385 → 16)을 쓴 것으로 보고됐다": "Được báo cáo là dùng token tài liệu ít hơn khoảng 4.212 lần (67.385 → 16) so với đưa toàn bộ trên NarrativeQA"
+"NarrativeQA에서 전부 넣기 대비 약 4,212배 적은 문서 토큰(67,385 → 16)을 쓴 것으로 보고됐다": "Được báo cáo là dùng token tài liệu ít hơn khoảng 4.212 lần (67.385 → 16) so với đưa toàn bộ trên NarrativeQA",
+"20 + 0.5 × 100 + 0.3 × 110 = 20 + 50 + 33 = <b>103만 원</b>": "20 + 0.5 × 100 + 0.3 × 110 = 20 + 50 + 33 = <b>103 vạn won</b>",
+"20 × 0.5 × 0.5 = 5만 원이에요.": "20 × 0.5 × 0.5 = 5 vạn won."
 }
