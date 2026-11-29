@@ -178,5 +178,63 @@
  "readme": "",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/"
+ "siteUrl": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/",
+ "fill": {
+  "en": [
+   "index.html",
+   "practice/index.html",
+   "weeks/w01_orientation.html",
+   "weeks/w02_chart-theory.html",
+   "weeks/w03_data-cleaning.html",
+   "weeks/w04_industry-fintech.html",
+   "weeks/w08_midterm-assignment.html",
+   "weeks/w09_midterm-review.html",
+   "weeks/w10_healthcare.html",
+   "weeks/w11_smartcity-logistics.html",
+   "weeks/w12_ai-studio-dashboard.html",
+   "weeks/w13_qwen-prompt-chain-lab.html"
+  ],
+  "ja": [
+   "index.html",
+   "practice/index.html",
+   "weeks/w01_orientation.html",
+   "weeks/w02_chart-theory.html",
+   "weeks/w03_data-cleaning.html",
+   "weeks/w04_industry-fintech.html",
+   "weeks/w08_midterm-assignment.html",
+   "weeks/w09_midterm-review.html",
+   "weeks/w10_healthcare.html",
+   "weeks/w11_smartcity-logistics.html",
+   "weeks/w12_ai-studio-dashboard.html",
+   "weeks/w13_qwen-prompt-chain-lab.html"
+  ],
+  "ru": [
+   "index.html",
+   "practice/index.html",
+   "weeks/w01_orientation.html",
+   "weeks/w02_chart-theory.html",
+   "weeks/w03_data-cleaning.html",
+   "weeks/w04_industry-fintech.html",
+   "weeks/w08_midterm-assignment.html",
+   "weeks/w09_midterm-review.html",
+   "weeks/w10_healthcare.html",
+   "weeks/w11_smartcity-logistics.html",
+   "weeks/w12_ai-studio-dashboard.html",
+   "weeks/w13_qwen-prompt-chain-lab.html"
+  ],
+  "uz": [
+   "index.html",
+   "practice/index.html",
+   "weeks/w01_orientation.html",
+   "weeks/w02_chart-theory.html",
+   "weeks/w03_data-cleaning.html",
+   "weeks/w04_industry-fintech.html",
+   "weeks/w08_midterm-assignment.html",
+   "weeks/w09_midterm-review.html",
+   "weeks/w10_healthcare.html",
+   "weeks/w11_smartcity-logistics.html",
+   "weeks/w12_ai-studio-dashboard.html",
+   "weeks/w13_qwen-prompt-chain-lab.html"
+  ]
+ }
 }

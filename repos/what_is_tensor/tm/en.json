@@ -3638,5 +3638,7 @@
 "승</b></div>": "wins</b></div>",
 "개": "units",
 "승, 조수 ": "wins, the assistant ",
-"승이다.": "wins."
+"승이다.": "wins.",
+"단어가 12개일 때 13번째 단어를 넣으면 늘어나는 칸 수는? (원-핫 / 3차원 임베딩)": "When there are 12 words and you add a 13th, how many more columns are needed? (one-hot / 3-dimensional embedding)",
+"모든 데이터는 이 페이지가 만든 <b>설명용 모형</b>입니다. shape 숫자(768, 224 등)는 흔히 보는 크기를 예로 든 것입니다.": "All the data is <b>an illustrative model</b> made by this page. The shape numbers (768, 224, etc.) are examples of commonly seen sizes."
 }

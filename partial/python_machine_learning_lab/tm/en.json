@@ -5376,5 +5376,16 @@
 "시험용 R²: 0.916\n계수: {&#x27;avg_temp&#x27;: -27.7, &#x27;fast_charge&#x27;: -468.5, &#x27;depth_of_discharge&#x27;: -535.2, &#x27;daily_use&#x27;: -67.4}": "Test R²: 0.916\nCoefficients: {&#x27;avg_temp&#x27;: -27.7, &#x27;fast_charge&#x27;: -468.5, &#x27;depth_of_discharge&#x27;: -535.2, &#x27;daily_use&#x27;: -67.4}",
 "먼저 맞혀 보기 — 심판 박사의 판정 기준: <b>총 손실 (만 원, 작을수록 좋음)</b>": "Make a guess first — the Doctor's judging criteria: <b>Total loss (10k won, lower is better)</b>",
 "총 손실 (만 원, 작을수록 좋음)": "Total loss (10k won, lower is better)",
-"오차 2, −2, 4, 0 (만 원)의 RMSE는?": "What is the RMSE of the errors 2, −2, 4, 0 (10k won)?"
+"오차 2, −2, 4, 0 (만 원)의 RMSE는?": "What is the RMSE of the errors 2, −2, 4, 0 (10k won)?",
+"원 · RMSE는 평균의 ": "RMSE is the average ",
+"마리, 빙어 ": "smelt out of ",
+"건": "cases",
+"장</b> 맞았습니다.": "</b> correct.",
+"만 원</b>, 모델 B 손실 30×1,000 + 20×50 = <b>": "KRW 10,000</b>, Model B loss 30×1,000 + 20×50 = <b>",
+"만 원</b>이에요.": "KRW 10,000</b>.",
+"마리의 평균)": "smelt)",
+"은 잎이 ": "leaves ",
+"그루": "trees",
+"그루 → 시험 R² <b>": "trees → test R² <b>",
+"번</b>, 바퀴별 손실 ": "times</b>, loss per epoch "
 }

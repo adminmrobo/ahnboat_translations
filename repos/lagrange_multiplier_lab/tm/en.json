@@ -1686,5 +1686,7 @@
 " · <span style=\"color:var(--eye)\">아직 달라요. 만 원당 생산이 같아진 점에서 \"1 ÷ 만 원당 생산\"을 보세요.</span>": " · <span style=\"color:var(--eye)\">Still different. At the point where output per 10,000 KRW matches, look at \"1 ÷ output per 10,000 KRW.\"</span>",
 "사람과 기계의 만 원당 생산이 같다": "Worker and machine output per 10,000 KRW are equal",
 "만 원당 생산 맞추기, λ 예측": "Match output per 10,000 KRW, predict λ",
-"대 · 사람 만 원당 생산 <b>": "Large · people, output per ten-thousand won <b>"
+"대 · 사람 만 원당 생산 <b>": "Robot · person · output per ten-thousand won <b>",
+"7.07만 원 늘어요! λ = 7.07이랑 똑같아요. λ는 1톤 더 만드는 비용, 한계비용이에요.": "It rises by 70,700 won! λ = 7.07, exactly. λ is the cost of making one more ton, the marginal cost.",
+"등고선은 높이 0.5 차이마다 그렸습니다. 선이 촘촘한 곳(바깥, 위아래)일수록 화살표가 깁니다. 같은 거리를 가도 높이가 많이 바뀌기 때문이에요.": "The contour lines are drawn every 0.5 of height difference. The closer the lines (outside, above and below), the longer the arrows, because the height changes a lot over the same distance."
 }

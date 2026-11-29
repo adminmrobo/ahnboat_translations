@@ -13653,6 +13653,17 @@
 "q = L<sup>0.5</sup>K<sup>0.5</sup>에서 L과 K를 모두 3배로 하면 산출은?": "Với q = L<sup>0.5</sup>K<sup>0.5</sup>, nếu nhân cả L và K lên 3 lần thì sản lượng là bao nhiêu?",
 "q = L<sup>0.8</sup>K<sup>0.8</sup>, 처음 L = K = 4. 사람과 장비를 모두 2배로 늘린 산출을 예측해요. 판정은 실제 산출(같은 생산함수로 계산)과의 절대오차, 작을수록 이겨요.": "q = L<sup>0.8</sup>K<sup>0.8</sup>, ban đầu L = K = 4. Hãy dự đoán sản lượng khi tăng gấp đôi cả lao động và thiết bị. Phán quyết dựa trên sai số tuyệt đối với sản lượng thực (tính bằng cùng hàm sản xuất); càng nhỏ càng thắng.",
 "<b>44 ≥ 43.2</b><span>K̄ = 4 단기비용 vs 장기비용</span>": "<b>44 ≥ 43.2</b><span>K̄ = 4 chi phí ngắn hạn vs chi phí dài hạn</span>",
-"개까지 내줄 마음인데, 시장에서는 ": "sẵn sàng trả thêm cho đến khi đổi lấy 4 đơn vị x, nhưng trên thị trường chỉ cần ",
-"에서": "tại"
+"개까지 내줄 마음인데, 시장에서는 ": "sẵn sàng trả thêm đến ",
+"에서": "tại",
+"개면 돼요. x를 늘리고 y를 줄이면 더 만족스러워요.": "tương ứng nếu được. Tăng x và giảm y thì bạn sẽ hài lòng hơn.",
+"개 값인데 내 마음은 ": "đơn vị, nhưng trong lòng tôi thì ",
+"개뿐이에요. x를 줄이고 y를 늘리세요.": "thôi. Hãy giảm x và tăng y.",
+"만큼 더 써요. 비싼 투입을 덜 쓰는 쪽으로 옮기면 비용이 줄어듭니다.": "hơn nữa. Chuyển sang dùng ít đầu vào đắt hơn thì chi phí sẽ giảm.",
+"개면 각자 남의 생산량을 보고 최선의 양을 고른 결과, 가격이 독점보다 낮아져요.": "hãng, mỗi hãng nhìn sản lượng của hãng kia rồi chọn lượng tốt nhất cho mình, kết quả là giá thấp hơn so với độc quyền.",
+"회) ": "lần) ",
+"개 · ": "· ",
+"0.19 차이지만, 원칙의 차이야.": "Chỉ chênh 0.19 thôi, nhưng đó là khác biệt về nguyên tắc.",
+"41번째부터는 만드는 비용이 사려는 마음값보다 커. 빨간 삼각형을 봐.": "Từ thứ 41 trở đi, chi phí làm ra lớn hơn giá trị người ta sẵn lòng trả. Nhìn vào tam giác đỏ.",
+"방청석 X1이에요. 1.8 차이가 정말 나는지 볼게요.": "Khán giả X1 đây. Để xem chênh lệch 1.8 có thực sự tồn tại không.",
+"평균 90은 CE가 아니었어. 1.99 차이.": "Kỳ vọng 90 không phải CE. Chênh 1.99."
 }

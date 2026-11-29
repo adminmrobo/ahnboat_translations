@@ -2623,5 +2623,10 @@
 "홉까지 따라가니 20갈래 중 ": "hops, 20 branches were followed, and ",
 "갈래, 주판봇 쪽 ": "branches, and AbaBot's side ",
 "갈래예요. 같은 20갈래, 같은 확인 지점 비율(모형 가정)이에요.": "branches. Same 20 branches, same identity-checkpoint ratio (model assumption).",
-"과 ": "and "
+"과 ": "and ",
+"33번째": "33rd",
+"33번째 반감기에 보상이 0사토시가 되어 새 코인 발행이 끝난다.": "At the 33rd halving the reward becomes 0 satoshis, so new coin issuance ends.",
+"33번째까지 더한 총 발행량": "Total issued through the 33rd halving",
+"수수료가 0이면 33번째 반감기 뒤 블록 수입도 0이에요. 채굴할 이유가 사라져요.": "If fees were zero, miners would earn nothing after the 33rd halving. There would be no reason to mine.",
+"실제로는 사토시(1억분의 1 BTC) 단위 정수로 나누므로 끝자리가 잘린다. 33번째 반감기에 보상이 0사토시가 되고, 합계는 20,999,999.9769 BTC다.": "In practice, rewards are whole numbers of satoshis (1/100,000,000 BTC), so fractional parts are cut off. At the 33rd halving the reward becomes 0 satoshis, and the total is 20,999,999.9769 BTC."
 }

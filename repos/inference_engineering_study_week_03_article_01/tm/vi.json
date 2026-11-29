@@ -1542,5 +1542,6 @@
 "흑백 그림의 두 점이 이어졌는지 한 픽셀씩 읽어 맞히는 긴 문맥 과제(16K, 64K).": "A long-context task (16K, 64K) that checks, pixel by pixel, whether two points in a black-and-white image are connected.",
 "긴 문맥 트랜스포머를 비교하는 벤치마크 (길이 1K~4K 다섯 과제).": "A benchmark comparing long-context Transformers (five tasks with lengths 1K–4K).",
 "문맥 4K, 퍼플렉서티 0.7 개선": "Context 4K, perplexity improved by 0.7",
-"GPT-2 small 문맥 4K가 Megatron 1K보다 30% 빠르고 퍼플렉서티 17.5 vs 18.2.": "GPT-2 small at context 4K is 30% faster than Megatron at 1K, with perplexity 17.5 vs 18.2."
+"GPT-2 small 문맥 4K가 Megatron 1K보다 30% 빠르고 퍼플렉서티 17.5 vs 18.2.": "GPT-2 small at context 4K is 30% faster than Megatron at 1K, with perplexity 17.5 vs 18.2.",
+"이 해설은 2022년 arXiv v2와 A100 등 당시 GPU 기준입니다. 이후 개정판·후속 연구는 다루지 않습니다.": "Phần giải thích này dựa trên arXiv v2 năm 2022 và các GPU thời điểm đó như A100. Không đề cập đến các bản sửa đổi hay nghiên cứu tiếp theo sau đó."
 }

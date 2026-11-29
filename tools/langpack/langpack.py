@@ -535,6 +535,7 @@ TMUL = [(r'k\b|thousand|тыс\.?|тысяч\w*|ming\b|nghìn|ngàn|千', 1000),
         (r'billion\w*|mlrd\.?|млрд\.?|миллиард\w*|tỷ', 1000000000), (r'万|萬', 10000), (r'億|亿', 100000000)]
 def nums(s, ko=False):
     s = re.sub(r'<[^>]+>', ' ', s); s = re.sub(r'\{\d+\}', ' ', s)
+    s = re.sub(r'&#x?[0-9a-fA-F]+;|&\w+;', ' ', s)   # (ahnboat_translations 패치) &#x27; 같은 문자 참조의 숫자는 세지 않는다
     # (ahnboat_translations 패치) 천 단위 구분(, . 공백·좁은 공백)을 먼저 지운다 — 5,700만 · 1.000(vi·ru 표기)이 같은 수로 읽히게
     s = re.sub(r'(?<=\d)[,.\u00a0\u202f ](?=\d{3}(?!\d))', '', s)
     if ko:
@@ -561,17 +562,20 @@ def check_one(src, tr, L, ctx=''):
         cs, ct = re.findall(r'`[^`]+`', src), re.findall(r'`[^`]+`', tr)
         if links(src) != links(tr): errs.append('링크')
         if len(cs) != len(ct) or any(c not in ct for c in cs if not HANGUL.search(c)): errs.append('코드 조각')
-    if HANGUL.search(re.sub(r'<[^>]+>', '', tr)): errs.append('한글 남음')   # 태그 속 한글은 조립 때 속성 단위로 번역
+    if HANGUL.search(re.sub(r'<[^>]+>', '', tr).replace('한국어', '')): errs.append('한글 남음')   # (패치) 언어 목록의 '한국어'는 그대로 둠   # 태그 속 한글은 조립 때 속성 단위로 번역
     if sorted(re.findall(r'\{\d+\}', src)) != sorted(re.findall(r'\{\d+\}', tr)): errs.append('자리표시')
     # (ahnboat_translations 패치) 태그 비교 때 번역 대상 속성 값(data-tip·title·alt 등)은 빼고 본다 — 조립 때 속성 단위로 따로 옮겨지므로
     tags = lambda s: sorted(re.sub(r'\s(%s)="[^"]*"' % '|'.join(map(re.escape, ATTRS)), r' \1=""', re.sub(r'\s+', ' ', t)) for t in re.findall(r'<[^>]+>', s))
     if tags(src) != tags(tr): errs.append('태그')
-    if sorted(re.findall(r'&\w+;', src)) != sorted(re.findall(r'&\w+;', tr)): errs.append('엔티티')
+    # (ahnboat_translations 패치) &gt; &quot; &#x27; 등은 글자 그대로 써도 화면이 같다 — &lt; 만은 태그로 읽히니 그대로 있어야
+    ent = lambda x: sorted(e for e in re.findall(r'&#?\w+;', x) if e not in ('&gt;', '&quot;', '&#x27;', '&#39;', '&apos;', '&nbsp;', '&amp;'))
+    if ent(src) != ent(tr): errs.append('엔티티')
     if L not in ('zh', 'ja') and ((src[:1].isspace() != tr[:1].isspace()) or (src[-1:].isspace() != tr[-1:].isspace())): errs.append('앞뒤 공백')
     a, b = nums(src, True), nums(tr)
     if a != b:
         ra = [x for x in a if x not in b]; rb = [x for x in b if x not in a]
         big = lambda xs: [x for x in xs if not (x.isdigit() and int(x) <= 10)]   # 1~10을 낱말로 쓴 경우 허용
+        rb = [x for x in rb if not re.search(r'(?<![\d.])%s\s*(?:차|등|번째)' % re.escape(x), src)]   # (패치) 서수(11차 등)는 원문에서만 빠진다
         # (ahnboat_translations 패치) 만·억·천 단위 환산: '(만 원)' → '(×10,000 won)', '6만 원' → '6 (×10,000 won)'
         if re.search(r'[만억천조]', src):
             P10 = {'1000', '10000', '100000000', '1000000000000'}
@@ -602,6 +606,8 @@ def absorb(L, T, want, Uby):
     tm = load_tm(L); bad = {}
     for uid in sorted(want):
         if uid not in T: bad[uid] = ['빠짐']; continue
+        if isinstance(T[uid], str) and L not in ('zh', 'ja') and T[uid].strip():   # (패치) 앞뒤 공백은 원문에 맞춘다
+            src = Uby[uid]['t']; T[uid] = src[:len(src) - len(src.lstrip())] + T[uid].strip() + src[len(src.rstrip()):]
         e = check_one(Uby[uid]['t'], T[uid], L, Uby[uid].get('ctx', ''))
         if e: bad[uid] = e
         else: tm[tmkey(Uby[uid])] = T[uid]

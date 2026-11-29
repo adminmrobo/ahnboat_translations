@@ -2578,5 +2578,12 @@
 "조회 1,000번에 읽은 줄은 초파리 쪽 ": "Lines read across 1,000 lookups: the fruit fly approach ",
 "개, 초파리 ": ", the fruit fly side ",
 "개, 주판봇 쪽 ": ", AbaBot's side ",
-"k번째 조회(10k건이 쌓인 뒤)에서 초파리는 10k줄을 읽는다. 모두 합하면 10 × (1 + 2 + … + 1000) = 5,005,000줄. 주판봇은 조회마다 1줄, 모두 1,000줄.": "On the k-th query (after 10k records have accumulated), the fruit fly reads 10k lines. Summed together, that's 10 × (1 + 2 + … + 1000) = 5,005,000 lines. AbaBot reads 1 line per query, 1,000 lines total."
+"k번째 조회(10k건이 쌓인 뒤)에서 초파리는 10k줄을 읽는다. 모두 합하면 10 × (1 + 2 + … + 1000) = 5,005,000줄. 주판봇은 조회마다 1줄, 모두 1,000줄.": "On the k-th query (after 10k records have accumulated), the fruit fly reads 10k lines. Summed together, that's 10 × (1 + 2 + … + 1000) = 5,005,000 lines. AbaBot reads 1 line per query, 1,000 lines total.",
+"자가 달라졌어요. 무작위라면 평균 128비트(64자 중 60자)예요.": "characters changed. For a random output, the average is 128 bits (60 of 64 characters).",
+"개 → 이 속도로 약 ": "candidates → at this rate, about ",
+"년": "years",
+"줄, 주판봇 쪽 ": "lines, AbaBot side ",
+"줄이에요. 약 ": "lines. About ",
+"이(가) 바뀌어 3단계 기록과 어긋나 바로 드러났어요.": "changed, which conflicts with the Step 3 record and was caught immediately.",
+"번).": "times)."
 }

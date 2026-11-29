@@ -5903,8 +5903,13 @@
 "연습문제 6: Y = 4L + 2K, w = 8, Y = 20에서 r이 6 → 3으로 내리면?": "練習問題 6: Y = 4L + 2K、w = 8、Y = 20 で r が 6 → 3 に下がると?",
 "연습문제 1: Y = L<sup>0.5</sup>K<sup>0.5</sup>, w = 10, r = 20, Y = 100일 때 L*은?": "練習問題 1: Y = L<sup>0.5</sup>K<sup>0.5</sup>、w = 10、r = 20、Y = 100 のとき L* は?",
 "교과서는 미국 연구들의 VSL을 수백만~1천만 달러대로 정리해요. 안전규제(OSHA)는 근로자가 위험을 정확히 알고 시장이 경쟁적이면 근로자 효용을 오히려 낮출 수 있지만, 근로자가 위험을 과소평가하면(그림 5-8) 규제가 후생을 높일 수 있어요. 해고가 잦은 일은 연간 근로시간이 적어 시급이 높아야 같은 연소득이 되고(그림 5-9), 건강보험을 주는 일자리는 그만큼 임금이 낮을 수 있어요.": "教科書は米国の研究によるVSLを数百万〜1,000万ドル台にまとめています。安全規制(OSHA)は、労働者がリスクを正確に知っており市場が競争的であれば、かえって労働者の効用を下げることがありますが、労働者がリスクを過小評価している場合(図5-8)は、規制によって厚生が高まることがあります。解雇が多い仕事は年間の労働時間が少ないので、同じ年収にするには時給が高くなければならず(図5-9)、健康保険を提供する職場は、その分賃金が低くてもよいことがあります。",
-"Y = L<sup>0.5</sup>K<sup>0.5</sup>, w = 10, r = 20, Y = 100일 때 노동수요는?": "With Y = L<sup>0.5</sup>K<sup>0.5</sup>, w = 10, r = 20, and Y = 100, what is labor demand?",
+"Y = L<sup>0.5</sup>K<sup>0.5</sup>, w = 10, r = 20, Y = 100일 때 노동수요는?": "Y = L<sup>0.5</sup>K<sup>0.5</sup>、w = 10、r = 20、Y = 100 のとき、労働需要は？",
 "4년 × 2,800만 원 = 1억 1,200만 원으로 등록금(2,800만 원)보다 커요.": "4 years × 28 million won = 112 million won, which is larger than the tuition (28 million won).",
-"같은 열한 쪽을 일자리 장터로도 볼 수 있어요. 가상의 강의 장터 「노동시장 일자리 장터」에서 장 하나가 강의실 하나, 강의실 하나가 부스 하나입니다. 노동을 사고파는 곳이 노동시장이니까요.": "The same eleven pages can also be seen as a job market. In the fictional lecture market \"Labor Market Job Fair,\" each hall is one lecture room, and each lecture room is one booth. Labor market is where labor is bought and sold, after all.",
-"노동경제학 연구실 열한 쪽과 실전 연습장을 가상의 강의 장터 「노동시장 일자리 장터」의 부스 13곳으로 둘러보는 3D 장터 안내.": "A 3D market guide that lets you tour the eleven pages of the labor economics lab and the hands-on practice room through 13 booths of the fictional lecture market \"Labor Market Job Fair.\""
+"같은 열한 쪽을 일자리 장터로도 볼 수 있어요. 가상의 강의 장터 「노동시장 일자리 장터」에서 장 하나가 강의실 하나, 강의실 하나가 부스 하나입니다. 노동을 사고파는 곳이 노동시장이니까요.": "The same eleven pages can also be seen as a job market. In the fictional lecture market \"Labor Market Job Fair,\" each hall is one lecture room and each room is one booth. A labor market is where labor is bought and sold, after all.",
+"노동경제학 연구실 열한 쪽과 실전 연습장을 가상의 강의 장터 「노동시장 일자리 장터」의 부스 13곳으로 둘러보는 3D 장터 안내.": "A 3D market guide where you tour the eleven pages of the labor economics lab and the hands-on practice room through 13 booths in the fictional lecture market \"Labor Market Job Fair.\"",
+"로그 임금방정식에서 교육 계수 β₁ = 0.10은 &quot;다른 조건이 같다면 교육 1년마다 임금이 약 10% 오른다&quot;는 뜻이다.": "対数賃金の式で教育係数 β₁ = 0.10 は「他の条件が同じなら教育が1年増えるごとに賃金が約10%上がる」という意味です。",
+"&quot;~하면 어떻게 될까?&quot;는 자료로 확인하는 실증 질문이고, &quot;~해야 한다&quot;는 가치판단이 들어간 규범 질문이다. 노동경제학은 실증으로 규범 논쟁의 재료를 만든다.": "「〜したらどうなるか？」はデータで確かめる実証の問いで、「〜すべきだ」は価値判断を含む規範の問いです。労働経済学は実証によって規範の議論の材料を作ります。",
+"모의 자료의 계수(0.08·0.10 등)는 설명용이에요.": "模擬データの係数(0.08・0.10 など)は説明用です。",
+"<a href=\"06_compensating_differentials.html\"><span class=\"ct th-06\" aria-hidden=\"true\"></span><b>CH06 · 보상적 임금격차</b><strong>CH06 보상적 임금격차 — 위험한 일은 왜 더 받나</strong><small>위험수당 700달러에서 &quot;생명의 값&quot;을 읽어 낼 수 있을까?</small>": "<a href=\"06_compensating_differentials.html\"><span class=\"ct th-06\" aria-hidden=\"true\"></span><b>CH06 · 補償賃金格差</b><strong>CH06 補償賃金格差 — 危険な仕事はなぜより多く受け取るのか</strong><small>危険手当700ドルから「命の値段」を読み取れるだろうか？</small>",
+"위험수당 700달러에서 &quot;생명의 값&quot;을 읽어 낼 수 있을까?": "危険手当700ドルから「命の値段」を読み取れるだろうか？"
 }

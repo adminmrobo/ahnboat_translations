@@ -2617,5 +2617,14 @@
 "<span class=\"res\" style=\"color:var(--c-robo);border-color:var(--c-robo)\">R · 주판봇 승</span></a><a href=\"3-03_halving-and-cap.html\"><span class=\"n\">3-03</span> <b>반감기와 발행 한도 — 2,100만 개는 어떻게 정해지나</b>": "<span class=\"res\" style=\"color:var(--c-robo);border-color:var(--c-robo)\">R · AbaBot g‘olib</span></a><a href=\"3-03_halving-and-cap.html\"><span class=\"n\">3-03</span> <b>Yarim bo‘linish va emissiya chegarasi — 21 million dona qanday belgilangan</b>",
 "대결: 총 발행량: 사토시까지 더하기 vs 2,100만 어림": "Bellashuv: jami emissiya: satoshigacha qo‘shish va 21 million taxmini",
 "대결: 거래 1,000건, 생기는 문서 수": "Bellashuv: 1 000 ta tranzaksiya, hosil bo‘ladigan hujjatlar soni",
-"박사방 사건에서 경찰은 주범과 공범들이 쓴 가상화폐 계좌 30개가량을 찾았고, 구매대행 업체의 거래기록 2천여 건을 확보했으며, 범행 관련 거래로 확인되면 송금자를 찾을 수 있다고 보도됐다": "«Park xonasi» ishida politsiya asosiy ayblanuvchi va sheriklari ishlatgan taxminan 30 ta kriptovalyuta hisobvarag‘ini topdi, xarid agentligining 2 mingdan ortiq tranzaksiya yozuvlarini qo‘lga kiritdi va jinoyat bilan bog‘liq tranzaksiyalar aniqlansa, pul jo‘natuvchini topish mumkinligi xabar qilindi"
+"박사방 사건에서 경찰은 주범과 공범들이 쓴 가상화폐 계좌 30개가량을 찾았고, 구매대행 업체의 거래기록 2천여 건을 확보했으며, 범행 관련 거래로 확인되면 송금자를 찾을 수 있다고 보도됐다": "«Park xonasi» ishida politsiya asosiy ayblanuvchi va sheriklari ishlatgan taxminan 30 ta kriptovalyuta hisobvarag‘ini topdi, xarid agentligining 2 mingdan ortiq tranzaksiya yozuvlarini qo‘lga kiritdi va jinoyat bilan bog‘liq tranzaksiyalar aniqlansa, pul jo‘natuvchini topish mumkinligi xabar qilindi",
+"<b>2천여 건</b><span>구매대행 업체에서 확보한 거래기록 <sup>[2]</sup></span>": "<b>2 000 dan ortiq yozuv</b><span>xarid agentligidan olingan savdo yozuvlari <sup>[2]</sup></span>",
+"경찰은 구매대행 업체 베스트코인의 거래기록 2천여 건을 확보했다. 범행과 관련된 거래로 확인되면 송금자, 곧 유료 회원을 찾을 수 있다. 반면 개인 간 직접 거래는 익명성이 보장된다는 한계도 함께 보도됐다. <sup>[2]</sup>": "Politsiya xarid agentligi «Bestcoin»ning 2 000 dan ortiq savdo yozuvini qoʻlga kiritdi. Agar yozuvlar jinoyat bilan bogʻliq savdo sifatida tasdiqlansa, pul yuboruvchi, ya’ni pullik aʼzo topilishi mumkin. Shu bilan birga, shaxslar oʻrtasidagi toʻgʻridan-toʻgʻri savdoda anonimlik kafolatlanishi ham cheklov ekanligi xabar qilindi. <sup>[2]</sup>",
+"33번째": "33-chi",
+"33번째 반감기에 보상이 0사토시가 되어 새 코인 발행이 끝난다.": "33-yarimlanishda mukofot 0 satoshi bo‘lib, yangi tanga chiqarish tugaydi.",
+"33번째까지 더한 총 발행량": "33-yarimlanishgacha qo‘shilgan jami chiqarish hajmi",
+"수수료가 0이면 33번째 반감기 뒤 블록 수입도 0이에요. 채굴할 이유가 사라져요.": "Komissiya 0 bo‘lsa, 33-yarimlanishdan keyin blok daromadi ham 0 bo‘ladi. Qazishning sababi yo‘qoladi.",
+"과 ": "va ",
+"은 거래 ": "bitimni ",
+"실제로는 사토시(1억분의 1 BTC) 단위 정수로 나누므로 끝자리가 잘린다. 33번째 반감기에 보상이 0사토시가 되고, 합계는 20,999,999.9769 BTC다.": "Amalda mukofot butun satoshi (1 BTC ning 100 millionidan biri) bilan hisoblanadi, shuning uchun oxirgi raqamlar kesiladi. 33-yarimlashuvda mukofot 0 satoshi bo‘ladi va jami 20 999 999,9769 BTC ni tashkil etadi."
 }

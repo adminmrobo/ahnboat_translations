@@ -1859,5 +1859,6 @@
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ja.html)": "[Xem ngay](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ja.html)",
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.uz.html)": "[Xem ngay](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.uz.html)",
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)": "[Xem ngay](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)",
-"[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)": "[Xem ngay](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)"
+"[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)": "[Xem ngay](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)",
+"<b>이 단계의 한계:</b> 출처 신뢰도 값(0.25, 1.5 등)은 교육용 가정값입니다. 실제 AI의 행동은 모델·버전·질문 표현에 따라 달라지므로 모델마다 실험으로 확인해야 합니다.": "<b>Giới hạn của bước này:</b> Các giá trị độ tin cậy nguồn (0.25, 1.5, v.v.) là giá trị giả định cho mục đích giảng dạy. Hành vi thực tế của AI thay đổi theo mô hình, phiên bản và cách đặt câu hỏi, nên cần kiểm chứng bằng thực nghiệm trên từng mô hình."
 }

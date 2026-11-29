@@ -2637,5 +2637,5 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Qidiruv natijalari\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va qoʻshnilik grafigi\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Doirani va formatni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Doira\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplamni ZIP sifatida yuklab olish</button><span class=\"note zc\"></span></div>",
-"<b class=\"t\">GenCast</b><span class=\"yr\">구글 딥마인드 · Nature (2024년 12월 공개)</span>": "<b class=\"t\">GenCast</b><span class=\"yr\">Google DeepMind · Nature (2024-yil dekabr oyida e’lon qilingan)</span>"
+"<b class=\"t\">GenCast</b><span class=\"yr\">구글 딥마인드 · Nature (2024년 12월 공개)</span>": "<b class=\"t\">GenCast</b><span class=\"yr\">Google DeepMind · Nature (2024-yil dekabr oyida eʼlon qilingan)</span>"
 }

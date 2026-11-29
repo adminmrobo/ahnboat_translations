@@ -3154,5 +3154,6 @@
 "&#x27;No people&#x27;을 첫 문장 바로 뒤로 옮깁니다.": "Chuyển &#x27;No people&#x27; lên ngay sau câu mở đầu.",
 "&#x27;tiny, barely visible glint&#x27;처럼 크기를 줄여 적습니다. 5컷의 &#x27;깨달음&#x27;은 작은 단서에서 시작합니다.": "Ghi kích cỡ nhỏ lại như &#x27;tiny, barely visible glint&#x27;. &#x27;Nhận ra&#x27; ở khung 5 bắt đầu từ một manh mối nhỏ.",
 "&#x27;on the left third of the frame&#x27;을 첫 문장에 둡니다.": "Đặt &#x27;on the left third of the frame&#x27; ở câu đầu.",
-"실제 결과: 여덟 컷이 네 덩어리에 두 컷씩 나뉘고 목적도 컷마다 달랐습니다. 다만 1컷 인물이 꽤 커서 &#x27;원경&#x27;보다 전신에 가깝고, 컷 번호·글자는 생기지 않았습니다.": "Kết quả thực tế: tám khung được chia thành bốn nhóm, mỗi nhóm hai khung, và mục đích của từng khung cũng khác nhau. Tuy nhiên nhân vật ở khung 1 khá lớn, gần với toàn thân hơn là &#x27;toàn cảnh&#x27;, và không có số thứ tự khung hay chữ nào xuất hiện."
+"실제 결과: 여덟 컷이 네 덩어리에 두 컷씩 나뉘고 목적도 컷마다 달랐습니다. 다만 1컷 인물이 꽤 커서 &#x27;원경&#x27;보다 전신에 가깝고, 컷 번호·글자는 생기지 않았습니다.": "Kết quả thực tế: tám khung được chia thành bốn nhóm, mỗi nhóm hai khung, và mục đích của từng khung cũng khác nhau. Tuy nhiên nhân vật ở khung 1 khá lớn, gần với toàn thân hơn là &#x27;toàn cảnh&#x27;, và không có số thứ tự khung hay chữ nào xuất hiện.",
+"<b>주의할 점</b> — 확률 값(0.9·0.97 등)은 원리를 보이기 위한 예시값입니다. 실제 확률은 도구·캐릭터·그림체에 따라 크게 다르고, 컷끼리 서로 독립이라는 가정도 단순화입니다.": "<b>Lưu ý</b> — Các giá trị xác suất (0.9, 0.97, v.v.) chỉ là giá trị ví dụ để minh họa nguyên lý. Xác suất thực tế khác nhiều tùy công cụ, nhân vật và phong cách vẽ, và giả định các khung hình độc lập với nhau cũng là sự đơn giản hóa."
 }

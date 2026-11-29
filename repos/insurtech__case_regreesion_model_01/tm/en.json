@@ -2379,5 +2379,8 @@
 "원 모델과 규칙표가 같다<br><span class=cap>오해: 원 모델과는 충실도 0.961 만큼 다릅니다.</span>": "Same as the original model's rule table<br><span class=cap>Misconception: it differs from the original model by a fidelity of 0.961.</span>",
 "명(": "people (",
 "개 바꿔서, 무엇 때문에 달라졌는지 가리기 어렵습니다.": "different values changed, so it's hard to tell what actually caused the shift.",
-"개 (깊이 ": "items (depth "
+"개 (깊이 ": "items (depth ",
+"이 시리즈는 모든 편에서 같은 나누기를 씁니다. 금액이 고르게 섞이도록 charges 를 <b>10개 구간(10분위)으로 층화</b>해 80%(1,069명)는 학습, 20%(268명)는 시험에 쓰고, 이 나누기를 <a href=\"data/split.csv\">data/split.csv</a>에 적어 두었습니다. 완전히 같은 행 1건(원본 데이터의 582번째 행)은 2편에서 이유를 밝히고 뺐습니다.": "Every episode in this series uses the same split. To keep the charge amounts evenly mixed, I <b>stratified charges into 10 bands (deciles)</b>: 80% (1,069 people) for training and 20% (268 people) for testing. The split is recorded in <a href=\"data/split.csv\">data/split.csv</a>. One completely identical row (row 582 of the original data) was removed; episode 2 explains why.",
+"<span class=\"tagx\">흔한 오해</span> 흔한 오해: “시험 비용이 더 싸니 그 k 가 맞다”. 흡연 규칙의 $50 차이는 엿본 대가.": "<span class=\"tagx\">Common misconception</span> Common misconception: \"the test cost is cheaper, so that k is right.\" The $50 gap from the smoking rule is a peek at the answer.",
+"<span class=\"tagx\">역할</span> 학습자 대신 &quot;왜요?&quot;를 묻고, 박사님 말에 제일 먼저 반응한다": "<span class=\"tagx\">Role</span> Asks \"Why?\" on behalf of the learner and reacts first to whatever the Doctor says."
 }

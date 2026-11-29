@@ -1684,5 +1684,6 @@
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va qo‘shnilar grafigi\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Doirani va formatni tanlang</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Doira\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Paketni ZIP sifatida yuklab olish</button><span class=\"note zc\"></span></div>",
 "2단계와 역할만 바뀝니다. 목표(비용 5L + 10K)의 등고선이 직선이고, 울타리(2√(LK) = 16)가 곡선입니다. 닿는 점에서 두 화살표가 나란합니다: ∇비용 = λ∇생산.": "Ikkinchi bosqich va rol faqat oʻzgaradi. Maqsad (xarajat 5L + 10K) konturi toʻgʻri chiziq, toʻsiq (2√(LK) = 16) esa egri chiziq. Tegish nuqtasida ikki oʻq parallel: ∇xarajat = λ∇ishlab_chiqarish.",
-"ℒ = 5L + 10K − λ(2√(LK) − 16)… λ는 계산을 위한 보조 숫자 아닌가요?": "ℒ = 5L + 10K − λ(2√(LK) − 16)… λ hisoblash uchun yordamchi son emasmi?"
+"ℒ = 5L + 10K − λ(2√(LK) − 16)… λ는 계산을 위한 보조 숫자 아닌가요?": "ℒ = 5L + 10K − λ(2√(LK) − 16)… λ hisoblash uchun yordamchi son emasmi?",
+"등고선은 높이 0.5 차이마다 그렸습니다. 선이 촘촘한 곳(바깥, 위아래)일수록 화살표가 깁니다. 같은 거리를 가도 높이가 많이 바뀌기 때문이에요.": "Konturlar har 0.5 balandlik farqida chizilgan. Chiziqlar zich joylashgan joyda (tashqarida, yuqori va pastda) strelka uzunroq — bir xil masofada balandlik ko‘proq o‘zgaradi, shuning uchun."
 }

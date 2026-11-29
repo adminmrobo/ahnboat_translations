@@ -2375,5 +2375,7 @@
 "명)": "claims)",
 "개": "rules",
 "개 → 교차검증 충실도 <b>": "rules → cross-validated fidelity <b>",
-"개 · 충실도 ": "rules · fidelity "
+"개 · 충실도 ": "rules · fidelity ",
+"개 · 한 번에 하나만!</span>": "ea · one at a time!</span>",
+"<span class=\"tagx\">역할</span> 학습자 대신 &quot;왜요?&quot;를 묻고, 박사님 말에 제일 먼저 반응한다": "<span class=\"tagx\">Role</span> Ask \"why?\" on the learner's behalf, and be the first to react to the Doctor's words"
 }

@@ -1871,5 +1871,6 @@
 "직전 w개 토큰만 봐서 O(N²)을 O(Nw)로. w는 흔히 8K–32K.": "Chỉ nhìn w token gần nhất nên O(N²) thành O(Nw). w thường là 8K–32K.",
 "직전 w개 토큰만 보므로 O(N²)이 O(Nw)가 됩니다. w는 흔히 8K–32K입니다.": "Vì chỉ nhìn w token gần nhất nên O(N²) thành O(Nw). w thường là 8K–32K.",
 "해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Các sự cố có thể gặp: thiếu VRAM (OOM) · deadlock · giới hạn nhiệt (83°C, xung nhịp −15%) · sự kiên nhẫn của trợ lý cạn kiệt sau 3 giờ · cách khắc phục (FlashAttention·FP8·ít bước hơn) · so sánh 10 loại GPU · chế độ thử thách (\"Ồ!\" 360p → 4K)",
-"슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Cửa sổ trượt (cửa sổ 8K–32K), attention tuyến tính, Mamba"
+"슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Cửa sổ trượt (cửa sổ 8K–32K), attention tuyến tính, Mamba",
+"⑥ 디코드·프리필·이미지 행렬곱의 크기(d = 4096, 3072 등)와 그 산술 강도": "⑥ Kích thước phép nhân ma trận của giải mã, prefill và ảnh (d = 4096, 3072 v.v.) và cường độ số học của chúng"
 }

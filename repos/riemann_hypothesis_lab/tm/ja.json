@@ -1377,5 +1377,18 @@
 "160년 동안 아무도 줄기를 끝까지 잇지 못한 문제로, 문장은 Mathlib에 이미 있었지만 증명이 없었다.": "160年間、誰も幹を最後までつなげられなかった問題で、文はMathlibにすでにありましたが、証明がありませんでした。",
 "무모순성과 완전성": "無矛盾性と完全性",
 "건전성과 완전성 정리": "健全性と完全性の定理",
-"사실 정정: \"Lean 파일 약 17만 5천 개\" → \"Lean 코드 약 1,700만 줄\"(Lean 커뮤니티 공동 성명 기준). 출처를 확인하지 못한 \"MIT 서덜랜드 등 재검사\" 문장은 뺌. Lean 공동 성명 원문 링크 추가.": "Factual correction: \"about 175,000 Lean files\" → \"about 17 million lines of Lean code\" (per the joint statement of the Lean community). Removed the sentence \"re-verified by MIT Sutherland et al.\", whose source I could not confirm. Added a link to the original Lean joint statement."
+"사실 정정: \"Lean 파일 약 17만 5천 개\" → \"Lean 코드 약 1,700만 줄\"(Lean 커뮤니티 공동 성명 기준). 출처를 확인하지 못한 \"MIT 서덜랜드 등 재검사\" 문장은 뺌. Lean 공동 성명 원문 링크 추가.": "Factual correction: \"about 175,000 Lean files\" → \"about 17 million lines of Lean code\" (per the joint statement of the Lean community). Removed the sentence \"re-verified by MIT Sutherland et al.\", whose source I could not confirm. Added a link to the original Lean joint statement.",
+"프롤로그·4장·에필로그. 소수와 &#x27;몇 개 중 1개&#x27;, 세기와 증명의 차이, 클로드와 수학자가 한 일, 우리 일에 바뀌는 것": "プロローグ・4章・エピローグ。素数と「いくつかのうち1つ」、数えることと証明の違い、Claudeと数学者がしたこと、私たちの仕事に変わること",
+"<a href=\"#pro\"><b>프롤로그</b>아침 연구실에 들어온 소식</a><a href=\"#c1\"><b>1장</b>뭐가 풀렸는데? — 소수와 &#x27;몇 개 중 1개&#x27;</a><a href=\"#c2\"><b>2장</b>세기와 증명은 다르다</a><a href=\"#c3\"><b>3장</b>클로드는 무엇을 했나</a><a href=\"#c4\"><b>4장</b>그래서 우리 일에 뭐가 바뀌나</a><a href=\"#epi\"><b>에필로그</b>주판은 왜 들고 다니냐면</a>": "<a href=\"#pro\"><b>プロローグ</b>朝の研究室に届いた知らせ</a><a href=\"#c1\"><b>1章</b>何が解けたの？ — 素数と「いくつかのうち1つ」</a><a href=\"#c2\"><b>2章</b>数えることと証明は違う</a><a href=\"#c3\"><b>3章</b>Claudeは何をしたのか</a><a href=\"#c4\"><b>4章</b>では私たちの仕事に何が変わるのか</a><a href=\"#epi\"><b>エピローグ</b>そろばんを持ち歩く理由</a>",
+"뭐가 풀렸는데? — 소수와 &#x27;몇 개 중 1개&#x27;": "何が解けたの？ — 素数と「いくつかのうち1つ」",
+"틀리다 — 점은 끝없이 많아서, 아무리 많이 확인해도 &#x27;모든 점&#x27;의 증명은 아니다": "違う — 点は無限にあるので、どれだけ多く確かめても「すべての点」の証明にはならない",
+"틀리다 — 자물쇠는 &#x27;곱을 쪼개기 어렵다&#x27;에 달려 있고, 이 증명은 쪼개기를 빠르게 해 주지 않는다": "違う — 錠前は「積を分解するのが難しい」にかかっていて、この証明は分解を速くしてくれるわけではない",
+"<span class=\"t\">개념</span><b>확인과 증명</b>확인은 &#x27;지금까지&#x27;의 기록, 증명은 &#x27;끝까지&#x27;의 보증<br><a href=\"#c2\">본문으로</a>": "<span class=\"t\">概念</span><b>確認と証明</b>確認は「これまで」の記録、証明は「最後まで」の保証<br><a href=\"#c2\">本文へ</a>",
+"<a href=\"briefing.html#pro\"><b>프롤로그</b>아침 연구실에 들어온 소식</a><a href=\"briefing.html#c1\"><b>1장</b>뭐가 풀렸는데? — 소수와 &#x27;몇 개 중 1개&#x27;</a><a href=\"briefing.html#c2\"><b>2장</b>세기와 증명은 다르다</a><a href=\"briefing.html#c3\"><b>3장</b>클로드는 무엇을 했나</a><a href=\"briefing.html#c4\"><b>4장</b>그래서 우리 일에 뭐가 바뀌나</a><a href=\"briefing.html#epi\"><b>에필로그</b>주판은 왜 들고 다니냐면</a>": "<a href=\"briefing.html#pro\"><b>プロローグ</b>朝の研究室に届いた知らせ</a><a href=\"briefing.html#c1\"><b>1章</b>何が解けたの？ — 素数と「いくつかのうち1つ」</a><a href=\"briefing.html#c2\"><b>2章</b>数えることと証明は違う</a><a href=\"briefing.html#c3\"><b>3章</b>Claudeは何をしたのか</a><a href=\"briefing.html#c4\"><b>4章</b>では私たちの仕事に何が変わるのか</a><a href=\"briefing.html#epi\"><b>エピローグ</b>そろばんを持ち歩く理由</a>",
+"확인 퀴즈 · 증명에서 &#x27;빌려 온 정리&#x27;란?": "確認クイズ・証明で「借りてきた定理」とは？",
+"확인 퀴즈 · 증명 나무에서 &#x27;먼지&#x27;가 뜻하는 것은?": "確認クイズ・証明の木で「ほこり」が意味するのは？",
+"<span class=\"t\">개념</span><b>Lean 채점기</b>줄마다 &#x27;앞에서 나오나?&#x27;를 따지는 증명 검사 프로그램<br><a href=\"#p2c2\">본문으로</a>": "<span class=\"t\">概念</span><b>Lean採点器</b>行ごとに「前に出てきたか？」を調べる証明検査プログラム<br><a href=\"#p2c2\">本文へ</a>",
+"<b>시아</b><span>인턴 · 직관파. &quot;그림으로 보면요?&quot;</span>": "<b>シア</b><span>インターン・直感派。「図で見るとどうですか？」</span>",
+"<b>모아</b><span>인턴 · 꼼꼼파. &quot;그럼 끝까지 맞아요?&quot;</span>": "<b>モア</b><span>インターン・几帳面派。「じゃあ最後まで合ってるんですか？」</span>",
+"확인 퀴즈 · 어떤 AI가 &quot;Lean 코드로 리만 가설을 썼으니 증명된 것&quot;이라고 답했다. 박사가 먼저 물을 질문은?": "確認クイズ · あるAIが「Leanのコードでリーマン予想を書いたから証明された」と答えた。博士が最初に投げる質問は？"
 }

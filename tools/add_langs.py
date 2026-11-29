@@ -62,7 +62,7 @@ def add_ui(t, new, ref, layout):
     return t
 
 
-def make_current(t, L, layout, files_at_root):
+def make_current(t, L, layout, files_at_root, page_dir=''):
     """새 언어판을 그 언어가 '현재'인 페이지로."""
     t = re.sub(r'(<option value="ko"[^>]*?) selected', r'\1', t)
     t = re.sub(r'<option value="%s"' % L, '<option value="%s" selected' % L, t, count=1)
@@ -88,9 +88,9 @@ def make_current(t, L, layout, files_at_root):
         # 바깥 파일(그림·스크립트·스타일): 한국어 페이지 옆에 있고 언어 폴더 안에는 없는 것
         def fix(m):
             h = m.group(2)
-            if re.match(r'(https?:|#|/|\.\./|data:|mailto:|javascript:)', h) or h.endswith('.html') or '.html#' in h:
+            if re.match(r'(https?:|#|/|data:|mailto:|javascript:)', h) or h.endswith('.html') or '.html#' in h:
                 return m.group(0)
-            if h.split('?')[0].split('#')[0] in files_at_root:
+            if os.path.normpath(os.path.join(page_dir, h.split('?')[0].split('#')[0])) in files_at_root:
                 return m.group(1) + '../' + h + m.group(3)
             return m.group(0)
         t = re.sub(r'((?:src|href)=")([^"]+)(")', fix, t)
@@ -100,6 +100,7 @@ def make_current(t, L, layout, files_at_root):
 def main(repo, part):
     cfg = json.load(open(os.path.join(part, 'config.json'), encoding='utf-8'))
     layout, new = cfg.get('layout', 'suffix'), cfg['langs']
+    fill = cfg.get('fill', {})   # 이미 있는 언어인데 몇 쪽만 빠진 경우: {언어: [쪽]} — 없는 파일만 만든다
     have = [L for L in ORDER[1:] if L not in new and (os.path.isdir(os.path.join(repo, L)) or glob.glob(os.path.join(repo, '**', '*.%s.html' % L), recursive=True))]
     ref = last_have(have) or 'ru'
     # 1) 새 언어판 조립 (원본 → 번역 메모리)
@@ -107,8 +108,9 @@ def main(repo, part):
     shutil.copytree(os.path.join(HERE, 'langpack'), lp)
     shutil.copy(os.path.join(part, 'config.json'), os.path.join(lp, 'config.json'))
     _c = json.load(open(os.path.join(lp, 'config.json'), encoding='utf-8')); _c['distDir'] = 'dist_lp_tmp'
+    _c['langs'] = list(new) + [L for L in fill if L not in new]
     json.dump(_c, open(os.path.join(lp, 'config.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    for L in new:
+    for L in _c['langs']:
         f = os.path.join(part, 'tm', L + '.json')
         if os.path.exists(f):
             os.makedirs(os.path.join(lp, 'work', L), exist_ok=True); shutil.copy(f, os.path.join(lp, 'work', L, 'tm.json'))
@@ -122,13 +124,31 @@ def main(repo, part):
     for f in glob.glob(os.path.join(repo, 'dist_lp_tmp', '**', '*.html'), recursive=True):
         rel = os.path.relpath(f, os.path.join(repo, 'dist_lp_tmp'))
         L = rel.split('/')[0] if layout == 'folder' else (re.search(r'\.([a-z]{2})\.html$', rel) or [None, None])[1]
-        if L not in new:
+        if L is None:
+            continue
+        page = rel[len(L) + 1:] if layout == 'folder' else rel.replace('.%s.html' % L, '.html')
+        # 폴더형: 하위 폴더 쪽은 <폴더>/<언어>/<파일> (기존 번역판과 같은 자리)
+        out_rel = os.path.join(os.path.dirname(page), L, os.path.basename(page)) if layout == 'folder' else rel
+        dst = os.path.join(repo, out_rel)
+        if L in new:
+            pass
+        elif L in fill and page in fill[L] and not os.path.exists(dst):
+            pass
+        else:
             continue
         t = open(f, encoding='utf-8').read()
-        t = add_ui(t, new, ref, layout)
-        t = make_current(t, L, layout, files_at_root)
-        dst = os.path.join(repo, rel); os.makedirs(os.path.dirname(dst), exist_ok=True)
-        open(dst, 'w', encoding='utf-8').write(t); made.append(rel)
+        if L in new:
+            t = add_ui(t, new, ref, layout)
+        t = make_current(t, L, layout, files_at_root, os.path.dirname(page))
+        if glob.glob(os.path.join(repo, '**', 'kgx.%s.js' % L), recursive=True):   # 색인 패널 언어별 사본
+            t = t.replace('kgx.js"', 'kgx.%s.js"' % L)
+        if 'i18n-wrap' not in t:   # 번역판 휴대폰 줄바꿈 보정
+            t = t.replace('</head>', open(os.path.join(HERE, 'i18n_wrap.html'), encoding='utf-8').read().strip() + '</head>', 1)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        open(dst, 'w', encoding='utf-8').write(t); made.append(out_rel)
+        stale = os.path.join(repo, L, page)   # 예전 판이 잘못 둔 자리(<언어>/<폴더>/<파일>) 치우기
+        if layout == 'folder' and os.path.dirname(page) and os.path.exists(stale) and os.path.abspath(stale) != os.path.abspath(dst):
+            os.remove(stale)
     shutil.rmtree(os.path.join(repo, 'dist_lp_tmp'), ignore_errors=True); shutil.rmtree(lp, ignore_errors=True)
     # 2) 기존 페이지(한국어 원본 + 있던 번역판)의 언어 UI에 새 언어 더하기
     touched = 0

@@ -4698,5 +4698,14 @@
 "이윤 (만 원)": "Profit (10,000 won)",
 "가장 싼 점: MP<sub>L</sub>/w = MP<sub>K</sub>/r → K/L = w/r = 5/10 → L = 2K → 2√(2K²) = ": "Cheapest point: MP<sub>L</sub>/w = MP<sub>K</sub>/r → K/L = w/r = 5/10 → L = 2K → 2√(2K²) = ",
 "사람 11.3명, 기계 5.7대. 둘 다 써야 만 원당 생산이 같아져.": "11.3 workers, 5.7 machines. You need both to make output per 10,000 won equal.",
-"만 원": "10,000 won"
+"만 원": "10,000 won",
+"개": "items",
+"와 ": "and ",
+"은 \"울타리 크기 c를 1만큼 넓힐 때 최적값이 늘어나는 빠르기\", 곧 제약 한 단위의 값어치(그림자 가격)입니다.": "is the rate at which the optimal value grows when you widen the fence size c by 1, that is, the value of one unit of the constraint (the shadow price).",
+"개는 아래에 있어요.</p></div></div>": "items are below.</p></div></div>",
+"번 · ": "times · ",
+"개 / ": "items / ",
+"판 → ": "rooms → ",
+"걸음, ": "steps, ",
+"번 · 훈련 오차 ": "times · training error "
 }

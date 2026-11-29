@@ -2358,5 +2358,6 @@
 "<b>부트스트랩</b>은 그룹 안의 사람을 ‘중복을 허락해’ 같은 수만큼 다시 뽑아 MAE 를 재는 일을 2,000번 반복합니다. 2,000개 MAE 의 가운데 95%가 구간입니다. 새 데이터를 만드는 것이 아니라 <b>있는 검증 예측을 다시 세는</b> 것이라 증강이 아닙니다.": "<b>Bootstrap</b> là việc lấy lại ngẫu nhiên những người trong nhóm, ‘cho phép lặp lại’, với cùng số lượng, rồi đo MAE, lặp lại 2,000 lần. 95% ở giữa của 2,000 giá trị MAE chính là khoảng tin cậy. Đây không phải tạo dữ liệu mới mà là <b>đếm lại các dự đoán kiểm định đã có</b>, nên không phải là tăng cường dữ liệu.",
 "건강보험 의료비 1,338행 × 7열(중복 1건 제외 1,337행), 평균 $13,279 · 중앙값 $9,386 · 최대 $63,770, 흡연자 274명(20.5%). 데이터 정리 규칙과 모델 다섯 개는 <a href=\"https://adminmrobo.github.io/ai-biz-insurtech-03/\">인슈어테크_03</a> 과 같습니다(같은 common.py).": "Chi phí y tế bảo hiểm sức khỏe 1,338 dòng × 7 cột (bỏ 1 dòng trùng còn 1,337 dòng), trung bình $13,279 · trung vị $9,386 · lớn nhất $63,770, 274 người hút thuốc (20.5%). Quy tắc chỉnh lý dữ liệu và năm mô hình giống với <a href=\"https://adminmrobo.github.io/ai-biz-insurtech-03/\">InsurTech_03</a> (cùng common.py).",
 "<span class=\"tagx\">역할</span> 학습자 대신 &quot;왜요?&quot;를 묻고, 박사님 말에 제일 먼저 반응한다": "<span class=\"tagx\">Vai trò</span> Hỏi &quot;Tại sao ạ?&quot; thay cho người học, và là người phản ứng đầu tiên với lời của Tiến sĩ",
-"모든 견적이 ÷ 1.1386 만큼 내려감": "Mọi báo giá đều giảm ÷ 1,1386"
+"모든 견적이 ÷ 1.1386 만큼 내려감": "Mọi báo giá đều giảm ÷ 1,1386",
+"<b>1건 뺌</b> (원본 582번째 행이 196번째 행과 7개 열 모두 같음)": "<b>Đã bỏ 1 bản ghi</b> (dòng 582 trong dữ liệu gốc giống hệt dòng 196 ở cả 7 cột)"
 }

@@ -2324,5 +2324,6 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"类型\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"搜索结果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"所选项目及其相邻关系图\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载套装 ZIP</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载套装 ZIP</button><span class=\"note zc\"></span></div>",
+"Llama 2 70B, 3회 반복, AlpacaEval 2.0에서 Claude 2·Gemini Pro·GPT-4 0613 등을 앞섬": "Llama 2 70B，经 3 轮迭代，在 AlpacaEval 2.0 上超过 Claude 2、Gemini Pro、GPT-4 0613 等模型"
 }

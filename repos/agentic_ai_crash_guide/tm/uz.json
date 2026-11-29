@@ -1930,5 +1930,6 @@
 "원본 식은 그대로 두고, &#x27;하나를 딱 골라 정하는 경우(순수 전략)에만 이 모양이 맞다&#x27;는 설명을 더합니다.": "Asl formula o'zgarmaydi, faqat &#x27;bitta aniq tanlov (sof strategiya) bo'lgandagina bu shakl to'g'ri&#x27; degan izoh qo'shildi.",
 "원본에 없던 보상 r과 &#x27;마르코프 가정&#x27;(다음 상태는 지금 상태와 행동만 보고 정해진다)을 이 페이지에서 더합니다.": "Asl matnda yo'q mukofot r va &#x27;Markov taxmini&#x27; (keyingi holat faqat hozirgi holat va harakatga bog'liq) bu sahifada qo'shildi.",
 "원본에서 뜻 없이 쓰인 γ(감마)를 이 페이지에서는 &#x27;할인율, 0 이상 1 미만&#x27;으로 밝힙니다.": "Asl matnda ma'nosiz ishlatilgan γ (gamma) bu sahifada &#x27;chegirma koeffitsienti, 0 dan katta, 1 dan kichik&#x27; deb aniqlandi.",
-"원본 1번의 제목 &#x27;결정(Decision Making)&#x27;을 이 페이지에서는 &#x27;행동 평가&#x27;로 바꿉니다.": "Asl 1-raqamning sarlavhasi &#x27;Qaror qabul qilish (Decision Making)&#x27; bu sahifada &#x27;harakatni baholash&#x27;ga o'zgartirildi."
+"원본 1번의 제목 &#x27;결정(Decision Making)&#x27;을 이 페이지에서는 &#x27;행동 평가&#x27;로 바꿉니다.": "Asl 1-raqamning sarlavhasi &#x27;Qaror qabul qilish (Decision Making)&#x27; bu sahifada &#x27;harakatni baholash&#x27;ga o'zgartirildi.",
+"할인율. 늦게 받는 점수를 깎는 비율(0.9 등)": "Chegirma koeffitsiyenti. Kechroq olinadigan ballni kamaytiradigan nisbat (masalan, 0.9)"
 }

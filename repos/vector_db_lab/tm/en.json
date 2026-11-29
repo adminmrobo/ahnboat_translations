@@ -5209,5 +5209,7 @@
 "개 · 빨강 = 질문 60개": "pts · red = 60 questions",
 "번 비교, 재현율 ": "comparisons, recall ",
 "<시작>": "<시작>",
-"<끝>": "<끝>"
+"<끝>": "<끝>",
+"SELECT text FROM review WHERE text LIKE &#x27;%재밌%&#x27;;": "SELECT text FROM review WHERE text LIKE '%fun%';",
+"... WHERE text LIKE &#x27;%재밌%&#x27; OR text LIKE &#x27;%꿀잼%&#x27; OR ...": "... WHERE text LIKE '%fun%' OR text LIKE '%awesome%' OR ..."
 }

@@ -2313,7 +2313,17 @@
 " (B는 마케팅비 항목이 없어 연 5천만 원 추가로 가정)": " (Case B has no marketing cost line, so an extra 50 million won per year is assumed)",
 "2.985억 × 12 ÷ 1.4³(2.744) ≈ 13.06억 원.": "298.5 million × 12 ÷ 1.4³ (2.744) ≈ 1.306 billion won.",
 "추정손익계산서는 세 재무제표 중 하나일 뿐이다. 사례 B의 감가상각비 1천만 원(2016년 구입 전산장치 5천만 원, 5년 정액상각)은 손익계산서에서 이익을 줄이지만 그해 현금은 나가지 않는다. 장치를 산 2016년에 현금 5천만 원이 이미 나갔다.": "The projected income statement is only one of the three financial statements. Case B's depreciation of 10 million won (equipment bought in 2016 for 50 million won, straight-line over 5 years) reduces profit on the income statement but no cash leaves that year. The 50 million won cash outflow already happened in 2016 when the equipment was bought.",
-"가 6년 이후(잔존가치)에, RIM은 ": "it is the terminal value (year 6 onward), while RIM puts ",
+"가 6년 이후(잔존가치)에, RIM은 ": "it applies to the terminal value after year 6, while RIM does... ",
 "로 바꿈": "converted to",
-"로 다시 쌓기": "to rebuild"
+"로 다시 쌓기": "re-stacked as",
+"배 높게 잡은 거고, 3억 원을 넣으면 투자가 성립하지 않아요.": "times higher, and if you put in 300 million won, the investment doesn't hold up.",
+"개": "pcs",
+"개 표시": "items shown",
+"개는 숨김)": "hidden)",
+"개 중 ": "of ",
+"개에 출처가 있고, 확인할 항목 ": "items have sources, and the items to verify are listed above. ",
+"원 자료의 선행연구 표 (Bernard 1993, Ou &amp; Penman 1993, 김문철 1994, Lev &amp; Zarowin 1999 등)": "Prior-research table from the source material (Bernard 1993, Ou & Penman 1993, Kim Moon-chul 1994, Lev & Zarowin 1999, etc.)",
+"13.06억 원": "1,306 million KRW",
+"10.61억 원": "1,061 million KRW",
+"16.32억 원": "1,632 million KRW"
 }

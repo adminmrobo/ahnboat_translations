@@ -4896,5 +4896,9 @@
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Doirani va formatni tanlang</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Doira\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">To‘plamni ZIP sifatida yuklab olish</button><span class=\"note zc\"></span></div>",
 "(1,2)→(2,3)의 기울기는 1인데 (2,3)→(3,5)의 기울기는 2라서 세 점은 한 직선 위에 없습니다. 주판봇의 y = x + 1은 앞 두 점만 지나고 (3, 5)에서는 4를 내 1만큼 빗나가요. 세 점 모두에 가장 가까운 직선은 최소제곱 해 y ≈ 0.333 + 1.5x이고, 이 직선도 어느 점은 조금씩 빗나갑니다(정답 − 예측 = 0.17, −0.33, 0.17).": "(1,2)→(2,3) nuqtalari orasidagi qiyalik 1, (2,3)→(3,5) orasidagi qiyalik esa 2, shuning uchun uchta nuqta bitta to‘g‘ri chiziqda yotmaydi. AbaBot ning y = x + 1 chizig‘i faqat oldingi ikki nuqtadan o‘tadi, (3, 5) nuqtada esa 4 deb hisoblab, 1 ga adashadi. Uchala nuqtaga eng yaqin to‘g‘ri chiziq eng kichik kvadratlar yechimi y ≈ 0.333 + 1.5x bo‘lib, bu chiziq ham ba’zi nuqtalardan ozgina chetga chiqadi (haqiqiy − bashorat = 0.17, −0.33, 0.17).",
 "로 다가갑니다. 이것이 극한 h → 0.": "ga yaqinlashadi. Bu limit h → 0.",
-"가 미분값 ": "f′(x) = ... hosilasi qiymati ga "
+"가 미분값 ": "f′(x) = ... hosilasi qiymati ga ",
+"<b>헷갈리기 쉬운 점</b> 원자료 표의 값(키 1.2, 몸무게 3.4 등)은 실제 단위가 아니라 축소한 예시 숫자입니다.": "<b>Chalkashishi mumkin boʻlgan joy</b> Asl maʼlumotlar jadvalidagi qiymatlar (boʻy 1.2, vazn 3.4 va h.k.) haqiqiy birliklar emas, balki soddalashtirilgan misol raqamlaridir.",
+"원자료 6번 상자의 학생 데이터(키 1.2, 몸무게 3.4 등)는 실제 단위가 아닌 축소 예시라는 설명을 덧붙였습니다.": "Asl maʼlumotlardagi 6-quti talabalar maʼlumotlari (boʻy 1.2, vazn 3.4 va h.k.) haqiqiy birliklar emas, soddalashtirilgan misollar ekanligi izohi qoʻshildi.",
+"Q1(25번째 백분위수) = 2": "Q1 (25-foiz kvantil) = 2",
+"Q2(중앙값) = 6, Q3(75번째 백분위수) = 10": "Q2 (mediana) = 6, Q3 (75-foiz kvantil) = 10"
 }

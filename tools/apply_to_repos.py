@@ -38,11 +38,7 @@ def git(args, cwd, check=True):
 
 
 # 번역판 전용 줄바꿈 보정 — 긴 외국어 낱말이 휴대폰 화면 밖으로 밀리지 않게 (한국어 원본에는 넣지 않음)
-WRAP_CSS = ('<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}'
-            'img,svg,canvas,video,iframe{max-width:100%}'
-            '@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
-            'nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}'
-            'body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style>')
+WRAP_CSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'i18n_wrap.html'), encoding='utf-8').read().strip()
 
 
 def make_ext(d, ext):
@@ -151,9 +147,17 @@ def apply_one(name, work, token, dry):
     # 4. 이미 몇 개 언어가 있던 저장소: 빠진 언어만 더하기 (partial/<저장소>)
     part = os.path.join(ROOT, 'partial', name)
     if os.path.isdir(part):
+        kf = [f for f in glob.glob(os.path.join(d, '**', 'kgx.js'), recursive=True) if '/langpack/' not in f and '/.lp_tmp/' not in f]
+        if kf:
+            make_kgx(kf)   # 새로 만드는 언어판도 색인 패널을 자기 언어로
         r = run([sys.executable, os.path.join(HERE, 'add_langs.py'), d, part], check=True)
         did.append('빠진 언어(' + ','.join(json.load(open(os.path.join(part, 'config.json')))['langs']) + ')')
         stat['added'] = r.stdout.strip()[-300:]
+    # 5. 번역판이 없는 쪽으로 가면: 404 대신 그 언어로 안내(한국어 원본·그 언어 목차 링크)
+    if os.path.exists(cfgp) or os.path.isdir(part):
+        f404 = os.path.join(d, '404.html')
+        if not os.path.exists(f404) or 'ahnboat-i18n-404' in open(f404, encoding='utf-8', errors='ignore').read():
+            shutil.copy(os.path.join(HERE, '404.html'), f404)
     if not git(['status', '--porcelain'], d).stdout.strip():
         return {'state': '바뀐 것 없음', 'missing': stat}
     if dry:

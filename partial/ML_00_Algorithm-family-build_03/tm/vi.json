@@ -2462,5 +2462,12 @@
 "µs, 로지스틱은 ": "µs, còn hồi quy logistic là ",
 "µs로 약 ": "µs, nhanh hơn khoảng ",
 "ms 대 ": "ms so với ",
-"ms예요. 로지스틱은 숫자 9개로 이유를 설명하지만, 앙상블은 질문·잎이 ": "ms. Hồi quy logistic giải thích lý do bằng 9 con số, còn tổ hợp thì cần thêm công cụ giải thích riêng vì có "
+"ms예요. 로지스틱은 숫자 9개로 이유를 설명하지만, 앙상블은 질문·잎이 ": "ms. Hồi quy logistic giải thích lý do bằng 9 con số, còn tổ hợp thì cần thêm công cụ giải thích riêng vì có ",
+"건이라 정밀도는 ": "vụ, nên độ chính xác là ",
+"명을 막아서 정밀도가 ": "người, nên độ chính xác là ",
+"개를 셌고, 주판봇 쪽은 평균 실루엣이 가장 높은 k = ": "cụm, còn AbaBot chọn k = ",
+"개에서 ": "cụm với ",
+"배 차이가 나고, 학습도 ": "lần, và thời gian huấn luyện ",
+"개라 따로 설명 도구가 필요해요.": "lần và thời gian huấn luyện",
+"배 빠름)": "lần nhanh hơn)"
 }

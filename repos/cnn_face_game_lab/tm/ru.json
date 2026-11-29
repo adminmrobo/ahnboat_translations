@@ -2837,5 +2837,7 @@
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)",
 "<b>하루 얼굴</b> · 8×8칸 · 숫자 64개<br><span class=\"small muted\">설명용 모형 · 실제 데이터 아님. 0과 1만 쓴 점 얼굴</span>": "<b>Лицо Хару</b> · 8×8 клеток · 64 числа<br><span class=\"small muted\">Учебная модель · не реальные данные. Точечное лицо только из 0 и 1</span>",
-"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — победа на ImageNet в 2012 году, 8 слоёв обучения, около 60 млн параметров"
+"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — победа на ImageNet в 2012 году, 8 слоёв обучения, около 60 млн параметров",
+"ResNet — 건너뛰는 연결, 50·101·152층, ResNet-50 파라미터 약 2,560만 (arXiv 공개 2015)": "ResNet — skip connections, 50, 101, and 152 layers; ResNet-50 has about 25.6 million parameters (published on arXiv 2015)",
+"사진 100만 장이 넘는 대회(ImageNet)에서 2012년에 우승했습니다. ReLU와 그래픽 카드(GPU) 학습을 썼습니다<sup class=\"fn\"><a href=\"#ref\">[6]</a></sup>.": "В 2012 году выиграл соревнование ImageNet, где более 1 миллиона фотографий, обучившись с ReLU и на графическом процессоре (GPU)<sup class=\"fn\"><a href=\"#ref\">[6]</a></sup>."
 }

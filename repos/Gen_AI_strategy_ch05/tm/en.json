@@ -1556,5 +1556,8 @@
 "약 1,136만원": "About 11.36 million won",
 "약 2,650만원": "About 26.5 million won",
 "진짜 가치 q ~ N(0,1), 좋은 콘셉트 ⇔ q &gt; 1. 빠른 신호 s = q + ε, ε ~ N(0, σ²). 병렬 방식은 argmax s인 콘셉트를 고르고, 순차 방식은 콘셉트 2개 중 q가 큰 것을 고른다(정밀 시험). 성공 확률 = P(고른 콘셉트의 q &gt; 1)을 시드 고정 몬테카를로 1,000회로 어림.": "True value q ~ N(0,1), good concept ⇔ q &gt; 1. Quick signal s = q + ε, ε ~ N(0, σ²). The parallel approach picks the concept with the highest s, and the sequential approach picks the one with the larger q out of 2 concepts (precise test). Success probability = P(q of the chosen concept &gt; 1), approximated with 1,000 seeded Monte Carlo runs.",
-"%p 높아집니다.</p>": "percentage points higher.</p>"
+"%p 높아집니다.</p>": "percentage points higher.</p>",
+"<b>1,352만</b><span>카페 예시 월 매출(원, 예시값)<sup>[1]</sup></span>": "<b>13.52 million</b><span>Example monthly sales for a café (KRW, example values)<sup>[1]</sup></span>",
+"\"손님을 더 데려와.\" <br>광고비 월 3,500만 → 4,000만원. 광고 반응 탄력성 0.5, 새 손님의 전환 품질 70% (예시값).": "\"Bring in more customers.\" <br>Ad spend 35 million → 40 million KRW per month. Ad response elasticity 0.5, conversion quality of new customers 70% (example values).",
+"②칸 패션몰 숫자: 방문자 10만, 전환율 60·25·55·70%, 재구매 20%, 객단가 6.2만원, 반품 12%, 마진 45%, 배송비 3,500원, 방문 단가 350원, 고정비 6,000만원 — 예시값": "Fashion mall figures in column ②: 100,000 visitors, conversion rates 60·25·55·70%, repeat purchase 20%, average order value 62,000 KRW, returns 12%, margin 45%, shipping 3,500 KRW, cost per visit 350 KRW, fixed costs 60 million KRW — example values"
 }

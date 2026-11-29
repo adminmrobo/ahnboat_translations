@@ -1641,7 +1641,8 @@
 "</em>만 원  (예산 <i>": "</em> 10K KRW (budget <i>",
 "</i>만 원은 반영되지 않음)": "</i> 10K KRW is not applied)",
 "에 약 ": "for about ",
-"개 항목은 \"최소-최대 접근\"의 2·3단계 후보가 됩니다.</p>": "items become the 2nd and 3rd candidates of the \"min-max access\".</p>",
-"원 · 신뢰</span><input type=\"range\" min=\"0\" max=\"5\" step=\"1\" value=\"1\" aria-label=\"": "won · trust</span><input type=\"range\" min=\"0\" max=\"5\" step=\"1\" value=\"1\" aria-label=\"",
-"예산 5,000만 원, 필수 항목 합 4,800만 원. 남은 돈으로 더 넣을 수 있는 것은? (간판 200, 예비비 600)": "Budget 50 million won, required items total 48 million won. What can be added with the remaining money? (Signboard 2 million, contingency 6 million)"
+"개 항목은 \"최소-최대 접근\"의 2·3단계 후보가 됩니다.</p>": "items become candidates for steps 2 and 3 of the \"minimum-maximum access\" approach.</p>",
+"원 · 신뢰</span><input type=\"range\" min=\"0\" max=\"5\" step=\"1\" value=\"1\" aria-label=\"": "Trust</span><input type=\"range\" min=\"0\" max=\"5\" step=\"1\" value=\"1\" aria-label=\"",
+"예산 5,000만 원, 필수 항목 합 4,800만 원. 남은 돈으로 더 넣을 수 있는 것은? (간판 200, 예비비 600)": "Budget: 50 million won; required items total 48 million won. Which item can still be added with the remaining money? (Signboard 2 million, contingency reserve 6 million)",
+"남은 돈은 200만 원이라 간판(200)만 들어갑니다.": "With 2 million won left, only the sign (200) fits."
 }

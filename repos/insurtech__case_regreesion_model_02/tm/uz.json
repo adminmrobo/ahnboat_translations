@@ -2363,5 +2363,6 @@
 "charges 값 그 자체<br><span class=cap>오해: 연속값은 거의 모두 다른 값이라 ‘클래스’가 1,300개가 넘습니다. 구간으로 묶어야 층화할 수 있습니다.</span>": "charges ning o‘zi<br><span class=cap>Noto‘g‘ri tushuncha: uzluksiz qiymatlarning deyarli hammasi boshqacha bo‘lgani uchun “sinflar” 1 300 dan oshadi. Qatlamlash uchun ularni oraliqlarga birlashtirish kerak.</span>",
 "<b>1부는 268명을 한 번, 2부는 1,337명 전부를 다섯 번에 나눠 잰 평균이라서. 1부 값이 2부의 평균 ± 표준편차 근처면 정상 ✔ 정답</b>": "<b>1-qism 268 kishini bir marta, 2-qism 1 337 kishining hammasini besh marta bo‘lib o‘lchagan o‘rtacha bo‘lgani uchun. 1-qism qiymati 2-qismning o‘rtacha ± standart og‘ishi yaqinida bo‘lsa, bu normal ✔ To‘g‘ri javob</b>",
 "2부가 데이터를 늘렸기 때문<br><span class=cap>오해: 증강은 쓰지 않았습니다. 같은 1,337행을 다르게 나눴을 뿐입니다.</span>": "2-qism ma’lumotni ko‘paytirgani uchun<br><span class=cap>Noto‘g‘ri tushuncha: kengaytirish ishlatilmagan. Xuddi shu 1 337 qator boshqacha bo‘lingan, xolos.</span>",
-"모든 견적이 ÷ 1.1386 만큼 내려감": "Barcha narxlar ÷ 1.1386 ga pasayadi"
+"모든 견적이 ÷ 1.1386 만큼 내려감": "Barcha narxlar ÷ 1.1386 ga pasayadi",
+"<b>1건 뺌</b> (원본 582번째 행이 196번째 행과 7개 열 모두 같음)": "<b>1 ta olib tashlandi</b> (asl 582-qator 196-qator bilan 7 ta ustunda ham bir xil)"
 }

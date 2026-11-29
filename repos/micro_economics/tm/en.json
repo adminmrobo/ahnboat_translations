@@ -13658,5 +13658,10 @@
 "q = L<sup>0.5</sup>K<sup>0.5</sup>에서 L과 K를 모두 3배로 하면 산출은?": "If L and K are both tripled in q = L<sup>0.5</sup>K<sup>0.5</sup>, what is output?",
 "q = L<sup>0.8</sup>K<sup>0.8</sup>, 처음 L = K = 4. 사람과 장비를 모두 2배로 늘린 산출을 예측해요. 판정은 실제 산출(같은 생산함수로 계산)과의 절대오차, 작을수록 이겨요.": "q = L<sup>0.8</sup>K<sup>0.8</sup>, starting from L = K = 4. Predict the output after doubling both labor and equipment. The verdict is the absolute error against the actual output (computed with the same production function); smaller wins.",
 "<b>44 ≥ 43.2</b><span>K̄ = 4 단기비용 vs 장기비용</span>": "<b>44 ≥ 43.2</b><span>K̄ = 4 short-run vs. long-run cost</span>",
-"단골 열 명에게 1만 원에 팔던 걸, 한 명 더 오게 하려고 9천 원으로 내리면 단골 열 명에게서도 천 원씩 덜 받아요.": "Ten regular customers used to pay 10,000 won. To bring in one more customer by cutting the price to 9,000, you would also collect 1,000 less from each of the ten regulars."
+"단골 열 명에게 1만 원에 팔던 걸, 한 명 더 오게 하려고 9천 원으로 내리면 단골 열 명에게서도 천 원씩 덜 받아요.": "Ten regular customers used to pay 10,000 won. To bring in one more customer by cutting the price to 9,000, you would also collect 1,000 less from each of the ten regulars.",
+"0.19 차이지만, 원칙의 차이야.": "The gap is only 0.19, but it's a difference in principle.",
+"효율은 &quot;더 좋아질 여지가 남았나&quot;를, 형평은 &quot;어떻게 나눴나&quot;를 묻는다. 효율적인 배분도 매우 불공평할 수 있다.": "Efficiency asks \"is there still room for improvement?\", while equity asks \"how was it divided?\" An efficient allocation can still be very unfair.",
+"41번째부터는 만드는 비용이 사려는 마음값보다 커. 빨간 삼각형을 봐.": "From the 41st unit onward, the cost of making it exceeds the value buyers place on it. See the red triangle.",
+"방청석 X1이에요. 1.8 차이가 정말 나는지 볼게요.": "This is Audience X1. Let's check whether the 1.8 difference is real.",
+"평균 90은 CE가 아니었어. 1.99 차이.": "The expected value of 90 was not the CE. A 1.99 difference."
 }

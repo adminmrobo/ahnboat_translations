@@ -2363,5 +2363,6 @@
 "명 <span class=\"cap\">(": "people <span class=\"cap\">(",
 "명, 평균 ": "people, average ",
 "의 ": "of the ",
-"<span class=\"tagx\">역할</span> 학습자 대신 &quot;왜요?&quot;를 묻고, 박사님 말에 제일 먼저 반응한다": "<span class=\"tagx\">Role</span> Asks &quot;Why?&quot; on the learner's behalf and is the first to react to what the Doctor says"
+"<span class=\"tagx\">역할</span> 학습자 대신 &quot;왜요?&quot;를 묻고, 박사님 말에 제일 먼저 반응한다": "<span class=\"tagx\">Role</span> Asks &quot;Why?&quot; on the learner's behalf and is the first to react to what the Doctor says",
+"<b>1건 뺌</b> (원본 582번째 행이 196번째 행과 7개 열 모두 같음)": "<b>1 row removed</b> (row 582 of the original matched row 196 in all 7 columns)"
 }

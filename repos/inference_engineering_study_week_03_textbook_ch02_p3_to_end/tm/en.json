@@ -1870,5 +1870,6 @@
 "직전 w개 토큰만 봐서 O(N²)을 O(Nw)로. w는 흔히 8K–32K.": "Look only at the last w tokens, turning O(N²) into O(Nw). w is typically 8K–32K.",
 "직전 w개 토큰만 보므로 O(N²)이 O(Nw)가 됩니다. w는 흔히 8K–32K입니다.": "Because only the last w tokens are looked at, O(N²) becomes O(Nw). w is typically 8K–32K.",
 "해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Events you can run into: out of VRAM (OOM) · deadlock · heat limit (83°C, clock −15%) · the assistant's patience blowing up after 3 hours · remedies (FlashAttention, FP8, fewer steps) · comparing 10 GPUs · challenge mode (\"Ooh!\" 360p → 4K)",
-"슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Sliding window (8K–32K window), linear attention, Mamba"
+"슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Sliding window (8K–32K window), linear attention, Mamba",
+"⑥ 디코드·프리필·이미지 행렬곱의 크기(d = 4096, 3072 등)와 그 산술 강도": "⑥ The sizes of the decode, prefill, and image matrix products (d = 4096, 3072, etc.) and their arithmetic intensity"
 }

@@ -1627,5 +1627,9 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"类型\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"搜索结果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"所选项目及其邻接关系图\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载套件 ZIP</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载套件 ZIP</button><span class=\"note zc\"></span></div>",
+"신경망은 고양이를 어떻게 &quot;볼까&quot; — 쪽지시험 대비반 | 신경망이 보는 법 연구실": "神经网络是如何“看”猫的——小测验备考班 | 神经网络观察实验室",
+"필터·풀링 층을 쌓을수록 한 점이 원본에서 \\\"보는 범위\\\"는?": "随着堆叠的滤波器和池化层增多，原图中一个点能\\\"看到\\\"的范围是？",
+"\\\"뒤섞인 고양이\\\"에 개수만 세는 판정기는 \\\"고양이\\\"라고 했습니다. 자리까지 보는 판정기는?": "对\\\"打乱的猫\\\"只数数量的判定器会说是\\\"猫\\\"。能看位置的判定器呢？",
+"판정 패널에서 \\\"뒤섞인 고양이\\\"를 눌러 보세요.": "在判定面板中点击\\\"打乱的猫\\\"试试。"
 }

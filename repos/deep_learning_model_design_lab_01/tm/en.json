@@ -2281,5 +2281,6 @@
 "개 (GRU/LSTM = ": "parts (GRU/LSTM = ",
 "\"단위가 너무 다르면(나이 40, 매출 4,000만) 먼저 비슷한 크기로 맞춰 둘게요.\"": "\"If the units are too different (age 40, sales 40,000,000), I'll first bring them to a similar scale.\"",
 "<b>모아의 보고</b> · 처음 값(zₜ = 0.7, 옛 0.8, 후보 0.2)에서 새 메모는 0.62예요. 메모 크기 128에서 부품은 LSTM 131,584개, GRU 98,688개(75%). 메모를 256으로 두 배 하면 GRU 부품은 295,680개로 약 3배가 돼요.": "<b>Moa's report</b> · From the starting values (zₜ = 0.7, old 0.8, candidate 0.2), the new memory is 0.62. With memory size 128, the parts are 131,584 for LSTM and 98,688 for GRU (75%). Doubling memory to 256 makes the GRU parts 295,680, about 3 times as many.",
-"진짜 밀도 = 0.399, 가짜 밀도 = 0.054 (평균에서 2만큼 떨어진 종 모양 높이)": "True density = 0.399, fake density = 0.054 (height of the bell curve 2 units away from the mean)"
+"진짜 밀도 = 0.399, 가짜 밀도 = 0.054 (평균에서 2만큼 떨어진 종 모양 높이)": "True density = 0.399, fake density = 0.054 (height of the bell curve 2 units away from the mean)",
+"</b> → 12번째 ": "</b> → 12th "
 }

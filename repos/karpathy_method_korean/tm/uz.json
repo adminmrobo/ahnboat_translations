@@ -1664,6 +1664,8 @@
 "6.44만": "64,4 ming",
 "0.55만": "5,5 ming",
 "3.14만": "31,4 ming",
-"<b>업무에서는</b> · 단, 2025년 11월부터 설명서가 \"오래된 저장소, 지원 종료\"라며 nanochat을 쓰라고 안내합니다.": "<b>Ishda</b> · Lekin 2025-yil noyabridan boshlab hujjatda \"eski repozitoriy, qo‘llab-quvvatlash to‘xtatilgan\" deyilib, nanochat ishlatish tavsiya etiladi.",
-"nanoGPT 설명서는 2025년 11월부터 지원 종료를 알리고 nanochat을 안내한다": "nanoGPT hujjati 2025-yil noyabridan qo‘llab-quvvatlashni to‘xtatganini va nanochatni tavsiya qilishini bildiradi"
+"<b>업무에서는</b> · 단, 2025년 11월부터 설명서가 \"오래된 저장소, 지원 종료\"라며 nanochat을 쓰라고 안내합니다.": "<b>Ishda</b> · Lekin 2025-yil noyabridan boshlab hujjatda \"eski repozitoriy, qo'llab-quvvatlash tugagan\" deyilgan va nanochat ishlatish tavsiya qilingan.",
+"nanoGPT 설명서는 2025년 11월부터 지원 종료를 알리고 nanochat을 안내한다": "nanoGPT hujjati 2025-yil noyabridan qo'llab-quvvatlash tugaganini e'lon qiladi va nanochat ni tavsiya qiladi",
+"셰익스피어와 같은 111만 자 분량의 한국어 리뷰로 토크나이저를 학습했습니다. 사전 크기를 512개부터 16,384개까지 바꿔 가며 같은 문장이 어떻게 잘리는지 쟀습니다. 사전 크기별 측정은 시간이 오래 걸려, 같은 BPE 방식을 빠르게 구현한 7단계의 rustbpe로 했습니다. minbpe로 사전 1,024개를 만든 결과(토큰당 1.22자)는 rustbpe(1.20자)와 거의 같았습니다.": "Shekspir matniga o‘xshash 1 110 000 belgilik koreyscha sharhlar bilan tokenizator o‘rgatildi. Lugʻat hajmi 512 dan 16 384 gacha o‘zgartirilib, bir xil jumla qanday bo‘linishi o‘lchandi. Har bir hajm uchun o‘lchov uzoq davom etgani sababli, 7-bosqichdagi tez amalga oshirilgan rustbpe ishlatildi. minbpe bilan 1 024 ta lugʻat tuzilganda (token boshiga 1,22 belgi) natija rustbpe (1,20 belgi) bilan deyarli bir xil chiqdi.",
+"<b class=\"t\">이 단계의 한계</b><br>파이썬이라 느립니다. 18만 자에 6~10초, 111만 자에 사전 1,024개를 만들 때는 171초가 걸렸습니다. 실제 공정에는 더 빠른 언어로 짠 토크나이저를 씁니다(아래 대결). 또 조각을 만들었을 뿐, 조각을 읽고 이어 쓰는 모델은 아직 없습니다.": "<b class=\"t\">Bu bosqichning cheklovi</b><br>Python tilida yozilgan, shuning uchun sekin: 180 ming belgiga 6–10 soniya, 1 110 000 belgi bilan 1 024 lugʻat tuzish 171 soniya oldi. Haqiqiy jarayonda tezroq tilda yozilgan tokenizator ishlatiladi (pastdagi bellashuv). Bundan tashqari, bu faqat boʻlaklar yaratadi; boʻlaklarni oʻqib davom ettiradigan model hali yoʻq."
 }

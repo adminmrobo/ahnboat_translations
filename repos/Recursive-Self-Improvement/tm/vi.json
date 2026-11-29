@@ -2313,5 +2313,16 @@
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải xuống gói ZIP</button><span class=\"note zc\"></span></div>",
 "번 큰 봉우리(성능 0.9 이상)에 닿았습니다(시도 ": "lần chạm đỉnh lớn (hiệu năng từ 0.9 trở lên) (số lần thử ",
 "세대를 돌았습니다. σ가 ": "thế hệ. σ giảm còn ",
-"개면 흔들림이 커. 100개로 늘려도 결론이 같은지 봐.": "Với … mục thì độ dao động lớn. Hãy tăng lên 100 mục và xem kết luận có giữ nguyên không."
+"개면 흔들림이 커. 100개로 늘려도 결론이 같은지 봐.": "Với … mục thì độ dao động lớn. Hãy tăng lên 100 mục và xem kết luận có giữ nguyên không.",
+"로 줄었습니다(진짜 1.00). 공식 추세로는 분산이 처음의 ": "đã giảm xuống (thực tế là 1,00). Theo xu hướng công thức, phương sai còn ",
+"로 1 근처를 지킵니다. 바깥 데이터가 닻 역할을 합니다.": "và giữ gần mức 1. Dữ liệu bên ngoài đóng vai trò neo.",
+"번. 부작용이 있는 수정은 \"이럴 때만\" 조건을 달아 범위를 좁혀 받았습니다.": "lần. Với các chỉnh sửa có tác dụng phụ, đã thu hẹp phạm vi bằng điều kiện \"chỉ khi nào\".",
+"(으)로 크게 벌어졌어요.": "(đến mức chênh lệch lớn).",
+"Llama 2 70B, 3회 반복, AlpacaEval 2.0에서 Claude 2·Gemini Pro·GPT-4 0613 등을 앞섬": "Llama 2 70B, 3 lần lặp lại, vượt Claude 2, Gemini Pro và GPT-4 0613 trên AlpacaEval 2.0",
+"개는 아래에 있어요.</p></div></div>": "đang ở bên dưới.</p></div></div>",
+"개면 짝은 ": "thì số cặp là ",
+"개를 쌓으면 실제로 부딪히는 짝이 약 ": "thì số cặp thực sự xung đột khi xếp chồng lên đến khoảng ",
+"개가 함께 버려집니다.": "thì sẽ bị loại bỏ cùng lúc.",
+"개로는 효과 +": "thì hiệu quả +",
+"개면 흔들림 ±": "thì dao động ±"
 }

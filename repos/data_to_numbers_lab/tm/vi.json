@@ -5099,5 +5099,6 @@
 "분의 1).": "phần).",
 "%, 크기는 32비트의 ": "%, độ lớn của 32 bit là ",
 "% 크기입니다. 크기가 아니라 방향이 판정을 흔듭니다.": "% độ lớn. Không phải độ lớn mà chính hướng mới làm lệch phán định.",
-"변조는 그림에 원래 섞인 자연 잡음(0.15)의 ": "Việc biến đổi làm thay đổi ảnh gốc khoảng 0,15 "
+"변조는 그림에 원래 섞인 자연 잡음(0.15)의 ": "Sự biến đổi bằng 0,15 nhiễu tự nhiên vốn có trong ảnh ",
+"대시보드 ②의 토큰 번호(4821 등)와 픽셀 값은 지어낸 예입니다. 실제 모델의 토큰 번호와 다릅니다.": "Số token (như 4821) và giá trị điểm ảnh trên bảng điều khiển ② là ví dụ tự đặt, không phải số token thật của mô hình."
 }

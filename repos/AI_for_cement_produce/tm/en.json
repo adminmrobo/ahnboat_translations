@@ -4886,5 +4886,9 @@
 "줄 · 공부 ": "rows · study ",
 "점이에요. 주판봇 모델은 3월 4일 19:00 그림자 줄(실제 14.5점)을 51.6점으로 예측해 37점이나 빗나갔어요. 그림자 두 줄을 빼고 보면 ": "points. AbaBot's model predicted the March 4, 19:00 shadow row (actual 14.5 points) as 51.6 points, missing by 37 points. Without those two shadow rows, it is ",
 "점이에요.": "points.",
-"개는 아래에 있어요.</p></div></div>": "The dog is below.</p></div></div>"
+"개는 아래에 있어요.</p></div></div>": "The dog is below.</p></div></div>",
+"규격 42.5만 맞추면 톤당 7,200원(약 11%) 절감처럼 보이지만, 예측 42.8은 규격까지 여유가 0.3 MPa뿐이다. 모델 오차는 RMSE 2.3 MPa였다.": "Aiming for the 42.5 spec would save 7,200 won per ton (about 11%), but the prediction of 42.8 leaves only 0.3 MPa of margin above spec. The model error was RMSE 2.3 MPa.",
+"<code>train_rows[\"time\"].iloc[cut]</code> — 210번째 줄 = 3월 4일 08:15": "<code>train_rows[\"time\"].iloc[cut]</code> — line 210 = March 4, 08:15",
+"학습표 줄 이름표가 띄엄띄엄인데 이름표로 210번째를 찾아서": "The training table's row labels are irregular, so find the 210th row by its label",
+"첫 화면(`index.html`)은 흰 배경 위에 **15개 공장 부지**를 3 × 5(또는 4 × 4) 격자로 놓은 3D 지도입니다. 한 주에 공장 하나이고, 건물 모양은 [시멘트 공장 World](https://adminmrobo.github.io/smart_factory_world/cement/)의 3D 공장에서 가져왔습니다. 부지를 누르면 그 주차의 주제와 해설 페이지 링크가 뜹니다. 4 × 4 배치에서는 16번째 부지가 공장 정문(공장 World 전체 보기)입니다.": "The first screen (`index.html`) is a 3D map with a white background, placing **15 factory sites** in a 3 × 5 (or 4 × 4) grid. One factory per week, and the building models come from the 3D factory in the [Cement Factory World](https://adminmrobo.github.io/smart_factory_world/cement/). Tapping a site shows that week's topic and a link to its explanation page. In the 4 × 4 layout, the 16th site is the factory gate (view of the whole Factory World)."
 }

@@ -8891,5 +8891,10 @@
 "\"어제랑 오늘만 보면 충분해! 시차 열두 개는 시간 낭비야!\"": "\"Looking at just yesterday and today is enough! Twelve lags is a waste of time!\"",
 "열두 시차를 다 보면 독립인 계열에서도 우연히 '유의'가 나와(다중검정) 오판이 늘어서": "When you look at all twelve lags, 'significance' can appear by chance even in independent series (multiple testing), which increases false verdicts",
 "의존이 어느 시차에 있을지 모를 때는 열두 시차를 다 봐야 늦게 오는 메아리를 놓치지 않는다": "When you don't know at which lag the dependence sits, you must check all twelve lags so you don't miss the late-arriving echo",
-"의존이 1시차에만 있으면, 열두 번 검정하며 쌓이는 우연한 유의(다중검정)가 오히려 오판을 늘린다": "If the dependence sits only at lag 1, the chance significance piling up across twelve tests (multiple testing) actually increases false verdicts"
+"의존이 1시차에만 있으면, 열두 번 검정하며 쌓이는 우연한 유의(다중검정)가 오히려 오판을 늘린다": "If the dependence sits only at lag 1, the chance significance piling up across twelve tests (multiple testing) actually increases false verdicts",
+"과거 자료가 아니라 시장의 &#x27;예상&#x27;으로 출렁임을 잴 수 있을까?": "Can we measure fluctuations not from past data but from the market's \"expectations\"?",
+"두 방법의 &#x27;유의&#x27; 비율과 한 쌍의 예시": "\"Significance\" ratios for the two methods, and a pair of examples",
+"논문 표 5.1.1~5.1.9의 GARCH-M(1,1) 추정값으로 위험 프리미엄(α₂)과 변동성 지속계수(β₁+β₂)를 시장과 8개 산업, 네 기간에 걸쳐 본다. 추정이 실패해 GARCH(1,1)로 바꾼 칸과 짧은 &#x27;위기 이후&#x27; 표본의 문제를 실험으로 확인한다. 안상선(2012) 박사학위논문 해설 챕터 3-1.": "Using the GARCH-M(1,1) estimates in the paper's Tables 5.1.1–5.1.9, we examine the risk premium (α₂) and the volatility persistence coefficient (β₁+β₂) for the market and eight industries across four periods. We check by experiment the columns where estimation failed and was replaced with GARCH(1,1), along with the problems of the short \"post-crisis\" sample. Commentary, Chapter 3-1 of Ahn Sangsun (2012) doctoral dissertation.",
+"<a href=\"ch1/1-7_volatility-index.html\"><span class=\"pn\">1-7</span><span class=\"pt\"><b>변동성 지수</b><small>과거 자료가 아니라 시장의 &#x27;예상&#x27;으로 출렁임을 잴 수 있을까?</small></span></a>": "<a href=\"ch1/1-7_volatility-index.html\"><span class=\"pn\">1-7</span><span class=\"pt\"><b>Volatility Index</b><small>Can we measure fluctuations not from past data but from the market's \"expectations\"?</small></span></a>",
+"7.5162 → 약 7.03(JB 역산), 0.2300 → 0.0230 등 11건": "7.5162 → about 7.03 (back-calculated from JB), 0.2300 → 0.0230, and 11 cases in total"
 }

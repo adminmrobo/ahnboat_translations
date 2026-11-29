@@ -5108,5 +5108,8 @@
 "1~5장의 결정을 직접 내려 보는 실전 연습장. 접수 창구(숫자 예산), 검수대(옮겨진 그림), 보안실(잡음과 공격), 이삿짐 센터(모델 줄이기) 네 장면과 자동 판정 미션 열두 개.": "1〜5章の決定を自分で下してみる実践練習場。受付窓口(数値の予算)、検査台(移された図)、警備室(ノイズと攻撃)、引越しセンター(モデルの軽量化)の四つの場面と、自動判定のミッション十二個。",
 "네 개의 작업대, 미션 열두 개. 조건을 바꿔도 결론이 유지되는 선택을 직접 찾는 실전 연습장.": "四つの作業台、ミッション十二個。条件を変えても結論が変わらない選択を自分で探す実践練習場。",
 "1~5장에서 본 결정을 이번엔 내가 내린다 — 네 개의 작업대, 미션 열두 개.": "1〜5章で見た決定を、今度は自分で下す――四つの作業台、ミッション十二個。",
-"미션 열두 개? 감으로 찍어도 반은 맞겠지!": "ミッション十二個？勘で選んでも半分は当たるだろう！"
+"미션 열두 개? 감으로 찍어도 반은 맞겠지!": "ミッション十二個？勘で選んでも半分は当たるだろう！",
+"한 변을 1만 늘려도 숫자는 줄 하나만큼이 아니라 테두리 전체만큼 늘어. 제곱이니까.": "If you increase one side by 1 (10,000), the number of values grows by the whole border, not by one row. That's because it's squared.",
+"대시보드 ②의 토큰 번호(4821 등)와 픽셀 값은 지어낸 예입니다. 실제 모델의 토큰 번호와 다릅니다.": "The token numbers (such as 4821) and pixel values in dashboard ② are made-up examples. They do not match the token numbers of any actual model.",
+"3×3 창, 판 256개, 그림 14×14에서 보통 합성곱은 곱셈 약 1억 1,560만 번, 분리 합성곱은 약 1,330만 번입니다. 약 8.7배.": "With a 3×3 window, 256 channels, and a 14×14 feature map, a standard convolution takes about 115.6 million multiplications, while a separable convolution takes about 13.3 million. That's roughly 8.7 times fewer."
 }

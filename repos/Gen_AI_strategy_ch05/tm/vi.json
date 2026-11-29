@@ -1559,5 +1559,9 @@
 "명을 씁니다. 지금은 좌석이 아니라 들어오는 사람 수가 매출을 정합니다.</p>": "người. Hiện giờ không phải số ghế mà là số người đến quyết định doanh thu.</p>",
 "만원이에요. 둘 다 500만원을 빼고 계산했어요.": "vạn won. Cả hai đều đã trừ 5 triệu won ra rồi mới tính.",
 "개 · 관계 ": "mục · quan hệ ",
-"개 · ": "mục · "
+"개 · ": "mục · ",
+"<b>1,352만</b><span>카페 예시 월 매출(원, 예시값)<sup>[1]</sup></span>": "<b>13.520.000</b><span>Doanh thu hàng tháng mẫu của quán cà phê (won, giá trị ví dụ)<sup>[1]</sup></span>",
+"예시 매출: 6,500원 × 80명 × 26일 = 1,352만원 (교안과 같다).": "Doanh thu mẫu: 6.500 won × 80 khách × 26 ngày = 13.520.000 won (giống giáo trình).",
+"교안 표를 다시 더하니 평균 월 손익이 <span id=\"sayProfit\">약 151만원</span>이에요. 손익분기 손님은 하루 <span id=\"sayBE\">67명</span>이고요.": "Khi cộng lại các khoản trong bảng giáo trình, lãi/lỗ trung bình hàng tháng là <span id=\"sayProfit\">khoảng 1.510.000 won</span>. Số khách hòa vốn mỗi ngày là <span id=\"sayBE\">67</span> người.",
+"예시 월 매출 6,500원 × 80명 × 26일 ≈ 1,352만원": "Doanh thu hàng tháng mẫu 6.500 won × 80 khách × 26 ngày ≈ 13.520.000 won"
 }

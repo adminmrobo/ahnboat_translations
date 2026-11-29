@@ -2498,5 +2498,6 @@
 "개일 때 ": "when ",
 "층": "layers",
 "층, ": "layers, ",
-"걸음 갔어요. 같은 예산의 역전파는 손실 ": "steps. With the same budget, backpropagation gives a loss of "
+"걸음 갔어요. 같은 예산의 역전파는 손실 ": "steps in. The same budget with backpropagation would cost ",
+"을 써요.": "per step, and the knob is"
 }

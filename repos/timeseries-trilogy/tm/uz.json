@@ -5682,6 +5682,14 @@
 "<b>시계열 3부작 — ARIMA와 LSTM</b><span>챕터 3 · 숨은 상태, 고차원, 그리고 신경의 아이러니</span><span class=\"chip\">매출 기록 앵커</span><span class=\"chip\" title=\"이 시리즈의 ARIMA 실험은 차분(d)·이동평균(q) 없이 자기회귀 부분만 계산합니다\">실험 모형: AR(p) = ARIMA(p,0,0)</span>": "<b>Vaqt qatori uch qismi — ARIMA va LSTM</b><span>3‑bob · yashirin holat, yuqori o‘lchov va asab ironiyasi</span><span class=\"chip\">savdo yozuvi langari</span><span class=\"chip\" title=\"Bu seriyadagi ARIMA tajribasi differensiallash (d) va harakatlanuvchi o‘rtacha (q)siz faqat avtoregressiya qismini hisoblaydi\">Tajriba modeli: AR(p) = ARIMA(p,0,0)</span>",
 "<b>시계열 3부작 — ARIMA와 LSTM</b><span>챕터 3 · 숨은 상태, 고차원, 그리고 신경의 아이러니</span><span class=\"chip\">생물 앵커</span><span class=\"chip\" title=\"이 시리즈의 ARIMA 실험은 차분(d)·이동평균(q) 없이 자기회귀 부분만 계산합니다\">실험 모형: AR(p) = ARIMA(p,0,0)</span>": "<b>Vaqt qatori uch qismi — ARIMA va LSTM</b><span>3‑bob · yashirin holat, yuqori o‘lchov va asab ironiyasi</span><span class=\"chip\">biologiya langari</span><span class=\"chip\" title=\"Bu seriyadagi ARIMA tajribasi differensiallash (d) va harakatlanuvchi o‘rtacha (q)siz faqat avtoregressiya qismini hisoblaydi\">Tajriba modeli: AR(p) = ARIMA(p,0,0)</span>",
 "5천만 ÷ 14만쯤.": "5 million ÷ 140 ming atrofida.",
-"1-1 계수 막대의 “급등한 주·급락한 주” 창은 실제 매출 기록에 하루 1.6만 원씩 더하거나 뺀 가상 입력": "1-1 koeffitsient ustunlari diagrammasidagi “keskin o‘sgan va keskin tushgan hafta” oynasi haqiqiy savdo yozuvlariga har kuni 1,6 ming so‘mdan qo‘shilgan yoki ayirilgan sun’iy kirish ma’lumotlari",
-"차분 예시 매출 기록: 시드 77, 하루 0.12만 원씩 늘어나는 추세를 더한 200일": "Farq misoli savdo yozuvlari: urug‘ 77, har kuni 0,12 ming so‘mga oshadigan tendentsiya qo‘shilgan 200 kun"
+"1-1 계수 막대의 “급등한 주·급락한 주” 창은 실제 매출 기록에 하루 1.6만 원씩 더하거나 뺀 가상 입력": "1-1 koeffitsient ustunlarining “keskin ko‘tarilgan va keskin tushgan hafta” oynasi haqiqiy savdo yozuvlariga har kuni 1,6 ming so‘mdan qo‘shilgan yoki ayirilgan sun’iy kiritishlar",
+"차분 예시 매출 기록: 시드 77, 하루 0.12만 원씩 늘어나는 추세를 더한 200일": "Differensial namuna savdo yozuvlari: urug‘ 77, har kuni 0,12 ming so‘mga ortuvchi tendentsiya qo‘shilgan 200 kun",
+"<b>정답 B</b> — 정답이 될 수 있는 날은 15번째~200번째, 200−14 = 186개예요.": "<b>To‘g‘ri javob B</b> — to‘g‘ri javob bo‘lishi mumkin bo‘lgan kunlar 15-kundan 200-kungacha, 200 − 14 = 186 ta.",
+"<b>정답 B</b> — 15번째 날 = 2/2 + 14일 = 2/16.": "<b>To‘g‘ri javob B</b> — 15-kun = 2/2 + 14 kun = 2/16.",
+"정답이 될 수 있는 날은 15번째~200번째, 200−14 = 186개예요.": "To‘g‘ri javob bo‘lishi mumkin bo‘lgan kunlar 15-kundan 200-kungacha, 200 − 14 = 186 ta.",
+"15번째 날": "15-kun",
+"31번째 날": "31-kun",
+"마지막 샘플의 정답은 늘 200번째 날(8/20)이다.": "Oxirgi namunaning to‘g‘ri javobi doim 200-kun (8/20).",
+"15번째 날 = 2/2 + 14일 = 2/16.": "15-kun = 2/2 + 14 kun = 2/16.",
+"**[한국어](#ko) · [English](#en) · [中文](#zh) · [日本語](#ja) · [Oʻzbekcha](#uz) · [Русский](#ru) · [Tiếng Việt](#vi)**": "**[한국어](#ko) · [English](#en) · [中文](#zh) · [日本語](#ja) · [Oʻzbekcha](#uz) · [Русский](#ru) · [Tiếng Việt](#vi)**"
 }

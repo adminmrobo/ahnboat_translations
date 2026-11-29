@@ -173,5 +173,22 @@
  "readme": "",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/"
+ "siteUrl": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/",
+ "fill": {
+  "en": [
+   "5_model_animation.html"
+  ],
+  "zh": [
+   "5_model_animation.html"
+  ],
+  "ja": [
+   "5_model_animation.html"
+  ],
+  "ru": [
+   "5_model_animation.html"
+  ],
+  "uz": [
+   "5_model_animation.html"
+  ]
+ }
 }

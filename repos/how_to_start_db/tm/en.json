@@ -1393,8 +1393,8 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Search results\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbors\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download ZIP bundle</button><span class=\"note zc\"></span></div>",
-"데이터 실습 준비 · Windows 기준 · 2026년 11월 확인": "Data practice setup · Windows · verified November 2026",
-"<b>② 버전</b> — 이름 옆에 LTS라고 적힌 것을 고른다. 2026년 11월 현재 최신 LTS는 12.3이다.": "<b>② Version</b> — Pick the one marked LTS next to its name. As of November 2026, the latest LTS is 12.3.",
+"데이터 실습 준비 · Windows 기준 · 2026년 11월 확인": "Data practice setup · Windows · as of November 2026",
+"<b>② 버전</b> — 이름 옆에 LTS라고 적힌 것을 고른다. 2026년 11월 현재 최신 LTS는 12.3이다.": "<b>② Version</b> — Choose the one labeled LTS next to its name. As of November 2026, the latest LTS is 12.3.",
 "<b>버전</b> — 내려받기 화면의 Windows용 기본 설치 파일을 받는다. 2026년 11월 현재 3.40.0이다.": "<b>Version</b> — Download the default Windows installer from the download page. As of November 2026, it is 3.40.0.",
 "2026년 11월 현재 MariaDB의 최신 LTS는 12.3이다": "As of November 2026, the latest LTS of MariaDB is 12.3.",
 "2026년 11월 현재 Orange의 최신 버전은 3.40.0이다": "As of November 2026, the latest version of Orange is 3.40.0."

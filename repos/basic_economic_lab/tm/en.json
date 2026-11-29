@@ -6515,5 +6515,17 @@
 "천 석이에요.": "seats.",
 "천 원이에요. 이윤 최대는 ": "won. Maximum profit is at ",
 "천 원 근처예요.": "won, roughly.",
-"는 나가니, 가변비용을 넘는 매출로 고정비 일부를 메우는 편이 손실이 작아요.": "is paid out anyway, so earning revenue above variable cost to cover part of the fixed cost makes the loss smaller."
+"는 나가니, 가변비용을 넘는 매출로 고정비 일부를 메우는 편이 손실이 작아요.": "is still paid, so a sales level that covers variable costs and part of the fixed costs leaves a smaller loss.",
+"회) ": "times) ",
+"개) ": "units) ",
+"개)": "units)",
+"에서 ": "at ",
+"에서": "at",
+"희소성은 &quot;드물다&quot;가 아니라 &quot;원하는 것에 비해 모자라다&quot;이다. 희소하면 값을 치러야 하는 경제재가 된다.": "Scarcity does not mean \"rare\"; it means \"not enough relative to what we want.\" Something scarce becomes an economic good that has a price.",
+"<b>박사의 한 줄:</b> 모자라니 고르고, 고르면 포기하고, 포기한 것은 &quot;하나 더&quot;씩 비교해 정한다 — 이것이 경제학의 출발점입니다.": "<b>The Doctor's one-liner:</b> Resources are limited, so we choose; choosing means giving something up; and what we give up is compared one more unit at a time. That is where economics begins.",
+"&quot;~이다&quot;로 확인할 수 있으면 실증, &quot;~해야 한다&quot;처럼 가치판단이 들어가면 규범이다. 경제학자의 의견이 갈리는 것은 과학적 판단이 다르거나 가치관이 다르기 때문이다.": "If the claim can be checked with \"is\" statements, it is positive; if it includes value judgments such as \"should,\" it is normative. Economists disagree either because their scientific judgments differ or because their values differ.",
+"<b>박사의 한 줄:</b> 모형은 가정을 드러낸 단순한 지도예요. 지도를 볼 때는 늘 &quot;무엇을 빼고 그렸나&quot;를 함께 보세요.": "<b>The Doctor's one-liner:</b> A model is a simple map that shows its assumptions. When reading a map, always ask, \"What did it leave out?\"",
+"<b>박사의 한 줄:</b> 탄력성은 &quot;얼마나&quot;를 묻는 숫자예요. 1보다 큰가 작은가 하나로 가격 결정의 방향이 정해집니다.": "<b>The Doctor's one-liner:</b> Elasticity is a number that asks \"how much.\" Whether it is above or below 1 decides the direction of the price effect.",
+"<b>박사의 한 줄:</b> 정부가 가격에 손을 대면 &quot;실효가 있는가, 누가 실제로 부담하나, 몇 명이 혜택을 받나&quot;를 숫자로 확인하세요.": "<b>The Doctor's one-liner:</b> When the government touches prices, check with numbers: does it work, who actually pays, and how many people benefit?",
+"천만 원": "10M KRW"
 }

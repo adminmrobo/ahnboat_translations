@@ -2833,5 +2833,6 @@
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)",
 "<b>하루 얼굴</b> · 8×8칸 · 숫자 64개<br><span class=\"small muted\">설명용 모형 · 실제 데이터 아님. 0과 1만 쓴 점 얼굴</span>": "<b>ハルの顔</b> · 8×8マス · 数字64個<br><span class=\"small muted\">説明用モデル・実データではない。0と1だけで描いた点の顔</span>",
-"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — 2012年 ImageNet コンテスト優勝、学習層8層、パラメータ約6千万"
+"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — 2012年 ImageNet コンテスト優勝、学習層8層、パラメータ約6千万",
+"VGG — 3×3 필터로 16~19층, VGG-16 파라미터 약 1억 3,800만": "VGG — 3×3 filters, 16–19 layers; VGG-16 has about 138 million parameters."
 }

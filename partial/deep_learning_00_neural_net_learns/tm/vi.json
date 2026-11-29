@@ -2804,5 +2804,7 @@
 "동네 지도에 선을 긋고 \\\"이 집은 A동\\\"이라고만 말하기. 경계 바로 옆 집도 똑같이 A동입니다.": "Kẻ một đường trên bản đồ khu phố rồi chỉ nói \\\"nhà này thuộc phường A\\\". Nhà sát ngay ranh giới cũng vẫn là phường A như nhau.",
 "입력 공간을 구역으로 나눠 \\\"어느 구역인가\\\"만 답하는 모델. 퍼셉트론, SVM.": "Mô hình chia không gian đầu vào thành các vùng và chỉ trả lời \\\"đang ở vùng nào\\\". Perceptron, SVM.",
 "일기예보. \\\"비 올 확률 70%\\\"처럼 모르면 모른다고 말할 수 있습니다.": "Dự báo thời tiết. Như \\\"xác suất mưa 70%\\\", khi không biết thì có thể nói là không biết.",
-"데이터를 더 높은 차원으로 옮긴 것처럼 계산하는 방법. RBF 커널은 \\\"가까운 정도\\\"로 둥근 영역을 만듭니다.": "Cách tính như thể đã chuyển dữ liệu lên một chiều cao hơn. Kernel RBF tạo ra vùng tròn dựa trên \\\"mức độ gần nhau\\\"."
+"데이터를 더 높은 차원으로 옮긴 것처럼 계산하는 방법. RBF 커널은 \\\"가까운 정도\\\"로 둥근 영역을 만듭니다.": "Cách tính như thể đã chuyển dữ liệu lên một chiều cao hơn. Kernel RBF tạo ra vùng tròn dựa trên \\\"mức độ gần nhau\\\".",
+"학습 정확도가 시험보다 조금 높은 것은, 학습 메일의 우연한 배치에 경계가 맞춰졌기 때문입니다. 0.02~0.05 차이는 시드만 바꿔도 뒤집히므로 순위로 읽지 않습니다.": "Độ chính xác khi học hơi cao hơn bài kiểm tra là vì ranh giới đã khớp với cách xếp ngẫu nhiên của thư học. Chênh lệch 0,02~0,05 có thể đảo ngược chỉ bằng cách đổi seed, nên đừng đọc đó là xếp hạng.",
+"결과는 기준선과 시드 흔들림과 함께 읽습니다. 흔한 오해: 한 번 돌린 0.02 차이가 우열이다.": "Kết quả phải được đọc cùng với đường cơ sở và độ dao động theo seed. Hiểu lầm thường gặp: chênh lệch 0,02 chạy một lần đã được coi là hơn kém."
 }

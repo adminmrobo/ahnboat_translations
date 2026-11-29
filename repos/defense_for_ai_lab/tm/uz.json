@@ -1859,5 +1859,6 @@
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.uz.html)": "[Ko‘rish](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.uz.html)",
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)": "[Ko‘rish](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)": "[Ko‘rish](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)",
-"사례 1 · \"패치를 무시해라\"고 시켜도 AI는 틀렸다 <span class=\"tag\">저자 연구실 초기 실험, 2026년 11월</span>": "1-misol · AI'ga \"yamalarni e'tiborsiz qoldir\" deyilsa ham xato qildi <span class=\"tag\">Muallif laboratoriyasidagi dastlabki tajriba, 2026-yil noyabr</span>"
+"사례 1 · \"패치를 무시해라\"고 시켜도 AI는 틀렸다 <span class=\"tag\">저자 연구실 초기 실험, 2026년 11월</span>": "1-misol · AI'ga \"yamoqni e'tiborsiz qoldir\" deyilsa ham xato qildi <span class=\"tag\">Muallifning laboratoriya tajribasi, 2026-yil noyabr</span>",
+"<b>이 단계의 한계:</b> 출처 신뢰도 값(0.25, 1.5 등)은 교육용 가정값입니다. 실제 AI의 행동은 모델·버전·질문 표현에 따라 달라지므로 모델마다 실험으로 확인해야 합니다.": "<b>Bu bosqichning cheklovi:</b> manba ishonchliligi qiymatlari (0,25, 1,5 va hokazo) o‘quv maqsadidagi taxminlardir. Haqiqiy AI xatti-harakati model, versiya va savol shakliga qarab o‘zgaradi, shuning uchun har bir model tajriba orqali alohida tekshirilishi kerak."
 }

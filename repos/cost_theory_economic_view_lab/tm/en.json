@@ -3195,5 +3195,8 @@
 "<code>cost.groupby(&#x27;기능&#x27;)[&#x27;금액&#x27;].sum()</code>": "<code>cost.groupby(&#x27;Function&#x27;)[&#x27;Amount&#x27;].sum()</code>",
 "<code>cost.groupby(&#x27;행태&#x27;)[&#x27;금액&#x27;].sum()</code>": "<code>cost.groupby(&#x27;Behavior&#x27;)[&#x27;Amount&#x27;].sum()</code>",
 "<b>30초 복습 — 현재가치</b><br>1년 뒤의 1억 원은 오늘의 1억 원보다 가치가 작아요. 이자율이 10%면 오늘 약 0.909억 원을 은행에 넣으면 1년 뒤 1억 원이 되니까, 1년 뒤 1억 원의 오늘 가치는 1 ÷ 1.1 ≈ 0.909억 원이에요.": "<b>30-second review — present value</b><br>100 million won one year from now is worth less than 100 million won today. At a 10% interest rate, putting about 90.9 million won in the bank today yields 100 million won in one year, so today's value of 100 million won received one year from now is 1 ÷ 1.1 ≈ 90.9 million won.",
-"만 원": "10,000 won"
+"만 원": "10,000 won",
+"AI 답변: 가장 많이 판 주(1,500잔, 18.9만 원)와 가장 적게 판 주(900잔, 13.6만 원)로 계산하면 단위당 변동비는 약 0.0088만 원, 고정비는 약 5.65만 원입니다. 이 값은 정확한 비용 구조입니다.": "AI answer: Using the week with the most cups sold (1,500 cups, 189,000 won) and the week with the fewest (900 cups, 136,000 won), the variable cost per cup is about 0.0088 (10,000 won units) and fixed cost about 5.65 (10,000 won units). These values reflect the actual cost structure.",
+"<b>4,000원</b><span>200번째 잔의 한계비용 MC</span>": "<b>4,000 won</b><span>Marginal cost MC of the 200th cup</span>",
+"조장 대결 — 200번째 잔의 한계비용은 평균총비용보다 클까?": "Team lead showdown: will the marginal cost of the 200th cup be greater than the average total cost?"
 }

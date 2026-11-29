@@ -3371,5 +3371,6 @@
 "n을 1부터 1,000,000까지 올려 보세요. 막대가 초록 점선을 넘나요?": "Raise n from 1 to 1,000,000. Does the bar cross the green dashed line?",
 "로피탈의 『무한소 해석』(1696).": "L'Hôpital's \"Analyse des infiniment petits\" (1696).",
 "2에서 0.1, 0.01, 0.001만큼 떨어진 곳에 넣으면 3.9, 3.99, 3.999와 4.1, 4.01, 4.001.": "Plugging in points 0.1, 0.01, and 0.001 away from 2 gives 3.9, 3.99, 3.999 and 4.1, 4.01, 4.001.",
-"2026년 11월 28일 토요일": "Saturday, November 28, 2026"
+"2026년 11월 28일 토요일": "Saturday, November 28, 2026",
+"matharium 「L&#x27;Hôpital&#x27;s Rule」 인포그래픽 (사용자 제공)": "matharium 'L'Hôpital's Rule' infographic (provided by user)"
 }

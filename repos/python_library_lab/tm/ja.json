@@ -2550,5 +2550,7 @@
 "{\"name\": \"모아\"}": "{\"name\": \"モア\"}",
 "{'name': '모아'}": "{'name': 'モア'}",
 "from bs4 import BeautifulSoup\nhtml = '<ul><li>커피 3000</li><li>라떼 4500</li></ul>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint(len(soup.find_all('li')))": "from bs4 import BeautifulSoup\nhtml = '<ul><li>コーヒー 3000</li><li>ラテ 4500</li></ul>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint(len(soup.find_all('li')))",
-"<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"이름이나 하는 일로 찾기 (예: 엑셀, PDF, 예약)\" aria-label=\"도감 검색\" style=\"max-width:420px\">": "<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"名前や用途で検索（例：Excel、PDF、予約）\" aria-label=\"図鑑検索\" style=\"max-width:420px\">"
+"<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"이름이나 하는 일로 찾기 (예: 엑셀, PDF, 예약)\" aria-label=\"도감 검색\" style=\"max-width:420px\">": "<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"名前や用途で検索（例：Excel、PDF、予約）\" aria-label=\"図鑑検索\" style=\"max-width:420px\">",
+"항목이 세 개면 if문도 괜찮아요. 서른 개가 되면 규칙을 표처럼 한곳에 적어 두는 Pydantic이 덜 틀려요.": "項目が三つならif文でも十分です。三十個になったら、ルールを表のように一か所に書いておけるPydanticのほうがミスが減ります。",
+"한 번이면 엑셀이 빨라요. 같은 일을 매일 백 번 하면 코드가 이깁니다.": "一回だけならExcelのほうが速いです。同じ作業を毎日百回やるなら、コードの勝ちです。"
 }

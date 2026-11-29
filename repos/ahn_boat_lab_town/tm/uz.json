@@ -1208,5 +1208,8 @@
 "`#머신러닝 #회귀`처럼 띄어쓰기로 구분 (# 없이 써도 붙여 줍니다)": "`#mashinaviy_o'rganish #regressiya` kabi bo'shliq bilan ajrating (# siz yozsangiz ham ulab beriladi)",
 "예: `카테고리_en`, `제목_en`, `내용소개_en`, `해시태그_en`, `비고_en`, `제목_ja` …": "Masalan: `kategoriya_en`, `sarlavha_en`, `tavsif_en`, `teglar_en`, `izoh_en`, `sarlavha_ja` …",
 "1,536개": "1,536 ta",
-"<div class=\"say\"><img src=\"{0}\" alt=\"조수 하루\"><p>{1}</p></div>\n   <h2>{2} · {3}</h2><div class=\"co\">실험대 좌표 <b>(x {4}, y {5}, z {6})</b></div>\n   {7}": "<div class=\"say\"><img src=\"{0}\" alt=\"Yordamchi Haru\"><p>{1}</p></div>\n   <h2>{2} · {3}</h2><div class=\"co\">Tajriba stoli koordinatalari <b>(x {4}, y {5}, z {6})</b></div>\n   {7}"
+"<div class=\"say\"><img src=\"{0}\" alt=\"조수 하루\"><p>{1}</p></div>\n   <h2>{2} · {3}</h2><div class=\"co\">실험대 좌표 <b>(x {4}, y {5}, z {6})</b></div>\n   {7}": "<div class=\"say\"><img src=\"{0}\" alt=\"Yordamchi Haru\"><p>{1}</p></div>\n   <h2>{2} · {3}</h2><div class=\"co\">Tajriba stoli koordinatalari <b>(x {4}, y {5}, z {6})</b></div>\n   {7}",
+"11월": "Noyabr",
+"12월": "Dekabr",
+"서버실의 랙 10개는 CSV의 **카테고리 순서대로** 이름이 붙고, 같은 카테고리의 줄이 그 랙의 내용물이 됩니다. 카테고리가 10개보다 적으면 남는 랙은 \"빈 랙\"으로, 11번째부터는 표시되지 않습니다.": "Serverxonadagi 10 ta racka CSVdagi **kategoriya tartibida** nom beriladi, bir xil kategoriyadagi qatorlar o'sha rack tarkibiga kiradi. Agar kategoriyalar 10 tadan kam bo'lsa, ortib qolgan racklar \"bo'sh rack\" deb ataladi; 11-chidan boshlab esa ko'rsatilmaydi."
 }

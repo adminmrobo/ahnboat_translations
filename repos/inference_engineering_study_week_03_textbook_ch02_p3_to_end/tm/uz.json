@@ -1869,5 +1869,7 @@
 "책의 수치(30–50단계, 순전파 100, 128×128, 989 TFLOPS, 3.35 TB/s, 295, 62, 8K–32K, 80–90%, 3–5배, 10–100배)는 원문 그대로 옮겼습니다. 이 페이지는 2026-11-06에 만들었습니다. 각 주차 페이지는 따로 읽도록 만든 독립된 편입니다.": "Kitobdagi raqamlar (30–50 qadam, oldinga o‘tish 100, 128×128, 989 TFLOPS, 3,35 TB/s, 295, 62, 8K–32K, 80–90%, 3–5 marta, 10–100 marta) asl holicha tarjima qilindi. Bu sahifa 2026-11-06 da tayyorlangan. Har bir hafta sahifasi alohida o‘qilishi uchun mustaqil qilingan.",
 "직전 w개 토큰만 봐서 O(N²)을 O(Nw)로. w는 흔히 8K–32K.": "Faqat oldingi w ta tokenga qaraladi: O(N²) → O(Nw). w odatda 8K–32K.",
 "직전 w개 토큰만 보므로 O(N²)이 O(Nw)가 됩니다. w는 흔히 8K–32K입니다.": "Faqat oldingi w ta tokenga qaraladi, shuning uchun O(N²) O(Nw) bo‘ladi. w odatda 8K–32K.",
-"슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Sirg‘aluvchi oyna (8K–32K), chiziqli attention, Mamba"
+"슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Sirg‘aluvchi oyna (8K–32K), chiziqli attention, Mamba",
+"⑥ 디코드·프리필·이미지 행렬곱의 크기(d = 4096, 3072 등)와 그 산술 강도": "⑥ Dekod, prefill va tasvir matritsa koʻpaytmalarining oʻlchamlari (d = 4096, 3072 va hokazo) hamda ularning arifmetik intensivligi",
+"해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Sinab koʻrish mumkin boʻlgan voqealar: VRAM yetishmasligi (OOM) · deadlock · issiqlik chegarasi (83°C, takt −15%) · 3 soatdan oshsa portlaydigan yordamchining sabr-toqati · davolash (FlashAttention, FP8, kam qadamlar) · 10 xil GPU solishtiruvi · jasorat rejimi (\"ajoyib!\" 360p → 4K)"
 }

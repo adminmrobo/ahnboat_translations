@@ -6624,5 +6624,6 @@
 "번</b>, 주판봇은 <b>": "times</b>, and AbaBot was <b>",
 "번</b>이었어요. 특히 6·7번째 문장(N:M 주문)에서 회원 표에 넣었던 주문 칸을 새 테이블로 옮겨야 했어요.": "times</b>. In particular, at the 6th and 7th sentences (N:M orders), the order column stored in the member table had to be moved into a new table.",
 "번</b> → ": "times</b> → ",
-"가 “": "is \""
+"가 “": "is \"",
+"새 책 B103 등록 (대여 없음)": "Register new book B103 (no loan)"
 }

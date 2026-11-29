@@ -1859,5 +1859,6 @@
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ja.html)": "[すぐ見る](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ja.html)",
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.uz.html)": "[すぐ見る](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.uz.html)",
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)": "[すぐ見る](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)",
-"[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)": "[すぐ見る](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)"
+"[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)": "[すぐ見る](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)",
+"<b>이 단계의 한계:</b> 출처 신뢰도 값(0.25, 1.5 등)은 교육용 가정값입니다. 실제 AI의 행동은 모델·버전·질문 표현에 따라 달라지므로 모델마다 실험으로 확인해야 합니다.": "<b>この段階の限界：</b>情報源の信頼度の値（0.25、1.5 など）は教育用の仮定値です。実際のAIの振る舞いはモデル・バージョン・質問の言い回しによって変わるため、モデルごとに実験で確かめる必要があります。"
 }

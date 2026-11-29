@@ -1419,5 +1419,6 @@
 "ICLR2027에 제출된 43K편의 논문 중 올만점(4)을 받은 ONLY": "ICLR2027ga topshirilgan 43K maqoladan faqat 3 tasi barcha hakamlardan eng yuqori bahoni (4) olgan",
 "ICLR2027에 제출된 43K편의 논문 중 올만점(4)을 받은 ONLY 3편 (사용자 제공 게시글)": "ICLR2027ga topshirilgan 43K maqoladan faqat 3 tasi barcha hakamlardan eng yuqori bahoni (4) olgan (foydalanuvchi bergan post)",
 "43K편 중 전원 4점(만점) 3편, 논문 3편 목록과 OpenReview 링크": "43K maqoladan barcha hakamlardan 4 ball (eng yuqori) olgan 3 ta maqola, maqolalar ro'yxati va OpenReview havolalari",
-"모델 크기. 70억(B) · 7천만(M) 개의 조절 손잡이(파라미터)": "Model hajmi. 7 mlrd (B) · 70 mln (M) boshqaruv tugmasi (parametr)"
+"모델 크기. 70억(B) · 7천만(M) 개의 조절 손잡이(파라미터)": "Model hajmi. 7 mlrd (B) · 70 mln (M) boshqaruv tugmasi (parametr)",
+"모델 안의 조절 손잡이(숫자). 70M은 7천만 개, 7B는 70억 개. 많을수록 큰 모델이다.": "Model ichidagi sozlash tugmasi (raqam). 70M — 70 million (7 mln), 7B — 7 milliard. Kattaroq — kattaroq model."
 }

@@ -6621,5 +6621,6 @@
 "SELECT o.주문번호, m.이름, p.상품명 FROM 주문 o JOIN 회원 m ON o.회원아이디 = m.회원아이디 JOIN 상품 p ON o.상품번호 = p.상품번호 ORDER BY o.주문번호;": "SELECT o.buyurtma_raqami, m.ism, p.mahsulot_nomi FROM buyurtma o JOIN aʼzo m ON o.aʼzo_id = m.aʼzo_id JOIN mahsulot p ON o.mahsulot_raqami = p.mahsulot_raqami ORDER BY o.buyurtma_raqami;",
 "SELECT 상품명, 단가 FROM 상품 WHERE 단가 > (SELECT AVG(단가) FROM 상품);": "SELECT mahsulot_nomi, narx FROM mahsulot WHERE narx > (SELECT AVG(narx) FROM mahsulot);",
 "SELECT COUNT(*) FROM 주문 WHERE 주문일자 >= '2022-02-01';": "SELECT COUNT(*) FROM buyurtma WHERE buyurtma_sanasi >= '2022-02-01';",
-"SELECT m.이름, SUM(o.수량 * p.단가) AS 금액 FROM 주문 o JOIN 회원 m ON o.회원아이디 = m.회원아이디 JOIN 상품 p ON o.상품번호 = p.상품번호 GROUP BY m.이름 ORDER BY 금액 DESC LIMIT 1;": "SELECT m.ism, SUM(o.miqdor * p.narx) AS summa FROM buyurtma o JOIN aʼzo m ON o.aʼzo_id = m.aʼzo_id JOIN mahsulot p ON o.mahsulot_raqami = p.mahsulot_raqami GROUP BY m.ism ORDER BY summa DESC LIMIT 1;"
+"SELECT m.이름, SUM(o.수량 * p.단가) AS 금액 FROM 주문 o JOIN 회원 m ON o.회원아이디 = m.회원아이디 JOIN 상품 p ON o.상품번호 = p.상품번호 GROUP BY m.이름 ORDER BY 금액 DESC LIMIT 1;": "SELECT m.ism, SUM(o.miqdor * p.narx) AS summa FROM buyurtma o JOIN aʼzo m ON o.aʼzo_id = m.aʼzo_id JOIN mahsulot p ON o.mahsulot_raqami = p.mahsulot_raqami GROUP BY m.ism ORDER BY summa DESC LIMIT 1;",
+"새 책 B103 등록 (대여 없음)": "Yangi kitob B103 ro‘yxatga olinadi (ijara yo‘q)"
 }

@@ -2280,5 +2280,6 @@
 "더하기 &amp; 정규화": "qoʻshish &amp; normallashtirish",
 "점)": "nuqta)",
 "<b>모아의 보고</b> · 처음 값(zₜ = 0.7, 옛 0.8, 후보 0.2)에서 새 메모는 0.62예요. 메모 크기 128에서 부품은 LSTM 131,584개, GRU 98,688개(75%). 메모를 256으로 두 배 하면 GRU 부품은 295,680개로 약 3배가 돼요.": "<b>Moa hisoboti</b> · Dastlabki qiymatlarda (zₜ = 0,7, eski 0,8, nomzod 0,2) yangi xotira 0,62 bo'ladi. Xotira hajmi 128 bo'lganda LSTM 131 584 ta, GRU 98 688 ta (75%) qism ishlatadi. Xotirani 256 ga ikki baravar oshirsak, GRU qismlari 295 680 taga, taxminan 3 baravarga ko'payadi.",
-"진짜 밀도 = 0.399, 가짜 밀도 = 0.054 (평균에서 2만큼 떨어진 종 모양 높이)": "Haqiqiy zichlik = 0.399, soxta zichlik = 0.054 (o'rtachadan 2 birlik uzoqlikdagi qo'ng'iroqsimon egri balandligi)"
+"진짜 밀도 = 0.399, 가짜 밀도 = 0.054 (평균에서 2만큼 떨어진 종 모양 높이)": "Haqiqiy zichlik = 0.399, soxta zichlik = 0.054 (o'rtachadan 2 birlik uzoqlikdagi qo'ng'iroqsimon egri balandligi)",
+"</b> → 12번째 ": "</b> → 12-chi "
 }

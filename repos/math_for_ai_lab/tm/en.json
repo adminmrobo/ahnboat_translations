@@ -2772,5 +2772,7 @@
 "<span class=\"lv\">미션 2 · 함정 관찰</span>평균 ÷ 3만큼만 상담원을 두고, 전화를 다 받을 확률이 85%도 안 되는 것을 확인해 보세요.": "<span class=\"lv\">Mission 2 · Spot the trap</span>Staff only ÷ 3 agents, then check that the probability of answering every call is under 85%.",
 "만 원": "10,000 won",
 "하루 손실(만 원)": "Daily loss (10,000 won)",
-"시간당 비용(만 원)": "Cost per hour (10,000 won)"
+"시간당 비용(만 원)": "Cost per hour (10,000 won)",
+"<b>쉽게 말하면</b> — &quot;사과 2개와 배 3개가 7천 원, 사과 1개는 배 1개보다 천 원 비싸다&quot;에서 값을 맞히는 문제를 표(행렬)로 풀면 Ax = b입니다.": "<b>In simple terms</b> — Solving \"2 apples and 3 pears cost 7,000 won, and 1 apple costs 1,000 won more than 1 pear\" as a table (matrix) gives Ax = b.",
+"14 등고선": "14 Contour lines"
 }

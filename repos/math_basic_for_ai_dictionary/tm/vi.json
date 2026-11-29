@@ -4895,5 +4895,12 @@
 "개": "mục",
 "장) — 식을 떠올려 보세요.": "thẻ) — hãy thử nhớ lại công thức.",
 "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 항목이 비어 있음": "vị trí nguyên gốc (trang, số hình) của mục — mục loc trong provenance.csv đang trống",
-"개는 아래에 있어요.</p></div></div>": "mục nằm bên dưới.</p></div></div>"
+"개는 아래에 있어요.</p></div></div>": "mục nằm bên dưới.</p></div></div>",
+"상황: 쇼핑몰 고객 다섯 명의 이번 달 구매액이 1, 2, 2, 3, 100만 원입니다. \\\"우리 고객은 보통 얼마를 쓰나요?\\\"": "Tình huống: Số tiền mua hàng tháng này của năm khách hàng ở một trung tâm thương mại là 1, 2, 2, 3, 100 (mười nghìn won). \\\"Khách hàng của chúng ta thường chi bao nhiêu?\\\"",
+"<b>헷갈리기 쉬운 점</b> 원자료 표의 값(키 1.2, 몸무게 3.4 등)은 실제 단위가 아니라 축소한 예시 숫자입니다.": "<b>Điều dễ nhầm lẫn</b> Các giá trị trong bảng dữ liệu gốc (chiều cao 1.2, cân nặng 3.4, v.v.) không phải đơn vị thực tế mà là số ví dụ đã được thu gọn.",
+"원자료 6번 상자의 학생 데이터(키 1.2, 몸무게 3.4 등)는 실제 단위가 아닌 축소 예시라는 설명을 덧붙였습니다.": "Đã thêm chú thích rằng dữ liệu học sinh trong hộp dữ liệu gốc số 6 (chiều cao 1.2, cân nặng 3.4, v.v.) là ví dụ thu gọn, không phải đơn vị thực tế.",
+"너는 고등학생에게 확률을 가르치는 파이썬 선생님이야. 구글 코랩에서 실행되는 코드를 만들어 줘.\n주제: 확률 기초(고전적 확률, 여사건, 덧셈 법칙, 곱셈 법칙, 조건부 확률)를 시뮬레이션으로 확인하기\n요구 사항:\n1. 표본공간 S = {1,...,6}과 사건 A = {1,2,3}, B = {2,4,6}을 파이썬 set으로 만들고 P(A), P(B), P(A∩B), P(A∪B)를 분수(fractions.Fraction)로 계산해 줘.\n2. numpy로 주사위를 10번, 100번, 1000번, 100000번 던져(seed 고정) 짝수 비율이 0.5에 가까워지는 것을 표로 보여 주고, 던진 횟수에 따른 비율 변화를 선 그래프로 그려 줘(영어 라벨).\n3. 동전 두 번 던지기를 10만 번 시뮬레이션해서 &quot;두 번 다 앞면&quot;(1/4)과 &quot;적어도 한 번 앞면&quot;(3/4)을 확인해 줘.\n4. 카드 52장을 리스트로 만들고 P(킹 | 그림 카드) = 1/3을 직접 세어서 확인해 줘.\n5. 모든 줄에 한국어 주석.": "Bạn là giáo viên Python dạy xác suất cho học sinh cấp ba. Hãy viết mã chạy trên Google Colab.\nChủ đề: Kiểm chứng bằng mô phỏng các kiến thức cơ bản về xác suất (xác suất cổ điển, biến cố bù, quy tắc cộng, quy tắc nhân, xác suất có điều kiện).\nYêu cầu:\n1. Tạo không gian mẫu S = {1,...,6} và các biến cố A = {1,2,3}, B = {2,4,6} bằng set của Python, rồi tính P(A), P(B), P(A∩B), P(A∪B) dưới dạng phân số (fractions.Fraction).\n2. Dùng numpy gieo xúc xắc 10, 100, 1000, 100000 lần (cố định seed), hiển thị bảng cho thấy tỉ lệ số chẵn tiến gần 0.5, và vẽ biểu đồ đường thể hiện sự thay đổi tỉ lệ theo số lần gieo (nhãn tiếng Anh).\n3. Mô phỏng 100000 lần gieo hai đồng xu để kiểm chứng \"cả hai lần đều mặt sấp\" (1/4) và \"ít nhất một lần mặt sấp\" (3/4).\n4. Tạo danh sách gồm 52 lá bài và đếm trực tiếp để kiểm chứng P(K | lá hình) = 1/3.\n5. Mọi dòng mã đều có chú thích bằng tiếng Hàn.",
+"Q1(25번째 백분위수) = 2": "Q1 (phân vị thứ 25) = 2",
+"Q2(중앙값) = 6, Q3(75번째 백분위수) = 10": "Q2 (trung vị) = 6, Q3 (phân vị thứ 75) = 10",
+"평균 21.6만 원! 보통 고객은 21.6만 원!": "Trung bình 21.6 (mười nghìn won)! Khách hàng thông thường chi 21.6 (mười nghìn won)!"
 }

@@ -3236,6 +3236,6 @@
 "이(가) 켜져 있어 사고가 나지 않았습니다. 가장 먼저 막은 자리: ": "is on, so no accident happened. The first place it blocked: ",
 "는 승수·맞대결이 같고 엘로는 세는 순서에 따라 뒤집히니 공동 2위다. ": "ties AbaBot on wins and head-to-head, and rates second on Elo depending on the counting order. ",
 "와 ": "and ",
-"숫자로 한 번 해 보기: 배송일 2025-03-10 + 보증 2년 = 2027-03-10. 오늘(2026-11-27)에서 그날까지는 11월 3일 + 12월 31일 + 1월 31일 + 2월 28일 + 3월 10일 = <b>103일</b>. 계산 도구는 이 값을 늘 똑같이 돌려줍니다.": "Let's work it out with numbers: delivery date 2025-03-10 + a 2-year warranty = 2027-03-10. From today (2026-11-27) to that date: 3 days left in November + 31 in December + 31 in January + 28 in February + 10 in March = <b>103 days</b>. The calculator always returns this same value.",
+"숫자로 한 번 해 보기: 배송일 2025-03-10 + 보증 2년 = 2027-03-10. 오늘(2026-11-27)에서 그날까지는 11월 3일 + 12월 31일 + 1월 31일 + 2월 28일 + 3월 10일 = <b>103일</b>. 계산 도구는 이 값을 늘 똑같이 돌려줍니다.": "Try the numbers: delivery date 2025-03-10 + 2-year warranty = 2027-03-10. From today (2026-11-27) to that date: 3 days in November + 31 days in December + 31 days in January + 28 days in February + 10 days in March = <b>103 days</b>. The calculator returns this same value every time.",
 "11월 28일에서 30일 사이에 도착할 예정입니다. [C5]": "Expected to arrive between November 28 and 30. [C5]"
 }
