@@ -1,0 +1,15 @@
+lang,bundle,units,src_chars,tokens,tool_calls,model,runner,date,input_tokens,output_tokens,cache_write_tokens,cache_read_tokens
+en,en_001,300,9195,27713,1,claude-haiku-5-5,api-batch,2026-11-29,17279,8801,1633,0
+zh,zh_001,300,9195,27919,1,claude-haiku-5-5,api-batch,2026-11-29,17280,9011,1628,0
+ja,ja_001,300,9195,28636,1,claude-haiku-5-5,api-batch,2026-11-29,17297,9669,1670,0
+ru,ru_001,300,9195,29450,1,claude-haiku-5-5,api-batch,2026-11-29,17298,10462,1690,0
+uz,uz_001,300,9195,30851,1,claude-haiku-5-5,api-batch,2026-11-29,17324,11765,1762,0
+vi,vi_001,300,9195,30233,1,claude-haiku-5-5,api-batch,2026-11-29,17321,11178,1734,0
+en,en_r001,1,678,2745,1,claude-haiku-5-5,api-batch,2026-11-29,653,459,0,1633
+en,en_001,1,678,2754,1,claude-haiku-5-5,api-batch,2026-11-29,653,468,0,1633
+zh,zh_r001,1,37,1813,1,claude-haiku-5-5,api-batch,2026-11-29,136,49,0,1628
+zh,zh_001,1,37,1803,1,claude-haiku-5-5,api-batch,2026-11-29,136,39,0,1628
+ja,ja_r001,1,678,2810,1,claude-haiku-5-5,api-batch,2026-11-29,673,467,0,1670
+ja,ja_001,1,678,2807,1,claude-haiku-5-5,api-batch,2026-11-29,673,464,0,1670
+ru,ru_r001,2,715,2939,1,claude-haiku-5-5,api-batch,2026-11-29,714,535,0,1690
+ru,ru_001,2,715,2936,1,claude-haiku-5-5,api-batch,2026-11-29,714,532,0,1690
