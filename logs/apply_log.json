@@ -1,0 +1,380 @@
+{
+ "AI_Model_Review": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 10, \"touched\": 60, \"missing\": 104}"
+  },
+  "files": 61,
+  "at": "2026-11-29T07:37:17"
+ },
+ "AI_Model_Review_Fruit_fly_special": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 5, \"touched\": 30, \"missing\": 34}"
+  },
+  "files": 35,
+  "at": "2026-11-29T07:37:24"
+ },
+ "AI_for_cement_produce": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 5,
+   "zh": 7,
+   "ja": 23,
+   "ru": 10,
+   "uz": 9,
+   "vi": 5,
+   "README": 5
+  },
+  "files": 72,
+  "at": "2026-11-29T07:37:37"
+ },
+ "AI_image_classification": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 5, \"touched\": 30, \"missing\": 33}"
+  },
+  "files": 35,
+  "at": "2026-11-29T07:37:43"
+ },
+ "Automate_prompt_lab": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 2,
+   "zh": 1,
+   "ja": 1,
+   "ru": 2,
+   "uz": 1,
+   "vi": 1,
+   "README": 2
+  },
+  "files": 14,
+  "at": "2026-11-29T07:37:43"
+ },
+ "CNN-neural-network-tutorial": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "files": 14,
+  "at": "2026-11-29T07:37:44"
+ },
+ "Data_visuialization_lecture_lab": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"suffix\", \"ref\": \"zh\", \"made\": 12, \"touched\": 24, \"missing\": 52}"
+  },
+  "files": 37,
+  "at": "2026-11-29T07:37:52"
+ },
+ "Distance-metrics-tutorial": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "files": 21,
+  "at": "2026-11-29T07:37:52"
+ },
+ "Dropout-neural-network-tutorial": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 1,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "files": 14,
+  "at": "2026-11-29T07:37:53"
+ },
+ "Fish_Market_Data_Machine_Learning": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 7, \"touched\": 37, \"missing\": 43}"
+  },
+  "files": 42,
+  "at": "2026-11-29T07:37:58"
+ },
+ "Gen_AI_Hannam_univ": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 11,
+   "zh": 18,
+   "ja": 17,
+   "ru": 6,
+   "uz": 4,
+   "vi": 19,
+   "README": 15
+  },
+  "files": 14,
+  "at": "2026-11-29T07:38:03"
+ },
+ "Gen_AI_strategy_ch05": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 6,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 4,
+   "vi": 6,
+   "README": 8
+  },
+  "files": 15,
+  "at": "2026-11-29T07:38:05"
+ },
+ "Gen_AI_strategy_ch06": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 1,
+   "zh": 0,
+   "ja": 0,
+   "ru": 3,
+   "uz": 0,
+   "vi": 2,
+   "README": 0
+  },
+  "files": 15,
+  "at": "2026-11-29T07:38:06"
+ },
+ "LLM_evaluation": {
+  "state": "조립만(dry)",
+  "missing": {},
+  "files": 2,
+  "at": "2026-11-29T07:38:07"
+ },
+ "LLM_summary_note": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 51,
+   "zh": 28,
+   "ja": 20,
+   "ru": 5,
+   "uz": 2,
+   "vi": 55,
+   "README": 1
+  },
+  "files": 16,
+  "at": "2026-11-29T07:38:10"
+ },
+ "LoRA-fine-tuning-tutorial": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "files": 14,
+  "at": "2026-11-29T07:38:10"
+ },
+ "ML_00_Algorithm-family-build_01": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 8, \"touched\": 48, \"missing\": 11}"
+  },
+  "files": 60,
+  "at": "2026-11-29T07:38:17"
+ },
+ "ML_00_Algorithm-family-build_02": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 7, \"touched\": 42, \"missing\": 11}"
+  },
+  "files": 54,
+  "at": "2026-11-29T07:38:23"
+ },
+ "ML_00_Algorithm-family-build_03": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 7, \"touched\": 42, \"missing\": 9}"
+  },
+  "files": 54,
+  "at": "2026-11-29T07:38:29"
+ },
+ "ML_model_hiring_committee": {
+  "state": "조립만(dry)",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 34, \"touched\": 204, \"missing\": 176}"
+  },
+  "files": 205,
+  "at": "2026-11-29T07:39:07"
+ },
+ "Recursive-Self-Improvement": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 26,
+   "zh": 1,
+   "ja": 1,
+   "ru": 2,
+   "uz": 2,
+   "vi": 12,
+   "README": 6
+  },
+  "files": 15,
+  "at": "2026-11-29T07:39:11"
+ },
+ "Regression_ridge_lasso": {
+  "state": "조립만(dry)",
+  "missing": {},
+  "files": 2,
+  "at": "2026-11-29T07:39:11"
+ },
+ "Reinforcement-Learning-lab_project_01": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 1,
+   "zh": 75,
+   "ja": 1,
+   "ru": 68,
+   "uz": 2,
+   "vi": 75,
+   "README": 0
+  },
+  "files": 71,
+  "at": "2026-11-29T07:39:21"
+ },
+ "Stochastic_labs": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 2,
+   "zh": 29,
+   "ja": 36,
+   "ru": 16,
+   "uz": 63,
+   "vi": 80,
+   "README": 0
+  },
+  "files": 137,
+  "at": "2026-11-29T07:39:27"
+ },
+ "Tokenization-BPE-tutorial": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 1,
+   "README": 1
+  },
+  "files": 14,
+  "at": "2026-11-29T07:39:28"
+ },
+ "adminmrobo-lhopital_lab": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 11,
+   "zh": 15,
+   "ja": 15,
+   "ru": 15,
+   "uz": 2,
+   "vi": 11,
+   "README": 0
+  },
+  "files": 130,
+  "at": "2026-11-29T07:39:32"
+ },
+ "adminmrobo-structure_first_drawing_lab": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 10,
+   "zh": 181,
+   "ja": 181,
+   "ru": 179,
+   "uz": 159,
+   "vi": 112,
+   "README": 0
+  },
+  "files": 63,
+  "at": "2026-11-29T07:39:35"
+ },
+ "agent_secret_leak_lab": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "files": 15,
+  "at": "2026-11-29T07:39:37"
+ },
+ "agentic_ai_crash_guide": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 1,
+   "zh": 93,
+   "ja": 93,
+   "ru": 93,
+   "uz": 1,
+   "vi": 1,
+   "README": 0
+  },
+  "files": 8,
+  "at": "2026-11-29T07:39:39"
+ },
+ "ahn_boat_lab_town": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 2,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 2,
+   "vi": 0,
+   "README": 8
+  },
+  "files": 15,
+  "at": "2026-11-29T07:39:40"
+ },
+ "ahnboat_lab_gallery": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "files": 8,
+  "at": "2026-11-29T07:39:41"
+ },
+ "ahnboat_server_room_guards": {
+  "state": "조립만(dry)",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "files": 8,
+  "at": "2026-11-29T07:39:43"
+ }
+}
