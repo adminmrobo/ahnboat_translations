@@ -1,95 +1,45 @@
 {
  "AI_Model_Review": {
   "state": "올림",
-  "commit": "5c2ee2e",
+  "commit": "af679e6",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 10, \"touched\": 60, \"missing\": 104}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 10, \"touched\": 0, \"missing\": 62}"
   },
-  "at": "2026-11-29T07:49:07"
+  "at": "2026-11-29T09:48:27"
  },
  "AI_Model_Review_Fruit_fly_special": {
   "state": "올림",
-  "commit": "cd8ed14",
+  "commit": "9caa21d",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 5, \"touched\": 30, \"missing\": 34}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 5, \"touched\": 0, \"missing\": 22}"
   },
-  "at": "2026-11-29T07:49:15"
+  "at": "2026-11-29T09:48:35"
  },
  "AI_for_cement_produce": {
   "state": "올림",
-  "commit": "258c272",
+  "commit": "96cd385",
   "missing": {
-   "en": 5,
-   "zh": 7,
-   "ja": 23,
-   "ru": 10,
-   "uz": 9,
-   "vi": 5,
-   "README": 5
+   "en": 2,
+   "zh": 5,
+   "ja": 19,
+   "ru": 5,
+   "uz": 5,
+   "vi": 3,
+   "README": 6
   },
-  "at": "2026-11-29T07:49:28"
+  "at": "2026-11-29T09:48:52"
  },
  "AI_image_classification": {
   "state": "올림",
-  "commit": "67f7823",
+  "commit": "2353652",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 5, \"touched\": 30, \"missing\": 33}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 5, \"touched\": 0, \"missing\": 30}"
   },
-  "at": "2026-11-29T07:49:37"
+  "at": "2026-11-29T09:49:00"
  },
  "Automate_prompt_lab": {
   "state": "올림",
-  "commit": "ee39614",
-  "missing": {
-   "en": 2,
-   "zh": 1,
-   "ja": 1,
-   "ru": 2,
-   "uz": 1,
-   "vi": 1,
-   "README": 2
-  },
-  "at": "2026-11-29T07:49:39"
- },
- "CNN-neural-network-tutorial": {
-  "state": "올림",
-  "commit": "c0a7721",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:49:41"
- },
- "Data_visuialization_lecture_lab": {
-  "state": "올림",
-  "commit": "361745d",
-  "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"suffix\", \"ref\": \"zh\", \"made\": 12, \"touched\": 24, \"missing\": 52}"
-  },
-  "at": "2026-11-29T07:49:52"
- },
- "Distance-metrics-tutorial": {
-  "state": "올림",
-  "commit": "b58ddda",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:49:54"
- },
- "Dropout-neural-network-tutorial": {
-  "state": "올림",
-  "commit": "459f100",
+  "commit": "6b492d0",
   "missing": {
    "en": 1,
    "zh": 0,
@@ -97,21 +47,71 @@
    "ru": 0,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T07:49:56"
+  "at": "2026-11-29T09:49:01"
+ },
+ "CNN-neural-network-tutorial": {
+  "state": "올림",
+  "commit": "5281a57",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:49:04"
+ },
+ "Data_visuialization_lecture_lab": {
+  "state": "올림",
+  "commit": "5d5f409",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"suffix\", \"ref\": \"zh\", \"made\": 60, \"touched\": 0, \"missing\": 150}"
+  },
+  "at": "2026-11-29T09:49:31"
+ },
+ "Distance-metrics-tutorial": {
+  "state": "올림",
+  "commit": "c878981",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:49:34"
+ },
+ "Dropout-neural-network-tutorial": {
+  "state": "올림",
+  "commit": "9dbf3ec",
+  "missing": {
+   "en": 1,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:49:37"
  },
  "Fish_Market_Data_Machine_Learning": {
   "state": "올림",
-  "commit": "ffdf572",
+  "commit": "4882b73",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 7, \"touched\": 37, \"missing\": 43}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 12, \"touched\": 0, \"missing\": 12378}"
   },
-  "at": "2026-11-29T07:50:04"
+  "at": "2026-11-29T09:49:52"
  },
  "Gen_AI_Hannam_univ": {
   "state": "올림",
-  "commit": "2f4985e",
+  "commit": "58c6557",
   "missing": {
    "en": 11,
    "zh": 18,
@@ -119,61 +119,60 @@
    "ru": 6,
    "uz": 4,
    "vi": 19,
-   "README": 15
+   "README": 39
   },
-  "at": "2026-11-29T07:50:11"
+  "at": "2026-11-29T09:50:00"
  },
  "Gen_AI_strategy_ch05": {
   "state": "올림",
-  "commit": "e262866",
+  "commit": "3db3772",
   "missing": {
-   "en": 6,
+   "en": 3,
    "zh": 0,
    "ja": 0,
    "ru": 0,
    "uz": 4,
-   "vi": 6,
-   "README": 8
+   "vi": 3,
+   "README": 24
   },
-  "at": "2026-11-29T07:50:13"
+  "at": "2026-11-29T09:50:03"
  },
  "Gen_AI_strategy_ch06": {
   "state": "올림",
-  "commit": "1993ae4",
+  "commit": "a6d686d",
   "missing": {
-   "en": 1,
+   "en": 0,
    "zh": 0,
    "ja": 0,
-   "ru": 3,
+   "ru": 2,
    "uz": 0,
-   "vi": 2,
-   "README": 0
+   "vi": 0,
+   "README": 6
   },
-  "at": "2026-11-29T07:50:16"
+  "at": "2026-11-29T09:50:08"
  },
  "LLM_evaluation": {
-  "state": "올림",
-  "commit": "8b35157",
+  "state": "바뀐 것 없음",
   "missing": {},
-  "at": "2026-11-29T07:50:17"
+  "at": "2026-11-29T09:50:08"
  },
  "LLM_summary_note": {
   "state": "올림",
-  "commit": "c4f6a15",
+  "commit": "5f11f44",
   "missing": {
-   "en": 51,
+   "en": 50,
    "zh": 28,
    "ja": 20,
-   "ru": 5,
+   "ru": 4,
    "uz": 2,
-   "vi": 55,
-   "README": 1
+   "vi": 41,
+   "README": 7
   },
-  "at": "2026-11-29T07:50:22"
+  "at": "2026-11-29T09:50:15"
  },
  "LoRA-fine-tuning-tutorial": {
   "state": "올림",
-  "commit": "653b7e1",
+  "commit": "d0ca0ac",
   "missing": {
    "en": 0,
    "zh": 0,
@@ -181,93 +180,92 @@
    "ru": 0,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T07:50:24"
+  "at": "2026-11-29T09:50:17"
  },
  "ML_00_Algorithm-family-build_01": {
   "state": "올림",
-  "commit": "60745cb",
+  "commit": "c3c069e",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 8, \"touched\": 48, \"missing\": 11}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 8, \"touched\": 0, \"missing\": 3}"
   },
-  "at": "2026-11-29T07:50:34"
+  "at": "2026-11-29T09:50:28"
  },
  "ML_00_Algorithm-family-build_02": {
   "state": "올림",
-  "commit": "30544df",
+  "commit": "f8fe17f",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 7, \"touched\": 42, \"missing\": 11}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 7, \"touched\": 0, \"missing\": 6}"
   },
-  "at": "2026-11-29T07:50:44"
+  "at": "2026-11-29T09:50:37"
  },
  "ML_00_Algorithm-family-build_03": {
   "state": "올림",
-  "commit": "df9fc0d",
+  "commit": "67d93ce",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 7, \"touched\": 42, \"missing\": 9}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 7, \"touched\": 0, \"missing\": 2}"
   },
-  "at": "2026-11-29T07:50:53"
+  "at": "2026-11-29T09:50:47"
  },
  "ML_model_hiring_committee": {
   "state": "올림",
-  "commit": "8778ba1",
+  "commit": "b439697",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 34, \"touched\": 204, \"missing\": 176}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 34, \"touched\": 0, \"missing\": 118}"
   },
-  "at": "2026-11-29T07:51:40"
+  "at": "2026-11-29T09:51:36"
  },
  "Recursive-Self-Improvement": {
   "state": "올림",
-  "commit": "1ec904b",
+  "commit": "80e749c",
   "missing": {
-   "en": 26,
-   "zh": 1,
-   "ja": 1,
-   "ru": 2,
-   "uz": 2,
-   "vi": 12,
-   "README": 6
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 1,
+   "uz": 0,
+   "vi": 1,
+   "README": 12
   },
-  "at": "2026-11-29T07:51:45"
+  "at": "2026-11-29T09:51:46"
  },
  "Regression_ridge_lasso": {
-  "state": "올림",
-  "commit": "f4b74d0",
+  "state": "바뀐 것 없음",
   "missing": {},
-  "at": "2026-11-29T07:51:47"
+  "at": "2026-11-29T09:51:47"
  },
  "Reinforcement-Learning-lab_project_01": {
   "state": "올림",
-  "commit": "37a33d2",
+  "commit": "b409e27",
   "missing": {
    "en": 1,
    "zh": 75,
    "ja": 1,
    "ru": 68,
    "uz": 2,
-   "vi": 75,
-   "README": 0
+   "vi": 13,
+   "README": 6
   },
-  "at": "2026-11-29T07:51:58"
+  "at": "2026-11-29T09:52:09"
  },
  "Stochastic_labs": {
   "state": "올림",
-  "commit": "a747d62",
+  "commit": "736b26e",
   "missing": {
    "en": 2,
-   "zh": 29,
-   "ja": 36,
-   "ru": 16,
+   "zh": 15,
+   "ja": 22,
+   "ru": 2,
    "uz": 63,
-   "vi": 80,
-   "README": 0
+   "vi": 2,
+   "README": 6
   },
-  "at": "2026-11-29T07:52:07"
+  "at": "2026-11-29T09:52:20"
  },
  "Tokenization-BPE-tutorial": {
   "state": "올림",
-  "commit": "e13b3de",
+  "commit": "f564fa5",
   "missing": {
    "en": 0,
    "zh": 0,
@@ -275,425 +273,13 @@
    "ru": 0,
    "uz": 0,
    "vi": 1,
-   "README": 1
+   "README": 7
   },
-  "at": "2026-11-29T07:52:09"
+  "at": "2026-11-29T09:52:23"
  },
  "adminmrobo-lhopital_lab": {
   "state": "올림",
-  "commit": "096e3e0",
-  "missing": {
-   "en": 11,
-   "zh": 15,
-   "ja": 15,
-   "ru": 15,
-   "uz": 2,
-   "vi": 11,
-   "README": 0
-  },
-  "at": "2026-11-29T07:52:16"
- },
- "adminmrobo-structure_first_drawing_lab": {
-  "state": "올림",
-  "commit": "226a560",
-  "missing": {
-   "en": 10,
-   "zh": 181,
-   "ja": 181,
-   "ru": 179,
-   "uz": 159,
-   "vi": 112,
-   "README": 0
-  },
-  "at": "2026-11-29T07:52:20"
- },
- "agent_secret_leak_lab": {
-  "state": "올림",
-  "commit": "5a563d1",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:52:24"
- },
- "agentic_ai_crash_guide": {
-  "state": "올림",
-  "commit": "08bd89f",
-  "missing": {
-   "en": 1,
-   "zh": 93,
-   "ja": 93,
-   "ru": 93,
-   "uz": 1,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T07:52:27"
- },
- "ahn_boat_lab_town": {
-  "state": "올림",
-  "commit": "763890c",
-  "missing": {
-   "en": 2,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 2,
-   "vi": 0,
-   "README": 8
-  },
-  "at": "2026-11-29T07:52:29"
- },
- "ahnboat_lab_gallery": {
-  "state": "올림",
-  "commit": "141e8f4",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:52:31"
- },
- "ahnboat_server_room_guards": {
-  "state": "올림",
-  "commit": "0d076d2",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:52:33"
- },
- "ai-nlp-data-analysis": {
-  "state": "올림",
-  "commit": "f0d0bad",
-  "missing": {
-   "en": 353,
-   "zh": 46,
-   "ja": 68,
-   "ru": 96,
-   "uz": 48,
-   "vi": 138,
-   "README": 0
-  },
-  "at": "2026-11-29T07:54:08"
- },
- "ai_crime_lab": {
-  "state": "올림",
-  "commit": "52db903",
-  "missing": {
-   "en": 16,
-   "zh": 128,
-   "ja": 136,
-   "ru": 166,
-   "uz": 58,
-   "vi": 121,
-   "README": 0
-  },
-  "at": "2026-11-29T07:54:21"
- },
- "ai_cube_lab": {
-  "state": "올림",
-  "commit": "1fe0a18",
-  "missing": {
-   "en": 26,
-   "zh": 62,
-   "ja": 29,
-   "ru": 67,
-   "uz": 105,
-   "vi": 106,
-   "README": 11
-  },
-  "at": "2026-11-29T07:54:30"
- },
- "ai_game_lab": {
-  "state": "올림",
-  "commit": "af9cec5",
-  "missing": {
-   "en": 3,
-   "zh": 26,
-   "ja": 7,
-   "ru": 6,
-   "uz": 3,
-   "vi": 7,
-   "README": 12
-  },
-  "at": "2026-11-29T07:54:39"
- },
- "ai_in_3d": {
-  "state": "올림",
-  "commit": "406262c",
-  "missing": {
-   "en": 0,
-   "zh": 2,
-   "ja": 3,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:54:42"
- },
- "ai_rendering": {
-  "state": "올림",
-  "commit": "50401ee",
-  "missing": {},
-  "at": "2026-11-29T07:54:45"
- },
- "ai_text_read_ability": {
-  "state": "올림",
-  "commit": "0b696cb",
-  "missing": {},
-  "at": "2026-11-29T07:54:47"
- },
- "backprop_lab": {
-  "state": "올림",
-  "commit": "b91f798",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 1,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:54:49"
- },
- "basic_economic_lab": {
-  "state": "올림",
-  "commit": "5d7d41c",
-  "missing": {
-   "en": 151,
-   "zh": 67,
-   "ja": 70,
-   "ru": 78,
-   "uz": 76,
-   "vi": 76,
-   "README": 9
-  },
-  "at": "2026-11-29T07:56:37"
- },
- "bayesian-statistics-for-data-scientists": {
-  "state": "올림",
-  "commit": "3403b40",
-  "missing": {
-   "en": 211,
-   "zh": 55,
-   "ja": 60,
-   "ru": 78,
-   "uz": 13,
-   "vi": 26,
-   "README": 6
-  },
-  "at": "2026-11-29T07:57:54"
- },
- "blockchain_finance_ch01": {
-  "state": "올림",
-  "commit": "01962c2",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 2,
-   "ru": 6,
-   "uz": 0,
-   "vi": 0,
-   "README": 1
-  },
-  "at": "2026-11-29T07:57:57"
- },
- "blockchain_finance_ch02": {
-  "state": "올림",
-  "commit": "ec4c8b6",
-  "missing": {
-   "en": 13,
-   "zh": 0,
-   "ja": 0,
-   "ru": 23,
-   "uz": 1,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:58:03"
- },
- "blockchain_finance_ch03": {
-  "state": "올림",
-  "commit": "022fa25",
-  "missing": {
-   "en": 5,
-   "zh": 4,
-   "ja": 4,
-   "ru": 15,
-   "uz": 11,
-   "vi": 7,
-   "README": 0
-  },
-  "at": "2026-11-29T07:58:07"
- },
- "cashflow-lab": {
-  "state": "올림",
-  "commit": "acd4ec9",
-  "missing": {
-   "en": 33,
-   "zh": 27,
-   "ja": 26,
-   "ru": 59,
-   "uz": 57,
-   "vi": 31,
-   "README": 7
-  },
-  "at": "2026-11-29T07:58:09"
- },
- "catch_phishing": {
-  "state": "올림",
-  "commit": "0b62750",
-  "missing": {
-   "en": 4,
-   "zh": 32,
-   "ja": 32,
-   "ru": 37,
-   "uz": 3,
-   "vi": 3,
-   "README": 0
-  },
-  "at": "2026-11-29T07:58:16"
- },
- "cnn_face_game_lab": {
-  "state": "올림",
-  "commit": "f132b1f",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 3,
-   "ru": 4,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:58:21"
- },
- "cost_theory_economic_view_lab": {
-  "state": "올림",
-  "commit": "984dec1",
-  "missing": {
-   "en": 51,
-   "zh": 27,
-   "ja": 27,
-   "ru": 75,
-   "uz": 73,
-   "vi": 122,
-   "README": 1
-  },
-  "at": "2026-11-29T07:58:27"
- },
- "covariant_chase_lab": {
-  "state": "올림",
-  "commit": "92a047d",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T07:58:33"
- },
- "data_base_design": {
-  "state": "올림",
-  "commit": "9ea015c",
-  "missing": {
-   "en": 16,
-   "zh": 3,
-   "ja": 25,
-   "ru": 139,
-   "uz": 6,
-   "vi": 81,
-   "README": 0
-  },
-  "at": "2026-11-29T07:58:52"
- },
- "data_science_for_business": {
-  "state": "올림",
-  "commit": "fa9f6a4",
-  "missing": {
-   "en": 38,
-   "zh": 59,
-   "ja": 61,
-   "ru": 66,
-   "uz": 43,
-   "vi": 8,
-   "README": 0
-  },
-  "at": "2026-11-29T07:59:54"
- },
- "data_to_numbers_lab": {
-  "state": "올림",
-  "commit": "83d3803",
-  "missing": {
-   "en": 52,
-   "zh": 5,
-   "ja": 7,
-   "ru": 16,
-   "uz": 7,
-   "vi": 15,
-   "README": 0
-  },
-  "at": "2026-11-29T08:00:08"
- },
- "data_visualization_lab": {
-  "state": "올림",
-  "commit": "1101b22",
-  "missing": {
-   "en": 25,
-   "zh": 5,
-   "ja": 5,
-   "ru": 42,
-   "uz": 15,
-   "vi": 26,
-   "README": 0
-  },
-  "at": "2026-11-29T08:00:13"
- },
- "deep_learning_00_neural_net_learns": {
-  "state": "올림",
-  "commit": "4b31304",
-  "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 8, \"touched\": 48, \"missing\": 7}"
-  },
-  "at": "2026-11-29T08:00:21"
- },
- "deep_learning_model_design_lab_01": {
-  "state": "올림",
-  "commit": "adfd0ec",
-  "missing": {
-   "en": 2,
-   "zh": 2,
-   "ja": 5,
-   "ru": 5,
-   "uz": 3,
-   "vi": 2,
-   "README": 0
-  },
-  "at": "2026-11-29T08:00:25"
- },
- "defense_for_ai_lab": {
-  "state": "올림",
-  "commit": "a86c6e0",
+  "commit": "d88c913",
   "missing": {
    "en": 2,
    "zh": 2,
@@ -703,151 +289,561 @@
    "vi": 2,
    "README": 6
   },
-  "at": "2026-11-29T08:00:28"
+  "at": "2026-11-29T09:52:32"
+ },
+ "adminmrobo-structure_first_drawing_lab": {
+  "state": "올림",
+  "commit": "91b77c5",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:52:38"
+ },
+ "agent_secret_leak_lab": {
+  "state": "올림",
+  "commit": "d080714",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:52:44"
+ },
+ "agentic_ai_crash_guide": {
+  "state": "올림",
+  "commit": "ee96bf9",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:52:50"
+ },
+ "ahn_boat_lab_town": {
+  "state": "올림",
+  "commit": "c32c87e",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 8
+  },
+  "at": "2026-11-29T09:52:52"
+ },
+ "ahnboat_lab_gallery": {
+  "state": "올림",
+  "commit": "da200e1",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:52:54"
+ },
+ "ahnboat_server_room_guards": {
+  "state": "올림",
+  "commit": "98782b5",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:52:56"
+ },
+ "ai-nlp-data-analysis": {
+  "state": "올림",
+  "commit": "be6c956",
+  "missing": {
+   "en": 25,
+   "zh": 1,
+   "ja": 28,
+   "ru": 80,
+   "uz": 6,
+   "vi": 118,
+   "README": 6
+  },
+  "at": "2026-11-29T09:54:54"
+ },
+ "ai_crime_lab": {
+  "state": "올림",
+  "commit": "90f4b17",
+  "missing": {
+   "en": 6,
+   "zh": 4,
+   "ja": 4,
+   "ru": 37,
+   "uz": 22,
+   "vi": 26,
+   "README": 6
+  },
+  "at": "2026-11-29T09:55:13"
+ },
+ "ai_cube_lab": {
+  "state": "올림",
+  "commit": "0f3ffd7",
+  "missing": {
+   "en": 25,
+   "zh": 21,
+   "ja": 11,
+   "ru": 49,
+   "uz": 87,
+   "vi": 55,
+   "README": 47
+  },
+  "at": "2026-11-29T09:55:26"
+ },
+ "ai_game_lab": {
+  "state": "올림",
+  "commit": "a6a13b6",
+  "missing": {
+   "en": 3,
+   "zh": 25,
+   "ja": 5,
+   "ru": 4,
+   "uz": 3,
+   "vi": 7,
+   "README": 16
+  },
+  "at": "2026-11-29T09:55:37"
+ },
+ "ai_in_3d": {
+  "state": "올림",
+  "commit": "625b060",
+  "missing": {
+   "en": 0,
+   "zh": 2,
+   "ja": 3,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:55:39"
+ },
+ "ai_rendering": {
+  "state": "바뀐 것 없음",
+  "missing": {},
+  "at": "2026-11-29T09:55:42"
+ },
+ "ai_text_read_ability": {
+  "state": "바뀐 것 없음",
+  "missing": {},
+  "at": "2026-11-29T09:55:42"
+ },
+ "backprop_lab": {
+  "state": "올림",
+  "commit": "0a89a30",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T09:55:44"
+ },
+ "basic_economic_lab": {
+  "state": "올림",
+  "commit": "816a361",
+  "missing": {
+   "en": 72,
+   "zh": 59,
+   "ja": 60,
+   "ru": 67,
+   "uz": 68,
+   "vi": 70,
+   "README": 15
+  },
+  "at": "2026-11-29T09:58:18"
+ },
+ "bayesian-statistics-for-data-scientists": {
+  "state": "올림",
+  "commit": "888ac93",
+  "missing": {
+   "en": 31,
+   "zh": 1,
+   "ja": 17,
+   "ru": 10,
+   "uz": 4,
+   "vi": 3,
+   "README": 6
+  },
+  "at": "2026-11-29T09:59:56"
+ },
+ "blockchain_finance_ch01": {
+  "state": "올림",
+  "commit": "a2862c2",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 1,
+   "ru": 6,
+   "uz": 0,
+   "vi": 0,
+   "README": 7
+  },
+  "at": "2026-11-29T10:00:01"
+ },
+ "blockchain_finance_ch02": {
+  "state": "올림",
+  "commit": "2e384d0",
+  "missing": {
+   "en": 6,
+   "zh": 0,
+   "ja": 0,
+   "ru": 7,
+   "uz": 1,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:00:07"
+ },
+ "blockchain_finance_ch03": {
+  "state": "올림",
+  "commit": "5adef2d",
+  "missing": {
+   "en": 2,
+   "zh": 1,
+   "ja": 1,
+   "ru": 2,
+   "uz": 4,
+   "vi": 3,
+   "README": 6
+  },
+  "at": "2026-11-29T10:00:12"
+ },
+ "cashflow-lab": {
+  "state": "올림",
+  "commit": "821cf4c",
+  "missing": {
+   "en": 33,
+   "zh": 27,
+   "ja": 26,
+   "ru": 56,
+   "uz": 57,
+   "vi": 31,
+   "README": 12
+  },
+  "at": "2026-11-29T10:00:16"
+ },
+ "catch_phishing": {
+  "state": "올림",
+  "commit": "24e4acd",
+  "missing": {
+   "en": 3,
+   "zh": 32,
+   "ja": 32,
+   "ru": 32,
+   "uz": 3,
+   "vi": 3,
+   "README": 6
+  },
+  "at": "2026-11-29T10:00:28"
+ },
+ "cnn_face_game_lab": {
+  "state": "올림",
+  "commit": "aa2a26b",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 3,
+   "ru": 3,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:00:36"
+ },
+ "cost_theory_economic_view_lab": {
+  "state": "올림",
+  "commit": "4baff7f",
+  "missing": {
+   "en": 48,
+   "zh": 25,
+   "ja": 25,
+   "ru": 67,
+   "uz": 71,
+   "vi": 113,
+   "README": 7
+  },
+  "at": "2026-11-29T10:00:45"
+ },
+ "covariant_chase_lab": {
+  "state": "올림",
+  "commit": "e7b858a",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:00:54"
+ },
+ "data_base_design": {
+  "state": "올림",
+  "commit": "5197db2",
+  "missing": {
+   "en": 15,
+   "zh": 2,
+   "ja": 2,
+   "ru": 126,
+   "uz": 5,
+   "vi": 81,
+   "README": 6
+  },
+  "at": "2026-11-29T10:01:27"
+ },
+ "data_science_for_business": {
+  "state": "올림",
+  "commit": "eea1db4",
+  "missing": {
+   "en": 8,
+   "zh": 20,
+   "ja": 20,
+   "ru": 24,
+   "uz": 3,
+   "vi": 8,
+   "README": 6
+  },
+  "at": "2026-11-29T10:02:36"
+ },
+ "data_to_numbers_lab": {
+  "state": "올림",
+  "commit": "13ccbbd",
+  "missing": {
+   "en": 7,
+   "zh": 4,
+   "ja": 4,
+   "ru": 15,
+   "uz": 6,
+   "vi": 14,
+   "README": 6
+  },
+  "at": "2026-11-29T10:03:08"
+ },
+ "data_visualization_lab": {
+  "state": "올림",
+  "commit": "958abc4",
+  "missing": {
+   "en": 21,
+   "zh": 1,
+   "ja": 1,
+   "ru": 37,
+   "uz": 11,
+   "vi": 22,
+   "README": 6
+  },
+  "at": "2026-11-29T10:03:18"
+ },
+ "deep_learning_00_neural_net_learns": {
+  "state": "올림",
+  "commit": "e9a7ec3",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"folder\", \"ref\": \"ru\", \"made\": 8, \"touched\": 0, \"missing\": 5}"
+  },
+  "at": "2026-11-29T10:03:25"
+ },
+ "deep_learning_model_design_lab_01": {
+  "state": "올림",
+  "commit": "8cfd874",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 1,
+   "uz": 2,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:03:30"
+ },
+ "defense_for_ai_lab": {
+  "state": "올림",
+  "commit": "285009f",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 1,
+   "uz": 1,
+   "vi": 1,
+   "README": 11
+  },
+  "at": "2026-11-29T10:03:34"
  },
  "discrete_topology_lab": {
   "state": "올림",
-  "commit": "e1bc76a",
+  "commit": "4b6b38c",
   "missing": {
-   "en": 8,
-   "zh": 119,
-   "ja": 117,
-   "ru": 38,
-   "uz": 118,
-   "vi": 42,
-   "README": 0
+   "en": 5,
+   "zh": 65,
+   "ja": 86,
+   "ru": 7,
+   "uz": 87,
+   "vi": 41,
+   "README": 6
   },
-  "at": "2026-11-29T08:00:48"
+  "at": "2026-11-29T10:04:02"
  },
  "drawing_lab_01": {
   "state": "올림",
-  "commit": "41a2e51",
+  "commit": "bd22089",
   "missing": {
-   "en": 2,
-   "zh": 86,
-   "ja": 75,
-   "ru": 124,
-   "uz": 98,
-   "vi": 101,
-   "README": 0
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
   },
-  "at": "2026-11-29T08:00:53"
+  "at": "2026-11-29T10:04:09"
  },
  "drawing_lab_02": {
   "state": "올림",
-  "commit": "54b6a2b",
+  "commit": "24ab959",
   "missing": {
-   "en": 103,
-   "zh": 103,
-   "ja": 103,
-   "ru": 135,
-   "uz": 12,
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:00:59"
+  "at": "2026-11-29T10:04:16"
  },
  "drawing_lab_03": {
   "state": "올림",
-  "commit": "bfdc411",
+  "commit": "001fc14",
   "missing": {
-   "en": 3,
-   "zh": 76,
-   "ja": 71,
-   "ru": 54,
-   "uz": 38,
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:01:04"
+  "at": "2026-11-29T10:04:22"
  },
  "drawing_lab_04": {
   "state": "올림",
-  "commit": "d7ca68f",
+  "commit": "4c29d24",
   "missing": {
-   "en": 225,
-   "zh": 119,
-   "ja": 112,
-   "ru": 149,
-   "uz": 68,
-   "vi": 56,
-   "README": 6
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 12
   },
-  "at": "2026-11-29T08:01:11"
+  "at": "2026-11-29T10:04:30"
  },
  "drawing_lab_05": {
   "state": "올림",
-  "commit": "14b1deb",
+  "commit": "5b1b40e",
   "missing": {
-   "en": 205,
-   "zh": 176,
-   "ja": 172,
-   "ru": 174,
-   "uz": 103,
-   "vi": 6,
-   "README": 5
+   "en": 5,
+   "zh": 5,
+   "ja": 5,
+   "ru": 5,
+   "uz": 5,
+   "vi": 5,
+   "README": 11
   },
-  "at": "2026-11-29T08:01:18"
+  "at": "2026-11-29T10:04:40"
  },
  "drawing_lab_06": {
   "state": "올림",
-  "commit": "8bc0b00",
+  "commit": "91c384c",
   "missing": {
-   "en": 254,
-   "zh": 229,
-   "ja": 222,
-   "ru": 222,
-   "uz": 127,
-   "vi": 217,
-   "README": 0
+   "en": 3,
+   "zh": 3,
+   "ja": 3,
+   "ru": 3,
+   "uz": 3,
+   "vi": 3,
+   "README": 6
   },
-  "at": "2026-11-29T08:01:26"
+  "at": "2026-11-29T10:04:51"
  },
  "drawing_lab_fun": {
   "state": "올림",
-  "commit": "8ac5b9c",
+  "commit": "a64b2d8",
   "missing": {
-   "en": 13,
-   "zh": 12,
-   "ja": 14,
-   "ru": 13,
-   "uz": 13,
-   "vi": 13,
-   "README": 6
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 1,
+   "uz": 1,
+   "vi": 1,
+   "README": 12
   },
-  "at": "2026-11-29T08:01:31"
+  "at": "2026-11-29T10:04:58"
  },
  "drawing_lab_fun_02": {
   "state": "올림",
-  "commit": "265a935",
+  "commit": "6f1c0ca",
   "missing": {
-   "en": 128,
-   "zh": 179,
-   "ja": 220,
-   "ru": 221,
-   "uz": 147,
-   "vi": 24,
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
    "README": 6
   },
-  "at": "2026-11-29T08:01:37"
+  "at": "2026-11-29T10:05:06"
  },
  "fintech_data_analysis": {
   "state": "올림",
-  "commit": "9e57af1",
+  "commit": "699d60d",
   "missing": {
-   "en": 54,
-   "zh": 103,
-   "ja": 108,
-   "ru": 93,
-   "uz": 43,
-   "vi": 55,
-   "README": 0
+   "en": 22,
+   "zh": 24,
+   "ja": 45,
+   "ru": 18,
+   "uz": 18,
+   "vi": 5,
+   "README": 6
   },
-  "at": "2026-11-29T08:03:21"
+  "at": "2026-11-29T10:07:23"
  },
  "fish_market_learning_epoch_etc": {
   "state": "올림",
-  "commit": "6714145",
+  "commit": "77060f3",
   "missing": {
    "en": 2,
    "zh": 6,
@@ -855,27 +851,27 @@
    "ru": 6,
    "uz": 2,
    "vi": 2,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:03:29"
+  "at": "2026-11-29T10:07:35"
  },
  "fof-money-meridian-": {
   "state": "올림",
-  "commit": "4ee4334",
+  "commit": "b729bb5",
   "missing": {
-   "en": 23,
-   "zh": 24,
-   "ja": 14,
-   "ru": 62,
-   "uz": 15,
-   "vi": 37,
-   "README": 2
+   "en": 21,
+   "zh": 21,
+   "ja": 13,
+   "ru": 38,
+   "uz": 14,
+   "vi": 32,
+   "README": 8
   },
-  "at": "2026-11-29T08:03:37"
+  "at": "2026-11-29T10:07:51"
  },
  "fruitfly-lab-expressions": {
   "state": "올림",
-  "commit": "00cbea6",
+  "commit": "cf4fcf6",
   "missing": {
    "en": 0,
    "zh": 0,
@@ -883,55 +879,55 @@
    "ru": 0,
    "uz": 0,
    "vi": 0,
-   "README": 10
+   "README": 16
   },
-  "at": "2026-11-29T08:03:45"
+  "at": "2026-11-29T10:07:59"
  },
  "generative-ai-prompt-strategy": {
   "state": "올림",
-  "commit": "68da5b4",
+  "commit": "0b63146",
   "missing": {
-   "en": 3,
+   "en": 1,
    "zh": 0,
    "ja": 0,
    "ru": 0,
    "uz": 5,
    "vi": 4,
-   "README": 2
+   "README": 44
   },
-  "at": "2026-11-29T08:03:50"
+  "at": "2026-11-29T10:08:08"
  },
  "google-sheets-lab": {
   "state": "올림",
-  "commit": "c424539",
+  "commit": "fa3456d",
   "missing": {
-   "en": 22,
+   "en": 12,
    "zh": 12,
-   "ja": 22,
-   "ru": 33,
+   "ja": 12,
+   "ru": 13,
    "uz": 12,
    "vi": 13,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:04:07"
+  "at": "2026-11-29T10:08:41"
  },
  "graph_theory_lab": {
   "state": "올림",
-  "commit": "a8d5203",
+  "commit": "451c299",
   "missing": {
    "en": 1,
    "zh": 47,
    "ja": 47,
    "ru": 3,
-   "uz": 54,
+   "uz": 10,
    "vi": 3,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:04:13"
+  "at": "2026-11-29T10:08:49"
  },
  "haru_3d_classic_learning_model_01_lab": {
   "state": "올림",
-  "commit": "01b28cc",
+  "commit": "1e3fbe9",
   "missing": {
    "en": 0,
    "zh": 0,
@@ -939,13 +935,13 @@
    "ru": 0,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:04:16"
+  "at": "2026-11-29T10:08:52"
  },
  "haru_3d_classic_learning_model_02_lab": {
   "state": "올림",
-  "commit": "91c87d8",
+  "commit": "67fcea3",
   "missing": {
    "en": 0,
    "zh": 0,
@@ -953,13 +949,13 @@
    "ru": 0,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:04:18"
+  "at": "2026-11-29T10:08:54"
  },
  "haru_3d_fish_market_tuning_01_lab": {
   "state": "올림",
-  "commit": "2797a97",
+  "commit": "b0ce256",
   "missing": {
    "en": 1,
    "zh": 1,
@@ -967,13 +963,13 @@
    "ru": 1,
    "uz": 1,
    "vi": 1,
-   "README": 1
+   "README": 7
   },
-  "at": "2026-11-29T08:04:20"
+  "at": "2026-11-29T10:08:57"
  },
  "haru_3d_optimization_01": {
   "state": "올림",
-  "commit": "f29a615",
+  "commit": "4fbf208",
   "missing": {
    "en": 0,
    "zh": 0,
@@ -981,69 +977,69 @@
    "ru": 0,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:04:22"
+  "at": "2026-11-29T10:08:59"
  },
  "haru_3d_reinforcement_learning_01_lab": {
   "state": "올림",
-  "commit": "93492a3",
+  "commit": "1405b4e",
   "missing": {
-   "en": 3,
-   "zh": 3,
-   "ja": 3,
-   "ru": 3,
-   "uz": 3,
-   "vi": 3,
-   "README": 0
-  },
-  "at": "2026-11-29T08:04:24"
- },
- "haru_3d_unsupervised_learning_01_lab": {
-  "state": "올림",
-  "commit": "0e50e2d",
-  "missing": {
-   "en": 1,
+   "en": 0,
    "zh": 0,
    "ja": 0,
    "ru": 0,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:04:26"
+  "at": "2026-11-29T10:09:02"
+ },
+ "haru_3d_unsupervised_learning_01_lab": {
+  "state": "올림",
+  "commit": "23fe4fb",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:09:04"
  },
  "health_stats_lab": {
   "state": "올림",
-  "commit": "f22b52a",
+  "commit": "ad41c7f",
   "missing": {
-   "en": 2,
+   "en": 1,
    "zh": 1,
    "ja": 4,
    "ru": 1,
    "uz": 1,
    "vi": 1,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:04:29"
+  "at": "2026-11-29T10:09:11"
  },
  "hello_space_lab": {
   "state": "올림",
-  "commit": "f484beb",
+  "commit": "ea03e86",
   "missing": {
-   "en": 3,
-   "zh": 4,
-   "ja": 22,
-   "ru": 4,
-   "uz": 4,
-   "vi": 3,
-   "README": 0
+   "en": 2,
+   "zh": 2,
+   "ja": 21,
+   "ru": 3,
+   "uz": 2,
+   "vi": 2,
+   "README": 6
   },
-  "at": "2026-11-29T08:04:37"
+  "at": "2026-11-29T10:09:25"
  },
  "hilbert_space_lab": {
   "state": "올림",
-  "commit": "405a3fb",
+  "commit": "c0a45a3",
   "missing": {
    "en": 0,
    "zh": 4,
@@ -1051,27 +1047,27 @@
    "ru": 3,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:04:42"
+  "at": "2026-11-29T10:09:34"
  },
  "how_to_make_ai_model_factory_version": {
   "state": "올림",
-  "commit": "72a68be",
+  "commit": "71fb285",
   "missing": {
-   "en": 90,
+   "en": 5,
    "zh": 2,
    "ja": 1,
-   "ru": 64,
-   "uz": 3,
+   "ru": 2,
+   "uz": 1,
    "vi": 3,
-   "README": 2
+   "README": 8
   },
-  "at": "2026-11-29T08:05:11"
+  "at": "2026-11-29T10:10:14"
  },
  "how_to_start_db": {
   "state": "올림",
-  "commit": "1a66b46",
+  "commit": "b6ae369",
   "missing": {
    "en": 0,
    "zh": 0,
@@ -1079,27 +1075,27 @@
    "ru": 0,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:05:13"
+  "at": "2026-11-29T10:10:17"
  },
  "iclr2027_top3_lab_review": {
   "state": "올림",
-  "commit": "c8fecd7",
+  "commit": "22f7d09",
   "missing": {
    "en": 0,
    "zh": 0,
    "ja": 0,
    "ru": 1,
-   "uz": 2,
+   "uz": 1,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:05:16"
+  "at": "2026-11-29T10:10:22"
  },
  "industrial-accident-prediction": {
   "state": "올림",
-  "commit": "4f05843",
+  "commit": "9fa7a17",
   "missing": {
    "en": 0,
    "zh": 51,
@@ -1107,41 +1103,39 @@
    "ru": 53,
    "uz": 0,
    "vi": 0,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:05:23"
+  "at": "2026-11-29T10:10:36"
  },
  "inference_engineering_study": {
-  "state": "올림",
-  "commit": "8a90ee3",
+  "state": "바뀐 것 없음",
   "missing": {},
-  "at": "2026-11-29T08:05:27"
+  "at": "2026-11-29T10:10:38"
  },
  "inference_engineering_study_week_01_textbook_ch01": {
-  "state": "올림",
-  "commit": "a39d21d",
+  "state": "바뀐 것 없음",
   "missing": {},
-  "at": "2026-11-29T08:05:29"
+  "at": "2026-11-29T10:10:38"
  },
  "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide": {
   "state": "올림",
-  "commit": "1d56b25",
+  "commit": "d1f07c9",
   "missing": {
-   "en": 3,
+   "en": 1,
    "zh": 0,
    "ja": 0,
    "ru": 5,
    "uz": 4,
    "vi": 4,
-   "README": 0
+   "README": 6
   },
-  "at": "2026-11-29T08:05:39"
+  "at": "2026-11-29T10:10:59"
  },
  "inference_engineering_study_week_03_article_01": {
   "state": "올림",
-  "commit": "a07d8ef",
+  "commit": "27a9764",
   "missing": {
-   "en": 1,
+   "en": 0,
    "zh": 0,
    "ja": 0,
    "ru": 2,
@@ -1149,829 +1143,53 @@
    "vi": 0,
    "README": 6
   },
-  "at": "2026-11-29T08:05:42"
+  "at": "2026-11-29T10:11:02"
  },
  "inference_engineering_study_week_03_textbook_ch02_p3_to_end": {
   "state": "올림",
-  "commit": "4ddad9b",
+  "commit": "0486c09",
   "missing": {
-   "en": 6,
-   "zh": 3,
-   "ja": 3,
-   "ru": 10,
-   "uz": 6,
-   "vi": 5,
-   "README": 1
+   "en": 5,
+   "zh": 2,
+   "ja": 2,
+   "ru": 9,
+   "uz": 5,
+   "vi": 4,
+   "README": 6
   },
-  "at": "2026-11-29T08:05:45"
+  "at": "2026-11-29T10:11:07"
  },
  "insurtech__case_classification_model_01": {
   "state": "올림",
-  "commit": "ccf815e",
+  "commit": "cbe76a7",
   "missing": {
-   "en": 8,
-   "zh": 7,
-   "ja": 1,
-   "ru": 7,
-   "uz": 6,
+   "en": 6,
+   "zh": 0,
+   "ja": 0,
+   "ru": 6,
+   "uz": 0,
    "vi": 6,
-   "README": 9
+   "README": 12
   },
-  "at": "2026-11-29T08:05:50"
+  "at": "2026-11-29T10:11:14"
  },
  "insurtech__case_classification_model_02": {
   "state": "올림",
-  "commit": "b5c74c4",
+  "commit": "fd645d2",
   "missing": {
    "en": 0,
-   "zh": 1,
-   "ja": 1,
-   "ru": 7,
-   "uz": 2,
+   "zh": 0,
+   "ja": 0,
+   "ru": 6,
+   "uz": 1,
    "vi": 1,
-   "README": 3
+   "README": 7
   },
-  "at": "2026-11-29T08:05:54"
+  "at": "2026-11-29T10:11:20"
  },
  "insurtech__case_regreesion_model_01": {
   "state": "올림",
-  "commit": "b508fb8",
-  "missing": {
-   "en": 6,
-   "zh": 6,
-   "ja": 6,
-   "ru": 6,
-   "uz": 6,
-   "vi": 12,
-   "README": 3
-  },
-  "at": "2026-11-29T08:05:59"
- },
- "insurtech__case_regreesion_model_02": {
-  "state": "올림",
-  "commit": "ae48bbf",
-  "missing": {
-   "en": 4,
-   "zh": 4,
-   "ja": 5,
-   "ru": 4,
-   "uz": 4,
-   "vi": 9,
-   "README": 3
-  },
-  "at": "2026-11-29T08:06:04"
- },
- "karpathy_method_korean": {
-  "state": "올림",
-  "commit": "9a17fe6",
-  "missing": {
-   "en": 33,
-   "zh": 9,
-   "ja": 32,
-   "ru": 34,
-   "uz": 40,
-   "vi": 28,
-   "README": 2
-  },
-  "at": "2026-11-29T08:06:08"
- },
- "knn_svc_svm_lab": {
-  "state": "올림",
-  "commit": "0062458",
-  "missing": {
-   "en": 2,
-   "zh": 2,
-   "ja": 2,
-   "ru": 4,
-   "uz": 2,
-   "vi": 2,
-   "README": 0
-  },
-  "at": "2026-11-29T08:06:12"
- },
- "labor_economics": {
-  "state": "올림",
-  "commit": "26816e3",
-  "missing": {
-   "en": 187,
-   "zh": 62,
-   "ja": 48,
-   "ru": 64,
-   "uz": 49,
-   "vi": 42,
-   "README": 6
-  },
-  "at": "2026-11-29T08:07:33"
- },
- "lagrange_multiplier_lab": {
-  "state": "올림",
-  "commit": "7a5ad87",
-  "missing": {
-   "en": 3,
-   "zh": 20,
-   "ja": 3,
-   "ru": 4,
-   "uz": 5,
-   "vi": 5,
-   "README": 0
-  },
-  "at": "2026-11-29T08:07:36"
- },
- "lagrangian_hamiltonian_lab": {
-  "state": "올림",
-  "commit": "2015485",
-  "missing": {
-   "en": 3,
-   "zh": 72,
-   "ja": 72,
-   "ru": 74,
-   "uz": 2,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T08:07:39"
- },
- "learn-pandas-visually_korean": {
-  "state": "올림",
-  "commit": "7b9753a",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 2
-  },
-  "at": "2026-11-29T08:07:41"
- },
- "learn-python-by-doing_Korean": {
-  "state": "올림",
-  "commit": "a9165af",
-  "missing": {
-   "en": 9,
-   "zh": 3,
-   "ja": 5,
-   "ru": 16,
-   "uz": 8,
-   "vi": 12,
-   "README": 0
-  },
-  "at": "2026-11-29T08:07:52"
- },
- "likelihood_vs_probability": {
-  "state": "올림",
-  "commit": "2d38484",
-  "missing": {
-   "en": 1,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:07:57"
- },
- "llm_applied_lab": {
-  "state": "올림",
-  "commit": "771047a",
-  "missing": {
-   "en": 1,
-   "zh": 1,
-   "ja": 1,
-   "ru": 2,
-   "uz": 1,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T08:08:04"
- },
- "llm_memory_trilogy": {
-  "state": "올림",
-  "commit": "e730159",
-  "missing": {
-   "en": 65,
-   "zh": 3,
-   "ja": 3,
-   "ru": 65,
-   "uz": 69,
-   "vi": 34,
-   "README": 0
-  },
-  "at": "2026-11-29T08:08:22"
- },
- "machine_learning_in_3d": {
-  "state": "올림",
-  "commit": "c0571fa",
-  "missing": {
-   "en": 0,
-   "zh": 1,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 2,
-   "README": 0
-  },
-  "at": "2026-11-29T08:08:24"
- },
- "machine_learning_model_atlas": {
-  "state": "올림",
-  "commit": "7b7100b",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:08:26"
- },
- "math_basic_for_ai_dictionary": {
-  "state": "올림",
-  "commit": "0916477",
-  "missing": {
-   "en": 230,
-   "zh": 78,
-   "ja": 62,
-   "ru": 66,
-   "uz": 10,
-   "vi": 11,
-   "README": 0
-  },
-  "at": "2026-11-29T08:08:48"
- },
- "math_for_ai_lab": {
-  "state": "올림",
-  "commit": "024d9e7",
-  "missing": {
-   "en": 4,
-   "zh": 128,
-   "ja": 128,
-   "ru": 128,
-   "uz": 5,
-   "vi": 3,
-   "README": 0
-  },
-  "at": "2026-11-29T08:08:52"
- },
- "micro_economics": {
-  "state": "올림",
-  "commit": "cce98c0",
-  "missing": {
-   "en": 110,
-   "zh": 122,
-   "ja": 123,
-   "ru": 163,
-   "uz": 120,
-   "vi": 381,
-   "README": 0
-  },
-  "at": "2026-11-29T08:11:40"
- },
- "minkowski_space_lab": {
-  "state": "올림",
-  "commit": "31e4b6b",
-  "missing": {
-   "en": 0,
-   "zh": 5,
-   "ja": 5,
-   "ru": 1,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:11:45"
- },
- "motion_ai_series_01": {
-  "state": "올림",
-  "commit": "23568e0",
-  "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"suffix\", \"ref\": \"ru\", \"made\": 6, \"touched\": 36, \"missing\": 27}"
-  },
-  "at": "2026-11-29T08:12:04"
- },
- "moving_factory_dashboard": {
-  "state": "올림",
-  "commit": "c55757c",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:12:07"
- },
- "my_article_00_Korean_stockmarket_volatility_study": {
-  "state": "올림",
-  "commit": "41a24c8",
-  "missing": {
-   "en": 57,
-   "zh": 10,
-   "ja": 11,
-   "ru": 36,
-   "uz": 10,
-   "vi": 39,
-   "README": 6
-  },
-  "at": "2026-11-29T08:12:40"
- },
- "my_article_07_media_blockchain": {
-  "state": "올림",
-  "commit": "db73460",
-  "missing": {},
-  "at": "2026-11-29T08:12:44"
- },
- "my_article_08_poll_reweighting_lab": {
-  "state": "올림",
-  "commit": "f0f3ef4",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 4,
-   "uz": 4,
-   "vi": 4,
-   "README": 0
-  },
-  "at": "2026-11-29T08:12:48"
- },
- "nabla_field_lab": {
-  "state": "올림",
-  "commit": "8830a55",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:12:50"
- },
- "neural_network_atlas": {
-  "state": "올림",
-  "commit": "72dc008",
-  "missing": {},
-  "at": "2026-11-29T08:12:52"
- },
- "neural_see_lab": {
-  "state": "올림",
-  "commit": "3760f15",
-  "missing": {
-   "en": 1,
-   "zh": 5,
-   "ja": 5,
-   "ru": 5,
-   "uz": 1,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T08:12:55"
- },
- "neuralink_animal_brain_ai": {
-  "state": "올림",
-  "commit": "684fd32",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 2,
-   "ru": 17,
-   "uz": 14,
-   "vi": 17,
-   "README": 0
-  },
-  "at": "2026-11-29T08:12:59"
- },
- "neuron_reaction": {
-  "state": "올림",
-  "commit": "34e5c79",
-  "missing": {
-   "en": 3,
-   "zh": 2,
-   "ja": 6,
-   "ru": 2,
-   "uz": 2,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:05"
- },
- "nlp20_five_floor_map": {
-  "state": "올림",
-  "commit": "0f8e7a8",
-  "missing": {
-   "en": 1,
-   "zh": 1,
-   "ja": 1,
-   "ru": 1,
-   "uz": 1,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:08"
- },
- "numpy_basic_lab": {
-  "state": "올림",
-  "commit": "6962273",
-  "missing": {
-   "en": 1,
-   "zh": 0,
-   "ja": 1,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:11"
- },
- "one_day_deep_learning": {
-  "state": "올림",
-  "commit": "1abadfb",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:14"
- },
- "one_day_machine_learning": {
-  "state": "올림",
-  "commit": "34a4ec7",
-  "missing": {
-   "en": 0,
-   "zh": 9,
-   "ja": 0,
-   "ru": 9,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:17"
- },
- "ontology_kg_vfx": {
-  "state": "올림",
-  "commit": "ef32718",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:20"
- },
- "ontology_trend_report": {
-  "state": "올림",
-  "commit": "66c0f7a",
-  "missing": {
-   "en": 3,
-   "zh": 0,
-   "ja": 3,
-   "ru": 7,
-   "uz": 2,
-   "vi": 2,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:22"
- },
- "optimization_3d_map": {
-  "state": "올림",
-  "commit": "900388c",
-  "missing": {
-   "en": 25,
-   "zh": 33,
-   "ja": 34,
-   "ru": 35,
-   "uz": 4,
-   "vi": 26,
-   "README": 3
-  },
-  "at": "2026-11-29T08:13:32"
- },
- "optimization_test_lab": {
-  "state": "올림",
-  "commit": "d530c42",
-  "missing": {
-   "en": 2,
-   "zh": 15,
-   "ja": 6,
-   "ru": 16,
-   "uz": 2,
-   "vi": 2,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:35"
- },
- "pacing_problem_lab": {
-  "state": "올림",
-  "commit": "123f29b",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 2,
-   "uz": 0,
-   "vi": 0,
-   "README": 5
-  },
-  "at": "2026-11-29T08:13:40"
- },
- "probability_distribution_dictionary": {
-  "state": "올림",
-  "commit": "3cdacc3",
-  "missing": {
-   "en": 2,
-   "zh": 3,
-   "ja": 1,
-   "ru": 2,
-   "uz": 2,
-   "vi": 2,
-   "README": 0
-  },
-  "at": "2026-11-29T08:13:46"
- },
- "python-accounting-analytics": {
-  "state": "올림",
-  "commit": "2cffcfb",
-  "missing": {
-   "en": 30,
-   "zh": 10,
-   "ja": 9,
-   "ru": 106,
-   "uz": 99,
-   "vi": 142,
-   "README": 2
-  },
-  "at": "2026-11-29T08:14:23"
- },
- "python_library_lab": {
-  "state": "올림",
-  "commit": "d102972",
-  "missing": {
-   "en": 1,
-   "zh": 0,
-   "ja": 0,
-   "ru": 1,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:14:26"
- },
- "python_machine_learning_lab": {
-  "state": "올림",
-  "commit": "470ad5b",
-  "missing": {
-   "added": "{\"new\": [\"en\", \"ja\", \"ru\", \"uz\", \"vi\"], \"layout\": \"suffix\", \"ref\": \"zh\", \"made\": 85, \"touched\": 34, \"missing\": 47}"
-  },
-  "at": "2026-11-29T08:15:05"
- },
- "riemann_frontiers_lab": {
-  "state": "올림",
-  "commit": "83b2ed2",
-  "missing": {
-   "en": 8,
-   "zh": 11,
-   "ja": 12,
-   "ru": 12,
-   "uz": 6,
-   "vi": 5,
-   "README": 6
-  },
-  "at": "2026-11-29T08:15:07"
- },
- "riemann_hypothesis_lab": {
-  "state": "올림",
-  "commit": "977a463",
-  "missing": {
-   "en": 16,
-   "zh": 13,
-   "ja": 13,
-   "ru": 24,
-   "uz": 1,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:15:10"
- },
- "rulebase_to_agent": {
-  "state": "올림",
-  "commit": "e9e9b37",
-  "missing": {},
-  "at": "2026-11-29T08:15:18"
- },
- "smart_factory_world": {
-  "state": "올림",
-  "commit": "ce14a3d",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 13
-  },
-  "at": "2026-11-29T08:15:22"
- },
- "smart_product": {
-  "state": "올림",
-  "commit": "6902261",
-  "missing": {
-   "en": 29,
-   "zh": 2,
-   "ja": 4,
-   "ru": 6,
-   "uz": 2,
-   "vi": 5,
-   "README": 0
-  },
-  "at": "2026-11-29T08:15:37"
- },
- "statistics_note": {
-  "state": "올림",
-  "commit": "36376b4",
-  "missing": {
-   "en": 8,
-   "zh": 74,
-   "ja": 64,
-   "ru": 70,
-   "uz": 29,
-   "vi": 30,
-   "README": 0
-  },
-  "at": "2026-11-29T08:16:13"
- },
- "statistics_note_ch04_Statistical-Estimation_01_a": {
-  "state": "올림",
-  "commit": "9cc86ff",
-  "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:16:17"
- },
- "structure_first_drawing_lab_01": {
-  "state": "올림",
-  "commit": "ddf3c92",
-  "missing": {
-   "en": 1,
-   "zh": 108,
-   "ja": 109,
-   "ru": 101,
-   "uz": 91,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T08:16:22"
- },
- "structure_first_drawing_lab_02": {
-  "state": "올림",
-  "commit": "38382ad",
-  "missing": {
-   "en": 1,
-   "zh": 60,
-   "ja": 102,
-   "ru": 102,
-   "uz": 1,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T08:16:27"
- },
- "timeseries-trilogy": {
-  "state": "올림",
-  "commit": "38899b9",
-  "missing": {
-   "en": 9,
-   "zh": 9,
-   "ja": 9,
-   "ru": 12,
-   "uz": 17,
-   "vi": 17,
-   "README": 6
-  },
-  "at": "2026-11-29T08:16:51"
- },
- "topology_ai_lab": {
-  "state": "올림",
-  "commit": "6e5d7d4",
-  "missing": {
-   "en": 1,
-   "zh": 80,
-   "ja": 17,
-   "ru": 21,
-   "uz": 84,
-   "vi": 112,
-   "README": 6
-  },
-  "at": "2026-11-29T08:17:01"
- },
- "unsupervised_fish_lab": {
-  "state": "올림",
-  "commit": "2f5e573",
-  "missing": {
-   "en": 5,
-   "zh": 12,
-   "ja": 4,
-   "ru": 5,
-   "uz": 6,
-   "vi": 4,
-   "README": 5
-  },
-  "at": "2026-11-29T08:17:08"
- },
- "valuation_without_revenue": {
-  "state": "올림",
-  "commit": "0bdd5e5",
-  "missing": {
-   "en": 40,
-   "zh": 10,
-   "ja": 10,
-   "ru": 96,
-   "uz": 80,
-   "vi": 72,
-   "README": 7
-  },
-  "at": "2026-11-29T08:17:13"
- },
- "vector_analysis_lab": {
-  "state": "올림",
-  "commit": "9e570e1",
-  "missing": {
-   "en": 3,
-   "zh": 3,
-   "ja": 3,
-   "ru": 5,
-   "uz": 7,
-   "vi": 4,
-   "README": 0
-  },
-  "at": "2026-11-29T08:17:19"
- },
- "vector_calculus_lab": {
-  "state": "올림",
-  "commit": "d049420",
-  "missing": {
-   "en": 3,
-   "zh": 1,
-   "ja": 1,
-   "ru": 1,
-   "uz": 1,
-   "vi": 1,
-   "README": 0
-  },
-  "at": "2026-11-29T08:17:27"
- },
- "vector_db_lab": {
-  "state": "올림",
-  "commit": "d1f4b7f",
-  "missing": {
-   "en": 11,
-   "zh": 67,
-   "ja": 66,
-   "ru": 67,
-   "uz": 19,
-   "vi": 18,
-   "README": 0
-  },
-  "at": "2026-11-29T08:17:46"
- },
- "what_is_p_value_lab": {
-  "state": "올림",
-  "commit": "4067e9d",
-  "missing": {
-   "en": 9,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
-   "README": 0
-  },
-  "at": "2026-11-29T08:17:49"
- },
- "what_is_tensor": {
-  "state": "올림",
-  "commit": "ed5b777",
+  "commit": "d7d4957",
   "missing": {
    "en": 3,
    "zh": 3,
@@ -1979,16 +1197,789 @@
    "ru": 3,
    "uz": 3,
    "vi": 3,
+   "README": 6
+  },
+  "at": "2026-11-29T10:11:26"
+ },
+ "insurtech__case_regreesion_model_02": {
+  "state": "올림",
+  "commit": "1de629c",
+  "missing": {
+   "en": 3,
+   "zh": 2,
+   "ja": 3,
+   "ru": 3,
+   "uz": 3,
+   "vi": 8,
+   "README": 6
+  },
+  "at": "2026-11-29T10:11:33"
+ },
+ "karpathy_method_korean": {
+  "state": "올림",
+  "commit": "be8006c",
+  "missing": {
+   "en": 33,
+   "zh": 9,
+   "ja": 32,
+   "ru": 30,
+   "uz": 38,
+   "vi": 28,
+   "README": 8
+  },
+  "at": "2026-11-29T10:11:46"
+ },
+ "knn_svc_svm_lab": {
+  "state": "올림",
+  "commit": "fe80f02",
+  "missing": {
+   "en": 2,
+   "zh": 2,
+   "ja": 2,
+   "ru": 3,
+   "uz": 2,
+   "vi": 2,
+   "README": 6
+  },
+  "at": "2026-11-29T10:11:50"
+ },
+ "labor_economics": {
+  "state": "올림",
+  "commit": "8371fb1",
+  "missing": {
+   "en": 41,
+   "zh": 55,
+   "ja": 41,
+   "ru": 55,
+   "uz": 42,
+   "vi": 41,
+   "README": 12
+  },
+  "at": "2026-11-29T10:13:34"
+ },
+ "lagrange_multiplier_lab": {
+  "state": "올림",
+  "commit": "8910c26",
+  "missing": {
+   "en": 1,
+   "zh": 19,
+   "ja": 2,
+   "ru": 3,
+   "uz": 4,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:13:40"
+ },
+ "lagrangian_hamiltonian_lab": {
+  "state": "올림",
+  "commit": "43d9fe6",
+  "missing": {
+   "en": 3,
+   "zh": 1,
+   "ja": 1,
+   "ru": 3,
+   "uz": 1,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:13:44"
+ },
+ "learn-pandas-visually_korean": {
+  "state": "올림",
+  "commit": "14ddf73",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 32
+  },
+  "at": "2026-11-29T10:13:47"
+ },
+ "learn-python-by-doing_Korean": {
+  "state": "올림",
+  "commit": "fc04c4f",
+  "missing": {
+   "en": 6,
+   "zh": 2,
+   "ja": 5,
+   "ru": 8,
+   "uz": 5,
+   "vi": 7,
+   "README": 6
+  },
+  "at": "2026-11-29T10:14:01"
+ },
+ "likelihood_vs_probability": {
+  "state": "올림",
+  "commit": "da44a01",
+  "missing": {
+   "en": 1,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:14:13"
+ },
+ "llm_applied_lab": {
+  "state": "올림",
+  "commit": "5aa67d8",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 2,
+   "uz": 1,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:14:26"
+ },
+ "llm_memory_trilogy": {
+  "state": "올림",
+  "commit": "7cf4d35",
+  "missing": {
+   "en": 64,
+   "zh": 2,
+   "ja": 2,
+   "ru": 64,
+   "uz": 67,
+   "vi": 33,
+   "README": 6
+  },
+  "at": "2026-11-29T10:15:02"
+ },
+ "machine_learning_in_3d": {
+  "state": "올림",
+  "commit": "6b8496e",
+  "missing": {
+   "en": 0,
+   "zh": 1,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:15:04"
+ },
+ "machine_learning_model_atlas": {
+  "state": "올림",
+  "commit": "03650dd",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:15:06"
+ },
+ "math_basic_for_ai_dictionary": {
+  "state": "올림",
+  "commit": "3f789b8",
+  "missing": {
+   "en": 4,
+   "zh": 69,
+   "ja": 54,
+   "ru": 55,
+   "uz": 6,
+   "vi": 4,
+   "README": 6
+  },
+  "at": "2026-11-29T10:15:51"
+ },
+ "math_for_ai_lab": {
+  "state": "올림",
+  "commit": "e162d05",
+  "missing": {
+   "en": 2,
+   "zh": 2,
+   "ja": 2,
+   "ru": 2,
+   "uz": 2,
+   "vi": 2,
+   "README": 6
+  },
+  "at": "2026-11-29T10:15:56"
+ },
+ "micro_economics": {
+  "state": "올림",
+  "commit": "dde872a",
+  "missing": {
+   "en": 104,
+   "zh": 102,
+   "ja": 101,
+   "ru": 102,
+   "uz": 103,
+   "vi": 102,
+   "README": 6
+  },
+  "at": "2026-11-29T10:19:40"
+ },
+ "minkowski_space_lab": {
+  "state": "올림",
+  "commit": "a12c248",
+  "missing": {
+   "en": 0,
+   "zh": 5,
+   "ja": 5,
+   "ru": 1,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:19:53"
+ },
+ "motion_ai_series_01": {
+  "state": "올림",
+  "commit": "e18c061",
+  "missing": {
+   "added": "{\"new\": [\"vi\"], \"layout\": \"suffix\", \"ref\": \"ru\", \"made\": 6, \"touched\": 0, \"missing\": 23}"
+  },
+  "at": "2026-11-29T10:20:06"
+ },
+ "moving_factory_dashboard": {
+  "state": "올림",
+  "commit": "808e3da",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:20:09"
+ },
+ "my_article_00_Korean_stockmarket_volatility_study": {
+  "state": "올림",
+  "commit": "b96b0e6",
+  "missing": {
+   "en": 7,
+   "zh": 6,
+   "ja": 6,
+   "ru": 21,
+   "uz": 7,
+   "vi": 7,
+   "README": 12
+  },
+  "at": "2026-11-29T10:21:08"
+ },
+ "my_article_07_media_blockchain": {
+  "state": "바뀐 것 없음",
+  "missing": {},
+  "at": "2026-11-29T10:21:10"
+ },
+ "my_article_08_poll_reweighting_lab": {
+  "state": "올림",
+  "commit": "15ba008",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 4,
+   "uz": 4,
+   "vi": 4,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:17"
+ },
+ "nabla_field_lab": {
+  "state": "올림",
+  "commit": "ba194f0",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:20"
+ },
+ "neural_network_atlas": {
+  "state": "바뀐 것 없음",
+  "missing": {},
+  "at": "2026-11-29T10:21:21"
+ },
+ "neural_see_lab": {
+  "state": "올림",
+  "commit": "2e48042",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 4,
+   "ru": 4,
+   "uz": 1,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:26"
+ },
+ "neuralink_animal_brain_ai": {
+  "state": "올림",
+  "commit": "4f53a9d",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 2,
+   "ru": 17,
+   "uz": 14,
+   "vi": 17,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:30"
+ },
+ "neuron_reaction": {
+  "state": "올림",
+  "commit": "61d9a89",
+  "missing": {
+   "en": 2,
+   "zh": 2,
+   "ja": 6,
+   "ru": 2,
+   "uz": 2,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:43"
+ },
+ "nlp20_five_floor_map": {
+  "state": "올림",
+  "commit": "b3d94ed",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:46"
+ },
+ "numpy_basic_lab": {
+  "state": "올림",
+  "commit": "f62e0b1",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 1,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:49"
+ },
+ "one_day_deep_learning": {
+  "state": "올림",
+  "commit": "b8c1cf1",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:54"
+ },
+ "one_day_machine_learning": {
+  "state": "올림",
+  "commit": "0219124",
+  "missing": {
+   "en": 0,
+   "zh": 9,
+   "ja": 0,
+   "ru": 9,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:21:59"
+ },
+ "ontology_kg_vfx": {
+  "state": "올림",
+  "commit": "3156efc",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:22:03"
+ },
+ "ontology_trend_report": {
+  "state": "올림",
+  "commit": "218765c",
+  "missing": {
+   "en": 3,
+   "zh": 0,
+   "ja": 3,
+   "ru": 5,
+   "uz": 2,
+   "vi": 2,
+   "README": 6
+  },
+  "at": "2026-11-29T10:22:06"
+ },
+ "optimization_3d_map": {
+  "state": "올림",
+  "commit": "9d3eec7",
+  "missing": {
+   "en": 4,
+   "zh": 33,
+   "ja": 34,
+   "ru": 32,
+   "uz": 3,
+   "vi": 26,
+   "README": 8
+  },
+  "at": "2026-11-29T10:22:29"
+ },
+ "optimization_test_lab": {
+  "state": "올림",
+  "commit": "7d441dc",
+  "missing": {
+   "en": 2,
+   "zh": 15,
+   "ja": 6,
+   "ru": 15,
+   "uz": 2,
+   "vi": 2,
+   "README": 6
+  },
+  "at": "2026-11-29T10:22:33"
+ },
+ "pacing_problem_lab": {
+  "state": "올림",
+  "commit": "4ed0b9e",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 1,
+   "uz": 0,
+   "vi": 0,
+   "README": 17
+  },
+  "at": "2026-11-29T10:22:39"
+ },
+ "probability_distribution_dictionary": {
+  "state": "올림",
+  "commit": "61b4e22",
+  "missing": {
+   "en": 2,
+   "zh": 3,
+   "ja": 1,
+   "ru": 2,
+   "uz": 2,
+   "vi": 2,
+   "README": 6
+  },
+  "at": "2026-11-29T10:22:48"
+ },
+ "python-accounting-analytics": {
+  "state": "올림",
+  "commit": "24602d1",
+  "missing": {
+   "en": 15,
+   "zh": 10,
+   "ja": 9,
+   "ru": 85,
+   "uz": 93,
+   "vi": 132,
+   "README": 8
+  },
+  "at": "2026-11-29T10:23:41"
+ },
+ "python_library_lab": {
+  "state": "올림",
+  "commit": "499ccfd",
+  "missing": {
+   "en": 1,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:23:44"
+ },
+ "python_machine_learning_lab": {
+  "state": "올림",
+  "commit": "e4a5ed0",
+  "missing": {
+   "added": "{\"new\": [\"en\", \"ja\", \"ru\", \"uz\", \"vi\"], \"layout\": \"suffix\", \"ref\": \"zh\", \"made\": 85, \"touched\": 0, \"missing\": 13}"
+  },
+  "at": "2026-11-29T10:24:34"
+ },
+ "riemann_frontiers_lab": {
+  "state": "올림",
+  "commit": "691512e",
+  "missing": {
+   "en": 7,
+   "zh": 5,
+   "ja": 7,
+   "ru": 7,
+   "uz": 6,
+   "vi": 5,
+   "README": 12
+  },
+  "at": "2026-11-29T10:24:36"
+ },
+ "riemann_hypothesis_lab": {
+  "state": "올림",
+  "commit": "3fd4e66",
+  "missing": {
+   "en": 2,
+   "zh": 0,
+   "ja": 0,
+   "ru": 8,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:24:39"
+ },
+ "rulebase_to_agent": {
+  "state": "바뀐 것 없음",
+  "missing": {},
+  "at": "2026-11-29T10:24:46"
+ },
+ "smart_factory_world": {
+  "state": "올림",
+  "commit": "b1a086c",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 19
+  },
+  "at": "2026-11-29T10:24:49"
+ },
+ "smart_product": {
+  "state": "올림",
+  "commit": "3fce965",
+  "missing": {
+   "en": 26,
+   "zh": 0,
+   "ja": 2,
+   "ru": 3,
+   "uz": 0,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:25:10"
+ },
+ "statistics_note": {
+  "state": "올림",
+  "commit": "3f171fe",
+  "missing": {
+   "en": 8,
+   "zh": 51,
+   "ja": 43,
+   "ru": 44,
+   "uz": 8,
+   "vi": 8,
+   "README": 6
+  },
+  "at": "2026-11-29T10:26:08"
+ },
+ "statistics_note_ch04_Statistical-Estimation_01_a": {
+  "state": "올림",
+  "commit": "8fa02a6",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:26:18"
+ },
+ "structure_first_drawing_lab_01": {
+  "state": "올림",
+  "commit": "66cd6a3",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 1,
+   "uz": 1,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:26:25"
+ },
+ "structure_first_drawing_lab_02": {
+  "state": "올림",
+  "commit": "44e7edd",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 1,
+   "uz": 1,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:26:30"
+ },
+ "timeseries-trilogy": {
+  "state": "올림",
+  "commit": "e68c9b0",
+  "missing": {
+   "en": 2,
+   "zh": 2,
+   "ja": 2,
+   "ru": 5,
+   "uz": 10,
+   "vi": 8,
    "README": 0
   },
-  "at": "2026-11-29T08:17:58"
+  "at": "2026-11-29T10:27:02"
+ },
+ "topology_ai_lab": {
+  "state": "올림",
+  "commit": "ab0064f",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 3,
+   "uz": 68,
+   "vi": 67,
+   "README": 12
+  },
+  "at": "2026-11-29T10:27:16"
+ },
+ "unsupervised_fish_lab": {
+  "state": "올림",
+  "commit": "1f62470",
+  "missing": {
+   "en": 5,
+   "zh": 10,
+   "ja": 3,
+   "ru": 5,
+   "uz": 5,
+   "vi": 4,
+   "README": 10
+  },
+  "at": "2026-11-29T10:27:30"
+ },
+ "valuation_without_revenue": {
+  "state": "올림",
+  "commit": "676305d",
+  "missing": {
+   "en": 11,
+   "zh": 8,
+   "ja": 4,
+   "ru": 85,
+   "uz": 29,
+   "vi": 22,
+   "README": 12
+  },
+  "at": "2026-11-29T10:27:38"
+ },
+ "vector_analysis_lab": {
+  "state": "올림",
+  "commit": "9f736f8",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 2,
+   "uz": 4,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:27:47"
+ },
+ "vector_calculus_lab": {
+  "state": "올림",
+  "commit": "8d86a7e",
+  "missing": {
+   "en": 3,
+   "zh": 1,
+   "ja": 1,
+   "ru": 1,
+   "uz": 1,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:28:04"
+ },
+ "vector_db_lab": {
+  "state": "올림",
+  "commit": "3e2d603",
+  "missing": {
+   "en": 9,
+   "zh": 67,
+   "ja": 66,
+   "ru": 67,
+   "uz": 19,
+   "vi": 18,
+   "README": 6
+  },
+  "at": "2026-11-29T10:28:28"
+ },
+ "what_is_p_value_lab": {
+  "state": "올림",
+  "commit": "3e80382",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 6
+  },
+  "at": "2026-11-29T10:28:35"
+ },
+ "what_is_tensor": {
+  "state": "올림",
+  "commit": "664fc09",
+  "missing": {
+   "en": 1,
+   "zh": 1,
+   "ja": 1,
+   "ru": 1,
+   "uz": 1,
+   "vi": 1,
+   "README": 6
+  },
+  "at": "2026-11-29T10:28:50"
  },
  "who_am_i": {
   "state": "올림",
-  "commit": "4f5dbb5",
+  "commit": "2880a94",
   "missing": {
-   "added": "{\"new\": [\"vi\"], \"layout\": \"suffix\", \"ref\": \"ru\", \"made\": 1, \"touched\": 6, \"missing\": 0}"
+   "added": "{\"new\": [\"vi\"], \"layout\": \"suffix\", \"ref\": \"ru\", \"made\": 1, \"touched\": 0, \"missing\": 0}"
   },
-  "at": "2026-11-29T08:18:01"
+  "at": "2026-11-29T10:28:52"
  }
 }
