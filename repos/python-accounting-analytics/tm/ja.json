@@ -5941,5 +5941,12 @@
 "sort_values(\"크기\", ascending=False).head(3)": "sort_values(\"大きさ\", ascending=False).head(3)",
 "# ▶ 이어서 실행하는 셀: 5장 첫 카드(CSV 올리기)부터 이 카드 앞까지를 같은 노트북에서 차례로 먼저 실행한다\nassert \"fs\" in globals() and \"p\" in globals(), \"앞 셀을 먼저 실행하세요: 5-1 CSV 올리기 → 5-2 두 표로 나누기 → … → 이 셀\"\n\nprint(\"세 활동 합계:\", total.sum(), \"| 현금 증감:\", d[\"현금\"], \"| 검산 통과:\", total.sum() == d[\"현금\"])\ncfo = total[\"영업활동\"]\nprint(\"당기순이익:\", ni, \"→ 영업활동 현금흐름:\", cfo, \"| 차이:\", cfo - ni)\n\nadj = cf[cf[\"항목\"].str[0].isin([\"②\", \"③\", \"④\"])].copy()    # 조정 항목만\nadj[\"크기\"] = adj[\"금액\"].abs()\ntop3 = adj.sort_values(\"크기\", ascending=False).head(3)\nprint(top3[[\"항목\", \"금액\"]])": "# ▶ 続けて実行するセル：5章の最初のカード（CSV 読み込み）からこのカードの前までを同じノートブックで順に先に実行する\nassert \"fs\" in globals() and \"p\" in globals(), \"先にセルを実行してください：5-1 CSV 読み込み → 5-2 二つの表に分ける → … → このセル\"\n\nprint(\"三活動の合計:\", total.sum(), \"| 現金の増減:\", d[\"現金\"], \"| 検算通過:\", total.sum() == d[\"現金\"])\ncfo = total[\"営業活動\"]\nprint(\"当期純利益:\", ni, \"→ 営業活動キャッシュフロー:\", cfo, \"| 差:\", cfo - ni)\n\nadj = cf[cf[\"項目\"].str[0].isin([\"②\", \"③\", \"④\"])].copy()    # 調整項目だけ\nadj[\"大きさ\"] = adj[\"金額\"].abs()\ntop3 = adj.sort_values(\"大きさ\", ascending=False).head(3)\nprint(top3[[\"項目\", \"金額\"]])",
 "cf[\"항목\"].str[0].isin([\"②\", \"③\", \"④\"])": "cf[\"項目\"].str[0].isin([\"②\", \"③\", \"④\"])",
-"adj[\"금액\"].abs()": "adj[\"金額\"].abs()"
+"adj[\"금액\"].abs()": "adj[\"金額\"].abs()",
+"시산표: 여덟 건의 금액을 모두 더하면 왼쪽 합 1억 2,500만 원, 오른쪽 합도 1억 2,500만 원이에요.": "Trial balance: adding up all eight amounts, the left-side total is 125,000,000 KRW and the right-side total is also 125,000,000 KRW.",
+"실습 자료 여덟 건의 차변 합계와 대변 합계는 각각 1억 2,500만 원이다": "The debit total and credit total of the eight practice entries are each 125,000,000 KRW.",
+"주요 재무비율 열세 개를 한 표로": "Thirteen key financial ratios in one table",
+"'재무비율' 시트의 수식 열세 줄": "Thirteen formula rows from the 'Financial ratios' sheet",
+"안정성 · 수익성 · 활동성 · 현금흐름 네 묶음, 열세 개의 비율을 한 표에 담는다. 비율마다 계산식을 글로 적어 두면 보고서를 쓸 때 그대로 옮길 수 있다. 비율은 %, 회전율은 회, 배율은 배로 읽는다. round(1) 로 소수 첫째 자리까지 남긴다.": "Four groups, thirteen ratios, in one table. Writing each ratio's formula out in words lets you copy it straight into your report. Read ratios as %, turnover ratios as times (×), and multiples as ×. Keep one decimal place with round(1).",
+"네 묶음, 열세 개. 계산식을 글로 남긴다.": "Four groups, thirteen ratios. Record each formula in words.",
+"8장 · 주요 재무비율 열세 개를 한 표로": "Chapter 8 · Thirteen key financial ratios in one table"
 }

@@ -1598,5 +1598,6 @@
 "청바지": "Quần jean",
 "위: rename 은 사전의 짝대로 바꾸고, 사전에 없는 상품군은 그대로 둔다. 아래: columns = [...] 는 왼쪽부터 순서대로 덮어쓴다. 값은 그대로다.": "Trên: rename đổi theo từng cặp trong từ điển, còn nhóm hàng không có trong từ điển thì giữ nguyên. Dưới: columns = [...] ghi đè lần lượt từ trái sang phải. Giá trị vẫn giữ nguyên.",
 "<a href=\"#cover\" title=\"표지로\">보면서 배우는 pandas</a>": "<a href=\"#cover\" title=\"Về trang bìa\">Học pandas qua hình ảnh</a>",
-"막대마다 시작 높이(bottom)와 길이(height). 사용(Used)은 11.5 에서 시작해 16.5 만큼 올라간다.": "Mỗi cột có điểm bắt đầu (bottom) và chiều cao (height). Used bắt đầu từ 11.5 và cao thêm 16.5."
+"막대마다 시작 높이(bottom)와 길이(height). 사용(Used)은 11.5 에서 시작해 16.5 만큼 올라간다.": "Mỗi cột có điểm bắt đầu (bottom) và chiều cao (height). Used bắt đầu từ 11.5 và cao thêm 16.5.",
+"다시 읽으면 상품이 보통 열로 돌아온다. 3줄, 숫자가 그대로인지 확인한다.": "Khi đọc lại, cột sản phẩm thường quay về thành một cột bình thường. Có 3 dòng, hãy kiểm tra xem các con số có còn nguyên không."
 }

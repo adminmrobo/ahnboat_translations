@@ -8883,5 +8883,13 @@
 "999일 중 최악의 하루 ≈ 1/1,000 분위수: 정규 z = −3.09. 코니시-피셔 z_CF는 S, K로 고친 분위수. t-분포 자유도는 초과첨도로 맞춤: ν = 4 + 6/(K − 3).": "999日中の最悪の一日 ≈ 1/1,000分位点：正規のz = −3.09。コーニッシュ・フィッシャーのz_CFはS、Kで補正した分位点。t分布の自由度は過剰尖度で合わせる：ν = 4 + 6/(K − 3)。",
 "원문 표준편차·왜도·첨도로 1/1,000 분위수를 고친다.": "原文の標準偏差・歪度・尖度で1/1,000分位点を補正する。",
 "오늘 정리예요.<br>① 열두 계열 모두 정규분포가 아니다 (JB ≫ 9.21)<br>② 모든 섹터가 2기에 가장 거칠었고, 필수소비재만 늘 시장보다 잔잔<br>③ 최대 낙폭은 −5σ~−7σ, 정규분포로는 설명 못 한다": "今日のまとめです。<br>① 十二系列すべて正規分布ではない（JB ≫ 9.21）<br>② すべてのセクターが2期に最も荒れ、生活必需品だけがいつも市場より穏やか<br>③ 最大下落は−5σ〜−7σで、正規分布では説明できない",
-"열두 계열과 열두 시차의 Q 유의수준 격자": "十二系列と十二ラグのQ有意水準の格子"
+"열두 계열과 열두 시차의 Q 유의수준 격자": "十二系列と十二ラグのQ有意水準の格子",
+"Q 통계량 열두 줄과 상관 행렬 넷, 전부 원문 표 그대로예요.": "Twelve rows of Q statistics and four correlation matrices, all exactly as in the original table.",
+"어제랑 오늘만 비교하면 되지, 열두 시차는 너무 많아!": "Just compare yesterday and today, twelve lags is too many!",
+"대결 — 독립성 판정: 열두 시차 다 보기 vs 1시차만 보기": "Showdown — independence verdict: look at all twelve lags vs. look only at lag 1",
+"열두 시차 가운데 하나라도 5%에서 유의하면 '종속'으로 판정한다.": "If any of the twelve lags is significant at 5%, the series is judged 'dependent'.",
+"\"어제랑 오늘만 보면 충분해! 시차 열두 개는 시간 낭비야!\"": "\"Looking at just yesterday and today is enough! Twelve lags is a waste of time!\"",
+"열두 시차를 다 보면 독립인 계열에서도 우연히 '유의'가 나와(다중검정) 오판이 늘어서": "When you look at all twelve lags, 'significance' can appear by chance even in independent series (multiple testing), which increases false verdicts",
+"의존이 어느 시차에 있을지 모를 때는 열두 시차를 다 봐야 늦게 오는 메아리를 놓치지 않는다": "When you don't know at which lag the dependence sits, you must check all twelve lags so you don't miss the late-arriving echo",
+"의존이 1시차에만 있으면, 열두 번 검정하며 쌓이는 우연한 유의(다중검정)가 오히려 오판을 늘린다": "If the dependence sits only at lag 1, the chance significance piling up across twelve tests (multiple testing) actually increases false verdicts"
 }

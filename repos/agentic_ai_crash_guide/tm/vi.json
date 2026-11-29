@@ -1929,5 +1929,6 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Kết quả tìm kiếm\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Đồ thị quan hệ láng giềng của mục đã chọn\"></canvas></div><div class=\"legend\"></div>",
 "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 열이 비어 있음": "vị trí nguyên gốc (số trang · số hình) — cột loc trong provenance.csv đang trống",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải gói ZIP</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải gói ZIP</button><span class=\"note zc\"></span></div>",
+"개는 아래에 있어요.</p></div></div>": "đều nằm bên dưới.</p></div></div>"
 }

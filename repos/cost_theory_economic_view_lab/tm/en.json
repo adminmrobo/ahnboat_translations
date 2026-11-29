@@ -3189,5 +3189,9 @@
 "<b>문제 1.</b> 영업이익 20억, 급여 40억인 회사에서 급여가 10% 오르면 새 영업이익은 몇 억일까요? (매출·다른 비용은 그대로)": "<b>Problem 1.</b> In a company with operating profit of 2 billion won and salary of 4 billion won, what is the new operating profit in billions of won if salary rises 10%? (Sales and other costs stay the same)",
 "<b>문제 1.</b> 설비 30억으로 해마다 10억을 5년 동안 아껴요. 할인율 10%의 연금현가계수가 3.7908이면 NPV는 몇 억일까요?": "<b>Problem 1.</b> Equipment costs 3 billion won and saves 1 billion won every year for 5 years. If the annuity present value factor at a 10% discount rate is 3.7908, what is the NPV in billions of won?",
 "<b>초파리의 흔한 실수</b> — 20억(10 × 5 − 30)이라고 답해요. 미래 돈을 할인하지 않았어요.": "<b>A common mistake for beginners</b> — you answer 2 billion won (10 × 5 − 30). You did not discount future money.",
-"<b>문제 2.</b> 위 투자를 검토하려고 작년에 컨설팅비 3억을 이미 썼어요. 이 3억을 반영하면 투자 결정용 NPV는 몇 억 달라질까요?": "<b>Problem 2.</b> To review the investment above, you already spent 300 million won on consulting last year. If you include this 300 million won, how much does the NPV for the investment decision change, in billions of won?"
+"<b>문제 2.</b> 위 투자를 검토하려고 작년에 컨설팅비 3억을 이미 썼어요. 이 3억을 반영하면 투자 결정용 NPV는 몇 억 달라질까요?": "<b>Problem 2.</b> To review the investment above, you already spent 300 million won on consulting last year. If you include this 300 million won, how much does the NPV for the investment decision change, in billions of won?",
+"<b>초파리의 흔한 실수</b> — 18억(20의 10% 감소)이라고 답해요. 오른 것은 영업이익이 아니라 급여예요.": "<b>A common mistake of the fruit fly</b> — answering that it falls by 1.8 billion (a 10% drop from 20) is wrong. What rose is salaries, not operating profit.",
+"<code>(ind[&#x27;영업이익&#x27;] / ind[&#x27;매출&#x27;] * 100).round(1)</code>": "<code>(ind[&#x27;Operating profit&#x27;] / ind[&#x27;Revenue&#x27;] * 100).round(1)</code>",
+"<code>cost.groupby(&#x27;기능&#x27;)[&#x27;금액&#x27;].sum()</code>": "<code>cost.groupby(&#x27;Function&#x27;)[&#x27;Amount&#x27;].sum()</code>",
+"<code>cost.groupby(&#x27;행태&#x27;)[&#x27;금액&#x27;].sum()</code>": "<code>cost.groupby(&#x27;Behavior&#x27;)[&#x27;Amount&#x27;].sum()</code>"
 }

@@ -2629,5 +2629,6 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Результаты поиска\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Граф выбранного элемента и его соседей\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Выберите диапазон и формат</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Диапазон\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Скачать ZIP-пакет</button><span class=\"note zc\"></span></div>",
-"그루: 시험지 정확도 ": "Грю: точность на тестовой выборке "
+"그루: 시험지 정확도 ": "Грю: точность на тестовой выборке ",
+"개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 항목이 비어 있음": "Источник (страница и номер рисунка) для этих пунктов — поле loc в provenance.csv пусто"
 }

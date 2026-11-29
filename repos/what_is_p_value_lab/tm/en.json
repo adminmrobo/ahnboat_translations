@@ -2024,5 +2024,10 @@
 "화분 10,000개면 1.25mm 차이도 p = 0.0004 / 0.049와 0.051 비교": "With 10,000 pots, even a 1.25 mm difference gives p = 0.0004 / comparing 0.049 and 0.051",
 "<p class=\"r\">같은 시험지로 고른 1등의 점수는 1,000번 평균 ": "<p class=\"r\">Averaged over 1,000 runs, the score of the top pick chosen from the same test was ",
 "번은 전부 “효과 없음”을 전제로 만들었습니다. 그러니 이 비율은 “효과 없음이 맞을 확률”이 될 수 없습니다.</p>": "All of these were built on the assumption of \"no effect.\" So this ratio cannot be \"the probability that there is no effect.\"</p>",
-"개씩": "each"
+"개씩": "each",
+"번 중 ": "out of ",
+"번(": "times (",
+"개 · 효과 없음 ": "tasks · no real effect ",
+"개": "tasks",
+"개 · 관계 ": "items · relationship "
 }

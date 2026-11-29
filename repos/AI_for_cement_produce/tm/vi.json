@@ -4885,5 +4885,6 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Kết quả tìm kiếm\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Đồ thị quan hệ giữa mục đã chọn và các mục lân cận\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải xuống gói ZIP</button><span class=\"note zc\"></span></div>",
-"<button class=\"x\" type=\"button\" aria-label=\"닫기\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>": "<button class=\"x\" type=\"button\" aria-label=\"Đóng\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>"
+"<button class=\"x\" type=\"button\" aria-label=\"닫기\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>": "<button class=\"x\" type=\"button\" aria-label=\"Đóng\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>",
+"<small>21:05 ~ 21:15</small>정리 · Q&amp;A": "<small>21:05 ~ 21:15</small>Tổng kết · Hỏi &amp; đáp"
 }

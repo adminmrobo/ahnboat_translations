@@ -2645,5 +2645,15 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Type\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Search results\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbors\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download the bundle as ZIP</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download the bundle as ZIP</button><span class=\"note zc\"></span></div>",
+"개(": "piece(s) (",
+"개 (전체 비율대로면 ": "pieces (if proportional to the overall ratio ",
+"개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 항목이 비어 있음": "pieces of original source position (page/figure number) — the loc field in provenance.csv is empty",
+"개는 아래에 있어요.</p></div></div>": "pieces are listed below.</p></div></div>",
+"개를 맞혔어요.</p></div></div><div class=\"say\" data-who=\"doc\"><img alt=\"\" aria-hidden=\"true\" src=\"": "got it right.</p></div></div><div class=\"say\" data-who=\"doc\"><img alt=\"\" aria-hidden=\"true\" src=\"",
+"개는 반드시 틀립니다.</p>": "pieces are always wrong.</p>",
+"로 1위. 세 모델 모두 이미 본 조합보다 10%p 넘게 낮아.": "is first. All three models are more than 10 percentage points lower than on combinations they've already seen.",
+"개는 서비스에서 가장 위험한 실수입니다.</p>": "pieces are the most dangerous mistake in the service.</p>",
+"번 나왔고": "times, and",
+"개에서": "pieces at"
 }

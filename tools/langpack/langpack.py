@@ -189,6 +189,10 @@ def ctx_tag(text, a):
     m = re.search(r'/\*i18n:([\w-]+)\*/\s*$', text[max(0, a - 40):a])   # 패치 3: /*i18n:문맥*/
     return m.group(1) if m else ''
 
+NOJS_PAGES = set(CFG.get('noJsPages', []))
+NOJS_NOW = [False]
+
+
 def extract_page(text, U):
     spans = []
     regions = [(m.start(3), m.end(3), m.group(1), m.group(2)) for m in re.finditer(r'<(script|style)\b([^>]*)>(.*?)</\1>', text, re.S)]
@@ -267,6 +271,7 @@ def extract_page(text, U):
             walk(obj); spans.append([s, e, 'json', sid, None]); continue
         if sid in SKIP_JSON_IDS or re.search(r'type="[^"]*json', attrs) or 'data-i18n-skip' in attrs: continue
         if is_code(attrs): extract_code(text, s, e, U, spans, skip_chars); continue
+        if NOJS_NOW[0]: continue   # (ahnboat_translations 패치) 번역하면 스크립트가 깨지는 페이지: 스크립트 속 글은 그대로
         src = text[s:e]
         for a, b, q, raw, exprs in js_strings(src, s):
             if not HANGUL.search(raw) or raw in skip_chars or skipped_js(text, a): continue
@@ -294,7 +299,9 @@ README_SRC = [None]   # (README 원문 + 생성한 「언어」 절, spans)
 def extract_all(save=True):
     U = Units(); texts = {}
     for p in pages():
+        NOJS_NOW[0] = rel(p) in NOJS_PAGES or os.path.relpath(p, PROJ).replace(os.sep, '/') in NOJS_PAGES
         t = load(p); texts[rel(p)] = (t, extract_page(t, U))
+    NOJS_NOW[0] = False
     add_hints(U, texts)
     if CFG.get('readme'):
         rt = readme_source(); README_SRC[0] = (rt, extract_md(rt, U)) if rt is not None else None

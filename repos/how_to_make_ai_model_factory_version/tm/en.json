@@ -4632,5 +4632,22 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Search results\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbor relations\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download bundle ZIP</button><span class=\"note zc\"></span></div>",
-"<div class=\"dots\" aria-label=\"10번 나눈 각 결과\">": "<div class=\"dots\" aria-label=\"Result of each of the 10 splits\">"
+"<div class=\"dots\" aria-label=\"10번 나눈 각 결과\">": "<div class=\"dots\" aria-label=\"Result of each of the 10 splits\">",
+"개": "items",
+"개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "Original location (page/figure number) of the items — the loc column in provenance.csv is empty",
+"개는 아래에 있어요.</p></div></div>": "items are listed below.</p></div></div>",
+"그루, 마디 합계 ": "trees, node total ",
+"그루 × 학습률 ": "trees × learning rate ",
+"개 (값 ": "support vectors (value ",
+"개를 통째로 저장 (값 ": "training cells stored whole (value ",
+"개 · ": "units · ",
+"개 · 헛경보 ": "units · false alarms ",
+"개 넣음 — 하나 더": "units added — one more",
+"개 (": "units (",
+"바이트)": "bytes)",
+"개(파라미터 ": "units (parameters ",
+"개는 훈련 손실 ": "units, training loss ",
+"개가 쌓였습니다(7일 끝). 주판봇이 비상정지 버튼을 눌렀어요!": "units piled up (day 7 ended). AbaBot hit the emergency stop button!",
+"시)보다 ": ") by ",
+"로 흔들립니다. 한 시드만 보고 판정하지 않습니다.": ". We don't judge from a single seed."
 }

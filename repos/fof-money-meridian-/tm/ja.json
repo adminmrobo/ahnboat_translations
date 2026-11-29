@@ -3510,5 +3510,8 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"種類\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"検索結果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"選択した項目と隣接関係のグラフ\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>",
+"<span class=\"tagq\">상황</span> 동네 상점가에서 손님 한 명이 만 원을 쓰면, 그 만 원은 몇 번이나 다시 쓰일까요? 그리고 누군가 그 돈을 금고에 넣어 버리면 어떻게 될까요?": "<span class=\"tagq\">状況</span> 町の商店街で客が一万ウォンを使うと、そのお金は何回ほど再び使われるでしょうか。そして誰かがそのお金を金庫にしまい込んでしまったら、どうなるでしょうか。",
+"<span class=\"step\">④ 수식</span>아래 식은 \"한 해에 나가는 돈을 열두 달로 나누고, 늦어진 달 수만큼 곱한다\"는 뜻입니다. 이 리포트가 설명하려고 단순하게 만든 식입니다.<span class=\"tag-own\">설명용 식</span>": "<span class=\"step\">④ 数式</span>以下の式は「一年に出ていくお金を十二か月で割り、遅れた月数だけ掛ける」という意味です。このレポートの説明のために単純化した式です。<span class=\"tag-own\">説明用の式</span>",
+"와이 빼기 육백이십오": "ワイ マイナス 六百二十五"
 }

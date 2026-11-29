@@ -15,7 +15,8 @@
   "weeks/w12_normalization.html",
   "weeks/w13_transaction_recovery_concurrency.html",
   "weeks/w14_database_applications.html",
-  "weeks/w15_final_review.html"
+  "weeks/w15_final_review.html",
+  "weeks/w09_sql_ddl.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -186,5 +187,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/data_base_design/"
+ "siteUrl": "https://adminmrobo.github.io/data_base_design/",
+ "noJsPages": [
+  "weeks/w09_sql_ddl.html"
+ ]
 }

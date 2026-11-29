@@ -7802,5 +7802,6 @@
 "<span class=\"lvtag g\">판정 기준: 예측과 모의실험 값의 차이 (작을수록 승)</span><span class=\"lvtag\">연구실: 세 집단 각 6명, 4,000번</span>": "<span class=\"lvtag g\">Scoring: difference between prediction and simulated value (smaller wins)</span><span class=\"lvtag\">Lab: 6 people per group, 4,000 runs</span>",
 "<textarea placeholder=\"내 답을 적어 보세요 (채점은 스스로)\" aria-label=\"내 답\"></textarea><button class=\"nextbtn\" style=\"justify-self:start\">정답 확인</button>": "<textarea placeholder=\"Write your answer (you grade yourself)\" aria-label=\"My answer\"></textarea><button class=\"nextbtn\" style=\"justify-self:start\">Check answer</button>",
 "<b class=\"k\">업무 말로 읽으면 · </b>이 가상 환자 집단의 평균 수축기 혈압은 119.4~121.2 mmHg로 추정됩니다. 개인의 혈압이 이 범위라는 뜻이 아닙니다. 개인값은 표준편차 14.69만큼 넓게 퍼져 있습니다.": "<b class=\"k\">Read in business terms · </b>The average systolic blood pressure of this hypothetical patient group is estimated at 119.4–121.2 mmHg. This does not mean an individual's blood pressure falls in this range. Individual values spread widely, with a standard deviation of 14.69.",
-"<b>문제 상황</b> — 두 집단의 평균이 8.2만큼 다릅니다. 이 차이가 우연(표본 흔들림)일까요?": "<b>Problem</b> — the means of two groups differ by 8.2. Is this difference just chance (sampling fluctuation)?"
+"<b>문제 상황</b> — 두 집단의 평균이 8.2만큼 다릅니다. 이 차이가 우연(표본 흔들림)일까요?": "<b>Problem</b> — the means of two groups differ by 8.2. Is this difference just chance (sampling fluctuation)?",
+"\\\"동전 1,000번 중 앞면 498번이니 확률은 0.498\\\"은 어떤 관점?": "\\\"1,000 coin flips gave 498 heads, so the probability is 0.498\\\" — which viewpoint is this?"
 }

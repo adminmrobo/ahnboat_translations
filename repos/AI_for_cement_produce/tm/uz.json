@@ -4875,5 +4875,12 @@
 "점</b></div><div class=\"notice\" style=\"margin:-4px 0 4px 120px\">": "ball</b></div><div class=\"notice\" style=\"margin:-4px 0 4px 120px\">",
 "줄 · 공부 ": "qator · oʻquv ",
 "점이에요. 주판봇 모델은 3월 4일 19:00 그림자 줄(실제 14.5점)을 51.6점으로 예측해 37점이나 빗나갔어요. 그림자 두 줄을 빼고 보면 ": "ball. AbaBot modeli 4-mart 19:00 soya qatorini (haqiqiy 14.5 ball) 51.6 ball deb bashorat qilib, 37 ballga adashdi. Ikki soya qatorini chiqarib tashlab koʻrsak, ",
-"점이에요.": "ball."
+"점이에요.": "ball.",
+"그런데 상대마다 <b>받아 줄 수 있는 석회 양</b>이 달라요. 규소 1은 석회를 2.8만큼, 알루미늄 1은 1.18만큼, 철 1은 0.65만큼 받아 줄 수 있어요. 분모는 '<b>석회가 앉을 수 있는 자리의 총 개수</b>'예요.": "Lekin har bir modda <b>qancha ohakni ushlay oladi</b> ekan, shu farq qiladi. Kremniy 1 ohakni 2,8 gacha, alyuminiy 1 ni 1,18 gacha, temir 1 ni 0,65 gacha ushlay oladi. Maxraj — '<b>ohak o‘tira oladigan joylarning umumiy soni</b>'.",
+"<div class=\"tools\"><input type=\"search\" placeholder=\"찾기 — 가중치, overfitting, 케니언, 냄새 기억 노트 …\" aria-label=\"지식 색인 검색\"></div>": "<div class=\"tools\"><input type=\"search\" placeholder=\"Qidirish — vazn, overfitting, Kenyon, hid xotirasi qaydlari …\" aria-label=\"Bilimlar indeksi bo‘yicha qidiruv\"></div>",
+"<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Turi\"></div>",
+"<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Qidiruv natijalari\"></div>",
+"<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va qo‘shnilar grafigi\"></canvas></div><div class=\"legend\"></div>",
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Doirani va shaklni tanlang</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Doira\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">To‘plam ZIP yuklab olish</button><span class=\"note zc\"></span></div>",
+"<button class=\"x\" type=\"button\" aria-label=\"닫기\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>": "<button class=\"x\" type=\"button\" aria-label=\"Yopish\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>"
 }

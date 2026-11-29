@@ -2575,5 +2575,7 @@
 "블록으로 같아요. 하지만 주판봇 사슬의 끝 해시는 아홉 사본 중 여덟과 달라요. 2번 블록을 고친 사슬이에요.": "blocks, the same. But the end hash of AbaBot's chain differs from eight of the nine copies. That is the chain where block 2 was altered.",
 "번부터 어긋남": "th onward mismatch",
 "줄을 읽어요.": "lines are read.",
-"조회 1,000번에 읽은 줄은 초파리 쪽 ": "Lines read across 1,000 lookups: the fruit fly approach "
+"조회 1,000번에 읽은 줄은 초파리 쪽 ": "Lines read across 1,000 lookups: the fruit fly approach ",
+"개, 초파리 ": ", the fruit fly side ",
+"개, 주판봇 쪽 ": ", AbaBot's side "
 }

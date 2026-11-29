@@ -23,7 +23,8 @@
   "ch3/3-6_usdf-k200f.html",
   "ch3/3-7_conclusion.html",
   "ch3/index.html",
-  "index.html"
+  "index.html",
+  "ch3/3-2_volatility-decomposition.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -194,5 +195,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/"
+ "siteUrl": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/",
+ "noJsPages": [
+  "ch3/3-2_volatility-decomposition.html"
+ ]
 }

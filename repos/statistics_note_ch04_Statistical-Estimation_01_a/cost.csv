@@ -31,3 +31,5 @@ uz,uz_001,8,336,2862,1,claude-haiku-5-5,api-batch,2026-11-29,679,421,0,1762
 vi,vi_001,22,1144,4724,1,claude-haiku-5-5,api-batch,2026-11-29,1439,1551,0,1734
 en,en_001,1,7,1781,1,claude-sonnet-5-5,api-batch,2026-11-29,132,16,0,1633
 en,en_001,1,7,1783,1,claude-haiku-5-5,api-batch,2026-11-29,132,18,0,1633
+en,en_001,1,7,1782,1,claude-haiku-5-5,api-batch,2026-11-29,132,17,0,1633
+en,en_001,1,7,1780,1,claude-haiku-5-5,api-batch,2026-11-29,132,15,0,1633

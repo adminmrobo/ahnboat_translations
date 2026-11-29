@@ -4181,5 +4181,6 @@
 "「그 구간에서 실패해. 줄이는 수가 없으니 1,007에서 더 작은 다음 목표로 못 내려가.」": "\"You fail in that interval. There is no way to go down, so from 1,007 you can't reach a smaller next target.\"",
 "1,007에서 못 내려왔어요….": "I couldn't get back down from 1,007….",
 "<b>앞 방법의 한계:</b> 20, 26, 45, 52, 18, 22억 … 기준 없이 외우면 반드시 섞여요.": "<b>Limits of the earlier method:</b> 20, 26, 45, 52, 18, 2.2 billion… memorizing them without a reference point guarantees mixing them up.",
-"<b>학교 수학으로 보면:</b> 중학교 「거듭제곱」과 「나머지」: F를 4번 하면 제자리니까, 5 ÷ 4의 나머지 1만큼만 남아요.": "<b>Through school math:</b> middle-school \"powers\" and \"remainders\": F repeated 4 times returns to the start, so 5 ÷ 4 leaves a remainder of 1."
+"<b>학교 수학으로 보면:</b> 중학교 「거듭제곱」과 「나머지」: F를 4번 하면 제자리니까, 5 ÷ 4의 나머지 1만큼만 남아요.": "<b>Through school math:</b> middle-school \"powers\" and \"remainders\": F repeated 4 times returns to the start, so 5 ÷ 4 leaves a remainder of 1.",
+"<span class=\"role\">조교 (의심 담당)</span><b>초파리 연구원</b><span>작지만 날카롭다. &quot;정말 그래?&quot; 하고 반례를 찾아옵니다.</span>": "<span class=\"role\">Assistant (in charge of doubt)</span><b>Fruit Fly Researcher</b><span>Small but sharp. Comes back with &quot;Really?&quot; and a counterexample.</span>"
 }

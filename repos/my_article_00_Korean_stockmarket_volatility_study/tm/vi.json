@@ -8810,5 +8810,12 @@
 "배 이상이다. 출렁임의 크기는 모든 지수에서 몰려온다.": "lần trở lên. Độ lớn của dao động dồn lại ở mọi chỉ số.",
 "배 더 크다.": "lần lớn hơn.",
 "은 수익률 자체는 독립이었다. 방향은 못 맞혀도 크기는 맞힐 수 있는 전형적인 계열이다.": "có lợi suất độc lập. Đây là chuỗi điển hình: không đoán được hướng nhưng đoán được độ lớn.",
-"일로 추정하면 30번 중 ": "Nếu ước lượng 30 lần thì "
+"일로 추정하면 30번 중 ": "Nếu ước lượng 30 lần thì ",
+"VKOSPI 산출(공시 2009.4, 최근월·차근월, 30일 규칙, 95% 보충)": "Tính VKOSPI (công bố 2009.4, tháng gần nhất và tháng kế tiếp, quy tắc 30 ngày, bù 95%)",
+"은 수익률 자체에도 약한 자기상관이 있었지만, 크기 쪽 메아리가 ": "lợi suất tự thân cũng có tự tương quan yếu, nhưng tiếng vọng ở phía độ lớn ",
+"섹터지수는 KOSPI나 KOSDAQ처럼 시장 전체가 아니라 특정 부문 주가만 반영한다. 그래서 전체 시황보다 업종 시황을 따라 움직인다<sup class=\"check\">[3]</sup>. 대주주·정부 지분 같은 비유통 물량을 뺀 유동주식 시가총액으로 산출하고, 종목 비중을 KOSPI200 섹터지수는 25%, KRX 섹터지수는 30%로 묶는다<sup class=\"check\">[2]</sup>. KOSPI200 섹터지수는 KOSPI200 구성종목을 8개 업종으로 다시 나눈 지수로, 2008년 1월 2일을 1,000pt로 해 2011년 4월 1일부터 발표됐다<sup class=\"check\">[1]</sup><sup class=\"check\">[7]</sup>.": "Chỉ số ngành không phản ánh toàn thị trường như KOSPI hay KOSDAQ mà chỉ phản ánh giá cổ phiếu của một nhóm ngành cụ thể. Vì vậy nó biến động theo tình hình của ngành hơn là tình hình chung của thị trường<sup class=\"check\">[3]</sup>. Chỉ số được tính theo vốn hóa thị trường của cổ phiếu tự do chuyển nhượng, đã loại phần không lưu hành như cổ phần của cổ đông lớn và nhà nước, và tỷ trọng mỗi mã bị giới hạn ở 25% với chỉ số ngành KOSPI200 và 30% với chỉ số ngành KRX<sup class=\"check\">[2]</sup>. Chỉ số ngành KOSPI200 là chỉ số chia lại các mã thành phần của KOSPI200 thành 8 nhóm ngành, lấy ngày 2 tháng 1 năm 2008 làm mốc 1.000 điểm và được công bố từ ngày 1 tháng 4 năm 2011<sup class=\"check\">[1]</sup><sup class=\"check\">[7]</sup>.",
+"특정 업종 종목만 모아 만든 주가지수. KOSPI200 섹터지수는 KOSPI200 구성종목을 8개 업종으로 나눴다.": "Chỉ số giá cổ phiếu được lập từ các mã thuộc một ngành cụ thể. Chỉ số ngành KOSPI200 chia các mã thành phần của KOSPI200 thành 8 nhóm ngành.",
+"<span class=\"lvtag g\">모델: 1기 151일 · 2기 466일 · 3기 216일 · 4기 412일 = 1,245일</span><span class=\"lvtag\">연구실: 계절별 기록</span>": "<span class=\"lvtag g\">Mô hình: giai đoạn 1: 151 ngày · giai đoạn 2: 466 ngày · giai đoạn 3: 216 ngày · giai đoạn 4: 412 ngày = 1.245 ngày</span><span class=\"lvtag\">Phòng nghiên cứu: ghi chép theo mùa</span>",
+"2<small>섹터×기간</small>": "2<small>Ngành×giai đoạn</small>",
+"2<small>업종</small>": "2<small>Ngành</small>"
 }

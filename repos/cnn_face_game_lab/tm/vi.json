@@ -2833,5 +2833,13 @@
 "<b>숫자로 한 번 해 보기 (예시값):</b> 손잡이가 0.5, 기울기가 0.2, 걸음 폭이 0.1이면 0.5 − 0.1 × 0.2 = 0.48. 벌점이 늘어나는 방향의 반대로 0.02만큼 옮겼습니다.": "<b>Thử bằng số (giá trị ví dụ):</b> nếu tay cầm là 0.5, độ dốc 0.2, bước đi 0.1 thì 0.5 − 0.1 × 0.2 = 0.48. Điểm phạt đã giảm đi 0.02 theo chiều ngược với hướng làm tăng điểm phạt.",
 "장)": "lần)",
 "장 → 빌려 쓰기 <b>": "lần → mượn dùng <b>",
-"장일 때 빌려 쓴 쪽이 ": "lần thì phương pháp mượn dùng cao hơn "
+"장일 때 빌려 쓴 쪽이 ": "lần thì phương pháp mượn dùng cao hơn ",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.en.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.en.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.zh.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.zh.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)",
+"ResNet — 건너뛰는 연결, 50·101·152층, ResNet-50 파라미터 약 2,560만 (arXiv 공개 2015)": "ResNet — kết nối nhảy cóc, 50·101·152 lớp, ResNet-50 có khoảng 25.6 triệu tham số (công bố trên arXiv năm 2015)"
 }

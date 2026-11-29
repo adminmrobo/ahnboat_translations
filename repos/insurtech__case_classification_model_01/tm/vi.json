@@ -2366,5 +2366,16 @@
 "<b>해설</b> 재현율이 0% → 62.2%로 올랐습니다. 대신 미청구 고객 1,532명을 추가로 심사해야 하므로(정밀도 7.0%), 일손과 함께 따져야 합니다.": "<b>Giải thích</b> Độ phủ tăng từ 0% lên 62,2%. Đổi lại phải thẩm định thêm 1.532 khách không bồi thường (độ chính xác 7,0%), nên phải cân nhắc cùng nhân lực.",
 "데이터가 깨끗해질 뿐 결과에는 영향이 없다<br><span class=cap>오해: 지워지는 45,107명은 청구율 0.64%로 낮은 고객들입니다. 남은 데이터의 청구율이 3.51%로 부풀려집니다.</span>": "Dữ liệu chỉ sạch hơn, kết quả không đổi<br><span class=cap>Hiểu lầm: 45.107 người bị xóa có tỷ lệ bồi thường thấp, 0,64%. Tỷ lệ bồi thường của dữ liệu còn lại bị đẩy lên 3,51%.</span>",
 "<b>해설</b> 삭제하면 18,219행만 남고(28.8%), 청구는 639건이 남아 청구율이 3.51%가 됩니다. 결측 자체가 정보였기 때문에 Unknown 범주로 두는 편이 낫습니다.": "<b>Giải thích</b> Nếu xóa, chỉ còn 18.219 dòng (28,8%), và 639 bồi thường còn lại nên tỷ lệ bồi thường thành 3,51%. Chính việc thiếu dữ liệu là thông tin, nên tốt hơn là giữ thành nhóm Unknown.",
-"비용 계산이 틀렸기 때문<br><span class=cap>오해: 계산은 맞습니다. 놓친 34명 × 50 + 심사 3,771명 × 1 = 5,471.</span>": "Vì tính toán chi phí sai<br><span class=cap>Hiểu lầm: phép tính đúng. 34 người bỏ sót × 50 + 3.771 hồ sơ thẩm định × 1 = 5.471.</span>"
+"비용 계산이 틀렸기 때문<br><span class=cap>오해: 계산은 맞습니다. 놓친 34명 × 50 + 심사 3,771명 × 1 = 5,471.</span>": "Vì tính toán chi phí sai<br><span class=cap>Hiểu lầm: phép tính đúng. 34 người bỏ sót × 50 + 3.771 hồ sơ thẩm định × 1 = 5.471.</span>",
+"명": "người",
+"명)": "người)",
+"개 · 한 번에 하나만!</span>": "cái · chỉ một lần!</span>",
+"개": "cái",
+"개 → 교차검증 충실도 <b>": "cái → độ trung thực kiểm định chéo <b>",
+"개 · 충실도 ": "cái · độ trung thực ",
+"명 중 <b>": "người trong <b>",
+"명</b> 탐지(재현율 ": "người</b> được phát hiện (độ thu hồi ",
+"명 중 불일치 ": "người không khớp trong ",
+"명. 0명이면 조건문이 빠짐없이 옮겨진 것.": "người. Nếu là 0 người thì các câu điều kiện đã được chuyển đầy đủ.",
+"명 (로지스틱 34명)": "người (hồi quy logistic 34 người)"
 }

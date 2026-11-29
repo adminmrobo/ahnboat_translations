@@ -1986,5 +1986,7 @@
 "행 ": "row ",
 "열": "column",
 "로 더하면 숫자 ": "Summing along axis= gives ",
-"개 정답 — ": "out of  correct — "
+"개 정답 — ": "out of  correct — ",
+"에서 실행 확인)\\n": "run and verified)\\n",
+"와 ": "and "
 }

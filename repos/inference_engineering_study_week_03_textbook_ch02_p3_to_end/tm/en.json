@@ -1861,5 +1861,6 @@
 "2,500번": "2,500 times",
 "1,048,576과 16,384를 비교해 보세요.": "Compare 1,048,576 with 16,384.",
 "입력 131,072 토큰, 창 8,192일 때 전체 어텐션은 슬라이딩 윈도우보다 몇 배 많은 쌍을 계산할까요?": "With 131,072 input tokens and a window of 8,192, how many times more pairs does full attention compute than sliding window attention?",
-"픽셀 수: 1024 × 1024 = 1,048,576 (100만 개 남짓)": "Pixel count: 1024 × 1024 = 1,048,576 (a bit over 1 million)"
+"픽셀 수: 1024 × 1024 = 1,048,576 (100만 개 남짓)": "Pixel count: 1024 × 1024 = 1,048,576 (a bit over 1 million)",
+"개": "items"
 }

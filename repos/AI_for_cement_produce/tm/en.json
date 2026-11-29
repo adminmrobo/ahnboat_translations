@@ -4868,5 +4868,22 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Search results\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbors\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download bundle ZIP</button><span class=\"note zc\"></span></div>",
-"<button class=\"x\" type=\"button\" aria-label=\"닫기\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>": "<button class=\"x\" type=\"button\" aria-label=\"Close\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>"
+"<button class=\"x\" type=\"button\" aria-label=\"닫기\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>": "<button class=\"x\" type=\"button\" aria-label=\"Close\">×</button><div class=\"wk\">{0} · {1}</div><h4>{2}</h4><p><b>{3}</b></p><p>{4}</p>",
+"개 · 관계 ": "nodes | items · ",
+"개 · ": "nodes | items · relations ",
+"개로 계산합니다. r = ": "items to calculate with. r = ",
+"줄 · 시험 ": "rows · test ",
+"줄</div>": "rows</div>",
+"점, 주판봇 쪽 ": "points, and AbaBot's is ",
+"점이에요. 같은 일차함수인데 오차가 약 ": "points. Same linear function, but the error differs by about ",
+"점</b>으로, 노트북 결과(": "points</b>, versus the notebook result (",
+"점입니다.": "points.",
+"줄 중 <b>": "rows, <b>",
+"점, 공부 줄은 ": "points, and the study rows are ",
+"줄입니다. 이 데이터에선 간격에 따라 점수가 거의 같지만, 간격은 점수를 올리려는 게 아니라 정보가 새지 않게 하는 안전장치입니다.": "rows. With this data the score barely changes with the gap, but the gap isn't there to raise the score; it's a safeguard so information doesn't leak.",
+"점. 코드는 오류 없이 돌아가지만 실험이 바뀌었습니다. 숫자보다 먼저 \"분할 그림\"을 그려 보는 습관이 이런 실수를 잡습니다.": "points. The code runs without errors, but the experiment has changed. The habit of drawing the \"split diagram\" before looking at the numbers catches mistakes like this.",
+"분</button>": "min</button>",
+"줄 · 공부 ": "rows · study ",
+"점이에요. 주판봇 모델은 3월 4일 19:00 그림자 줄(실제 14.5점)을 51.6점으로 예측해 37점이나 빗나갔어요. 그림자 두 줄을 빼고 보면 ": "points. AbaBot's model predicted the March 4, 19:00 shadow row (actual 14.5 points) as 51.6 points, missing by 37 points. Without those two shadow rows, it is ",
+"점이에요.": "points."
 }

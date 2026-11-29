@@ -2246,5 +2246,8 @@
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbors\"></canvas></div><div class=\"legend\"></div>",
 "개는 아래에 있어요.</p></div></div>": "are below.</p></div></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose range and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Range\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download bundle ZIP</button><span class=\"note zc\"></span></div>",
-"<b>쉽게 말하면</b> 곡선 하나가 \"1번 물결 1만큼, 3번 물결 0.5만큼\"이라는 막대 두 개가 됩니다(②편 8번 방).": "<b>In plain words</b> one curve becomes two bars: \"wave 1 by 1, wave 3 by 0.5\" (see Part ②, room 8)."
+"<b>쉽게 말하면</b> 곡선 하나가 \"1번 물결 1만큼, 3번 물결 0.5만큼\"이라는 막대 두 개가 됩니다(②편 8번 방).": "<b>In plain words</b> one curve becomes two bars: \"wave 1 by 1, wave 3 by 0.5\" (see Part ②, room 8).",
+"개를 맞혔어요. 곧은 가름판의 최선은 23개입니다.": "points right. The best a straight dividing line can do is 23.",
+"개의 좌표² 합 ": "sum of coordinate² values ",
+"(n이 커질수록 줄어듦), 그런데 꺾인 곳 옆 최고점은 ": "(shrinks as n grows), yet the peak next to the bend stays "
 }

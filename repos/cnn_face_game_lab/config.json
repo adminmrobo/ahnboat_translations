@@ -2,7 +2,8 @@
  "projectDir": "..",
  "pages": [
   "digitmap/index.html",
-  "part2.html"
+  "part2.html",
+  "index.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -173,5 +174,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/cnn_face_game_lab/"
+ "siteUrl": "https://adminmrobo.github.io/cnn_face_game_lab/",
+ "noJsPages": [
+  "index.html"
+ ]
 }

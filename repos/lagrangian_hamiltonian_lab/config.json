@@ -8,7 +8,8 @@
   "05_economics.html",
   "06_quantum.html",
   "07_duel.html",
-  "index.html"
+  "index.html",
+  "04_ai_hamiltonian.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -179,5 +180,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/lagrangian_hamiltonian_lab/"
+ "siteUrl": "https://adminmrobo.github.io/lagrangian_hamiltonian_lab/",
+ "noJsPages": [
+  "04_ai_hamiltonian.html"
+ ]
 }

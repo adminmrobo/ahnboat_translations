@@ -1688,5 +1688,12 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Search results\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbors\"></canvas></div><div class=\"legend\"></div>",
 "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 항목이 비어 있음": "original page or figure locations for these items — the loc field in provenance.csv is empty",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download ZIP bundle</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download ZIP bundle</button><span class=\"note zc\"></span></div>",
+"개 (10 × θ = ": "times (10 × θ = ",
+"개 근처.": "times nearby.",
+"개의 가능도 합은 ": "The likelihood sum over the counts is ",
+"개라는 결과를 상자 A(": "times in box A (",
+"개 (가능도) → 합 1로": "times (likelihood) → sum to 1",
+"개는 아래에 있어요.</p></div></div>": "times are below.</p></div></div>",
+"로 고정하고 받은 개수 0~10을 훑었어요. 11개 값을 더하면 1.000. 상자를 정하면 결과의 확률분포가 됩니다. (다른 줄을 눌러 보세요)": "Fixed it at that value, then went through the received counts from 0 to 10. Summing the 11 values gives 1.000. Once you pick a bin, the result is the probability distribution. (Tap another line to try it out.)"
 }

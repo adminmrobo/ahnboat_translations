@@ -1,6 +1,8 @@
 {
  "projectDir": "..",
- "pages": [],
+ "pages": [
+  "index.html"
+ ],
  "distDir": "dist",
  "layout": "suffix",
  "langs": [
@@ -170,5 +172,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/nlp20_five_floor_map/"
+ "siteUrl": "https://adminmrobo.github.io/nlp20_five_floor_map/",
+ "noJsPages": [
+  "index.html"
+ ]
 }

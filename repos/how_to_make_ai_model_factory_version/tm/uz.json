@@ -4653,5 +4653,11 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Tur\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Qidiruv natijalari\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va qoʻshnilik grafigi\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Diapazon va formatni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Diapazon\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplam ZIP yuklab olish</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Diapazon va formatni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Diapazon\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplam ZIP yuklab olish</button><span class=\"note zc\"></span></div>",
+"개(파라미터 ": "ta (parametr ",
+"개, 손실 ": "ta, yo‘qotish ",
+"개는 훈련 손실 ": "ta, yo‘qotish ",
+"입니다. 가장 높은 것은 \"": ". Eng yuqorisi \"",
+"입니다. ": ". ",
+"입니다. 지금 내 설정은 그 ": ". Hozirgi sozlamangiz esa "
 }

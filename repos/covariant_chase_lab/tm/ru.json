@@ -2630,5 +2630,11 @@
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"График выбранного пункта и его соседей\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Выбор диапазона и формата</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Диапазон\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Скачать ZIP-архив</button><span class=\"note zc\"></span></div>",
 "만 km²예요.": "тыс. км².",
-"점이에요.": "."
+"점이에요.": ".",
+"회, 합계 ": "раз, в сумме ",
+"점, 가장 좋은 간격은 약 ": "точек, оптимальный интервал — примерно ",
+"회예요.": "раз.",
+"초, 점수 ": "с, счёт ",
+"초가 걸려요. 초파리는 ": "с. Дрозофила ",
+"초면 달아납니다.": "с — и она улетит."
 }

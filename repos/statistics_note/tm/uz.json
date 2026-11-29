@@ -7797,5 +7797,16 @@
 "<span class=\"k\">상황 4</span>20명 조사, 표본분산 8,100ml²": "<span class=\"k\">4-holat</span>20 kishi tekshirildi, tanlanma dispersiyasi 8 100 ml²",
 "<textarea placeholder=\"내 답을 적어 보세요 (채점은 스스로)\" aria-label=\"내 답\"></textarea><button class=\"nextbtn\" style=\"justify-self:start\">정답 확인</button>": "<textarea placeholder=\"Javobingizni yozing (o‘zingiz tekshiring)\" aria-label=\"Mening javobim\"></textarea><button class=\"nextbtn\" style=\"justify-self:start\">Javobni tekshirish</button>",
 "<b class=\"k\">업무 말로 읽으면 · </b>이 가상 환자 집단의 평균 수축기 혈압은 119.4~121.2 mmHg로 추정됩니다. 개인의 혈압이 이 범위라는 뜻이 아닙니다. 개인값은 표준편차 14.69만큼 넓게 퍼져 있습니다.": "<b class=\"k\">Ish tilida o‘qisak · </b>Bu virtual bemorlar guruhining o‘rtacha sistolik qon bosimi 119.4~121.2 mmHg deb baholanadi. Bu bitta odamning qon bosimi shu oraliqda degani emas. Yakka qiymatlar standart og‘ish 14.69 chamasida keng tarqalgan.",
-"<b>문제 상황</b> — 두 집단의 평균이 8.2만큼 다릅니다. 이 차이가 우연(표본 흔들림)일까요?": "<b>Muammo</b> — ikki guruh o‘rtachasi 8.2 ga farq qiladi. Bu farq tasodifmi (namuna tebranishimi)?"
+"<b>문제 상황</b> — 두 집단의 평균이 8.2만큼 다릅니다. 이 차이가 우연(표본 흔들림)일까요?": "<b>Muammo</b> — ikki guruh o‘rtachasi 8.2 ga farq qiladi. Bu farq tasodifmi (namuna tebranishimi)?",
+"절대 영점이 없어 \\\"100도는 50도의 2배 뜨겁다\\\"가 성립하지 않습니다.": "Mutlaq nol nuqtasi yoʻq, shuning uchun \\\"100 daraja 50 darajadan 2 baravar issiq\\\" degan gap toʻgʻri emas.",
+"독립사건에서 \\\"반대 결과가 나올 차례\\\"라고 믿는 잘못.": "Mustaqil hodisalarda \\\"endi teskari natija chiqish navbati\\\" deb ishonish xatosi.",
+"\\\"동전 1,000번 중 앞면 498번이니 확률은 0.498\\\"은 어떤 관점?": "\\\"Tanga 1 000 marta tashlanganda 498 marta gerb tushdi, demak ehtimol 0.498\\\" — bu qaysi nuqtai nazar?",
+"\\\"적어도 하나\\\" = 1 − \\\"하나도 없음\\\".": "\\\"Kamida bittasi\\\" = 1 − \\\"birortasi ham yoʻq\\\".",
+"점 하나가 \\\"표본 하나의 통계량\\\"입니다.": "Har bir nuqta \\\"bitta tanlanmaning statistikasi\\\"dir.",
+"임계값 × 표준오차. 뉴스의 \\\"표본오차 ±3.1%p\\\".": "Kritik qiymat × standart xato. Yangiliklardagi \\\"tanlanma xatosi ±3.1 foiz punkt\\\".",
+"평균 계산에 쓰고 남은 \\\"자유롭게 움직이는 값\\\"의 수. 평균 구간에서는 n − 1.": "Oʻrtachani hisoblagandan keyin \\\"erkin harakatlana oladigan qiymatlar\\\" soni. Oʻrtacha uchun intervalda n − 1.",
+"부작용 32/800의 95% 구간 2.65%~5.35%. \\\"5% 이하\\\"라고 단정할 수 있나요?": "Nojoʻya taʼsir 32/800 ning 95% intervali 2.65%–5.35%. \\\"5% dan oshmaydi\\\" deb qatʼiy aytish mumkinmi?",
+"고셋이 \\\"Student\\\"라는 필명을 쓴 이유는?": "Gosset nima uchun \\\"Student\\\" taxallusidan foydalangan?",
+"p = 0.014는 \\\"귀무가설이 맞을 확률이 1.4%\\\"라는 뜻이다.": "p = 0.014 \\\"nolinchi gipoteza toʻgʻri boʻlish ehtimoli 1.4%\\\" degani.",
+"<span class=\"num\">3.2</span><b>&quot;바&quot;선생의 모집단 평균 추정</b><small>우연의 과학통계학 3.2: 오피스텔에서 목격된 바퀴벌레 14마리 길이로 평균의 90·95·99% 신뢰구간을 구하고, 평균 4.5cm 가설을 양측·단측 t검정으로 판정하는 사례</small>": "<span class=\"num\">3.2</span><b>&quot;Ba&quot; ustozning bosh toʻplam oʻrtachasini baholashi</b><small>Tasodif fani statistikasi 3.2: ofis-xonadonda koʻrilgan 14 ta hamamböceği uzunligidan oʻrtachaning 90·95·99% ishonch intervalini topib, oʻrtacha 4.5 sm gipotezasini ikki tomonlama va bir tomonlama t-test bilan hal qilish misoli</small>"
 }

@@ -2889,5 +2889,14 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"種類\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"検索結果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"選んだ項目と隣接関係のグラフ\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>",
+"\\\"정답표가 없다\\\"가 비지도학습의 뜻입니다.": "\\\"正解表がない\\\"というのが教師なし学習の意味です。",
+"자기지도학습에서 \\\"정답\\\"은 어디서 오나?": "自己教師あり学習で\\\"正解\\\"はどこから来る?",
+"\\\"높이 ÷ 길이\\\" 같은 체형 비율로 거리를 재면 무엇이 달라지나?": "\\\"高さ ÷ 長さ\\\"のような体型の比率で距離を測ると、何が変わる?",
+"AI가 나눈 무리 하나. 원자료의 \\\"무대\\\"와 같은 뜻.": "AIが分けたグループの一つ。元データの\\\"ステージ\\\"と同じ意味。",
+"중심은 주머니를 대표하는 \\\"가운데\\\"입니다.": "中心は、袋を代表する\\\"真ん中\\\"です。",
+"체형 비율로 나눈 \\\"납작한 주머니\\\"에 함께 들어간 두 종은?": "体型の比率で分けた\\\"平たい袋\\\"に一緒に入った二つの種は?",
+"원 단위에서는 무게가 거리를 독점해 \\\"가벼운/중간/무거운\\\"으로 나뉩니다.": "元の単位では重さが距離を独占してしまい、\\\"軽い/中くらい/重い\\\"に分かれます。",
+"가린 무게 맞히기에서 \\\"정답\\\"은 누가 만들었나?": "隠した重さを当てる問題で、\\\"正解\\\"は誰が作った?",
+"\\\"의견이 같다\\\"와 \\\"가깝다\\\"는 다릅니다.": "\\\"意見が同じ\\\"と\\\"近い\\\"は違います。"
 }

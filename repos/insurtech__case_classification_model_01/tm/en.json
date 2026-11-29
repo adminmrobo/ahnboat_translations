@@ -2367,5 +2367,11 @@
 "배포 방식 4가지를 비교하고, 14개 규칙으로 판정하는 앱을 시험 데이터 12,666건으로 검증한다.": "Compare four ways to deploy the model, then validate an app that issues verdicts with 14 rules against 12,666 test records.",
 "보험사 보상 센터에 쌓인 여행자보험 가입 기록 63,326건으로, 보험금을 청구할 고객을 미리 가려내는 분류 모델을 만드는 인터랙티브 교재입니다. 버튼만 눌러 따라 하고, 같은 코드를 Google Colab에서 그대로 실행할 수 있습니다. 결측값·이상치 처리 → 모델 다섯 개 비교 → 임계값과 비용 → 최고 모델을 조건문으로 옮기는 대리모델 → 판정 앱까지 여섯 편입니다.": "An interactive course that builds a classification model to identify, in advance, the customers likely to file an insurance claim, using 63,326 travel insurance records accumulated at an insurer's claims center. You follow along with button presses alone, and the same code runs as-is in Google Colab. It has six chapters: handling missing and outlying values → comparing five models → thresholds and costs → a surrogate model that moves the best model into conditional rules → a verdict app.",
 "**실제 공개 학습용 데이터**입니다(Travel Insurance, 63,326행 × 11열). 원본: https://raw.githubusercontent.com/fintech-data/Revolution/main/data/travel%20insurance.csv": "**Real, publicly available teaching data** (Travel Insurance, 63,326 rows × 11 columns). Source: https://raw.githubusercontent.com/fintech-data/Revolution/main/data/travel%20insurance.csv",
-"건 (청구율 ": "rows (claim rate "
+"건 (청구율 ": "rows (claim rate ",
+"C2B 판매점은 전체 고객의 13%뿐인데, 청구 고객 185명 중 <b>": "C2B agencies are only 13% of all customers, yet among the 185 claim customers, <b>",
+"명</b>이 C2B 고객입니다. 평면에 없는 특성이 <b>숨은 열쇠</b>입니다.": "</b> are C2B customers. The feature that isn't on the plane is the <b>hidden key</b>.",
+"건</b>입니다. 업무 기준은 1,239건. 가중치를 키워도 IQR은 실제로 가능한 값을 수천 건씩 잡아냅니다.": "</b> records. By business rules it is 1,239 records. Even when the weight is increased, the IQR catches thousands of values that are actually possible.",
+"명": "claims",
+"명)": "claims)",
+"개": "rules"
 }

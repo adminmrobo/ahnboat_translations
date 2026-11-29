@@ -24,7 +24,8 @@
   "weeks/w12/index.html",
   "weeks/w13/index.html",
   "weeks/w14/index.html",
-  "weeks/w15/index.html"
+  "weeks/w15/index.html",
+  "weeks/w05/index.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -195,5 +196,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/smart_product/"
+ "siteUrl": "https://adminmrobo.github.io/smart_product/",
+ "noJsPages": [
+  "weeks/w05/index.html"
+ ]
 }

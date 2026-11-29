@@ -1696,5 +1696,6 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"类型\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"搜索结果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"所选项目及其邻接关系图\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载打包 ZIP</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载打包 ZIP</button><span class=\"note zc\"></span></div>",
+"\"평점ㅋㅋㅋㅋ\", \"재미없는데\"는 진짜 리뷰 같네. 그런데 \"매씨의 막장면\"은 무슨 말이야.": "\"评分哈哈哈哈\"、\"不好看啊\" 真像真实的评论。不过 \"梅西的虐心场面\" 是什么意思？"
 }

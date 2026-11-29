@@ -2835,5 +2835,12 @@
 "\\\"비 올 확률 10%\\\"라고 했는데 비가 온 예보를 떠올려 보세요.": "你说\\\"降雨概率10%\\\"，但想想下雨了的那次预报。",
 "작은 창을 한 칸씩 옮기며 자리마다 \\\"누가 있나\\\"를 묻는 가장 단순한 탐지 방법.": "用一个小窗口逐格移动，在每个位置问\\\"这里有没有目标？\\\"的最简单检测方法。",
 "찾기용 모형의 답에 \\\"없음\\\"이 들어간 이유는?": "为什么找人演示的答案里有\\\"没有\\\"？",
-"하루가 두 명 서 있는 판에서 \\\"몇 명인지\\\"까지 알려 주는 칠하기는?": "在有两个小春站着的画面里，既能标出位置又能说出\\\"有几个\\\"的涂色方法是？"
+"하루가 두 명 서 있는 판에서 \\\"몇 명인지\\\"까지 알려 주는 칠하기는?": "在有两个小春站着的画面里，既能标出位置又能说出\\\"有几个\\\"的涂色方法是？",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html)": "[立即查看](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.en.html)": "[立即查看](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.en.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.zh.html)": "[立即查看](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.zh.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)": "[立即查看](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)": "[立即查看](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[立即查看](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[立即查看](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)"
 }

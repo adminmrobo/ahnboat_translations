@@ -2610,5 +2610,7 @@
 "홉 만에 노드 30개 모두에 닿았어요.": "hops reached all 30 nodes.",
 "인정하는 견해: 굵은 노란 선은 2024년부터 20년 동안 ": "Accepted view: the thick yellow line shows the rise in the rate over 20 years starting in 2024, ",
 "%만 늘고, 미리 정확히 그릴 수 있어요. 정책에 따라 갈라지는 띠가 없어요.": "% only, and it can be drawn precisely in advance. No band splits by policy.",
-"개를 거쳐도 확인 지점이 없다가, 현금화 창구에서 1곳이 생겨요. 거기서 공개 장부를 거슬러 올라가 앞선 이동을 이어 볼 수 있어요(①칸).": "Even after several hops there is no identity checkpoint, and then one appears at a cash-out point. From there you can trace back through the public ledger and reconstruct the earlier transfers (box ①)."
+"개를 거쳐도 확인 지점이 없다가, 현금화 창구에서 1곳이 생겨요. 거기서 공개 장부를 거슬러 올라가 앞선 이동을 이어 볼 수 있어요(①칸).": "Even after several hops there is no identity checkpoint, and then one appears at a cash-out point. From there you can trace back through the public ledger and reconstruct the earlier transfers (box ①).",
+"곳 (담합)": "places (collusion)",
+"곳이 손잡으면 몫은 ": "places join, the share is "
 }

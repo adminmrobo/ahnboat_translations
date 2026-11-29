@@ -1663,5 +1663,20 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Loại\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Kết quả tìm kiếm\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Đồ thị quan hệ láng giềng của mục đã chọn\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải xuống ZIP gói</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải xuống ZIP gói</button><span class=\"note zc\"></span></div>",
+"★ 1.87만": "★ 18.7K",
+"★ 0.43만": "★ 4.3K",
+"★ 1.09만": "★ 10.9K",
+"★ 6.44만": "★ 64.4K",
+"★ 0.55만": "★ 5.5K",
+"★ 3.14만": "★ 31.4K",
+"<code>github.com/karpathy/micrograd</code><span>별 약 1.87만개</span><span>· 엔진 94줄 + 신경망 60줄</span>": "<code>github.com/karpathy/micrograd</code><span>khoảng 18.7K sao</span><span>· engine 94 dòng + mạng nơ-ron 60 dòng</span>",
+"<b>긍정 쪽</b> · ♥ 굿 ^ 삶 깊 뜻 잊 밌 꼭 슴 짱 밋 멋 ㅎ 훌 륭 …": "<b>Phía tích cực</b> · ♥ tốt ^ sống sâu nghĩa quên hay tim đẹp đỉnh tuyệt …",
+"<b>부정 쪽</b> · 낭 쓰 딴 깝 돈 증 ㅡ 냐 엉 졸 뭐 싫 망 …": "<b>Phía tiêu cực</b> · tệ tồi kém tiếc phí tiền ghét đúng tệ chán nản …",
+"그런데 \"정말 최고의 영화\"를 부정으로 골랐어. \"최\"는 \"최악\"에도 나와서 단서 목록에 못 들어갔거든. 글자 몇 개로는 문장을 못 읽어.": "Thế nhưng \"thật sự phim hay nhất\" lại được chọn là tiêu cực. Vì \"hay\" cũng xuất hiện trong \"hay nhất\" nên không thể đưa vào danh sách từ khóa. Chỉ với vài ký tự thì không thể đọc hiểu được câu.",
+"<code>github.com/karpathy/makemore</code><span>별 약 0.43만개</span><span>· 파일 하나 719줄</span>": "<code>github.com/karpathy/makemore</code><span>khoảng 4.3K sao</span><span>· một tệp 719 dòng</span>",
+"<code>github.com/karpathy/minbpe</code><span>별 약 1.09만개</span><span>· 핵심 파일 3개</span>": "<code>github.com/karpathy/minbpe</code><span>khoảng 10.9K sao</span><span>· 3 tệp lõi</span>",
+"<code>github.com/karpathy/nanoGPT</code><span>별 약 6.44만개</span><span>· model.py 약 300줄 + train.py 약 300줄</span>": "<code>github.com/karpathy/nanoGPT</code><span>khoảng 64.4K sao</span><span>· model.py khoảng 300 dòng + train.py khoảng 300 dòng</span>",
+"<code>github.com/karpathy/build-nanogpt</code><span>별 약 0.55만개</span><span>· train_gpt2.py 521줄</span>": "<code>github.com/karpathy/build-nanogpt</code><span>khoảng 5.5K sao</span><span>· train_gpt2.py 521 dòng</span>",
+"<code>github.com/karpathy/llm.c</code><span>별 약 3.14만개</span><span>· train_gpt2.c 1,182줄</span>": "<code>github.com/karpathy/llm.c</code><span>khoảng 31.4K sao</span><span>· train_gpt2.c 1.182 dòng</span>"
 }

@@ -1848,5 +1848,7 @@
 "+ 지난 투표 (권역×지난 투표)": "+ 前回投票（地域×前回投票）",
 "A계열": "A系",
 "B계열": "B系",
-"공개 결과표에 흔히 실리는 '지난 대선 투표별' 교차표만 있으면 계산 가능. 실제 표에는 정답지로 선관위 결과를 씀": "公開結果表によく載る「前回大統領選の投票別」クロス表だけあれば計算可能。実際の表では正解として選管の結果を使用"
+"공개 결과표에 흔히 실리는 '지난 대선 투표별' 교차표만 있으면 계산 가능. 실제 표에는 정답지로 선관위 결과를 씀": "公開結果表によく載る「前回大統領選の投票別」クロス表だけあれば計算可能。実際の表では正解として選管の結果を使用",
+"연령·성별 열두 칸에서 출구조사 이재명 득표, 전국 수준에 맞춰 옮긴 값, 가상 세계 A 지지율을 비교한 그림": "Figure comparing exit-poll Lee Jae-myung vote shares, the national-level adjusted values, and the virtual world A's approval across twelve age-by-gender cells",
+"가상 세계(초록 원)는 옮긴 목표(노랑)와 열두 칸 모두 겹쳐요. 맞춤 오차 평균 ": "The virtual world (green circles) overlaps the adjusted target (yellow) across all twelve cells. Average fit error "
 }

@@ -2361,5 +2361,7 @@
 "명 (": "people (",
 "명은 학습 범위(": "people fall outside the training range (",
 "명 <span class=\"cap\">(": "people <span class=\"cap\">(",
-"명, 평균 ": "people, average "
+"명, 평균 ": "people, average ",
+"의 ": "of the ",
+"<span class=\"tagx\">역할</span> 학습자 대신 &quot;왜요?&quot;를 묻고, 박사님 말에 제일 먼저 반응한다": "<span class=\"tagx\">Role</span> Asks &quot;Why?&quot; on the learner's behalf and is the first to react to what the Doctor says"
 }

@@ -2666,5 +2666,20 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Type\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Search results\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbors\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download bundle ZIP</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download bundle ZIP</button><span class=\"note zc\"></span></div>",
+"개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 항목이 비어 있음": "Original source location (page/figure number) items — the loc entries in provenance.csv are empty",
+"개는 아래에 있어요.</p></div></div>": "Items are listed below.</p></div></div>",
+"개는 노란 줄로 표시했습니다. 응답하지 않은 이유(해당 없음, 모름)가 변수마다 다릅니다.": "Items are marked with a yellow line. The reason for no response (not applicable, don't know) differs for each variable.",
+"으로 판정</span></div>": "Judged as </span></div>",
+"은 확률 ": "has probability ",
+"명 (": "people (",
+"명을 찾고 ": "people with a probability of ",
+"명을 놓쳤습니다. \"이용\"이라고 고른 ": "people missed. Of the ones labeled \"use\" ",
+"명은 헛걸음입니다.": "people are false alarms.",
+"명 중 실제)</span></div><div class=\"kpi a\"><b>": "people actual)</span></div><div class=\"kpi a\"><b>",
+"통 중 ": "calls out of ",
+"통이 실제 이용자에게 닿고, 이용자 ": "calls reach actual users, and users ",
+"명은 놓칩니다.</p>": "people are missed.</p>",
+"개": "neighbors",
+"명이 \"": "people are \""
 }

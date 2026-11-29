@@ -8832,5 +8832,17 @@
 "의 계수가 ": "'s coefficient ",
 "메모는 백삼십 개 가까이 되지만 결론 문장을 고칠 건 네 개야. 나머지는 대부분 표기 문제고.": "We have nearly a hundred and thirty notes, but only four conclusion sentences need fixing. Most of the rest are notation issues.",
 "하루 σ = 1.69%, 1억 원 포트폴리오의 95% …": "Daily σ = 1.69%. What is the 1-day 95% VaR of a 100 million KRW portfolio, roughly?",
-"하루 σ = 1.69%, 1억 원 포트폴리오의 95% 1일 VaR은 대략?": "Daily σ = 1.69%. What is the 1-day 95% VaR of a 100 million KRW portfolio, roughly?"
+"하루 σ = 1.69%, 1억 원 포트폴리오의 95% 1일 VaR은 대략?": "Daily σ = 1.69%. What is the 1-day 95% VaR of a 100 million KRW portfolio, roughly?",
+"논문 예시 넣기 (1억 달러·3일·5%)": "Insert paper example (USD 100 million, 3 days, 5%)",
+"VaR 정의와 1억 달러·3일·5%·150만 달러 예": "VaR definition and the paper's example: USD 100 million, 3 days, 5%, USD 1.5 million",
+"1억 달러·3일·5% VaR = 150만 달러": "USD 100 million, 3 days, 5% VaR = USD 1.5 million",
+"<b>150만 달러</b><span>1억 달러·3일·5% VaR 예</span>": "<b>USD 1.5 million</b><span>Example: USD 100 million, 3 days, 5% VaR</span>",
+"평상시와 위기 때 반반 분산투자의 위험 감소율 막대": "Risk reduction from half-and-half diversification in normal times vs. during crises (bar chart)",
+"반반 투자의 위험 = σ·√((1+ρ)/2) &nbsp;·&nbsp; 평상시 ρ = <b>": "Risk of a half-and-half portfolio = σ·√((1+ρ)/2) &nbsp;·&nbsp; normal-times ρ = <b>",
+"로 뛴다. ": "jumps to ",
+"평상시 반반 투자": "Half-and-half in normal times",
+"위기 때 반반 투자": "Half-and-half during crises",
+"로 ": "as ",
+"년": "year",
+"개, 주판봇 ": ", AbaBot "
 }

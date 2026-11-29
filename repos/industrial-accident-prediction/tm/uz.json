@@ -2672,5 +2672,15 @@
 "으로 판정</span></div>": "deb hukm qilinadi</span></div>",
 "은 확률 ": "ehtimollikka ",
 "로 바뀝니다. ": "ga aylanadi. ",
-"명 (": "ta ("
+"명 (": "ta (",
+"정답(라벨)이 붙은 데이터로 배우는 방식. 이 연구의 정답은 \\\"재활 서비스를 이용했는가\\\"입니다.": "Yorliqli (javobi ma'lum) ma'lumotlardan o'rganish usuli. Bu tadqiqotda javob: \\\"reabilitatsiya xizmatidan foydalanganmi\\\".",
+"\\\"요양기간이 4 이상인가?\\\" 같은 예/아니오 질문을 이어 붙여 사람을 작은 무리로 나누는 분류 방법입니다.": "\\\"Parvarish muddati 4 dan oshdimi?\\\" kabi ha/yo'q savollarni ketma-ket qo'yib, odamlarni kichik guruhlarga ajratadigan tasniflash usuli.",
+"실제로 이용한 사람 가운데 모델이 \\\"이용\\\"이라고 찾아낸 비율. 놓치면 안 되는 사람을 얼마나 찾았는지 봅니다.": "Haqiqatda foydalangan odamlar orasida model \\\"foydalangan\\\" deb topgan ulush. Qo'ldan boy berilmasligi kerak bo'lgan odamlarni qanchalik topganini ko'rsatadi.",
+"실제로 이용하지 않은 사람 가운데 모델이 \\\"미이용\\\"이라고 맞힌 비율.": "Haqiqatda foydalanmagan odamlar orasida model \\\"foydalanmagan\\\" deb to'g'ri topgan ulush.",
+"모델이 \\\"이용\\\"이라고 고른 사람 가운데 실제로 이용한 사람의 비율.": "Model \\\"foydalangan\\\" deb tanlagan odamlar orasida haqiqatda foydalangan odamlarning ulushi.",
+"확률이 이 값을 넘으면 \\\"이용\\\"으로 판정하는 기준선. 기본은 0.5지만 목적에 따라 바꿉니다.": "Ehtimollik bu qiymatdan oshsa \\\"foydalangan\\\" deb hisoblanadigan chegara. Standart qiymati 0,5, lekin maqsadga qarab o'zgartiriladi.",
+"보상액의 0은 \\\"보상 없음\\\"이지만, 코드가 1·2뿐인 변수의 0은 없던 새 범주가 됩니다.": "Kompensatsiya summasidagi 0 \\\"kompensatsiya yo'q\\\" degani, lekin kodi faqat 1 va 2 bo'lgan o'zgaruvchida 0 mavjud bo'lmagan yangi toifa bo'lib qoladi.",
+"\\\"장해 없음\\\"에 더 큰 번호가 붙어 있어서": "\\\"Nogironlik yo'q\\\" ga kattaroq raqam berilgan bo'lgani uchun",
+"\\\"미이용\\\" 판정자를 목록에서 뺀다": "\\\"foydalanmagan\\\" deb topilganlarni ro'yxatdan chiqaramiz",
+"\\\"이용 ≠ 필요\\\"가 뜻하는 것은?": "\\\"Foydalanish ≠ ehtiyoj\\\" nimani anglatadi?"
 }

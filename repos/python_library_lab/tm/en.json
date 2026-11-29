@@ -2551,5 +2551,8 @@
 "{'name': '모아'}": "{'name': 'Moa'}",
 "from bs4 import BeautifulSoup\nhtml = '<ul><li>커피 3000</li><li>라떼 4500</li></ul>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint(len(soup.find_all('li')))": "from bs4 import BeautifulSoup\nhtml = '<ul><li>Coffee 3000</li><li>Latte 4500</li></ul>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint(len(soup.find_all('li')))",
 "개 보이는 중": "showing",
-"<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"이름이나 하는 일로 찾기 (예: 엑셀, PDF, 예약)\" aria-label=\"도감 검색\" style=\"max-width:420px\">": "<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"Search by name or task (e.g., Excel, PDF, booking)\" aria-label=\"Search the catalog\" style=\"max-width:420px\">"
+"<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"이름이나 하는 일로 찾기 (예: 엑셀, PDF, 예약)\" aria-label=\"도감 검색\" style=\"max-width:420px\">": "<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"Search by name or task (e.g., Excel, PDF, booking)\" aria-label=\"Search the catalog\" style=\"max-width:420px\">",
+"출력에서 '라떼가'와 '라떼는'이 다른 조각으로 나온 이유와, 한국어 분석에는 어떤 도구(형태소 분석기)를 쓰는지 알려 줘.": "Tell me why 'latte-ga' and 'latte-neun' came out as different pieces in the output, and what tool (a morphological analyzer) is used for analyzing Korean.",
+"영어는 그 정도로도 시작할 수 있어요. 한국어는 '라떼가'·'라떼는'이 다른 단어가 돼 버려요. 출력 마지막 줄을 보세요.": "For English, that's enough to get started. In Korean, 'latte-ga' and 'latte-neun' end up as different words. Look at the last line of the output.",
+"'great'가 3번. 한국어 줄에서는 '라떼가'와 '라떼는'이 따로 세어지는 한계도 보여요.": "'great' shows up 3 times. The Korean line also shows the limitation: 'latte-ga' and 'latte-neun' get counted separately."
 }

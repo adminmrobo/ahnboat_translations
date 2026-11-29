@@ -9,7 +9,8 @@
   "ch7_sim2real.html",
   "ch8_appendix.html",
   "ch9_general.html",
-  "index.html"
+  "index.html",
+  "ch1_why.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -180,5 +181,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/"
+ "siteUrl": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/",
+ "noJsPages": [
+  "ch1_why.html"
+ ]
 }

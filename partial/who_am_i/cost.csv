@@ -1,0 +1,6 @@
+lang,bundle,units,src_chars,tokens,tool_calls,model,runner,date,input_tokens,output_tokens,cache_write_tokens,cache_read_tokens
+vi,vi_001,368,7657,26275,1,claude-haiku-5-5,api-batch,2026-11-29,10890,13651,0,1734
+vi,vi_001,12,661,3470,1,claude-haiku-5-5,api-batch,2026-11-29,851,885,0,1734
+vi,vi_r001,12,661,3455,1,claude-haiku-5-5,api-batch,2026-11-29,851,870,0,1734
+vi,vi_001,6,193,2339,1,claude-haiku-5-5,api-batch,2026-11-29,346,259,0,1734
+vi,vi_001,5,120,2190,1,claude-sonnet-5-5,api-batch,2026-11-29,246,210,0,1734

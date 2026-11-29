@@ -2755,5 +2755,15 @@
 "'품질 좋아요 가격 안 비싸요'와 '품질 안 좋아요 가격 비싸요'를 가르려면?": "How do you tell apart 'Quality is good, price is not expensive' from 'Quality is not good, price is expensive'?",
 "개만으로도 값 ": "Value from count alone ",
 "건": "reviews",
-"후기 1,000건 중 놓친 불만": "missed complaints per 1,000 reviews"
+"후기 1,000건 중 놓친 불만": "missed complaints per 1,000 reviews",
+"만 보고 결정하면 안 됩니다. 놓친 불만 ": "You shouldn't decide based on that alone. Missed complaints ",
+"토큰. 근거 문서도 함께 보여 줄 수 있어요.": "tokens. I can also show the source documents alongside it.",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.html)": "[Open](https://adminmrobo.github.io/LLM_summary_note/practice/index.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.en.html)": "[Open](https://adminmrobo.github.io/LLM_summary_note/practice/index.en.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.zh.html)": "[Open](https://adminmrobo.github.io/LLM_summary_note/practice/index.zh.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.ja.html)": "[Open](https://adminmrobo.github.io/LLM_summary_note/practice/index.ja.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.uz.html)": "[Open](https://adminmrobo.github.io/LLM_summary_note/practice/index.uz.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.ru.html)": "[Open](https://adminmrobo.github.io/LLM_summary_note/practice/index.ru.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.vi.html)": "[Open](https://adminmrobo.github.io/LLM_summary_note/practice/index.vi.html)",
+"개 중 불만은 ": "of them, complaints are "
 }

@@ -6,7 +6,8 @@
   "04_decompose_change.html",
   "W01_word_embedding.html",
   "index.html",
-  "sp_tensor_fight.html"
+  "sp_tensor_fight.html",
+  "02_tensor_map.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -177,5 +178,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/what_is_tensor/"
+ "siteUrl": "https://adminmrobo.github.io/what_is_tensor/",
+ "noJsPages": [
+  "02_tensor_map.html"
+ ]
 }

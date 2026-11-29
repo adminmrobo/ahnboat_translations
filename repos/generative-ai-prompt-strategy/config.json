@@ -3,7 +3,8 @@
  "pages": [
   "06_prompt_startup.html",
   "07_character_prompt.html",
-  "index.html"
+  "index.html",
+  "05_startup_prompt.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -174,5 +175,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/generative-ai-prompt-strategy/"
+ "siteUrl": "https://adminmrobo.github.io/generative-ai-prompt-strategy/",
+ "noJsPages": [
+  "05_startup_prompt.html"
+ ]
 }

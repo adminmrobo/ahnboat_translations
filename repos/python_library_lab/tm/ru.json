@@ -2542,5 +2542,9 @@
 "{'name': '모아'}": "{'name': 'Моа'}",
 "ensure_ascii=False를 빼면 '라떼'가 \\ub77c\\ub5bc처럼 보여요. 고장이 아니라 영문자만 쓰는 안전 모드입니다. 사람이 읽을 파일이면 False로 주세요.": "Если убрать ensure_ascii=False, «латте» превратится в \\ub77c\\ub5bc. Это не поломка, а безопасный режим, в котором используются только латинские символы. Если файл будет читать человек, задайте False.",
 "행사일: 2026-04-07\n요일 번호(월=0): 1\n보기 좋게: 2026년 04월 07일\n크리스마스까지: 272 일": "Дата мероприятия: 2026-04-07\nНомер дня недели (пн=0): 1\nКрасиво: 07 апреля 2026\nДо Рождества: 272 дн.",
-"<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"이름이나 하는 일로 찾기 (예: 엑셀, PDF, 예약)\" aria-label=\"도감 검색\" style=\"max-width:420px\">": "<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"Поиск по имени или по задаче (например: Excel, PDF, бронирование)\" aria-label=\"Поиск по справочнику\" style=\"max-width:420px\">"
+"<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"이름이나 하는 일로 찾기 (예: 엑셀, PDF, 예약)\" aria-label=\"도감 검색\" style=\"max-width:420px\">": "<input class=\"search\" id=\"asearch\" type=\"search\" placeholder=\"Поиск по имени или по задаче (например: Excel, PDF, бронирование)\" aria-label=\"Поиск по справочнику\" style=\"max-width:420px\">",
+"import re\nprint(re.findall('\\d', '주문 12개, 반품 3개'))": "import re\nprint(re.findall('\\d', 'Заказов 12, возвратов 3'))",
+"from bs4 import BeautifulSoup\nsoup = BeautifulSoup('<p>가격표</p>', 'html.parser')\nprint(soup.h1.text)": "from bs4 import BeautifulSoup\nsoup = BeautifulSoup('<p>Прайс-лист</p>', 'html.parser')\nprint(soup.h1.text)",
+"import json\nprint(json.dumps({'name': '모아'}))": "import json\nprint(json.dumps({'name': 'Моа'}))",
+"from bs4 import BeautifulSoup\nhtml = '<ul><li>커피 3000</li><li>라떼 4500</li></ul>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint(len(soup.find_all('li')))": "from bs4 import BeautifulSoup\nhtml = '<ul><li>Кофе 3000</li><li>Латте 4500</li></ul>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint(len(soup.find_all('li')))"
 }

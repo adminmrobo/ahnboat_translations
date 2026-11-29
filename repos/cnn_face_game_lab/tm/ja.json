@@ -2824,5 +2824,12 @@
 "앞쪽 층 특징의 일반성과 과제 거리에 따른 전이 효과": "手前の層の特徴の一般性と、課題との距離による転移の効果",
 "안상선 (2026). 얼굴 찾기 게임 — 맞히기 다음의 여섯 챕터 (CNN 특집 2편). AI 연구실 해설 대시보드, v1.0.": "アン・サンソン（2026）．顔探しゲーム — 当てっこの次の6章（CNN特集2編）．AI研究室 解説ダッシュボード，v1.0．",
 "ResNet — 건너뛰는 연결, 50·101·152층, ResNet-50 파라미터 약 2,560만 (arXiv 공개 2015)": "ResNet — 飛び越す接続、50・101・152層、ResNet-50のパラメータ約2,560万（arXiv公開 2015）",
-"<b>숫자로 한 번 해 보기 (예시값):</b> 손잡이가 0.5, 기울기가 0.2, 걸음 폭이 0.1이면 0.5 − 0.1 × 0.2 = 0.48. 벌점이 늘어나는 방향의 반대로 0.02만큼 옮겼습니다.": "<b>数字で一度やってみる（例示値）:</b> ハンドルが0.5、傾きが0.2、歩幅が0.1なら 0.5 − 0.1 × 0.2 = 0.48。罰点が増える向きと反対に0.02だけ動かしました。"
+"<b>숫자로 한 번 해 보기 (예시값):</b> 손잡이가 0.5, 기울기가 0.2, 걸음 폭이 0.1이면 0.5 − 0.1 × 0.2 = 0.48. 벌점이 늘어나는 방향의 반대로 0.02만큼 옮겼습니다.": "<b>数字で一度やってみる（例示値）:</b> ハンドルが0.5、傾きが0.2、歩幅が0.1なら 0.5 − 0.1 × 0.2 = 0.48。罰点が増える向きと反対に0.02だけ動かしました。",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.en.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.en.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.zh.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.zh.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[すぐ見る](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)"
 }

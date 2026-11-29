@@ -4743,5 +4743,6 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"検索結果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"選択した項目と隣接関係のグラフ\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">束ね ZIP をダウンロード</button><span class=\"note zc\"></span></div>",
-"<div class=\"dots\" aria-label=\"10번 나눈 각 결과\">": "<div class=\"dots\" aria-label=\"10回に分けた各結果\">"
+"<div class=\"dots\" aria-label=\"10번 나눈 각 결과\">": "<div class=\"dots\" aria-label=\"10回に分けた各結果\">",
+"신규 수입처 C · 1공장 · 2교대 · 여름 · 가동률 100%. 공정이 3.2σ까지 떨어지고, 기준 조건 판정기를 그대로 쓰면 약 4만 3천 DPMO가 샙니다.": "新規サプライヤーC・第1工場・2交代制・夏季・稼働率100%。工程は3.2σまで低下し、基準条件の判定器をそのまま使うと約4.3万DPMOが漏れます。"
 }

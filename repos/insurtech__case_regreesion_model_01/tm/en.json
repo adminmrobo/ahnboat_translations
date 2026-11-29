@@ -2376,5 +2376,8 @@
 "명": "mismatch | total | : fixed-range rows",
 "명이 이상치로 표시되고, 그중 ": "people were flagged as outliers, and among them ",
 "명(평균 ": "people (mean ",
-"원 모델과 규칙표가 같다<br><span class=cap>오해: 원 모델과는 충실도 0.961 만큼 다릅니다.</span>": "Same as the original model's rule table<br><span class=cap>Misconception: it differs from the original model by a fidelity of 0.961.</span>"
+"원 모델과 규칙표가 같다<br><span class=cap>오해: 원 모델과는 충실도 0.961 만큼 다릅니다.</span>": "Same as the original model's rule table<br><span class=cap>Misconception: it differs from the original model by a fidelity of 0.961.</span>",
+"명(": "people (",
+"개 바꿔서, 무엇 때문에 달라졌는지 가리기 어렵습니다.": "different values changed, so it's hard to tell what actually caused the shift.",
+"개 (깊이 ": "items (depth "
 }

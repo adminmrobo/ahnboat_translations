@@ -3233,5 +3233,6 @@
 "r × (d + d) = 8 × 8192 = 65,536개. 전체(16,777,216개)의 약 0.39%입니다.": "r × (d + d) = 8 × 8,192 = 65,536 numbers, about 0.39% of the full 16,777,216.",
 "승으로 가장 많았어요.": "wins, the most of anyone.",
 "모델은 네 양식에 점수를 매긴 뒤, 지수함수로 키워 합이 1이 되게 나눕니다(소프트맥스). 점수가 2만큼 크면 확률은 약 7.4배(e²)가 됩니다. 그래서 점수를 조금만 고쳐도 확률이 꽤 움직입니다.": "The model scores each of the four options, then exponentiates and divides by the total so the probabilities sum to 1 (softmax). If one score is 2 higher, its probability is about 7.4 times larger (e²). That's why a small change in a score can shift the probabilities quite a bit.",
-"이(가) 켜져 있어 사고가 나지 않았습니다. 가장 먼저 막은 자리: ": "is on, so no accident happened. The first place it blocked: "
+"이(가) 켜져 있어 사고가 나지 않았습니다. 가장 먼저 막은 자리: ": "is on, so no accident happened. The first place it blocked: ",
+"는 승수·맞대결이 같고 엘로는 세는 순서에 따라 뒤집히니 공동 2위다. ": "ties AbaBot on wins and head-to-head, and rates second on Elo depending on the counting order. "
 }

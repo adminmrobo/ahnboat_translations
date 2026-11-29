@@ -2294,5 +2294,10 @@
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download bundle ZIP</button><span class=\"note zc\"></span></div>",
 "번이면 지적할 거리 ": "items with point to flag. Each click is a little more likely to be flagged, but the trigger is ",
 "건만 남습니다. 클릭 1번과 6번의 차이는 약 ": "items remain. The gap between clicks 1 and 6 is roughly ",
-"\\'가격·견적·비용\\'이 들어간 문의는 \\'견적\\' 꼬리표를 붙인다. 이유: 견적 담당자가 바로 보게.": "Inquiries containing \\'price, quote, cost\\' get the \\'quote\\' tag. Reason: so the quoting staff sees them immediately."
+"\\'가격·견적·비용\\'이 들어간 문의는 \\'견적\\' 꼬리표를 붙인다. 이유: 견적 담당자가 바로 보게.": "Inquiries containing \\'price, quote, cost\\' get the \\'quote\\' tag. Reason: so the quoting staff sees them immediately.",
+"번 수정 뒤 처음(": "After the first fix (",
+"개로는 효과 +": ", the effect +",
+"개면 흔들림 ±": ", the wobble is ±",
+"개, 검토 주 ": ", review ",
+"개면 흔들림이 커. 100개로 늘려도 결론이 같은지 봐.": ", the wobble is bigger. Increase it to 100 and check whether the conclusion stays the same."
 }

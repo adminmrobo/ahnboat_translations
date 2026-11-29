@@ -1427,5 +1427,6 @@
 "② 시뮬레이션에서 \"2,000번\"을 눌렀을 때 두 막대를 떠올려 봐요.": "② Try recalling the two bars when you pressed \"2,000 times\" in the simulation.",
 "1,000개": "1,000 pieces",
 "개는 아래에 있어요.": "Items are listed below.",
-"반복 점추정, 분산 나누기 비교 (2,000번)": "Repeated point estimation, comparing division by n and n−1 (2,000 times)"
+"반복 점추정, 분산 나누기 비교 (2,000번)": "Repeated point estimation, comparing division by n and n−1 (2,000 times)",
+"개 · 관계 ": "items · relations "
 }

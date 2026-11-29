@@ -2592,5 +2592,6 @@
 "블록 3|A가 B에게 10,000원을 보냈다|논스 ": "Blok 3|A B ga 10 000 won yubordi|nonce ",
 "대결: 거래 1,000건, 블록에 몇 건씩 담을까?": "Bellashuv: 1 000 ta tranzaksiya, blokka nechtadan joylaymiz?",
 "대결: 거래 1만 건 뒤, 잔액 조회 1,000번": "Bellashuv: 10 000 ta tranzaksiyadan keyin, qoldiq soʻrovi 1 000 marta",
-"개, 16진수 ": "ta, 16-lik "
+"개, 16진수 ": "ta, 16-lik ",
+"16진수 해시의 앞자리 0이 2개가 되어야 하는 난이도라면 평균 몇 번 시도해야 하나?": "Agar qiyinlik darajasi 16-lik hash boshida 2 ta 0 boʻlishini talab qilsa, oʻrtacha necha marta urinib koʻrish kerak?"
 }

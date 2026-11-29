@@ -1543,5 +1543,6 @@
 "로 문턱을 넘었어요. 정책 속도가 사회 속도를 못 따라가는 중이에요.": "đã vượt ngưỡng. Tốc độ chính sách đang không theo kịp tốc độ xã hội.",
 "해(30년 소득 지수 ": "năm (chỉ số thu nhập 30 năm ",
 "예요. 사회를 보고 따라가는 20km의 ": "Đó là tốc độ 20km mà xã hội quan sát rồi đi theo. ",
-"배예요.": "lần."
+"배예요.": "lần.",
+"표지 반영: 받은 그림을 `src/build/covers/cover_01.webp`(1600×900)로 넣고 다시 빌드. 만화 컷: `assets/comic/<키>.webp`(1200×800)로 넣고 `python3 src/build/make_comic_prompts.py && python3 src/build/build.py .`": "Cập nhật trang bìa: đặt hình đã nhận vào `src/build/covers/cover_01.webp`(1600×900) rồi build lại. Cảnh truyện tranh: đặt vào `assets/comic/<키>.webp`(1200×800) rồi chạy `python3 src/build/make_comic_prompts.py && python3 src/build/build.py .`"
 }

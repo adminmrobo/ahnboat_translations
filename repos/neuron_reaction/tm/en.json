@@ -2477,5 +2477,20 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Search results\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Graph of the selected item and its neighbors\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Choose scope and format</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Scope\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Download bundle ZIP</button><span class=\"note zc\"></span></div>",
-"개 · ": "neurons · "
+"개 · ": "neurons · ",
+"이 1위였어요. ": "That was the #1 pick. ",
+"이 1위였어요. 주판봇 말대로 결과가 안정적이었습니다. 다만 다른 데이터·조건에서는 바뀔 수 있으니, 늘 여러 번 재 보고 말해야 합니다.": "That was the #1 pick. AbaBot's prediction held up: the results were stable. But results can shift with different data or conditions, so always re-measure several times before you conclude anything.",
+"분쯤 빗나갑니다(거리 말고도 신호·날씨 같은 요인이 있으니까요).": "minutes off (distance isn't the only factor, since signal and weather matter too).",
+"번, 역전파는 약 3번 분량. 기울기 한 묶음에 ": "times, and backpropagation costs about 3 times as much. One gradient batch ",
+"입니다(막대는 로그 비율). 학습은 이것을 수천 번 반복해요.": "(the bars show log ratios). Learning repeats this thousands of times.",
+"만 남았어요. 앞쪽 손잡이는 거의 배우지 못합니다.": ". The early knobs barely learn anything.",
+"로 터졌어요. 손잡이가 한 번에 너무 크게 움직여 학습이 망가집니다. 기울기 자르기를 켜 보세요.": "blew up. The knob moved too far in one step and training broke. Try turning on gradient clipping.",
+"분 (뉴런 ": "min (neurons ",
+"분 빗나가요.": "minutes off.",
+"분 빗나갑니다. 오른쪽 그래프에서 오차가 가장 낮은 뉴런 수를 찾아보세요.": "minutes off. Look at the right-hand graph to find the neuron count with the lowest error.",
+"분, 계산 부담 ": "min, computational cost ",
+"분이 가장 좋아요.": "min is best.",
+"씩 곱해져 첫 층에는 ": "multiplied at each step, so the first layer keeps only ",
+"개를 하나씩 재느라 ": "Checking each of the ",
+"개라 하나씩 흔들기는 한 걸음에 ": ", so nudging one at a time uses "
 }

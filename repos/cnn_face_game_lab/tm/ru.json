@@ -2828,5 +2828,12 @@
 "자료: UCI 손글씨 숫자 모음(8×8칸, 1,797장). 1,257장으로 학습, 나머지 540장을 바닥에 그림.": "Данные: набор рукописных цифр UCI (8×8 клеток, 1 797 изображений). Обучение на 1 257, остальные 540 нарисованы на полу.",
 "모형: 64 → 64 → 2 → 64 → 64 오토인코더, 3,000번 학습. 정답(라벨)은 학습에 쓰지 않음.": "Модель: автоэнкодер 64 → 64 → 2 → 64 → 64, обучение 3 000 раз. Метки (ответы) в обучении не используются.",
 "할 수 있는 것: 학습 0번 → 3,000번 재생, 색 끄기, 틀린 점만 보기, 점을 눌러 원본과 다시 그린 그림 비교, 빈 바닥을 눌러 그 자리의 글자 상상하기, 8×8칸에 직접 써서 지도에 올리기.": "Что можно сделать: обучение с 0 до 3 000 повторов, выключить цвет, смотреть только ошибки, нажать на точку и сравнить с исходником и перерисованным, нажать на пустой пол и представить, какая там буква, записать свои 8×8 клеток и отправить на карту.",
-"<b>숫자로 한 번 해 보기 (예시값):</b> 손잡이가 0.5, 기울기가 0.2, 걸음 폭이 0.1이면 0.5 − 0.1 × 0.2 = 0.48. 벌점이 늘어나는 방향의 반대로 0.02만큼 옮겼습니다.": "<b>Попробуйте на числах (примерные значения):</b> если ручка равна 0.5, наклон 0.2, а шаг 0.1, то 0.5 − 0.1 × 0.2 = 0.48. Мы сдвинули значение на 0.02 в направлении, противоположном росту штрафа."
+"<b>숫자로 한 번 해 보기 (예시값):</b> 손잡이가 0.5, 기울기가 0.2, 걸음 폭이 0.1이면 0.5 − 0.1 × 0.2 = 0.48. 벌점이 늘어나는 방향의 반대로 0.02만큼 옮겼습니다.": "<b>Попробуйте на числах (примерные значения):</b> если ручка равна 0.5, наклон 0.2, а шаг 0.1, то 0.5 − 0.1 × 0.2 = 0.48. Мы сдвинули значение на 0.02 в направлении, противоположном росту штрафа.",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.en.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.en.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.zh.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.zh.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ja.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.uz.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
+"[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Открыть](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)"
 }

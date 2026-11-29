@@ -1,7 +1,8 @@
 {
  "projectDir": "..",
  "pages": [
-  "index.html"
+  "index.html",
+  "05_startup_prompt.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -172,5 +173,8 @@
  "readme": "README.md",
  "readmeLangSection": true,
  "readmeIndex": "index.html",
- "siteUrl": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/"
+ "siteUrl": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/",
+ "noJsPages": [
+  "05_startup_prompt.html"
+ ]
 }

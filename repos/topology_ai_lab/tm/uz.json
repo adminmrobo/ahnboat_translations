@@ -4398,5 +4398,6 @@
 "{1, 2, 3, 4}의 부분집합 모음 65,536가지를 전부 검사해 울트라필터를 세는 계산배틀!": "{1, 2, 3, 4} ning 65 536 ta qism toʻplamini hammasini tekshirib, ultrafilterlarni sanaymiz!",
 "울트라필터 4개는 65,536가지 모음을 전부 검사한 결과예요.": "4 ta ultrafilter 65 536 ta toʻplamning hammasini tekshirish natijasidir.",
 "「못 덮어. 0 근처 0.01만큼이 남아.」": "«Qoplab bo'lmaydi. 0 atrofida 0.01 masofa qoladi.»",
-"<b>상황 질문</b> — 수직선 위 한 점에 「1만큼 옮기기」 도장을 앞뒤로 계속 찍으면, 점은 어디어디에 갈 수 있을까요?": "<b>Vaziyat savoli</b> — To'g'ri chiziqdagi bitta nuqtaga «1 birlik surish» muhrini oldinga va orqaga ketma-ket bosaversak, nuqta qaerlarga borishi mumkin?"
+"<b>상황 질문</b> — 수직선 위 한 점에 「1만큼 옮기기」 도장을 앞뒤로 계속 찍으면, 점은 어디어디에 갈 수 있을까요?": "<b>Vaziyat savoli</b> — To'g'ri chiziqdagi bitta nuqtaga «1 birlik surish» muhrini oldinga va orqaga ketma-ket bosaversak, nuqta qaerlarga borishi mumkin?",
+"<b><span class=\"jt\" data-t=\"일대일 대응\" data-d=\"출발마다 도착이 하나, 도착마다 출발이 하나씩 짝지어지는 대응.\">일대일 대응</span> L_γ</b>": "<b><span class=\"jt\" data-t=\"일대일 대응\" data-d=\"출발마다 도착이 하나, 도착마다 출발이 하나씩 짝지어지는 대응.\">Bir-bir moslik</span> L_γ</b>"
 }

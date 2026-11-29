@@ -3011,5 +3011,8 @@
 "마리입니다. 목록에서 골라 누가 맞히고 누가 틀렸는지 보세요.</p><p class=\"r\">세 모형이 함께 틀린 물고기는 ": "fish. Pick from the list to see who got it right and who got it wrong.</p><p class=\"r\">Fish that all three models got wrong: ",
 "실험 스크립트 값으로 옮긴 것: SVC, 스태킹, Gradient Boosting, 2,000에포크 결과. 페이지에 `scikit-learn 값`으로 표시했습니다.": "Values transcribed from the experiment script: SVC, stacking, Gradient Boosting, 2,000-epoch results. Shown on the page as `scikit-learn values`.",
 "a ← a − η · dMSE/da. 이 그릇은 2차 함수라 걸음 뒤 오차가 (1 − η·2·평균(u²)) 배가 됩니다. 2·평균(u²) ≈ 3,156이므로 η &lt; 2/3,156 ≈ 0.00063이면 바닥으로 모이고, 0.00032보다 크면 지그재그로 모입니다.": "a ← a − η · dMSE/da. Because this bowl is a quadratic function, the error after each step is multiplied by (1 − η·2·mean(u²)). Since 2·mean(u²) ≈ 3,156, the steps converge to the bottom when η &lt; 2/3,156 ≈ 0.00063, and they converge in a zigzag when η is larger than 0.00032.",
-"개 ": "items "
+"개 ": "items ",
+"%예요. 주판봇 쪽이 이긴 분할은 20번 중 ": "%. AbaBot won in 20 out of 20 splits: ",
+"번이었어요.": "times.",
+"%p이고, 주판봇 쪽이 이긴 분할은 20번 중 ": "% points, and AbaBot won in 20 out of 20 splits: "
 }

@@ -1751,5 +1751,7 @@
 "2만큼 먼저": "2 units earlier",
 "2만큼 나중": "2 units later",
 "4만큼 먼저": "4 units earlier",
-"첫째 숫자가 시각이고 −2이니 O보다 2만큼 앞입니다.": "The first number is the time coordinate, −2, so it happens 2 units before O."
+"첫째 숫자가 시각이고 −2이니 O보다 2만큼 앞입니다.": "The first number is the time coordinate, −2, so it happens 2 units before O.",
+"의 제곱 − 시간 차 ": "squared minus time difference ",
+"의 제곱 = ": "squared of = "
 }

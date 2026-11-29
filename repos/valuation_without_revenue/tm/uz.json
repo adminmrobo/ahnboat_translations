@@ -2277,5 +2277,13 @@
 "SOM 1,764,692명 · 2020 매출 243,278,840원": "SOM 1 764 692 kishi · 2020-yil daromadi 243 278 840 von",
 "SOM·SAM·TAM 1,764,692 / 3,960,152 / 8,785,308명, 2020 매출 243,278,840원": "SOM·SAM·TAM 1 764 692 / 3 960 152 / 8 785 308 kishi, 2020-yil daromadi 243 278 840 von",
 "<b>2.43억 원</b><span>사례 A 2020 추정 매출</span>": "<b>243 mln so'm</b><span>Misol A 2020 taxminiy daromad</span>",
-"<b>7.01억 원</b><span>사례 A 2022 추정 매출</span>": "<b>701 mln so'm</b><span>Misol A 2022 taxminiy daromad</span>"
+"<b>7.01억 원</b><span>사례 A 2022 추정 매출</span>": "<b>701 mln so'm</b><span>Misol A 2022 taxminiy daromad</span>",
+"A = SKT 무선 가입자 24,069,337 회선<sup>[1]</sup> <span class=\"chip\">2019.08 · 과기정통부</span>. 연령 비중 = 연령대 인구 ÷ 전국 총인구 5,184.9만 명, 지역 비중 = 해당 지역 연령 인구 ÷ 전국 연령 인구<sup>[2]</sup> <span class=\"chip\">2019.09 · 인구통계</span>. 자료 기준일 이후 통계가 바뀌었으므로 실제 사업계획에는 최신 통계로 다시 계산한다.": "A = SKT simsiz abonentlari 24 069 337 liniya<sup>[1]</sup> <span class=\"chip\">2019.08 · Fan va texnologiya vazirligi</span>. Yosh ulushi = yosh guruhi aholisi ÷ mamlakat umumiy aholisi 51 849 ming kishi, hudud ulushi = hudud yosh aholisi ÷ mamlakat yosh aholisi<sup>[2]</sup> <span class=\"chip\">2019.09 · Aholi statistikasi</span>. Ma'lumot sanasidan keyin statistika o'zgargan, shuning uchun haqiqiy biznes-rejada eng so'nggi statistika bilan qayta hisoblash kerak.",
+"인구통계 (원 자료 표기: 2019.09 기준, 전국 총인구 5,184.9만 명)": "Aholi statistikasi (asl ma'lumot belgisi: 2019.09 holatiga, mamlakat umumiy aholisi 51 849 ming kishi)",
+"사용자는 그대로인데 레버만 올려 3년간 매출이 2.43억 → 3.73억 → 7.01억 원, 약 2.9배가 된다. 2020→2021(+53%)은 접속률·클릭, 2021→2022(+88%)는 접속률·단가 상승 때문이다.": "Foydalanuvchilar oʻzgarmaydi, faqat richaglar oshirilganda uch yilda daromad 243 mln → 373 mln → 701 mln von boʻladi, taxminan 2,9 baravar. 2020→2021 (+53%) kirish ulushi va klik hisobiga, 2021→2022 (+88%) kirish ulushi va narx oshishi hisobiga.",
+"사례 A의 매출은 2021년 3.73억 원에서 2022년 7.01억 원으로 3.28억 원 늘었다. 사용자 수는 그대로다. 접속률과 광고 단가 가운데 <b>하나만</b> 2022년 값으로 바꿨을 때 어느 쪽 증가액이 더 큰지 계산한다(클릭 수는 두 해 모두 5회).": "A holatining daromadi 2021-yilda 373 mln vondan 2022-yilda 701 mln vongacha, 328 mln vonga oshdi. Foydalanuvchilar soni oʻzgarmagan. Kirish ulushi va reklama narxidan <b>faqat bittasini</b> 2022-yil qiymatiga almashtirganda qaysi birining oshimi kattaroq ekanini hisoblaymiz (klik soni ikkala yilda ham 5 marta).",
+"사례 A 매출 2.43억 → 3.73억 → 7.01억 원": "A holati daromadi 243 mln → 373 mln → 701 mln von",
+"원 자료 예시와 같다: Post-money 약 8.8억 원, 3억 투자 시 지분 약 34%.": "Asl manbadagi misol bilan bir xil: Post-money taxminan 880 mln von, 300 mln von sarmoyada ulush taxminan 34%.",
+"<b>8.8억 원</b><span>사례 A Post-money (예시 가정)</span>": "<b>880 mln von</b><span>A holati Post-money (misol farazlari)</span>",
+"SOM × 접속률 × 클릭 × 단가 × 360 → 2.43억 → 3.73억 → <b>7.01억 원</b>. 사용자는 고정, 레버만 상승.": "SOM × kirish ulushi × klik × narx × 360 → 243 mln → 373 mln → <b>701 mln von</b>. Foydalanuvchilar qotirilgan, faqat richaglar oshadi."
 }

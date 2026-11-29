@@ -2489,5 +2489,15 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Тип\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Результаты поиска\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"График выбранного пункта и связей с соседями\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Выберите область и формат</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Область\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Скачать ZIP-пакет</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Выберите область и формат</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Область\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Скачать ZIP-пакет</button><span class=\"note zc\"></span></div>",
+"개 · ": "шт · ",
+"로 가장 멀어요.": "— дальше всего.",
+"개일 때 ": "при ",
+"걸음)": "шагов)",
+"분 빗나가요.": "мин. промахивается.",
+"분 빗나갑니다. 오른쪽 그래프에서 오차가 가장 낮은 뉴런 수를 찾아보세요.": "мин. Посмотрите на правый график и найдите количество нейронов с наименьшей ошибкой.",
+"분, 계산 부담 ": "мин, вычислительная нагрузка ",
+"분이 가장 좋아요.": "мин — лучший вариант.",
+"층, ": "слоя, ",
+"걸음 안에 95%를 넘었어요.": "Порог в 95% был превзойдён за несколько шагов."
 }

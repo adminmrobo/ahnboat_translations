@@ -2764,5 +2764,13 @@
 "개를 맞게 이었습니다.": "cái đã nối đúng.",
 "개</summary><span class=\"small\">": "cái</summary><span class=\"small\">",
 "개는 위에 있어요.": "cái nằm ở trên.",
-"개 중 진짜 ": "trong đó có thật "
+"개 중 진짜 ": "trong đó có thật ",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.en.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.en.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.zh.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.zh.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.ja.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.ja.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.uz.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.uz.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.ru.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.ru.html)",
+"[바로 보기](https://adminmrobo.github.io/LLM_summary_note/practice/index.vi.html)": "[Xem trực tiếp](https://adminmrobo.github.io/LLM_summary_note/practice/index.vi.html)",
+"정답 개체는 다섯입니다. 모아(사람), 2026년 3월 5일(날짜), 서울(장소), M랩(조직), 300만 원(금액).": "Có năm thực thể đúng: Moa (người), ngày 5 tháng 3 năm 2026 (ngày), Seoul (địa điểm), M-lab (tổ chức), 3 triệu won (số tiền)."
 }

@@ -53,6 +53,7 @@ def make_kgx(files):
 
 def apply_one(name, work, token, dry):
     pkg = os.path.join(ROOT, 'repos', name)
+    os.makedirs(pkg, exist_ok=True) if False else None
     d = os.path.join(work, name)
     if os.path.isdir(d):
         shutil.rmtree(d)
@@ -70,9 +71,11 @@ def apply_one(name, work, token, dry):
     stat = {}
     cfgp = os.path.join(pkg, 'config.json')
     if os.path.exists(cfgp):
-        lp = os.path.join(d, 'langpack')
+        lp = os.path.join(d, '.lp_tmp')
         shutil.copytree(os.path.join(HERE, 'langpack'), lp)
         shutil.copy(cfgp, os.path.join(lp, 'config.json'))
+        _c = json.load(open(os.path.join(lp, 'config.json'), encoding='utf-8')); _c['distDir'] = 'dist_lp_tmp'
+        json.dump(_c, open(os.path.join(lp, 'config.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         for L in LANGS:
             t = os.path.join(pkg, 'tm', L + '.json')
             if os.path.exists(t):
@@ -89,8 +92,8 @@ def apply_one(name, work, token, dry):
                 if ['kg/kgx.js"', 'kg/kgx.%s.js"' % L] not in pr[L]:
                     pr[L].append(['kg/kgx.js"', 'kg/kgx.%s.js"' % L])
             json.dump(cfg, open(os.path.join(lp, 'config.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        run([sys.executable, 'langpack/langpack.py', 'extract'], d)
-        m = run([sys.executable, 'langpack/langpack.py', 'merge'], d)
+        run([sys.executable, '.lp_tmp/langpack.py', 'extract'], d)
+        m = run([sys.executable, '.lp_tmp/langpack.py', 'merge'], d)
         for line in m.stdout.splitlines():
             if line.startswith('merge ') and '번역 없음' in line:
                 p = line.split()
@@ -99,7 +102,7 @@ def apply_one(name, work, token, dry):
                     stat[p[1]] += int(line.split('번역 없음')[1].split()[0])
                 except ValueError:
                     pass
-        dist = os.path.join(d, 'dist')
+        dist = os.path.join(d, 'dist_lp_tmp')
         for f in glob.glob(os.path.join(dist, '**', '*'), recursive=True):
             if os.path.isfile(f):
                 dst = os.path.join(d, os.path.relpath(f, dist))
@@ -108,6 +111,12 @@ def apply_one(name, work, token, dry):
         shutil.rmtree(dist)
         shutil.rmtree(lp)
         did.append('외국어판 6개 언어')
+    # 4. 이미 몇 개 언어가 있던 저장소: 빠진 언어만 더하기 (partial/<저장소>)
+    part = os.path.join(ROOT, 'partial', name)
+    if os.path.isdir(part):
+        r = run([sys.executable, os.path.join(HERE, 'add_langs.py'), d, part], check=True)
+        did.append('빠진 언어(' + ','.join(json.load(open(os.path.join(part, 'config.json')))['langs']) + ')')
+        stat['added'] = r.stdout.strip()[-300:]
     if not git(['status', '--porcelain'], d).stdout.strip():
         return {'state': '바뀐 것 없음', 'missing': stat}
     if dry:
@@ -129,7 +138,7 @@ def main():
     a = ap.parse_args()
     token = os.environ.get(a.token_env) if a.token_env else None
     os.makedirs(a.work, exist_ok=True)
-    names = sorted(os.listdir(os.path.join(ROOT, 'repos')))
+    names = sorted(set(os.listdir(os.path.join(ROOT, 'repos'))) | (set(os.listdir(os.path.join(ROOT, 'partial'))) if os.path.isdir(os.path.join(ROOT, 'partial')) else set()))
     if a.only:
         want = set(a.only.split(','))
         names = [n for n in names if n in want]

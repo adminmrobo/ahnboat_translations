@@ -1809,5 +1809,6 @@
 "2026-11-01~03 공개 GitHub에서 settings.local.json 사본 104,185개 수집": "2026-11-01~03 — ochiq GitHub’dan settings.local.json nusxalaridan 104,185 tasi yigʻildi",
 "과 거의 같습니다.": "bilan deyarli bir xil.",
 "개</summary><ul>": "ta'minlovchi konsepsiyalar</summary><ul>",
-"예요. 강의실 숫자는 아직 없어요.": "Mening oldingi tasdiq ehtimolim  | , dalil kartalari bilan hisoblangan keyingi ehtimol esa hali jadval yo'q. Avval oldingi jadvalni tanlang."
+"예요. 강의실 숫자는 아직 없어요.": "Mening oldingi tasdiq ehtimolim  | , dalil kartalari bilan hisoblangan keyingi ehtimol esa hali jadval yo'q. Avval oldingi jadvalni tanlang.",
+"예요. 찬성은 ": "ekan. Ma’qul bo‘lganlar  | , qarshi bo‘lganlar  | , bilmayman  | %p, qarshi bo‘lganlar  | %p siljidi. "
 }
