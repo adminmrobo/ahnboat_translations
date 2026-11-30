@@ -1,16 +1,52 @@
 {
- "haru_3d_neural_net_learns_01_lab": {
+ "Regression_model_lab_01": {
   "state": "올림",
-  "commit": "1cb3b2a",
+  "commit": "8391afc",
   "missing": {
-   "en": 0,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
-   "uz": 0,
-   "vi": 0,
+   "en": 12,
+   "zh": 10,
+   "ja": 5,
+   "ru": 15,
+   "uz": 18,
+   "vi": 18,
+   "README": 11
+  },
+  "at": "2026-11-30T00:23:51"
+ },
+ "inference_engineering_study": {
+  "state": "올림",
+  "commit": "2d37eb8",
+  "missing": {
+   "en": 88,
+   "zh": 85,
+   "ja": 395,
+   "ru": 122,
+   "uz": 112,
+   "vi": 69,
+   "README": 12
+  },
+  "at": "2026-11-30T00:25:38"
+ },
+ "inference_korea_study_page": {
+  "state": "올림",
+  "commit": "b09e1b7",
+  "missing": {
+   "added": "{\"new\": [\"ja\", \"ru\", \"uz\", \"vi\"], \"layout\": \"folder\", \"ref\": \"zh\", \"made\": 16, \"touched\": 0, \"missing\": 15}"
+  },
+  "at": "2026-11-30T00:25:41"
+ },
+ "polygon_series_lab": {
+  "state": "올림",
+  "commit": "01af998",
+  "missing": {
+   "en": 8,
+   "zh": 7,
+   "ja": 5,
+   "ru": 7,
+   "uz": 5,
+   "vi": 5,
    "README": 0
   },
-  "at": "2026-11-29T13:52:19"
+  "at": "2026-11-30T00:25:44"
  }
 }
