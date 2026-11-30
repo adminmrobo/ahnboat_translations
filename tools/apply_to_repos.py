@@ -17,7 +17,7 @@
   5. 커밋 작성자·커미터 adminmrobo <sangsun.ahn@gmail.com>, 메시지 한 줄 → push
 결과 기록: work/apply_log.json (저장소별 상태·번역 없는 문장 수)
 """
-import argparse, glob, json, os, shutil, subprocess, sys, datetime
+import argparse, glob, json, os, re, shutil, subprocess, sys, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -39,6 +39,26 @@ def git(args, cwd, check=True):
 
 # 번역판 전용 줄바꿈 보정 — 긴 외국어 낱말이 휴대폰 화면 밖으로 밀리지 않게 (한국어 원본에는 넣지 않음)
 WRAP_CSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'i18n_wrap.html'), encoding='utf-8').read().strip()
+
+
+def fix_cur(d):
+    """저장소가 직접 만든 번역판의 언어 전환 설정이 '현재 언어 = ko'로 잘못 남아 있으면(자기 자신으로 계속 이동) 그 파일의 언어로 바로잡는다."""
+    n = 0
+    for f in glob.glob(os.path.join(d, '**', '*.html'), recursive=True):
+        if '/.git/' in f or '/.lp_tmp/' in f:
+            continue
+        rel = os.path.relpath(f, d)
+        m = re.search(r'\.(en|zh|ja|uz|ru|vi)\.html$', rel) or re.search(r'(?:^|/)(en|zh|ja|uz|ru|vi)/[^/]+\.html$', rel)
+        if not m:
+            continue
+        t = open(f, encoding='utf-8', errors='ignore').read()
+        if '<!-- i18n:switcher -->' not in t or '"cur": "%s"' % m.group(1) in t:
+            continue
+        t2 = re.sub(r'"cur": "\w+"', '"cur": "%s"' % m.group(1), t, count=1)
+        if t2 != t:
+            open(f, 'w', encoding='utf-8').write(t2); n += 1
+    if n:
+        print('  언어 전환 설정 바로잡음:', n, '쪽')
 
 
 def make_ext(d, ext):
@@ -151,6 +171,7 @@ def apply_one(name, work, token, dry):
         if kf:
             make_kgx(kf)   # 새로 만드는 언어판도 색인 패널을 자기 언어로
         r = run([sys.executable, os.path.join(HERE, 'add_langs.py'), d, part], check=True)
+        fix_cur(d)
         did.append('빠진 언어(' + ','.join(json.load(open(os.path.join(part, 'config.json')))['langs']) + ')')
         stat['added'] = r.stdout.strip()[-300:]
     # 5. 번역판이 없는 쪽으로 가면: 404 대신 그 언어로 안내(한국어 원본·그 언어 목차 링크)
