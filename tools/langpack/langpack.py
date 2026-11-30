@@ -747,9 +747,19 @@ def post_replace(out, L):
     for a, b in CFG.get('postReplaceRegex', {}).get('all', []) + CFG.get('postReplaceRegex', {}).get(L, []): out = re.sub(a, b, out)
     return out
 
+def strip_previous(out):
+    """(ahnboat_translations 패치) 이미 한 번 언어팩을 거친 원본을 다시 조립할 때, 지난번에 끼워 넣은 것을 먼저 걷어 낸다.
+    지난 언어 전환(cur=ko)이 번역판에 그대로 남으면 번역판이 자기 자신으로 계속 다시 이동한다."""
+    out = re.sub(r'<!-- i18n:switcher -->.*?<!-- /i18n:switcher -->', '', out, flags=re.S)
+    out = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">', '', out)
+    out = re.sub(r'<link rel="stylesheet" href="[^"]+"><style data-i18n-font>.*?</style>', '', out, flags=re.S)
+    out = re.sub(r'<style data-i18n-(?:font|cjk)>.*?</style>|<style id="i18n-wrap">.*?</style>', '', out, flags=re.S)
+    return out
+
 def decorate(out, page, L):
     """언어 속성, hreflang, 글꼴, 줄바꿈, CC deed, 언어 전환을 끼워 넣는다 (원본 HTML은 고치지 않는다)."""
     code = lang_code(L)
+    out = strip_previous(out)
     out = re.sub(r'<html\b([^>]*)\blang="[^"]*"', lambda m: '<html%slang="%s"' % (m.group(1), code), out, count=1) if re.search(r'<html\b[^>]*\blang=', out) else out.replace('<html', '<html lang="%s"' % code, 1)
     head_add = ''
     if CFG.get('hreflang', True):
