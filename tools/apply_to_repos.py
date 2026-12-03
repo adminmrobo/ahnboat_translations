@@ -179,6 +179,11 @@ def apply_one(name, work, token, dry):
         f404 = os.path.join(d, '404.html')
         if not os.path.exists(f404) or 'ahnboat-i18n-404' in open(f404, encoding='utf-8', errors='ignore').read():
             shutil.copy(os.path.join(HERE, '404.html'), f404)
+    # 6. 그림 픽셀 깨짐 보정(px-fix v1): 새로 만든 번역판·404를 포함해 보정 코드가 빠진 페이지에 다시 넣는다
+    sys.path.insert(0, HERE)
+    import pxfix
+    if pxfix.sweep(d):
+        did.append('그림 보정')
     if not git(['status', '--porcelain'], d).stdout.strip():
         return {'state': '바뀐 것 없음', 'missing': stat}
     if dry:
