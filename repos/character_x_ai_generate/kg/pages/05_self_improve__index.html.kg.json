@@ -1,0 +1,281 @@
+{
+ "version": "1.0",
+ "page": "05_self_improve__index",
+ "nodes": [
+  {
+   "id": "lab:concept/model-as-engine",
+   "type": "Concept",
+   "label": {
+    "ko": "엔진 (모델)",
+    "en": "Model as engine"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종."
+   }
+  },
+  {
+   "id": "lab:concept/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류",
+    "en": "Classification"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#gallery",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범주를 맞히는 문제."
+   }
+  },
+  {
+   "id": "lab:concept/exploration",
+   "type": "Concept",
+   "label": {
+    "ko": "탐험",
+    "en": "Exploration"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가끔 일부러 아무 수나 둬서 새 길을 알아본다."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:concept/expectations",
+   "type": "Concept",
+   "label": {
+    "ko": "기대",
+    "en": "Expectations"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#img-g2_10",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ml",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:term/sorry-placeholder",
+   "type": "Term",
+   "label": {
+    "ko": "빈자리(sorry)",
+    "en": "sorry-placeholder"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다."
+   }
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/exploration",
+   "type": "Topic",
+   "label": {
+    "ko": "탐험과 활용",
+    "en": "Exploration–exploitation"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/expectations",
+   "type": "Topic",
+   "label": {
+    "ko": "기대",
+    "en": "Expectations"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/direct-proof",
+   "type": "Topic",
+   "label": {
+    "ko": "직접 증명",
+    "en": "Direct proof"
+   },
+   "page": "05_self_improve__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "logic"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/model-as-engine",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#gallery",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/exploration",
+   "p": "lab:broader",
+   "o": "lab:topic/exploration",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/expectations",
+   "p": "lab:broader",
+   "o": "lab:topic/expectations",
+   "anchor": "#img-g2_10",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/sorry-placeholder",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-proof",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  }
+ ]
+}

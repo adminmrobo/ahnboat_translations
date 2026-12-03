@@ -1,0 +1,33 @@
+{
+ "title": "얼굴 엔진으로 그리기 — 이름표 없이 배운 엔진이 얼굴을 그린다 — 생성편 1",
+ "number": "04",
+ "series": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/model-as-engine",
+  "lab:term/sorry-placeholder",
+  "lab:concept/classification",
+  "lab:method/autoencoder",
+  "lab:concept/mean"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 얼굴 엔진으로 그리기 — 이름표 없이 배운 엔진이 얼굴을 그린다 — 생성편 1. 생성편 · 그리는 손 — 캐릭터 × 인공지능, v1.1."
+}

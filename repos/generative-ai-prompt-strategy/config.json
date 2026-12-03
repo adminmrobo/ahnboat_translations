@@ -1,10 +1,17 @@
 {
  "projectDir": "..",
  "pages": [
+  "01_how_genai_works.html",
+  "02_prompt_basics.html",
+  "03_prompt_techniques.html",
+  "04_prompts_for_students.html",
+  "05_startup_prompt.html",
   "06_prompt_startup.html",
   "07_character_prompt.html",
+  "08_data_analysis.html",
+  "09_harness_prompting.html",
   "index.html",
-  "05_startup_prompt.html"
+  "practice/index.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -51,7 +58,7 @@
  "htmlLang": {
   "zh": "zh-CN"
  },
- "langStorageKey": "generative_ai_prompt_str_lang",
+ "langStorageKey": "generative-ai-prompt-strategy_lang",
  "menuSelect": true,
  "banner": true,
  "switcherHosts": [

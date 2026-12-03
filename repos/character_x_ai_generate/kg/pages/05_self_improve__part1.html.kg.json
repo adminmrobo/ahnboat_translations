@@ -1,0 +1,399 @@
+{
+ "version": "1.0",
+ "page": "05_self_improve__part1",
+ "nodes": [
+  {
+   "id": "lab:concept/model-as-engine",
+   "type": "Concept",
+   "label": {
+    "ko": "엔진 (모델)",
+    "en": "Model as engine"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#img-cover_p1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종."
+   }
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#journey",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI에게 무엇을 만들지 알려 주는 글."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#words",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:method/s09-25",
+   "type": "Method",
+   "label": {
+    "ko": "MATCH",
+    "en": "MATCH"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#img-m1_1b",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "찾는 값이 범위에서 몇 번째인지 반환해요."
+   }
+  },
+  {
+   "id": "lab:concept/attitude",
+   "type": "Concept",
+   "label": {
+    "ko": "자세",
+    "en": "Attitude (orientation)"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#img-s4_4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "물체가 어느 쪽을 보고 얼마나 기울었는지."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#img-s4_4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/variance",
+   "type": "Concept",
+   "label": {
+    "ko": "분산",
+    "en": "variance"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#words",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "stats",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다."
+   }
+  },
+  {
+   "id": "lab:concept/model-collapse",
+   "type": "Concept",
+   "label": {
+    "ko": "모델 붕괴",
+    "en": "Model collapse"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#words",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ai",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 만든 데이터를 가리지 않고 다시 학습에 쓰면 원래 분포의 꼬리가 사라지는 결함"
+   }
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/joins",
+   "type": "Topic",
+   "label": {
+    "ko": "조인",
+    "en": "Joins"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dispersion",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼짐",
+    "en": "Measures of dispersion"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/density-estimation",
+   "type": "Topic",
+   "label": {
+    "ko": "밀도 추정",
+    "en": "Density estimation"
+   },
+   "page": "05_self_improve__part1",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/model-as-engine",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#img-cover_p1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#journey",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#words",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/s09-25",
+   "p": "lab:broader",
+   "o": "lab:topic/joins",
+   "anchor": "#img-m1_1b",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/attitude",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#img-s4_4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#img-s4_4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/variance",
+   "p": "lab:broader",
+   "o": "lab:topic/dispersion",
+   "anchor": "#words",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/model-collapse",
+   "p": "lab:broader",
+   "o": "lab:topic/density-estimation",
+   "anchor": "#words",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,540 @@
+{
+ "version": "1.0",
+ "page": "03_reinforcement__part2",
+ "nodes": [
+  {
+   "id": "lab:concept/compensation",
+   "type": "Concept",
+   "label": {
+    "ko": "보상",
+    "en": "Compensation"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#img-cover_p5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#journey",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI에게 무엇을 만들지 알려 주는 글."
+   }
+  },
+  {
+   "id": "lab:concept/exploration",
+   "type": "Concept",
+   "label": {
+    "ko": "탐험",
+    "en": "Exploration"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#sec8",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가끔 일부러 아무 수나 둬서 새 길을 알아본다."
+   }
+  },
+  {
+   "id": "lab:concept/reward-design",
+   "type": "Method",
+   "label": {
+    "ko": "보상 설계",
+    "en": "Reward design"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#sec8",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "보상 바꿔 보기와 일반화"
+   }
+  },
+  {
+   "id": "lab:method/dpo",
+   "type": "Method",
+   "label": {
+    "ko": "DPO",
+    "en": "Direct preference optimization"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#tool",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ai",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/s09-25",
+   "type": "Method",
+   "label": {
+    "ko": "MATCH",
+    "en": "MATCH"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#img-m5_2b",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "찾는 값이 범위에서 몇 번째인지 반환해요."
+   }
+  },
+  {
+   "id": "lab:concept/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류",
+    "en": "Classification"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#sec5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범주를 맞히는 문제."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#img-s5_4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#sec8",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#words",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:method/reinforcement-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "강화학습",
+    "en": "reinforcement learning"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#s5_4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "fin",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법."
+   }
+  },
+  {
+   "id": "lab:topic/compensation",
+   "type": "Topic",
+   "label": {
+    "ko": "보상",
+    "en": "Compensation"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/exploration",
+   "type": "Topic",
+   "label": {
+    "ko": "탐험과 활용",
+    "en": "Exploration–exploitation"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/reward",
+   "type": "Topic",
+   "label": {
+    "ko": "보상",
+    "en": "Reward"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/policy-gradient",
+   "type": "Topic",
+   "label": {
+    "ko": "정책 경사",
+    "en": "Policy gradient"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/joins",
+   "type": "Topic",
+   "label": {
+    "ko": "조인",
+    "en": "Joins"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/mdp",
+   "type": "Topic",
+   "label": {
+    "ko": "마르코프 결정 과정",
+    "en": "Markov decision process"
+   },
+   "page": "03_reinforcement__part2",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/compensation",
+   "p": "lab:broader",
+   "o": "lab:topic/compensation",
+   "anchor": "#img-cover_p5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#journey",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/exploration",
+   "p": "lab:broader",
+   "o": "lab:topic/exploration",
+   "anchor": "#sec8",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/reward-design",
+   "p": "lab:broader",
+   "o": "lab:topic/reward",
+   "anchor": "#sec8",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/dpo",
+   "p": "lab:broader",
+   "o": "lab:topic/policy-gradient",
+   "anchor": "#tool",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/s09-25",
+   "p": "lab:broader",
+   "o": "lab:topic/joins",
+   "anchor": "#img-m5_2b",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#sec5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#img-s5_4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#sec8",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#words",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/reinforcement-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/mdp",
+   "anchor": "#s5_4",
+   "confidence": "medium"
+  }
+ ]
+}

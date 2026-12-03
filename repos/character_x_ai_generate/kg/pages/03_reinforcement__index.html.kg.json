@@ -1,0 +1,353 @@
+{
+ "version": "1.0",
+ "page": "03_reinforcement__index",
+ "nodes": [
+  {
+   "id": "lab:concept/compensation",
+   "type": "Concept",
+   "label": {
+    "ko": "보상",
+    "en": "Compensation"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류",
+    "en": "Classification"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범주를 맞히는 문제."
+   }
+  },
+  {
+   "id": "lab:concept/facial-expression",
+   "type": "Concept",
+   "label": {
+    "ko": "표정",
+    "en": "Facial expression"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/exploration",
+   "type": "Concept",
+   "label": {
+    "ko": "탐험",
+    "en": "Exploration"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가끔 일부러 아무 수나 둬서 새 길을 알아본다."
+   }
+  },
+  {
+   "id": "lab:method/dpo",
+   "type": "Method",
+   "label": {
+    "ko": "DPO",
+    "en": "Direct preference optimization"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ai",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/reinforcement-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "강화학습",
+    "en": "reinforcement learning"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "fin",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/model-as-engine",
+   "type": "Concept",
+   "label": {
+    "ko": "엔진 (모델)",
+    "en": "Model as engine"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종."
+   }
+  },
+  {
+   "id": "lab:concept/exploration-exploitation",
+   "type": "Concept",
+   "label": {
+    "ko": "탐험과 활용",
+    "en": "Exploration vs exploitation"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ml",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "아는 것을 쓸지, 덜 알려진 것을 해 볼지의 줄다리기."
+   }
+  },
+  {
+   "id": "lab:topic/compensation",
+   "type": "Topic",
+   "label": {
+    "ko": "보상",
+    "en": "Compensation"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/facial-expression",
+   "type": "Topic",
+   "label": {
+    "ko": "표정",
+    "en": "Facial expression"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "art"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/exploration",
+   "type": "Topic",
+   "label": {
+    "ko": "탐험과 활용",
+    "en": "Exploration–exploitation"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/policy-gradient",
+   "type": "Topic",
+   "label": {
+    "ko": "정책 경사",
+    "en": "Policy gradient"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/mdp",
+   "type": "Topic",
+   "label": {
+    "ko": "마르코프 결정 과정",
+    "en": "Markov decision process"
+   },
+   "page": "03_reinforcement__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/compensation",
+   "p": "lab:broader",
+   "o": "lab:topic/compensation",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/facial-expression",
+   "p": "lab:broader",
+   "o": "lab:topic/facial-expression",
+   "anchor": "#real",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/exploration",
+   "p": "lab:broader",
+   "o": "lab:topic/exploration",
+   "anchor": "#real",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/dpo",
+   "p": "lab:broader",
+   "o": "lab:topic/policy-gradient",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/reinforcement-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/mdp",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/model-as-engine",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#real",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/exploration-exploitation",
+   "p": "lab:broader",
+   "o": "lab:topic/exploration",
+   "anchor": "#real",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "version": "1.0",
+ "page": "04_agent__index",
+ "nodes": [
+  {
+   "id": "lab:concept/llm-agent",
+   "type": "Concept",
+   "label": {
+    "ko": "에이전트",
+    "en": "LLM agent"
+   },
+   "page": "04_agent__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "crime",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템."
+   }
+  },
+  {
+   "id": "lab:concept/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류",
+    "en": "Classification"
+   },
+   "page": "04_agent__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범주를 맞히는 문제."
+   }
+  },
+  {
+   "id": "lab:method/toolformer",
+   "type": "Method",
+   "label": {
+    "ko": "툴포머",
+    "en": "Toolformer"
+   },
+   "page": "04_agent__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ai",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/stop-conditions",
+   "type": "Concept",
+   "label": {
+    "ko": "멈춤 조건",
+    "en": "Stop conditions"
+   },
+   "page": "04_agent__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ai",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "검증 통과면 완료, 반복 한도·비용 예산·진전 없음이면 사람에게 넘기는 규칙."
+   }
+  },
+  {
+   "id": "lab:concept/language-model",
+   "type": "Concept",
+   "label": {
+    "ko": "언어 모델",
+    "en": "language model"
+   },
+   "page": "04_agent__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "단어의 순서(시퀀스)에 확률을 할당하는 모델. 다음 단어 예측과 문장의 그럴듯함 판정에 쓴다."
+   }
+  },
+  {
+   "id": "lab:topic/mdp",
+   "type": "Topic",
+   "label": {
+    "ko": "마르코프 결정 과정",
+    "en": "Markov decision process"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/self-supervised",
+   "type": "Topic",
+   "label": {
+    "ko": "자기지도 학습",
+    "en": "Self-supervised learning"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/monitoring",
+   "type": "Topic",
+   "label": {
+    "ko": "모니터링",
+    "en": "Monitoring"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/pretrained-lm",
+   "type": "Topic",
+   "label": {
+    "ko": "사전학습 언어 모델",
+    "en": "Pretrained language models"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/llm-agent",
+   "p": "lab:broader",
+   "o": "lab:topic/mdp",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/toolformer",
+   "p": "lab:broader",
+   "o": "lab:topic/self-supervised",
+   "anchor": "#real",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/stop-conditions",
+   "p": "lab:broader",
+   "o": "lab:topic/monitoring",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/language-model",
+   "p": "lab:broader",
+   "o": "lab:topic/pretrained-lm",
+   "anchor": "#real",
+   "confidence": "medium"
+  }
+ ]
+}

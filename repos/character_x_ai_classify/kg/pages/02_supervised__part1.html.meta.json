@@ -1,0 +1,33 @@
+{
+ "title": "이름표로 경계를 배운다 — 사람의 이름표 · 면 긋기 · 이웃 · 질문 나무 — 분류편 2",
+ "number": "13",
+ "series": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/prompt",
+  "lab:concept/classification",
+  "lab:method/perceptron",
+  "lab:method/knn",
+  "lab:method/s09-25"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_classify/02_supervised/part1.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 이름표로 경계를 배운다 — 사람의 이름표 · 면 긋기 · 이웃 · 질문 나무 — 분류편 2. 분류편 · 가르는 눈 — 캐릭터 × 인공지능, v1.1."
+}

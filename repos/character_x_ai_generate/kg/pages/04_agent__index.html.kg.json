@@ -1,0 +1,385 @@
+{
+ "version": "1.0",
+ "page": "04_agent__index",
+ "nodes": [
+  {
+   "id": "lab:concept/llm-agent",
+   "type": "Concept",
+   "label": {
+    "ko": "에이전트",
+    "en": "LLM agent"
+   },
+   "page": "04_agent__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "crime",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템."
+   }
+  },
+  {
+   "id": "lab:concept/model-as-engine",
+   "type": "Concept",
+   "label": {
+    "ko": "엔진 (모델)",
+    "en": "Model as engine"
+   },
+   "page": "04_agent__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종."
+   }
+  },
+  {
+   "id": "lab:concept/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류",
+    "en": "Classification"
+   },
+   "page": "04_agent__index",
+   "anchor": "#gallery",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범주를 맞히는 문제."
+   }
+  },
+  {
+   "id": "lab:concept/facial-expression",
+   "type": "Concept",
+   "label": {
+    "ko": "표정",
+    "en": "Facial expression"
+   },
+   "page": "04_agent__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:term/sorry-placeholder",
+   "type": "Term",
+   "label": {
+    "ko": "빈자리(sorry)",
+    "en": "sorry-placeholder"
+   },
+   "page": "04_agent__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다."
+   }
+  },
+  {
+   "id": "lab:method/react",
+   "type": "Method",
+   "label": {
+    "ko": "REACT (ReAct)",
+    "en": "ReAct"
+   },
+   "page": "04_agent__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ai",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "생각·행동·관찰을 반복하며 해법을 고치는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/reconstruction",
+   "type": "Concept",
+   "label": {
+    "ko": "복원",
+    "en": "reconstruction"
+   },
+   "page": "04_agent__index",
+   "anchor": "#img-g6_34",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ml",
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "지도 위 숫자로 원래 그림을 다시 그리는 것."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "04_agent__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:topic/mdp",
+   "type": "Topic",
+   "label": {
+    "ko": "마르코프 결정 과정",
+    "en": "Markov decision process"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/facial-expression",
+   "type": "Topic",
+   "label": {
+    "ko": "표정",
+    "en": "Facial expression"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "art"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/direct-proof",
+   "type": "Topic",
+   "label": {
+    "ko": "직접 증명",
+    "en": "Direct proof"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "logic"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/pca",
+   "type": "Topic",
+   "label": {
+    "ko": "주성분 분석",
+    "en": "Principal component analysis"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "04_agent__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/llm-agent",
+   "p": "lab:broader",
+   "o": "lab:topic/mdp",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/model-as-engine",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#gallery",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/facial-expression",
+   "p": "lab:broader",
+   "o": "lab:topic/facial-expression",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/sorry-placeholder",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-proof",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/react",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#real",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/reconstruction",
+   "p": "lab:broader",
+   "o": "lab:topic/pca",
+   "anchor": "#img-g6_34",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#real",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/llm-agent",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/react",
+   "anchor": "#img-cover_index",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

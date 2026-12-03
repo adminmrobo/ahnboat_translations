@@ -1,0 +1,33 @@
+{
+ "title": "일을 쪼개고, 도구를 부르고, 보고 고친다 — 에이전트의 고리 — 생성편 4",
+ "number": "14",
+ "series": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/facial-expression",
+  "lab:concept/model-as-engine",
+  "lab:concept/llm-agent",
+  "lab:concept/prompt",
+  "lab:term/sorry-placeholder"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_generate/04_agent/part1.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 일을 쪼개고, 도구를 부르고, 보고 고친다 — 에이전트의 고리 — 생성편 4. 생성편 · 그리는 손 — 캐릭터 × 인공지능, v1.1."
+}

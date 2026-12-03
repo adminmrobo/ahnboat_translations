@@ -1,0 +1,230 @@
+{
+ "version": "1.0",
+ "page": "01_unsupervised__index",
+ "nodes": [
+  {
+   "id": "lab:concept/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류",
+    "en": "Classification"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범주를 맞히는 문제."
+   }
+  },
+  {
+   "id": "lab:concept/anomaly-detection",
+   "type": "Concept",
+   "label": {
+    "ko": "이상 탐지",
+    "en": "anomaly detection"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "stats",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "대부분의 데이터와 다르게 움직이는 드문 데이터를 찾아내는 일. 사기 결제·설비 고장·전표 오류 찾기에 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/facial-expression",
+   "type": "Concept",
+   "label": {
+    "ko": "표정",
+    "en": "Facial expression"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#img-r1_02",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/resnet",
+   "type": "Method",
+   "label": {
+    "ko": "ResNet",
+    "en": "ResNet"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#real",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "dl",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "건너뛰는 연결을 넣어 50~152층까지 쌓은 CNN."
+   }
+  },
+  {
+   "id": "lab:concept/model-as-engine",
+   "type": "Concept",
+   "label": {
+    "ko": "엔진 (모델)",
+    "en": "Model as engine"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#img-cover_index",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "art",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종."
+   }
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/anomaly-detection",
+   "type": "Topic",
+   "label": {
+    "ko": "이상 탐지",
+    "en": "Anomaly detection"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/facial-expression",
+   "type": "Topic",
+   "label": {
+    "ko": "표정",
+    "en": "Facial expression"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "art"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/residual-connections",
+   "type": "Topic",
+   "label": {
+    "ko": "잔차 연결",
+    "en": "Residual connections"
+   },
+   "page": "01_unsupervised__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/anomaly-detection",
+   "p": "lab:broader",
+   "o": "lab:topic/anomaly-detection",
+   "anchor": "#real",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/facial-expression",
+   "p": "lab:broader",
+   "o": "lab:topic/facial-expression",
+   "anchor": "#img-r1_02",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/resnet",
+   "p": "lab:broader",
+   "o": "lab:topic/residual-connections",
+   "anchor": "#real",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/model-as-engine",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#img-cover_index",
+   "confidence": "medium"
+  }
+ ]
+}

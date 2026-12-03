@@ -1,0 +1,31 @@
+{
+ "title": "자기 판정만 믿으면 — 가짜 이름표로 스스로 다시 배우는 판별기 — 분류편 5",
+ "number": "21",
+ "series": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/classification",
+  "lab:concept/facial-expression",
+  "lab:concept/bias"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 자기 판정만 믿으면 — 가짜 이름표로 스스로 다시 배우는 판별기 — 분류편 5. 분류편 · 가르는 눈 — 캐릭터 × 인공지능, v1.1."
+}

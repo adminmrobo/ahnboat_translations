@@ -1,0 +1,33 @@
+{
+ "title": "어떤 순서로 검수할까 — 나중 보상 · Q-러닝 · 굿하트 · 연습장 — 분류편 3",
+ "number": "17",
+ "series": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/compensation",
+  "lab:term/discount-rate",
+  "lab:concept/prompt",
+  "lab:concept/reward-design",
+  "lab:method/q-learning"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/part2.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 어떤 순서로 검수할까 — 나중 보상 · Q-러닝 · 굿하트 · 연습장 — 분류편 3. 분류편 · 가르는 눈 — 캐릭터 × 인공지능, v1.1."
+}

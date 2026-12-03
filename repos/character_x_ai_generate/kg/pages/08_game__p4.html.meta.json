@@ -1,0 +1,31 @@
+{
+ "title": "멀면 단순하게 — LOD — 생성편 특별 3",
+ "number": "35",
+ "series": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/linked-open-data",
+  "lab:concept/expectations",
+  "lab:method/gpt"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_generate/08_game/p4.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 멀면 단순하게 — LOD — 생성편 특별 3. 생성편 · 그리는 손 — 캐릭터 × 인공지능, v1.1."
+}

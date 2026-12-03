@@ -1,0 +1,32 @@
+{
+ "title": "좌표와 부피 — 단면을 쌓는다 — 생성편 특별 2",
+ "number": "28",
+ "series": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/gpt",
+  "lab:term/relationship",
+  "lab:metric/accuracy",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_generate/07_figure/p3.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 좌표와 부피 — 단면을 쌓는다 — 생성편 특별 2. 생성편 · 그리는 손 — 캐릭터 × 인공지능, v1.1."
+}

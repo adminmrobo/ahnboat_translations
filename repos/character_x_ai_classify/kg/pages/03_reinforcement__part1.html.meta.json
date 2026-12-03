@@ -1,0 +1,33 @@
+{
+ "title": "무엇부터 물어볼까 — 상태 · 행동 · 보상, 슬롯머신, 헷갈리는 것부터 — 분류편 3",
+ "number": "16",
+ "series": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/prompt",
+  "lab:concept/compensation",
+  "lab:term/label",
+  "lab:method/epsilon-greedy",
+  "lab:metric/accuracy"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/part1.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 무엇부터 물어볼까 — 상태 · 행동 · 보상, 슬롯머신, 헷갈리는 것부터 — 분류편 3. 분류편 · 가르는 눈 — 캐릭터 × 인공지능, v1.1."
+}

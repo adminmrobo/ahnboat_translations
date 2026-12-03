@@ -1,0 +1,33 @@
+{
+ "title": "사람의 선호와 보상 해킹 — 둘 중 고르기 · 해킹 · 벌점 · 연습장 — 생성편 3",
+ "number": "12",
+ "series": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/compensation",
+  "lab:concept/prompt",
+  "lab:concept/exploration",
+  "lab:concept/reward-design",
+  "lab:method/dpo"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/part2.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 사람의 선호와 보상 해킹 — 둘 중 고르기 · 해킹 · 벌점 · 연습장 — 생성편 3. 생성편 · 그리는 손 — 캐릭터 × 인공지능, v1.1."
+}

@@ -1,0 +1,33 @@
+{
+ "title": "자기 판정만 믿으면 굳는다 — 가짜 이름표 · 처음엔 오른다 · 실수가 굳는다 · 드문 인물 — 분류편 5",
+ "number": "22",
+ "series": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/prompt",
+  "lab:metric/accuracy",
+  "lab:method/s09-19",
+  "lab:method/s09-25",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_classify/05_self_improve/part1.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 자기 판정만 믿으면 굳는다 — 가짜 이름표 · 처음엔 오른다 · 실수가 굳는다 · 드문 인물 — 분류편 5. 분류편 · 가르는 눈 — 캐릭터 × 인공지능, v1.1."
+}

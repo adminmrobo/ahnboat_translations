@@ -1,0 +1,33 @@
+{
+ "title": "규칙의 순서와 충돌 — 분류편 0",
+ "number": "03",
+ "series": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/feature-vector",
+  "lab:concept/prompt",
+  "lab:concept/token",
+  "lab:concept/base-value",
+  "lab:concept/decision-tree"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_classify/00_rule/p2.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 규칙의 순서와 충돌 — 분류편 0. 분류편 · 가르는 눈 — 캐릭터 × 인공지능, v1.1."
+}

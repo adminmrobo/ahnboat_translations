@@ -1,0 +1,33 @@
+{
+ "title": "검수 에이전트 — 받고, 가르고, 표시하고, 사람에게 보고한다 — 분류편 4",
+ "number": "18",
+ "series": "분류편 · 가르는 눈 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/llm-agent",
+  "lab:concept/classification",
+  "lab:method/toolformer",
+  "lab:concept/stop-conditions",
+  "lab:concept/language-model"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_classify/04_agent/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 검수 에이전트 — 받고, 가르고, 표시하고, 사람에게 보고한다 — 분류편 4. 분류편 · 가르는 눈 — 캐릭터 × 인공지능, v1.1."
+}

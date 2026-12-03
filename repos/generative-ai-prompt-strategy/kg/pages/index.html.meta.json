@@ -1,8 +1,8 @@
 {
- "title": "생성형 AI 활용 전략",
- "number": "01",
- "series": "생성형 AI 활용 전략",
- "date": "2026-11-29",
+ "title": "생성형 AI 활용 전략 — AI 연구실 해설 (목차)",
+ "number": "02",
+ "series": "생성형 AI 활용 전략 — AI 연구실 해설 (목차)",
+ "date": "2026-12-03",
  "version": "1.1",
  "creator": [
   {
@@ -17,9 +17,11 @@
   }
  ],
  "about": [
+  "lab:concept/pdf",
   "lab:concept/prompt",
-  "lab:concept/class",
-  "lab:method/prompt-engineering"
+  "lab:method/prompt-engineering",
+  "lab:term/classification",
+  "lab:concept/harness"
  ],
  "basedOn": [],
  "educationalLevel": "입문~중급",
@@ -27,5 +29,5 @@
  "url": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.html",
  "registry": "KG_00_registry 0.3",
  "seeAlso": "",
- "suggestedCitation": "안상선 (2026). 생성형 AI 활용 전략. 생성형 AI 활용 전략, v1.1."
+ "suggestedCitation": "안상선 (2026). 생성형 AI 활용 전략 — AI 연구실 해설 (목차). 생성형 AI 활용 전략 — AI 연구실 해설 (목차), v1.1."
 }

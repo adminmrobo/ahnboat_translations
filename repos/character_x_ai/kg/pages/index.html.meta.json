@@ -1,0 +1,33 @@
+{
+ "title": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
+ "number": "01",
+ "series": "캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/classification",
+  "lab:concept/model-as-engine",
+  "lab:term/label",
+  "lab:concept/llm-agent",
+  "lab:method/reinforcement-learning"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업. 캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업, v1.1."
+}

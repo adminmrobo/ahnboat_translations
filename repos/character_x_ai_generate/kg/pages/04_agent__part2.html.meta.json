@@ -1,0 +1,33 @@
+{
+ "title": "기억하고, 주고받고, 나눠 맡고, 사람이 승인한다 — 그리고 연습장 — 생성편 4",
+ "number": "15",
+ "series": "생성편 · 그리는 손 — 캐릭터 × 인공지능",
+ "date": "2026-12-03",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/llm-agent",
+  "lab:concept/prompt",
+  "lab:concept/facial-expression",
+  "lab:method/tool-calling",
+  "lab:method/s09-25"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/character_x_ai_generate/04_agent/part2.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 기억하고, 주고받고, 나눠 맡고, 사람이 승인한다 — 그리고 연습장 — 생성편 4. 생성편 · 그리는 손 — 캐릭터 × 인공지능, v1.1."
+}
