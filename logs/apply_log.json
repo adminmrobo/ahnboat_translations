@@ -1,9 +1,23 @@
 {
- "character_x_ai": {
+ "Over_fitting_lab": {
   "state": "올림",
-  "commit": "5ba9bd6",
+  "commit": "3036182",
   "missing": {
-   "en": 0,
+   "en": 2,
+   "zh": 3,
+   "ja": 13,
+   "ru": 4,
+   "uz": 1,
+   "vi": 3,
+   "README": 0
+  },
+  "at": "2026-12-05T20:40:44"
+ },
+ "ahn_boat_reviewer_lab": {
+  "state": "올림",
+  "commit": "3247bcf",
+  "missing": {
+   "en": 1,
    "zh": 0,
    "ja": 0,
    "ru": 0,
@@ -11,90 +25,132 @@
    "vi": 0,
    "README": 0
   },
-  "at": "2026-12-03T04:41:58"
- },
- "character_x_ai_classify": {
-  "state": "올림",
-  "commit": "babe21c",
-  "missing": {
-   "en": 79,
-   "zh": 60,
-   "ja": 63,
-   "ru": 70,
-   "uz": 63,
-   "vi": 66,
-   "README": 0
-  },
-  "at": "2026-12-03T04:42:25"
+  "at": "2026-12-05T20:40:48"
  },
  "character_x_ai_generate": {
   "state": "올림",
-  "commit": "ff85a80",
+  "commit": "17c5523",
   "missing": {
-   "en": 160,
-   "zh": 130,
-   "ja": 160,
-   "ru": 155,
-   "uz": 125,
-   "vi": 124,
+   "en": 150,
+   "zh": 129,
+   "ja": 138,
+   "ru": 149,
+   "uz": 134,
+   "vi": 136,
    "README": 0
   },
-  "at": "2026-12-03T04:42:52"
+  "at": "2026-12-05T20:41:19"
  },
- "drawing_lab_07": {
+ "drawing_lab_11": {
   "state": "올림",
-  "commit": "5165484",
+  "commit": "e0cccfc",
   "missing": {
    "en": 2,
-   "zh": 5,
-   "ja": 7,
-   "ru": 11,
-   "uz": 1,
+   "zh": 2,
+   "ja": 4,
+   "ru": 2,
+   "uz": 2,
    "vi": 2,
-   "README": 10
+   "README": 23
   },
-  "at": "2026-12-03T04:42:58"
+  "at": "2026-12-05T20:41:26"
  },
- "drawing_lab_08": {
+ "drawing_lab_12": {
   "state": "올림",
-  "commit": "c766e96",
+  "commit": "b0435e6",
   "missing": {
-   "en": 14,
-   "zh": 3,
+   "en": 3,
+   "zh": 1,
    "ja": 3,
-   "ru": 13,
-   "uz": 13,
-   "vi": 13,
-   "README": 0
-  },
-  "at": "2026-12-03T04:43:07"
- },
- "drawing_lab_09": {
-  "state": "올림",
-  "commit": "71188d2",
-  "missing": {
-   "en": 2,
-   "zh": 0,
-   "ja": 0,
-   "ru": 0,
+   "ru": 1,
    "uz": 1,
-   "vi": 0,
-   "README": 0
+   "vi": 1,
+   "README": 6
   },
-  "at": "2026-12-03T04:43:13"
+  "at": "2026-12-05T20:41:35"
  },
- "generative-ai-prompt-strategy": {
+ "heat_wave_lab": {
   "state": "올림",
-  "commit": "73bc5de",
+  "commit": "7aa84cb",
   "missing": {
-   "en": 39,
-   "zh": 39,
-   "ja": 40,
-   "ru": 44,
-   "uz": 44,
-   "vi": 42,
+   "en": 4,
+   "zh": 1,
+   "ja": 3,
+   "ru": 17,
+   "uz": 2,
+   "vi": 15,
+   "README": 1
+  },
+  "at": "2026-12-05T20:41:38"
+ },
+ "mrobo_legacy_01_kisa": {
+  "state": "올림",
+  "commit": "9dea784",
+  "missing": {
+   "en": 4,
+   "zh": 3,
+   "ja": 1,
+   "ru": 6,
+   "uz": 1,
+   "vi": 9,
+   "README": 4
+  },
+  "at": "2026-12-05T20:41:41"
+ },
+ "mrobo_legacy_02_kca": {
+  "state": "올림",
+  "commit": "ebb33af",
+  "missing": {
+   "en": 4,
+   "zh": 5,
+   "ja": 1,
+   "ru": 5,
+   "uz": 2,
+   "vi": 8,
+   "README": 1
+  },
+  "at": "2026-12-05T20:41:43"
+ },
+ "mrobo_legacy_03_bigkinds": {
+  "state": "올림",
+  "commit": "f436856",
+  "missing": {
+   "en": 15,
+   "zh": 11,
+   "ja": 8,
+   "ru": 14,
+   "uz": 14,
+   "vi": 23,
    "README": 0
   },
-  "at": "2026-12-03T04:43:31"
+  "at": "2026-12-05T20:41:46"
+ },
+ "sphere_tag_lab": {
+  "state": "올림",
+  "commit": "566c479",
+  "missing": {
+   "en": 17,
+   "zh": 17,
+   "ja": 17,
+   "ru": 18,
+   "uz": 15,
+   "vi": 4,
+   "README": 12
+  },
+  "at": "2026-12-05T20:41:50"
+ },
+ "stokes_theorem_lab": {
+  "state": "올림",
+  "commit": "375f74e",
+  "missing": {
+   "en": 19,
+   "zh": 28,
+   "ja": 30,
+   "ru": 34,
+   "uz": 27,
+   "vi": 21,
+   "README": 0
+  },
+  "at": "2026-12-05T20:41:56"
  }
 }
