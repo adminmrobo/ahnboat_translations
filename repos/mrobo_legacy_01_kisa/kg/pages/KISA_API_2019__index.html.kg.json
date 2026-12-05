@@ -1,0 +1,449 @@
+{
+ "version": "1.0",
+ "page": "KISA_API_2019__index",
+ "nodes": [
+  {
+   "id": "lab:concept/volatility",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성",
+    "en": "volatility"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#flow",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다."
+   }
+  },
+  {
+   "id": "lab:concept/cryptocurrency",
+   "type": "Concept",
+   "label": {
+    "ko": "암호화폐",
+    "en": "cryptocurrency"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#history",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "블록체인 기술로 암호화돼 분산 발행되는 디지털 자산. 액면가와 기초자산이 없다."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#history",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/fintech",
+   "type": "Concept",
+   "label": {
+    "ko": "핀테크",
+    "en": "fintech"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#history",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "금융과 기술의 결합. 금융 서비스를 인터넷·모바일로 옮기고 데이터로 운영하는 사업."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#step-2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "art",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:concept/standard-deviation",
+   "type": "Concept",
+   "label": {
+    "ko": "표준편차",
+    "en": "standard deviation"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#step-3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "stats",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터가 평균에서 보통 얼마나 떨어져 있는지 나타내는 폭. 표준화의 한 눈금."
+   }
+  },
+  {
+   "id": "lab:concept/blockchain",
+   "type": "Concept",
+   "label": {
+    "ko": "블록체인",
+    "en": "blockchain"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#history",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 기록을 블록 단위로 묶어 사슬처럼 이은 분산원장. 모든 참여자가 함께 저장·검증한다."
+   }
+  },
+  {
+   "id": "lab:concept/limit",
+   "type": "Concept",
+   "label": {
+    "ko": "극한",
+    "en": "Limit"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#api",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "x를 어떤 값에 넣지 않고 다가가기만 해도 식의 값이 어디로 가는지 알 수 있는 개념이다."
+   }
+  },
+  {
+   "id": "lab:concept/bitcoin",
+   "type": "Concept",
+   "label": {
+    "ko": "비트코인",
+    "en": "Bitcoin"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#summary",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "블록체인 기술을 바탕으로 한 디지털 화폐. 2008년 논문으로 소개되고 2009년 처음 발행됐다."
+   }
+  },
+  {
+   "id": "lab:topic/volatility-models",
+   "type": "Topic",
+   "label": {
+    "ko": "변동성 모형(GARCH)",
+    "en": "Volatility models (GARCH)"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/crypto-market-efficiency",
+   "type": "Topic",
+   "label": {
+    "ko": "가상자산 시장 효율성",
+    "en": "Crypto market efficiency"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/fintech-data",
+   "type": "Topic",
+   "label": {
+    "ko": "금융 데이터 분석",
+    "en": "Financial data analytics"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dispersion",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼짐",
+    "en": "Measures of dispersion"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/blockchain-consensus",
+   "type": "Topic",
+   "label": {
+    "ko": "합의 알고리즘",
+    "en": "Consensus algorithms"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/bitcoin",
+   "type": "Topic",
+   "label": {
+    "ko": "비트코인",
+    "en": "Bitcoin"
+   },
+   "page": "KISA_API_2019__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/volatility",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-models",
+   "anchor": "#flow",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/cryptocurrency",
+   "p": "lab:broader",
+   "o": "lab:topic/crypto-market-efficiency",
+   "anchor": "#history",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#history",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/fintech",
+   "p": "lab:broader",
+   "o": "lab:topic/fintech-data",
+   "anchor": "#history",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#step-2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/standard-deviation",
+   "p": "lab:broader",
+   "o": "lab:topic/dispersion",
+   "anchor": "#step-3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/blockchain",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#history",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/limit",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#api",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/bitcoin",
+   "p": "lab:broader",
+   "o": "lab:topic/bitcoin",
+   "anchor": "#summary",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/bitcoin",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/blockchain",
+   "anchor": "#summary",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

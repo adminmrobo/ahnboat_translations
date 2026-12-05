@@ -1,0 +1,40 @@
+{
+ "title": "시아의 12차 곡선 — 훈련 데이터에 너무 잘 맞추면",
+ "number": "파트 1",
+ "series": "과적합 연구실",
+ "about": [
+  "과적합",
+  "과소적합",
+  "일반화",
+  "평균 제곱오차",
+  "편향-분산"
+ ],
+ "basedOn": [
+  "eztech2026overfitting"
+ ],
+ "educationalLevel": "입문",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author",
+   "url": "https://adminmrobo.github.io/who_am_i/who_am_i.html"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-12-03",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "license": "",
+ "url": "https://adminmrobo.github.io/Over_fitting_lab/part1_sia.html",
+ "registry": "KG_00_registry 0.2",
+ "learningResourceType": "interactive explainer",
+ "skill": "ai-lab-explainer-plain 1.6",
+ "suggestedCitation": "안상선 (2026). 시아의 12차 곡선 — 훈련 데이터에 너무 잘 맞추면. 과적합 연구실 파트 1, v1.0."
+}

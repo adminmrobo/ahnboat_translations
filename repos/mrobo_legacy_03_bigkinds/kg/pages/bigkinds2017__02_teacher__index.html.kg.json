@@ -1,0 +1,155 @@
+{
+ "version": "1.0",
+ "page": "bigkinds2017__02_teacher__index",
+ "nodes": [
+  {
+   "id": "lab:term/sorry-placeholder",
+   "type": "Term",
+   "label": {
+    "ko": "빈자리(sorry)",
+    "en": "sorry-placeholder"
+   },
+   "page": "bigkinds2017__02_teacher__index",
+   "anchor": "#step-4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "art",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "bigkinds2017__02_teacher__index",
+   "anchor": "#step-3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "stats",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/number-line",
+   "type": "Concept",
+   "label": {
+    "ko": "수직선",
+    "en": "Number line"
+   },
+   "page": "bigkinds2017__02_teacher__index",
+   "anchor": "#step-3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "data",
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한 줄 위의 자리를 숫자 하나로 적는 자."
+   }
+  },
+  {
+   "id": "lab:topic/direct-proof",
+   "type": "Topic",
+   "label": {
+    "ko": "직접 증명",
+    "en": "Direct proof"
+   },
+   "page": "bigkinds2017__02_teacher__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "logic"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "bigkinds2017__02_teacher__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/coordinates",
+   "type": "Topic",
+   "label": {
+    "ko": "좌표계",
+    "en": "Coordinate systems"
+   },
+   "page": "bigkinds2017__02_teacher__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/sorry-placeholder",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-proof",
+   "anchor": "#step-4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#step-3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/number-line",
+   "p": "lab:broader",
+   "o": "lab:topic/coordinates",
+   "anchor": "#step-3",
+   "confidence": "medium"
+  }
+ ]
+}

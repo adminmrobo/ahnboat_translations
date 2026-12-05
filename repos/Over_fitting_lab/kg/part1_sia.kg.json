@@ -1,0 +1,687 @@
+{
+ "version": "1.0",
+ "page": "part1_sia",
+ "nodes": [
+  {
+   "id": "lab:concept/generalization",
+   "type": "Concept",
+   "label": {
+    "ko": "일반화",
+    "en": "generalization"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "처음 보는 데이터에서도 잘 맞히는 성질. 모델 실력의 기준"
+   }
+  },
+  {
+   "id": "lab:concept/training-error",
+   "type": "Metric",
+   "label": {
+    "ko": "훈련 오차",
+    "en": "training error"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "훈련에 쓴 데이터로 잰 빗나감. 외운 정도가 섞여 있다"
+   }
+  },
+  {
+   "id": "lab:concept/mse",
+   "type": "Metric",
+   "label": {
+    "ko": "평균 제곱오차(MSE)",
+    "en": "mean squared error"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "빗나감 제곱의 평균. 낮을수록 좋다"
+   }
+  },
+  {
+   "id": "lab:concept/baseline",
+   "type": "Concept",
+   "label": {
+    "ko": "기준선 모델",
+    "en": "baseline"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "평균만 답하는 등 아무것도 배우지 않은 비교 대상"
+   }
+  },
+  {
+   "id": "lab:concept/noise-floor",
+   "type": "Concept",
+   "label": {
+    "ko": "잡음 바닥",
+    "en": "irreducible error"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "어떤 모델도 줄일 수 없는 데이터 자체의 우연(이 데이터는 2.56)"
+   }
+  },
+  {
+   "id": "lab:concept/underfitting",
+   "type": "Concept",
+   "label": {
+    "ko": "과소적합",
+    "en": "underfitting"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "모델이 너무 단순해 훈련·검증 모두에서 크게 빗나가는 상태"
+   }
+  },
+  {
+   "id": "lab:concept/capacity",
+   "type": "Concept",
+   "label": {
+    "ko": "모델 용량",
+    "en": "capacity"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "모델이 표현할 수 있는 관계의 범위"
+   }
+  },
+  {
+   "id": "lab:concept/overfitting",
+   "type": "Concept",
+   "label": {
+    "ko": "과적합",
+    "en": "overfitting"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "훈련 데이터의 잡음까지 외워 처음 보는 데이터에서 더 빗나가는 상태"
+   }
+  },
+  {
+   "id": "lab:concept/polynomial-degree",
+   "type": "Method",
+   "label": {
+    "ko": "다항식 차수",
+    "en": "polynomial degree"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "곡선이 몇 번 구부러질 수 있는지 정하는 설정"
+   }
+  },
+  {
+   "id": "lab:concept/bias-variance",
+   "type": "Concept",
+   "label": {
+    "ko": "편향-분산",
+    "en": "bias-variance tradeoff"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "처음 보는 데이터의 제곱 빗나감 = 편향² + 분산 + 잡음"
+   }
+  },
+  {
+   "id": "lab:concept/bias",
+   "type": "Concept",
+   "label": {
+    "ko": "편향",
+    "en": "bias"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "다시 맞춘 예측들의 평균이 참값에서 떨어진 정도"
+   }
+  },
+  {
+   "id": "lab:concept/variance",
+   "type": "Concept",
+   "label": {
+    "ko": "분산",
+    "en": "variance"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "훈련 데이터가 바뀔 때 예측이 흔들리는 정도"
+   }
+  },
+  {
+   "id": "lab:analogy/memorize-exam",
+   "type": "Analogy",
+   "label": {
+    "ko": "기출 답 외우기",
+    "en": "memorizing past exams"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "analogy",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "훈련 데이터만 외운 모델 비유"
+   }
+  },
+  {
+   "id": "lab:claim/sia-train-error",
+   "type": "Claim",
+   "label": {
+    "ko": "훈련 MSE 최저 = 최적이라는 주장(재검토)",
+    "en": "lowest training error is best (rejected)"
+   },
+   "page": "part1_sia",
+   "anchor": "#judge",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "claim",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "훈련 MSE는 차수를 올리면 늘 내려가므로 고르는 기준이 될 수 없다"
+   }
+  },
+  {
+   "id": "lab:simulation/part1_sia-ch1",
+   "type": "Simulation",
+   "label": {
+    "ko": "직선과 9차 곡선, 새 학생 앞에서",
+    "en": "ch1 experiment"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch1-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part1_sia-ch1-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "훈련 빗나감이 0인 모델을 받았어요. 가장 먼저 할 일은?",
+    "en": "ch1 quiz"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch1-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part1_sia-ch2",
+   "type": "Simulation",
+   "label": {
+    "ko": "기울기를 바꾸며 MSE 재기",
+    "en": "ch2 experiment"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch2-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part1_sia-ch2-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "빗나감이 1, −2, 3인 세 예측의 MSE는?",
+    "en": "ch2 quiz"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch2-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part1_sia-ch3",
+   "type": "Simulation",
+   "label": {
+    "ko": "기준선 → 직선 → 2차 곡선",
+    "en": "ch3 experiment"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch3-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part1_sia-ch3-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "훈련 MSE 35, 검증 MSE 36. 가장 먼저 확인할 것은?",
+    "en": "ch3 quiz"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch3-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part1_sia-ch4",
+   "type": "Simulation",
+   "label": {
+    "ko": "차수 1~12, 두 MSE 함께 보기",
+    "en": "ch4 experiment"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch4-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part1_sia-ch4-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "차수를 올릴 때 훈련 MSE는 어떻게 되나요?",
+    "en": "ch4 quiz"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch4-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part1_sia-ch5",
+   "type": "Simulation",
+   "label": {
+    "ko": "서른 번 다시 맞추기",
+    "en": "ch5 experiment"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch5-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part1_sia-ch5-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "편향² 4, 분산 3, 잡음 2. 처음 보는 데이터의 평균 제곱 빗나감은?",
+    "en": "ch5 quiz"
+   },
+   "page": "part1_sia",
+   "anchor": "#ch5-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/eztech2026overfitting",
+   "type": "Work",
+   "label": {
+    "ko": "EzTechExplains 「Overfitting, Underfitting & Cross-Validation」",
+    "en": "Overfitting, Underfitting & Cross-Validation: Machine Learning Study Notes"
+   },
+   "page": "part1_sia",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/james2013introduction",
+   "type": "Work",
+   "label": {
+    "ko": "James 외 (2013) ISLR",
+    "en": "An Introduction to Statistical Learning"
+   },
+   "page": "part1_sia",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/hastie2009elements",
+   "type": "Work",
+   "label": {
+    "ko": "Hastie 외 (2009) ESL",
+    "en": "The Elements of Statistical Learning"
+   },
+   "page": "part1_sia",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/pedregosa2011scikit",
+   "type": "Work",
+   "label": {
+    "ko": "Pedregosa 외 (2011) scikit-learn",
+    "en": "Scikit-learn: Machine learning in Python"
+   },
+   "page": "part1_sia",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/generalization",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part1_sia-ch1",
+   "anchor": "#ch1-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part1_sia-ch1-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/generalization",
+   "anchor": "#ch1-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/mse",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part1_sia-ch2",
+   "anchor": "#ch2-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part1_sia-ch2-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/mse",
+   "anchor": "#ch2-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/underfitting",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part1_sia-ch3",
+   "anchor": "#ch3-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part1_sia-ch3-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/underfitting",
+   "anchor": "#ch3-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/overfitting",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part1_sia-ch4",
+   "anchor": "#ch4-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part1_sia-ch4-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/overfitting",
+   "anchor": "#ch4-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/bias-variance",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part1_sia-ch5",
+   "anchor": "#ch5-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part1_sia-ch5-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/bias-variance",
+   "anchor": "#ch5-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/mse",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/generalization",
+   "anchor": "#ch2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/training-error",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/generalization",
+   "anchor": "#ch1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/underfitting",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/overfitting",
+   "anchor": "#ch4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/baseline",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/underfitting",
+   "anchor": "#ch3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/noise-floor",
+   "p": "lab:partOf",
+   "o": "lab:concept/bias-variance",
+   "anchor": "#ch5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/bias",
+   "p": "lab:partOf",
+   "o": "lab:concept/bias-variance",
+   "anchor": "#ch5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/variance",
+   "p": "lab:partOf",
+   "o": "lab:concept/bias-variance",
+   "anchor": "#ch5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/underfitting",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/bias",
+   "anchor": "#ch5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/overfitting",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/variance",
+   "anchor": "#ch5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/polynomial-degree",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/capacity",
+   "anchor": "#ch4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/memorize-exam",
+   "p": "lab:analogyOf",
+   "o": "lab:concept/overfitting",
+   "anchor": "#ch1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/sia-train-error",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/training-error",
+   "anchor": "#judge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/overfitting",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/validation-set",
+   "anchor": "#comfort",
+   "confidence": "high"
+  }
+ ]
+}

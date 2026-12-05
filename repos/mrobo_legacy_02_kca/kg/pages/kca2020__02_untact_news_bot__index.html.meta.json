@@ -1,0 +1,32 @@
+{
+ "title": "기사와 사진을 스스로 검사하는 무인 뉴스 봇 · 2021 비대면 스타트업 육성사업 | AHNBOAT 연구실",
+ "number": "02",
+ "series": "kca2020 — 방송·미디어 지원사업 두 편",
+ "date": "2026-12-06",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/baseline-mean-prediction",
+  "lab:concept/token",
+  "lab:method/cnn",
+  "lab:concept/training-development"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/02_untact_news_bot/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 기사와 사진을 스스로 검사하는 무인 뉴스 봇 · 2021 비대면 스타트업 육성사업 | AHNBOAT 연구실. kca2020 — 방송·미디어 지원사업 두 편, v1.1."
+}

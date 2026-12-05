@@ -1,0 +1,198 @@
+{
+ "version": "1.0",
+ "page": "KISA_API_2017__index",
+ "nodes": [
+  {
+   "id": "lab:concept/fintech",
+   "type": "Concept",
+   "label": {
+    "ko": "핀테크",
+    "en": "fintech"
+   },
+   "page": "KISA_API_2017__index",
+   "anchor": "#history",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "금융과 기술의 결합. 금융 서비스를 인터넷·모바일로 옮기고 데이터로 운영하는 사업."
+   }
+  },
+  {
+   "id": "lab:concept/integrity",
+   "type": "Concept",
+   "label": {
+    "ko": "무결성",
+    "en": "integrity"
+   },
+   "page": "KISA_API_2017__index",
+   "anchor": "#step-2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터가 허락 없이 바뀌지 않았음이 보장되는 성질."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "KISA_API_2017__index",
+   "anchor": "#step-2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/contingency-disclosure",
+   "type": "Concept",
+   "label": {
+    "ko": "공시",
+    "en": "Disclosure"
+   },
+   "page": "KISA_API_2017__index",
+   "anchor": "#api",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/fintech-data",
+   "type": "Topic",
+   "label": {
+    "ko": "금융 데이터 분석",
+    "en": "Financial data analytics"
+   },
+   "page": "KISA_API_2017__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/blockchain-consensus",
+   "type": "Topic",
+   "label": {
+    "ko": "합의 알고리즘",
+    "en": "Consensus algorithms"
+   },
+   "page": "KISA_API_2017__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "KISA_API_2017__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/contingency-disclosure",
+   "type": "Topic",
+   "label": {
+    "ko": "공시",
+    "en": "Disclosure"
+   },
+   "page": "KISA_API_2017__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/fintech",
+   "p": "lab:broader",
+   "o": "lab:topic/fintech-data",
+   "anchor": "#history",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/integrity",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#step-2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#step-2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/contingency-disclosure",
+   "p": "lab:broader",
+   "o": "lab:topic/contingency-disclosure",
+   "anchor": "#api",
+   "confidence": "medium"
+  }
+ ]
+}

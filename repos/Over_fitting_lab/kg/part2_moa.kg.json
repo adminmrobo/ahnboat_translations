@@ -1,0 +1,702 @@
+{
+ "version": "1.0",
+ "page": "part2_moa",
+ "nodes": [
+  {
+   "id": "lab:concept/data-split",
+   "type": "Method",
+   "label": {
+    "ko": "데이터 나누기",
+    "en": "train/validation/test split"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch6",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "훈련·검증·시험으로 나눠 역할을 섞지 않는 방법"
+   }
+  },
+  {
+   "id": "lab:concept/validation-set",
+   "type": "Concept",
+   "label": {
+    "ko": "검증 데이터",
+    "en": "validation set"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch6",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "설정(차수·세기·멈출 시점)을 고르는 데 쓰는 데이터"
+   }
+  },
+  {
+   "id": "lab:concept/test-set",
+   "type": "Concept",
+   "label": {
+    "ko": "시험 데이터",
+    "en": "test set"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch6",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "모든 선택이 끝난 뒤 한 번만 쓰는 성적표용 데이터"
+   }
+  },
+  {
+   "id": "lab:concept/selection-bias",
+   "type": "Concept",
+   "label": {
+    "ko": "고르는 과정의 과적합(선택 편향)",
+    "en": "selection bias in model selection"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch7",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "여러 후보 중 최고 점수를 고르면 그 점수가 낙관적이 되는 현상"
+   }
+  },
+  {
+   "id": "lab:concept/regularization",
+   "type": "Concept",
+   "label": {
+    "ko": "정규화",
+    "en": "regularization"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch8",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "계수에 벌점을 줘 모델을 덜 꼼꼼하게 만드는 방법"
+   }
+  },
+  {
+   "id": "lab:concept/ridge",
+   "type": "Method",
+   "label": {
+    "ko": "릿지 회귀(L2)",
+    "en": "ridge regression"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch8",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "계수 제곱의 합에 벌점"
+   }
+  },
+  {
+   "id": "lab:concept/lasso",
+   "type": "Method",
+   "label": {
+    "ko": "라쏘 회귀(L1)",
+    "en": "lasso regression"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch9",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "계수 절댓값의 합에 벌점. 계수를 0으로 만들 수 있음"
+   }
+  },
+  {
+   "id": "lab:concept/early-stopping",
+   "type": "Method",
+   "label": {
+    "ko": "조기 종료",
+    "en": "early stopping"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch9",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "검증 손실이 좋아지지 않으면 학습을 멈춤"
+   }
+  },
+  {
+   "id": "lab:concept/pruning",
+   "type": "Method",
+   "label": {
+    "ko": "가지치기",
+    "en": "pruning"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch9",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "fitting",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "결정나무의 깊이·가지를 제한"
+   }
+  },
+  {
+   "id": "lab:concept/learning-curve",
+   "type": "Method",
+   "label": {
+    "ko": "학습 곡선",
+    "en": "learning curve"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch10",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "훈련 개수에 따른 훈련·검증 점수"
+   }
+  },
+  {
+   "id": "lab:concept/validation-curve",
+   "type": "Method",
+   "label": {
+    "ko": "검증 곡선",
+    "en": "validation curve"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch8",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "설정 하나에 따른 훈련·검증 점수"
+   }
+  },
+  {
+   "id": "lab:analogy/sealed-envelope",
+   "type": "Analogy",
+   "label": {
+    "ko": "봉인된 시험지 봉투",
+    "en": "sealed exam envelope"
+   },
+   "page": "part2_moa",
+   "anchor": "#judge",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "analogy",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "시험 데이터는 마지막에 한 번만 연다"
+   }
+  },
+  {
+   "id": "lab:claim/moa-test-tuning",
+   "type": "Claim",
+   "label": {
+    "ko": "시험 점수 최고 설정 = 정직한 성적이라는 주장(재검토)",
+    "en": "tuning on test gives honest score (rejected)"
+   },
+   "page": "part2_moa",
+   "anchor": "#judge",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "claim",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "60번 비교해 고른 2.458은 실제 2.578보다 낙관적"
+   }
+  },
+  {
+   "id": "lab:simulation/part2_moa-ch6",
+   "type": "Simulation",
+   "label": {
+    "ko": "나누는 비율과 역할 맞히기",
+    "en": "ch6 experiment"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch6-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part2_moa-ch6-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "릿지 세기(정규화 손잡이)는 어느 데이터로 골라야 하나요?",
+    "en": "ch6 quiz"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch6-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part2_moa-ch7",
+   "type": "Simulation",
+   "label": {
+    "ko": "시도 횟수와 보고 점수의 부풀림",
+    "en": "ch7 experiment"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch7-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part2_moa-ch7-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "시험 데이터로 여러 번 비교한 뒤 큰 개선이 나왔어요. 무엇이 문제인가요?",
+    "en": "ch7 quiz"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch7-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part2_moa-ch8",
+   "type": "Simulation",
+   "label": {
+    "ko": "릿지 세기 α와 검증 곡선",
+    "en": "ch8 experiment"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch8-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part2_moa-ch8-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "α = 0.01은 훈련 MSE 2.833, 검증 5.994. α = 100은 훈련 7.282, 검증 4.722. 각각 무엇에 가깝나요?",
+    "en": "ch8 quiz"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch8-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part2_moa-ch9",
+   "type": "Simulation",
+   "label": {
+    "ko": "라쏘 세기와 남는 계수",
+    "en": "ch9 experiment"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch9-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part2_moa-ch9-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "계수를 정확히 0으로 만들어 단서를 골라낼 수 있는 벌점은?",
+    "en": "ch9 quiz"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch9-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part2_moa-ch10",
+   "type": "Simulation",
+   "label": {
+    "ko": "훈련 개수를 늘리며 — 학습 곡선",
+    "en": "ch10 experiment"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch10-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part2_moa-ch10-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "학습 곡선의 간격이 데이터를 늘릴수록 좁아져요. 무엇을 생각해 볼 수 있나요?",
+    "en": "ch10 quiz"
+   },
+   "page": "part2_moa",
+   "anchor": "#ch10-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/eztech2026overfitting",
+   "type": "Work",
+   "label": {
+    "ko": "EzTechExplains 「Overfitting, Underfitting & Cross-Validation」",
+    "en": "Overfitting, Underfitting & Cross-Validation: Machine Learning Study Notes"
+   },
+   "page": "part2_moa",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/cawley2010overfitting",
+   "type": "Work",
+   "label": {
+    "ko": "Cawley & Talbot (2010)",
+    "en": "On over-fitting in model selection and subsequent selection bias in performance evaluation"
+   },
+   "page": "part2_moa",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/hoerl1970ridge",
+   "type": "Work",
+   "label": {
+    "ko": "Hoerl & Kennard (1970)",
+    "en": "Ridge regression: Biased estimation for nonorthogonal problems"
+   },
+   "page": "part2_moa",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/tibshirani1996lasso",
+   "type": "Work",
+   "label": {
+    "ko": "Tibshirani (1996)",
+    "en": "Regression shrinkage and selection via the lasso"
+   },
+   "page": "part2_moa",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/james2013introduction",
+   "type": "Work",
+   "label": {
+    "ko": "James 외 (2013) ISLR",
+    "en": "An Introduction to Statistical Learning"
+   },
+   "page": "part2_moa",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/pedregosa2011scikit",
+   "type": "Work",
+   "label": {
+    "ko": "Pedregosa 외 (2011) scikit-learn",
+    "en": "Scikit-learn: Machine learning in Python"
+   },
+   "page": "part2_moa",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/data-split",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part2_moa-ch6",
+   "anchor": "#ch6-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part2_moa-ch6-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/data-split",
+   "anchor": "#ch6-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/selection-bias",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part2_moa-ch7",
+   "anchor": "#ch7-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part2_moa-ch7-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/selection-bias",
+   "anchor": "#ch7-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ridge",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part2_moa-ch8",
+   "anchor": "#ch8-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part2_moa-ch8-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/ridge",
+   "anchor": "#ch8-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/lasso",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part2_moa-ch9",
+   "anchor": "#ch9-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part2_moa-ch9-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/lasso",
+   "anchor": "#ch9-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/learning-curve",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part2_moa-ch10",
+   "anchor": "#ch10-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part2_moa-ch10-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/learning-curve",
+   "anchor": "#ch10-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/data-split",
+   "p": "lab:partOf",
+   "o": "lab:concept/validation-set",
+   "anchor": "#ch6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/data-split",
+   "p": "lab:partOf",
+   "o": "lab:concept/test-set",
+   "anchor": "#ch6",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/selection-bias",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/test-set",
+   "anchor": "#ch7",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ridge",
+   "p": "lab:broader",
+   "o": "lab:concept/regularization",
+   "anchor": "#ch8",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/lasso",
+   "p": "lab:broader",
+   "o": "lab:concept/regularization",
+   "anchor": "#ch9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ridge",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/lasso",
+   "anchor": "#ch9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/early-stopping",
+   "p": "lab:broader",
+   "o": "lab:concept/regularization",
+   "anchor": "#ch9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/pruning",
+   "p": "lab:broader",
+   "o": "lab:concept/regularization",
+   "anchor": "#ch9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/validation-set",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/validation-curve",
+   "anchor": "#ch8",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/learning-curve",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/validation-curve",
+   "anchor": "#ch10",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/overfitting",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/regularization",
+   "anchor": "#ch8",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/sealed-envelope",
+   "p": "lab:analogyOf",
+   "o": "lab:concept/test-set",
+   "anchor": "#judge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/moa-test-tuning",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/selection-bias",
+   "anchor": "#judge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/validation-set",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/cross-validation",
+   "anchor": "#comfort",
+   "confidence": "high"
+  }
+ ]
+}

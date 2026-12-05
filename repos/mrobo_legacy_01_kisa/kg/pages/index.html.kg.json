@@ -1,0 +1,200 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/fintech",
+   "type": "Concept",
+   "label": {
+    "ko": "핀테크",
+    "en": "fintech"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "금융과 기술의 결합. 금융 서비스를 인터넷·모바일로 옮기고 데이터로 운영하는 사업."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "index",
+   "anchor": "#apis",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/cryptocurrency",
+   "type": "Concept",
+   "label": {
+    "ko": "암호화폐",
+    "en": "cryptocurrency"
+   },
+   "page": "index",
+   "anchor": "#apis",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "블록체인 기술로 암호화돼 분산 발행되는 디지털 자산. 액면가와 기초자산이 없다."
+   }
+  },
+  {
+   "id": "lab:concept/volatility",
+   "type": "Concept",
+   "label": {
+    "ko": "변동성",
+    "en": "volatility"
+   },
+   "page": "index",
+   "anchor": "#apis",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "stats",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다."
+   }
+  },
+  {
+   "id": "lab:topic/fintech-data",
+   "type": "Topic",
+   "label": {
+    "ko": "금융 데이터 분석",
+    "en": "Financial data analytics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/crypto-market-efficiency",
+   "type": "Topic",
+   "label": {
+    "ko": "가상자산 시장 효율성",
+    "en": "Crypto market efficiency"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/volatility-models",
+   "type": "Topic",
+   "label": {
+    "ko": "변동성 모형(GARCH)",
+    "en": "Volatility models (GARCH)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/fintech",
+   "p": "lab:broader",
+   "o": "lab:topic/fintech-data",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#apis",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/cryptocurrency",
+   "p": "lab:broader",
+   "o": "lab:topic/crypto-market-efficiency",
+   "anchor": "#apis",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/volatility",
+   "p": "lab:broader",
+   "o": "lab:topic/volatility-models",
+   "anchor": "#apis",
+   "confidence": "medium"
+  }
+ ]
+}

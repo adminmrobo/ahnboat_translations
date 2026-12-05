@@ -1,0 +1,411 @@
+{
+ "version": "1.0",
+ "page": "KISA_API_2021__index",
+ "nodes": [
+  {
+   "id": "lab:concept/block",
+   "type": "Concept",
+   "label": {
+    "ko": "블록",
+    "en": "block"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#step-3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래 기록을 묶어 저장하는 단위. 자기 데이터와 이전 블록의 해시를 함께 담는다."
+   }
+  },
+  {
+   "id": "lab:method/distributed-ledger",
+   "type": "Method",
+   "label": {
+    "ko": "분산원장",
+    "en": "distributed ledger"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#flow",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "같은 거래 장부를 네트워크 참여자들이 각자 한 부씩 저장하고 함께 검증하는 방식."
+   }
+  },
+  {
+   "id": "lab:concept/ledger",
+   "type": "Concept",
+   "label": {
+    "ko": "장부",
+    "en": "ledger"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#step-3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "거래가 언제, 누구에서 누구에게, 얼마였는지 적어 두는 기록."
+   }
+  },
+  {
+   "id": "lab:concept/hash-function",
+   "type": "Concept",
+   "label": {
+    "ko": "해시",
+    "en": "hash"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#ledger-lab",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "임의 길이의 데이터를 고정 길이 문자열로 바꾸는 단방향 함수의 결과. 입력이 조금만 바뀌어도 전혀 다른 값이 나온다."
+   }
+  },
+  {
+   "id": "lab:concept/fintech",
+   "type": "Concept",
+   "label": {
+    "ko": "핀테크",
+    "en": "fintech"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#run",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "금융과 기술의 결합. 금융 서비스를 인터넷·모바일로 옮기고 데이터로 운영하는 사업."
+   }
+  },
+  {
+   "id": "lab:concept/weighted-sum",
+   "type": "Concept",
+   "label": {
+    "ko": "가중합",
+    "en": "Weighted sum"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#step-4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "dl",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "입력마다 가중치를 곱해 더한 값. z = w·x + b."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#step-2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:term/inconsistency",
+   "type": "Concept",
+   "label": {
+    "ko": "불일치",
+    "en": "inconsistency"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#step-2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "data",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "중복 저장된 같은 데이터가 서로 다른 값을 갖는 상태."
+   }
+  },
+  {
+   "id": "lab:concept/curl",
+   "type": "Concept",
+   "label": {
+    "ko": "회전",
+    "en": "Curl"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#run",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "math",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "∇×F. 작은 바람개비가 가장 빨리 도는 축과 세기(빠르기의 두 배)."
+   }
+  },
+  {
+   "id": "lab:topic/blockchain-consensus",
+   "type": "Topic",
+   "label": {
+    "ko": "합의 알고리즘",
+    "en": "Consensus algorithms"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ledger-evolution",
+   "type": "Topic",
+   "label": {
+    "ko": "장부의 진화",
+    "en": "Evolution of ledgers"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/fintech-data",
+   "type": "Topic",
+   "label": {
+    "ko": "금융 데이터 분석",
+    "en": "Financial data analytics"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/linear-algebra",
+   "type": "Topic",
+   "label": {
+    "ko": "선형대수",
+    "en": "Linear algebra"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/normalization-db",
+   "type": "Topic",
+   "label": {
+    "ko": "정규화",
+    "en": "Normalization"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "KISA_API_2021__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/block",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#step-3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/distributed-ledger",
+   "p": "lab:broader",
+   "o": "lab:topic/ledger-evolution",
+   "anchor": "#flow",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ledger",
+   "p": "lab:broader",
+   "o": "lab:topic/ledger-evolution",
+   "anchor": "#step-3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/hash-function",
+   "p": "lab:broader",
+   "o": "lab:topic/blockchain-consensus",
+   "anchor": "#ledger-lab",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/fintech",
+   "p": "lab:broader",
+   "o": "lab:topic/fintech-data",
+   "anchor": "#run",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/weighted-sum",
+   "p": "lab:broader",
+   "o": "lab:topic/linear-algebra",
+   "anchor": "#step-4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#step-2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/inconsistency",
+   "p": "lab:broader",
+   "o": "lab:topic/normalization-db",
+   "anchor": "#step-2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/curl",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#run",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/block",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/hash-function",
+   "anchor": "#step-3",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

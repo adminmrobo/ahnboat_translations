@@ -1,0 +1,223 @@
+[
+ {
+  "type": "webpage",
+  "title": "Overfitting, Underfitting & Cross-Validation: Machine Learning Study Notes",
+  "author": [
+   {
+    "literal": "EzTechExplains"
+   }
+  ],
+  "id": "eztech2026overfitting",
+  "lab": {
+   "work": "lab:work/eztech2026overfitting",
+   "role": "primary",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": false,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "저자가 준 쪽 그림 40장에서 옮김(코드는 직접 다시 실행해 검산)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "article-journal",
+  "title": "On over-fitting in model selection and subsequent selection bias in performance evaluation",
+  "author": [
+   {
+    "family": "Cawley",
+    "given": "Gavin C."
+   },
+   {
+    "family": "Talbot",
+    "given": "Nicola L. C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Journal of Machine Learning Research",
+  "id": "cawley2010overfitting",
+  "lab": {
+   "work": "lab:work/cawley2010overfitting",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "article-journal",
+  "title": "Ridge regression: Biased estimation for nonorthogonal problems",
+  "author": [
+   {
+    "family": "Hoerl",
+    "given": "Arthur E."
+   },
+   {
+    "family": "Kennard",
+    "given": "Robert W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "container-title": "Technometrics",
+  "id": "hoerl1970ridge",
+  "lab": {
+   "work": "lab:work/hoerl1970ridge",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "article-journal",
+  "title": "Regression shrinkage and selection via the lasso",
+  "author": [
+   {
+    "family": "Tibshirani",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  },
+  "container-title": "Journal of the Royal Statistical Society: Series B",
+  "id": "tibshirani1996lasso",
+  "lab": {
+   "work": "lab:work/tibshirani1996lasso",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "book",
+  "title": "An Introduction to Statistical Learning",
+  "author": [
+   {
+    "family": "James",
+    "given": "Gareth"
+   },
+   {
+    "family": "Witten",
+    "given": "Daniela"
+   },
+   {
+    "family": "Hastie",
+    "given": "Trevor"
+   },
+   {
+    "family": "Tibshirani",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "publisher": "Springer",
+  "id": "james2013introduction",
+  "lab": {
+   "work": "lab:work/james2013introduction",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "article-journal",
+  "title": "Scikit-learn: Machine learning in Python",
+  "author": [
+   {
+    "family": "Pedregosa",
+    "given": "Fabian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Journal of Machine Learning Research",
+  "id": "pedregosa2011scikit",
+  "lab": {
+   "work": "lab:work/pedregosa2011scikit",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ }
+]

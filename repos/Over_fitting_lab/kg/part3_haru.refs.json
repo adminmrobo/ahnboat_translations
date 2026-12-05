@@ -1,0 +1,263 @@
+[
+ {
+  "type": "webpage",
+  "title": "Overfitting, Underfitting & Cross-Validation: Machine Learning Study Notes",
+  "author": [
+   {
+    "literal": "EzTechExplains"
+   }
+  ],
+  "id": "eztech2026overfitting",
+  "lab": {
+   "work": "lab:work/eztech2026overfitting",
+   "role": "primary",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": false,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "저자가 준 쪽 그림 40장에서 옮김(코드는 직접 다시 실행해 검산)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "article-journal",
+  "title": "Cross-validatory choice and assessment of statistical predictions",
+  "author": [
+   {
+    "family": "Stone",
+    "given": "M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1974
+    ]
+   ]
+  },
+  "container-title": "Journal of the Royal Statistical Society: Series B",
+  "id": "stone1974cross",
+  "lab": {
+   "work": "lab:work/stone1974cross",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "paper-conference",
+  "title": "A study of cross-validation and bootstrap for accuracy estimation and model selection",
+  "author": [
+   {
+    "family": "Kohavi",
+    "given": "Ron"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "container-title": "IJCAI-95",
+  "id": "kohavi1995study",
+  "lab": {
+   "work": "lab:work/kohavi1995study",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "article-journal",
+  "title": "Leakage in data mining: Formulation, detection, and avoidance",
+  "author": [
+   {
+    "family": "Kaufman",
+    "given": "Shachar"
+   },
+   {
+    "family": "Rosset",
+    "given": "Saharon"
+   },
+   {
+    "family": "Perlich",
+    "given": "Claudia"
+   },
+   {
+    "family": "Stitelman",
+    "given": "Ori"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "ACM Transactions on Knowledge Discovery from Data",
+  "id": "kaufman2012leakage",
+  "lab": {
+   "work": "lab:work/kaufman2012leakage",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "article-journal",
+  "title": "On over-fitting in model selection and subsequent selection bias in performance evaluation",
+  "author": [
+   {
+    "family": "Cawley",
+    "given": "Gavin C."
+   },
+   {
+    "family": "Talbot",
+    "given": "Nicola L. C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Journal of Machine Learning Research",
+  "id": "cawley2010overfitting",
+  "lab": {
+   "work": "lab:work/cawley2010overfitting",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "book",
+  "title": "The Elements of Statistical Learning",
+  "author": [
+   {
+    "family": "Hastie",
+    "given": "Trevor"
+   },
+   {
+    "family": "Tibshirani",
+    "given": "Robert"
+   },
+   {
+    "family": "Friedman",
+    "given": "Jerome"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "publisher": "Springer",
+  "edition": "2",
+  "id": "hastie2009elements",
+  "lab": {
+   "work": "lab:work/hastie2009elements",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ },
+ {
+  "type": "article-journal",
+  "title": "Scikit-learn: Machine learning in Python",
+  "author": [
+   {
+    "family": "Pedregosa",
+    "given": "Fabian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Journal of Machine Learning Research",
+  "id": "pedregosa2011scikit",
+  "lab": {
+   "work": "lab:work/pedregosa2011scikit",
+   "role": "background",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자가 알고 있는 서지로 적음(외부 대조 안 함)",
+   "checkedSource": "author-memory"
+  }
+ }
+]

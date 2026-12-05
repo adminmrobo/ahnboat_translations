@@ -1,0 +1,32 @@
+{
+ "title": "기사에 맞는 사진을 AI가 고른다 — Photo+BoT · 2020 스마트미디어 상용화 지원사업 | AHNBOAT 연구실",
+ "number": "01",
+ "series": "kca2020 — 방송·미디어 지원사업 두 편",
+ "date": "2026-12-06",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/norm",
+  "lab:concept/cosine-similarity",
+  "lab:concept/token",
+  "lab:concept/vector-2d"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/mrobo_legacy_02_kca/kca2020/01_smart_media/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 기사에 맞는 사진을 AI가 고른다 — Photo+BoT · 2020 스마트미디어 상용화 지원사업 | AHNBOAT 연구실. kca2020 — 방송·미디어 지원사업 두 편, v1.1."
+}

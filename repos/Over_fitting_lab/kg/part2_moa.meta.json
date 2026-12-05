@@ -1,0 +1,42 @@
+{
+ "title": "모아의 시험지 미리 보기 — 시험 데이터로 고르면 생기는 일",
+ "number": "파트 2",
+ "series": "과적합 연구실",
+ "about": [
+  "데이터 나누기",
+  "검증 데이터",
+  "시험 데이터",
+  "선택 편향",
+  "릿지",
+  "라쏘",
+  "학습 곡선"
+ ],
+ "basedOn": [
+  "eztech2026overfitting"
+ ],
+ "educationalLevel": "입문",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author",
+   "url": "https://adminmrobo.github.io/who_am_i/who_am_i.html"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-12-03",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "license": "",
+ "url": "https://adminmrobo.github.io/Over_fitting_lab/part2_moa.html",
+ "registry": "KG_00_registry 0.2",
+ "learningResourceType": "interactive explainer",
+ "skill": "ai-lab-explainer-plain 1.6",
+ "suggestedCitation": "안상선 (2026). 모아의 시험지 미리 보기 — 시험 데이터로 고르면 생기는 일. 과적합 연구실 파트 2, v1.0."
+}

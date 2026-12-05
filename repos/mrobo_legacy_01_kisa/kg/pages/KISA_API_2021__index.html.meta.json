@@ -1,0 +1,33 @@
+{
+ "title": "IT's Me 신용 분석 API · 2021",
+ "number": "06",
+ "series": "KISA 핀테크 API 3종",
+ "date": "2026-12-06",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/block",
+  "lab:method/distributed-ledger",
+  "lab:concept/ledger",
+  "lab:concept/hash-function",
+  "lab:concept/fintech"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/mrobo_legacy_01_kisa/KISA_API_2021/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). IT's Me 신용 분석 API · 2021. KISA 핀테크 API 3종, v1.1."
+}

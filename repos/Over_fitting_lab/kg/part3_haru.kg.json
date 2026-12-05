@@ -1,0 +1,834 @@
+{
+ "version": "1.0",
+ "page": "part3_haru",
+ "nodes": [
+  {
+   "id": "lab:concept/split-variance",
+   "type": "Concept",
+   "label": {
+    "ko": "나누기의 흔들림",
+    "en": "variance of a single split"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch11",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "한 번 나눈 검증 점수가 어떤 점이 뽑히느냐에 따라 크게 달라지는 것"
+   }
+  },
+  {
+   "id": "lab:concept/cross-validation",
+   "type": "Method",
+   "label": {
+    "ko": "교차검증",
+    "en": "cross-validation"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch12",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "여러 번 다르게 나눠 번갈아 검증하는 방법"
+   }
+  },
+  {
+   "id": "lab:concept/k-fold",
+   "type": "Method",
+   "label": {
+    "ko": "K겹 교차검증",
+    "en": "k-fold cross-validation"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch12",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "K개 겹으로 나눠 한 겹씩 돌아가며 검증"
+   }
+  },
+  {
+   "id": "lab:concept/fold-sd",
+   "type": "Metric",
+   "label": {
+    "ko": "겹별 표준편차",
+    "en": "fold standard deviation"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch12",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "겹마다의 점수가 퍼진 정도. 평균과 함께 보고"
+   }
+  },
+  {
+   "id": "lab:concept/stratified-cv",
+   "type": "Method",
+   "label": {
+    "ko": "층화 교차검증",
+    "en": "stratified k-fold"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch13",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "겹마다 종류 비율을 원래와 비슷하게 맞춤"
+   }
+  },
+  {
+   "id": "lab:concept/repeated-cv",
+   "type": "Method",
+   "label": {
+    "ko": "반복 교차검증",
+    "en": "repeated cross-validation"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch13",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "섞기를 바꿔 K겹을 여러 번. 점수끼리 독립은 아님"
+   }
+  },
+  {
+   "id": "lab:concept/group-kfold",
+   "type": "Method",
+   "label": {
+    "ko": "그룹 K겹",
+    "en": "GroupKFold"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch14",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "같은 사람·기기의 기록을 같은 겹으로 묶어 나눔"
+   }
+  },
+  {
+   "id": "lab:concept/time-series-split",
+   "type": "Method",
+   "label": {
+    "ko": "시간 순서 나누기",
+    "en": "TimeSeriesSplit"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch14",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "과거로 훈련, 그 뒤 구간으로 검증"
+   }
+  },
+  {
+   "id": "lab:concept/leakage",
+   "type": "Concept",
+   "label": {
+    "ko": "정보 새기(데이터 누수)",
+    "en": "data leakage"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch15",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "쓸 때는 알 수 없는 정보가 맞추기·고르기에 들어가 점수가 부풀려지는 것"
+   }
+  },
+  {
+   "id": "lab:concept/pipeline",
+   "type": "Method",
+   "label": {
+    "ko": "파이프라인",
+    "en": "pipeline"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch15",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "전처리·고르기와 모델을 묶어 겹마다 훈련 겹으로만 다시 맞춤"
+   }
+  },
+  {
+   "id": "lab:concept/grid-search",
+   "type": "Method",
+   "label": {
+    "ko": "그리드 탐색",
+    "en": "grid search CV"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch16",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "정한 후보 설정을 모두 교차검증으로 비교"
+   }
+  },
+  {
+   "id": "lab:concept/neg-mse",
+   "type": "Metric",
+   "label": {
+    "ko": "음수 MSE",
+    "en": "negative MSE"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch16",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "클수록 좋게 맞추려고 −를 붙인 MSE"
+   }
+  },
+  {
+   "id": "lab:concept/nested-cv",
+   "type": "Method",
+   "label": {
+    "ko": "중첩 교차검증",
+    "en": "nested cross-validation"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch16",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "evaluation",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "고르기와 평가를 모두 교차검증으로 하는 방법(이름만 소개)"
+   }
+  },
+  {
+   "id": "lab:analogy/duty-rotation",
+   "type": "Analogy",
+   "label": {
+    "ko": "돌아가며 맡는 주번",
+    "en": "rotating duty"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch12",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "analogy",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "모든 겹이 한 번씩 검증을 맡는 K겹 비유"
+   }
+  },
+  {
+   "id": "lab:claim/haru-lucky-split",
+   "type": "Claim",
+   "label": {
+    "ko": "한 번 나눈 1.27이 실력이라는 주장(재검토)",
+    "en": "single lucky split (rejected)"
+   },
+   "page": "part3_haru",
+   "anchor": "#judge",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "claim",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "50가지 나눔에서 1.27~5.41, 5겹 평균 2.984"
+   }
+  },
+  {
+   "id": "lab:claim/haru-leaky-selection",
+   "type": "Claim",
+   "label": {
+    "ko": "전체로 고른 단서의 교차검증 0.43(재검토)",
+    "en": "leaky feature selection (rejected)"
+   },
+   "page": "part3_haru",
+   "anchor": "#judge",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "claim",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "겹 안에서 고르면 1.566으로 기준선 0.93보다 나쁨"
+   }
+  },
+  {
+   "id": "lab:simulation/part3_haru-ch11",
+   "type": "Simulation",
+   "label": {
+    "ko": "나누는 방법 50가지",
+    "en": "ch11 experiment"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch11-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part3_haru-ch11-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "한 번 나눈 검증에서 MSE 1.27이 나왔어요. 가장 알맞은 해석은?",
+    "en": "ch11 quiz"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch11-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part3_haru-ch12",
+   "type": "Simulation",
+   "label": {
+    "ko": "다섯 겹 돌아가며 검증하기",
+    "en": "ch12 experiment"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch12-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part3_haru-ch12-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "5겹 교차검증에서 설정 하나당 모델을 몇 번 맞추나요?",
+    "en": "ch12 quiz"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch12-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part3_haru-ch13",
+   "type": "Simulation",
+   "label": {
+    "ko": "양성 10개를 다섯 겹에 나누기",
+    "en": "ch13 experiment"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch13-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part3_haru-ch13-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "층화 교차검증이 지키려는 것은?",
+    "en": "ch13 quiz"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch13-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part3_haru-ch14",
+   "type": "Simulation",
+   "label": {
+    "ko": "학생 12명 × 기록 3개, 그리고 24개월",
+    "en": "ch14 experiment"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch14-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part3_haru-ch14-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "학생마다 기록이 세 개씩 있어요. 어떻게 나누는 게 알맞나요?",
+    "en": "ch14 quiz"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch14-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part3_haru-ch15",
+   "type": "Simulation",
+   "label": {
+    "ko": "단서 고르기를 언제 하느냐",
+    "en": "ch15 experiment"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch15-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part3_haru-ch15-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "교차검증 전에 전체 데이터로 크기 맞춤(StandardScaler)을 했어요. 어떻게 고치나요?",
+    "en": "ch15 quiz"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch15-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:simulation/part3_haru-ch16",
+   "type": "Simulation",
+   "label": {
+    "ko": "후보 15개 교차검증 표",
+    "en": "ch16 experiment"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch16-panel",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:quiz/part3_haru-ch16-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "교차검증 점수가 −2, −3, −4(neg MSE)예요. 보통 MSE의 평균은?",
+    "en": "ch16 quiz"
+   },
+   "page": "part3_haru",
+   "anchor": "#ch16-quiz",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/eztech2026overfitting",
+   "type": "Work",
+   "label": {
+    "ko": "EzTechExplains 「Overfitting, Underfitting & Cross-Validation」",
+    "en": "Overfitting, Underfitting & Cross-Validation: Machine Learning Study Notes"
+   },
+   "page": "part3_haru",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/stone1974cross",
+   "type": "Work",
+   "label": {
+    "ko": "Stone (1974)",
+    "en": "Cross-validatory choice and assessment of statistical predictions"
+   },
+   "page": "part3_haru",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/kohavi1995study",
+   "type": "Work",
+   "label": {
+    "ko": "Kohavi (1995)",
+    "en": "A study of cross-validation and bootstrap for accuracy estimation and model selection"
+   },
+   "page": "part3_haru",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/kaufman2012leakage",
+   "type": "Work",
+   "label": {
+    "ko": "Kaufman 외 (2012)",
+    "en": "Leakage in data mining: Formulation, detection, and avoidance"
+   },
+   "page": "part3_haru",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/cawley2010overfitting",
+   "type": "Work",
+   "label": {
+    "ko": "Cawley & Talbot (2010)",
+    "en": "On over-fitting in model selection and subsequent selection bias in performance evaluation"
+   },
+   "page": "part3_haru",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/hastie2009elements",
+   "type": "Work",
+   "label": {
+    "ko": "Hastie 외 (2009) ESL",
+    "en": "The Elements of Statistical Learning"
+   },
+   "page": "part3_haru",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/pedregosa2011scikit",
+   "type": "Work",
+   "label": {
+    "ko": "Pedregosa 외 (2011) scikit-learn",
+    "en": "Scikit-learn: Machine learning in Python"
+   },
+   "page": "part3_haru",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/split-variance",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part3_haru-ch11",
+   "anchor": "#ch11-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part3_haru-ch11-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/split-variance",
+   "anchor": "#ch11-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/cross-validation",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part3_haru-ch12",
+   "anchor": "#ch12-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part3_haru-ch12-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/cross-validation",
+   "anchor": "#ch12-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/stratified-cv",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part3_haru-ch13",
+   "anchor": "#ch13-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part3_haru-ch13-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/stratified-cv",
+   "anchor": "#ch13-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/group-time-split",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part3_haru-ch14",
+   "anchor": "#ch14-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part3_haru-ch14-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/group-time-split",
+   "anchor": "#ch14-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/leakage",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part3_haru-ch15",
+   "anchor": "#ch15-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part3_haru-ch15-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/leakage",
+   "anchor": "#ch15-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/grid-search",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/part3_haru-ch16",
+   "anchor": "#ch16-panel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/part3_haru-ch16-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/grid-search",
+   "anchor": "#ch16-quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/split-variance",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/cross-validation",
+   "anchor": "#ch12",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/k-fold",
+   "p": "lab:broader",
+   "o": "lab:concept/cross-validation",
+   "anchor": "#ch12",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/fold-sd",
+   "p": "lab:partOf",
+   "o": "lab:concept/k-fold",
+   "anchor": "#ch12",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/stratified-cv",
+   "p": "lab:broader",
+   "o": "lab:concept/k-fold",
+   "anchor": "#ch13",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/repeated-cv",
+   "p": "lab:broader",
+   "o": "lab:concept/k-fold",
+   "anchor": "#ch13",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/group-kfold",
+   "p": "lab:broader",
+   "o": "lab:concept/k-fold",
+   "anchor": "#ch14",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/time-series-split",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/k-fold",
+   "anchor": "#ch14",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/leakage",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/pipeline",
+   "anchor": "#ch15",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/grid-search",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/nested-cv",
+   "anchor": "#ch16",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/grid-search",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/neg-mse",
+   "anchor": "#ch16",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/grid-search",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/selection-bias",
+   "anchor": "#ch16",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/duty-rotation",
+   "p": "lab:analogyOf",
+   "o": "lab:concept/k-fold",
+   "anchor": "#ch12",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/haru-lucky-split",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/split-variance",
+   "anchor": "#judge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/haru-leaky-selection",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/leakage",
+   "anchor": "#judge",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/leakage",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/group-kfold",
+   "anchor": "#ch14",
+   "confidence": "high"
+  }
+ ]
+}

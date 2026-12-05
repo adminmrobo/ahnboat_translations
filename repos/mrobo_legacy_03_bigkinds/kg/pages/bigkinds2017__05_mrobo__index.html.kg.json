@@ -1,0 +1,250 @@
+{
+ "version": "1.0",
+ "page": "bigkinds2017__05_mrobo__index",
+ "nodes": [
+  {
+   "id": "lab:concept/fintech",
+   "type": "Concept",
+   "label": {
+    "ko": "핀테크",
+    "en": "fintech"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#performance",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "금융과 기술의 결합. 금융 서비스를 인터넷·모바일로 옮기고 데이터로 운영하는 사업."
+   }
+  },
+  {
+   "id": "lab:concept/open-data",
+   "type": "Concept",
+   "label": {
+    "ko": "공공데이터",
+    "en": "open government data"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#performance",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "공공기관이 공개한 데이터. 공공데이터포털, 상권정보, DART 등."
+   }
+  },
+  {
+   "id": "lab:concept/data-quality-3",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터 품질(정확성·완전성·일관성)",
+    "en": "data quality (accuracy, completeness, consistency)"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#performance",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수집한 데이터가 정확하고, 빠짐없고, 서로 모순 없는 정도."
+   }
+  },
+  {
+   "id": "lab:concept/robo-advisor",
+   "type": "Term",
+   "label": {
+    "ko": "로보어드바이저",
+    "en": "robo-advisor"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#future",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "알고리즘으로 투자 자문·운용을 자동화한 서비스. 교안 표기는 로보어드바이져."
+   }
+  },
+  {
+   "id": "lab:method/standardization",
+   "type": "Method",
+   "label": {
+    "ko": "표준화",
+    "en": "standardization"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#summary",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "data",
+    "dl",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "길이와 무게처럼 크기가 다른 값을 같은 기준으로 맞춰 거리 기반 분류에 쓰는 처리이다."
+   }
+  },
+  {
+   "id": "lab:topic/fintech-data",
+   "type": "Topic",
+   "label": {
+    "ko": "금융 데이터 분석",
+    "en": "Financial data analytics"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/etl-elt",
+   "type": "Topic",
+   "label": {
+    "ko": "ETL·ELT",
+    "en": "ETL and ELT"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/data-cleaning",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 정제·결측치",
+    "en": "Data cleaning and missing values"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/robo-advisor",
+   "type": "Topic",
+   "label": {
+    "ko": "로보어드바이저",
+    "en": "Robo-advisors"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "bigkinds2017__05_mrobo__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/fintech",
+   "p": "lab:broader",
+   "o": "lab:topic/fintech-data",
+   "anchor": "#performance",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/open-data",
+   "p": "lab:broader",
+   "o": "lab:topic/etl-elt",
+   "anchor": "#performance",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/data-quality-3",
+   "p": "lab:broader",
+   "o": "lab:topic/data-cleaning",
+   "anchor": "#performance",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/robo-advisor",
+   "p": "lab:broader",
+   "o": "lab:topic/robo-advisor",
+   "anchor": "#future",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/standardization",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#summary",
+   "confidence": "medium"
+  }
+ ]
+}
