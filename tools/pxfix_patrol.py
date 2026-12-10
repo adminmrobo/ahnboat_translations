@@ -66,12 +66,36 @@ def git(args, cwd):
     return subprocess.run(["git"] + args, cwd=cwd, capture_output=True, text=True)
 
 
+def git_tree(name, branch, token):
+    """API가 막혔을 때: 내용 없이 얕게 복제해 파일 목록(경로·sha)만 읽는다."""
+    d = os.path.join(WORK, "_tree_" + name)
+    shutil.rmtree(d, ignore_errors=True)
+    url = "https://x-access-token:%s@github.com/%s/%s.git" % (token, OWNER, name) if token else "https://github.com/%s/%s.git" % (OWNER, name)
+    r = git(["clone", "-q", "--depth", "1", "--filter=blob:none", "--no-checkout", "-b", branch, url, d], ROOT)
+    if r.returncode:
+        shutil.rmtree(d, ignore_errors=True)
+        return None
+    r = git(["ls-tree", "-r", "HEAD"], d)
+    shutil.rmtree(d, ignore_errors=True)
+    out = []
+    for line in r.stdout.splitlines():
+        meta, _, path = line.partition("\t")
+        parts = meta.split()
+        if len(parts) == 3:
+            out.append({"type": parts[1], "sha": parts[2], "path": path})
+    return {"tree": out} if out else None
+
+
 def scan(repo, token, prev):
     """반환: (상태, 보정 필요 경로 목록)"""
     name, branch, pushed = repo["repo"], repo.get("default_branch") or "main", repo.get("pushed_at")
     if prev and prev.get("pushed_at") == pushed and "files" in prev:
         return prev, prev.get("need", [])
-    tree = http("https://api.github.com/repos/%s/%s/git/trees/%s?recursive=1" % (OWNER, name, branch), token)
+    tree = http("https://api.github.com/repos/%s/%s/git/trees/%s?recursive=1" % (OWNER, name, branch), token, tries=2)
+    if not tree:
+        tree = http("https://api.github.com/repos/%s/%s/git/trees/%s?recursive=1" % (OWNER, name, branch), None, tries=1)
+    if not tree:
+        tree = git_tree(name, branch, token)
     if not tree:
         return {"pushed_at": None, "error": "파일 목록을 못 받음"}, []
     old = (prev or {}).get("files", {})
