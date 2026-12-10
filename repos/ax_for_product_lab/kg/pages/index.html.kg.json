@@ -1,0 +1,933 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/training-development",
+   "type": "Concept",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "index",
+   "anchor": "#course",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/harness",
+   "type": "Term",
+   "label": {
+    "ko": "하네스",
+    "en": "Agent harness"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "llm",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음"
+   }
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "llm",
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI에게 무엇을 만들지 알려 주는 글."
+   }
+  },
+  {
+   "id": "lab:method/harness-engineering",
+   "type": "Method",
+   "label": {
+    "ko": "하네스 엔지니어링",
+    "en": "Harness engineering"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ai",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/bottleneck",
+   "type": "Concept",
+   "label": {
+    "ko": "병목",
+    "en": "bottleneck"
+   },
+   "page": "index",
+   "anchor": "#ceo",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "dl",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "상자 가운데 가장 좁은 층. 접은 지도."
+   }
+  },
+  {
+   "id": "lab:concept/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류",
+    "en": "Classification"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "art",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범주를 맞히는 문제."
+   }
+  },
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "Practice room"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "드론 속도계 공장, 복리 은행, AI 채점실이라는 세 사업장에서 극한을 직접 시뮬레이션해 보는 마지막 장이다."
+   }
+  },
+  {
+   "id": "lab:concept/anomaly-detection",
+   "type": "Concept",
+   "label": {
+    "ko": "이상 탐지",
+    "en": "anomaly detection"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "대부분의 데이터와 다르게 움직이는 드문 데이터를 찾아내는 일. 사기 결제·설비 고장·전표 오류 찾기에 쓴다."
+   }
+  },
+  {
+   "id": "lab:metric/accuracy",
+   "type": "Metric",
+   "label": {
+    "ko": "정확도",
+    "en": "Accuracy"
+   },
+   "page": "index",
+   "anchor": "#ceo",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "맞힌 비율. 불균형 데이터에서 속기 쉽다."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "index",
+   "anchor": "#ceo",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:concept/llm",
+   "type": "Term",
+   "label": {
+    "ko": "LLM",
+    "en": "large language model"
+   },
+   "page": "index",
+   "anchor": "#course",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "llm",
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성."
+   }
+  },
+  {
+   "id": "lab:concept/business-environment",
+   "type": "Concept",
+   "label": {
+    "ko": "경영 환경",
+    "en": "Business environment"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/dashboards",
+   "type": "Concept",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "dl",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/classification",
+   "type": "Concept",
+   "label": {
+    "ko": "분류 모델",
+    "en": "classification model"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "art",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "텍스트를 미리 정한 범주(긍정·부정, 스팸·정상)로 나누는 모델."
+   }
+  },
+  {
+   "id": "lab:concept/validation",
+   "type": "Concept",
+   "label": {
+    "ko": "검증",
+    "en": "validation"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "하이퍼파라미터를 고르기 위한 채점. 시험과 구분한다."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "index",
+   "anchor": "#ceo",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "art",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:concept/loss",
+   "type": "Concept",
+   "label": {
+    "ko": "손실",
+    "en": "loss"
+   },
+   "page": "index",
+   "anchor": "#ceo",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "dl",
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그린 그림과 정답이 얼마나 다른지 나타내는 숫자. 이 페이지에서는 픽셀 차이의 제곱 평균."
+   }
+  },
+  {
+   "id": "lab:term/hallucination",
+   "type": "Term",
+   "label": {
+    "ko": "할루시네이션",
+    "en": "hallucination"
+   },
+   "page": "index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI가 그럴듯하지만 사실이 아닌 답을 내는 현상. 교안 표기는 착시효과."
+   }
+  },
+  {
+   "id": "lab:term/google-colab",
+   "type": "Term",
+   "label": {
+    "ko": "Colab",
+    "en": "google colab"
+   },
+   "page": "index",
+   "anchor": "#course",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "biz",
+    "art",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구."
+   }
+  },
+  {
+   "id": "lab:metric/utilization",
+   "type": "Metric",
+   "label": {
+    "ko": "가동률",
+    "en": "Utilization"
+   },
+   "page": "index",
+   "anchor": "#course",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "biz",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/training-development",
+   "type": "Topic",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deployment",
+   "type": "Topic",
+   "label": {
+    "ko": "배포",
+    "en": "Deployment"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/autoencoder",
+   "type": "Topic",
+   "label": {
+    "ko": "오토인코더",
+    "en": "Autoencoder"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/anomaly-detection",
+   "type": "Topic",
+   "label": {
+    "ko": "이상 탐지",
+    "en": "Anomaly detection"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/decoder-only",
+   "type": "Topic",
+   "label": {
+    "ko": "디코더 전용 트랜스포머",
+    "en": "Decoder-only transformers"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "llm"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/business-environment",
+   "type": "Topic",
+   "label": {
+    "ko": "경영 환경",
+    "en": "Business environment"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dashboards",
+   "type": "Topic",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/hallucination",
+   "type": "Topic",
+   "label": {
+    "ko": "환각",
+    "en": "Hallucination"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "llm"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/training-development",
+   "p": "lab:broader",
+   "o": "lab:topic/training-development",
+   "anchor": "#course",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/harness",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/harness-engineering",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/bottleneck",
+   "p": "lab:broader",
+   "o": "lab:topic/autoencoder",
+   "anchor": "#ceo",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/anomaly-detection",
+   "p": "lab:broader",
+   "o": "lab:topic/anomaly-detection",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:metric/accuracy",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#ceo",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#ceo",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/llm",
+   "p": "lab:broader",
+   "o": "lab:topic/decoder-only",
+   "anchor": "#course",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/business-environment",
+   "p": "lab:broader",
+   "o": "lab:topic/business-environment",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/dashboards",
+   "p": "lab:broader",
+   "o": "lab:topic/dashboards",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/classification",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/validation",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#ceo",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/loss",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#ceo",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/hallucination",
+   "p": "lab:broader",
+   "o": "lab:topic/hallucination",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/google-colab",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#course",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/llm",
+   "anchor": "#chapters",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/bottleneck",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/utilization",
+   "anchor": "#ceo",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/harness-engineering",
+   "p": "lab:partOf",
+   "o": "lab:concept/harness",
+   "anchor": "#chapters",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

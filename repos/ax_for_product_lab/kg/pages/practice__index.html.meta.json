@@ -1,0 +1,32 @@
+{
+ "title": "실전 연습장 · 제조 AX 연구실",
+ "number": "02",
+ "series": "제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설",
+ "date": "2026-12-11",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/harness",
+  "lab:concept/practice-room",
+  "lab:concept/training-development",
+  "lab:term/judgment"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ax_for_product_lab/practice/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 실전 연습장 · 제조 AX 연구실. 제조 AX 연구실 — AI 활용 제조현장 AX 실무 전문강사 양성과정 해설, v1.1."
+}

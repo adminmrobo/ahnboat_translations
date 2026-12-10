@@ -1844,5 +1844,11 @@
 "3,000명 원시 평균 대 1,000명 + 지난 투표 가중": "3 000 kishilik xom oʻrtacha va 1 000 kishi + oldingi saylov boʻyicha ogʻirlik",
 "표본을 1,000명에서 4,000명으로 늘리면 원시 평균의 치우침(편향)은 어떻게 되나요?": "Tanlovni 1 000 kishidan 4 000 kishiga oshirsak, xom oʻrtachaning siljishi (bias) qanday boʻladi?",
 "표본을 1,000명에서 3,000명으로 늘린 것": "Tanlovni 1 000 kishidan 3 000 kishiga oshirish",
-"연령 6 × 성별 2 × 시도 17 × 2025 대선 지난 투표 5 = 1,020칸": "Yosh 6 × jins 2 × shahar/viloyat 17 × 2025 prezident saylovi oldingi saylov 5 = 1 020 katak"
+"연령 6 × 성별 2 × 시도 17 × 2025 대선 지난 투표 5 = 1,020칸": "Yosh 6 × jins 2 × shahar/viloyat 17 × 2025 prezident saylovi oldingi saylov 5 = 1 020 katak",
+"새 조사가 들어올 때마다 어제까지의 추정과 오늘 조사를 오차 크기에 맞춰 섞어, 참값의 길을 고쳐 그리는 계산.": "Har bir yangi soʻrov kelganda oldingi bahoni va bugungi soʻrovni xato hajmiga qarab aralashtirib, haqiqiy qiymat yoʻlini qayta chizadigan hisoblash.",
+"MCMC (마르코프 연쇄 몬테카를로)": "MCMC (Markov zanjiri Monte-Karlo)",
+"답의 후보를 조금씩 옮겨 가며 수없이 뽑아, 그 모음으로 불확실성까지 한꺼번에 추정하는 베이지안 계산법.": "Javob nomzodlarini asta-sekin siljitib minglab namunalar olib, ularning toʻplami orqali noaniqlikni birgalikda baholaydigan Bayes hisoblash usuli.",
+"logit (로짓)": "logit",
+"척도": "shkala",
+"확률 p를 log(p ÷ (1 − p))로 바꾼 눈금. 0과 1 근처에서도 같은 크기로 옮길 수 있어 지지율을 함께 움직일 때 쓴다.": "Ehtimol p ni log(p ÷ (1 − p)) koʻrinishiga oʻtkazadigan shkala. 0 va 1 yaqinida ham teng masofada koʻchadi, shuning uchun qoʻllab-quvvatlash koʻrsatkichlarini birga siljitishda ishlatiladi."
 }

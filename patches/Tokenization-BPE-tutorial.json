@@ -1,0 +1,14 @@
+[
+ {
+  "file": "index.html",
+  "find": "[\"ids = [vocab.index(t) for t in tokens]\",\"# haru → 43\"]];",
+  "replace": "[\"ids = [vocab.index(t) for t in tokens]\",\"# haru → 43\"],\n[\"print(len(vocab), ids[0])\",\"# 51 43\"]];",
+  "why": "rv12: 51·43 출력 줄"
+ },
+ {
+  "file": "index.html",
+  "find": "같은 방식의 16줄 코드에",
+  "replace": "같은 방식의 코드(이 페이지 패널 21줄)에",
+  "why": "rv12: 줄 수"
+ }
+]

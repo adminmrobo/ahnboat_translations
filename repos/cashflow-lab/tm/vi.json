@@ -1460,7 +1460,7 @@
 "(주)SG화학 2014 (10주차 예제)": "SG Chemical 2014 (ví dụ tuần 10)",
 "항목별 실제 현금 — 잔액을 움직여 보는 조절기": "Tiền thực tế theo từng khoản — thanh điều chỉnh số dư",
 "SG화학": "SG Chemical",
-"당기순이익 170 → 영업현금 270, 다섯 계단": "Lợi nhuận sau thuế 170 → tiền thuần HĐKD 270, năm bước",
+"당기순이익 170 → 영업현금 270, 다섯 계단": "Lợi nhuận ròng 170 → Tiền từ kinh doanh 270, năm bước",
 "서울(주) 2014": "Seoul Co., Ltd. 2014",
 "④ 사례": "④ Ví dụ",
 "(주)뤼튼테크놀로지스 2025 감사보고서 (DART, 2026-04-14)": "RuttenTech Technologies Co., Ltd. báo cáo kiểm toán 2025 (DART, 14/04/2026)",
@@ -1576,5 +1576,8 @@
 "<p class=\"g\">현금이 늘어난 출처는 재무활동이다. 영업활동만 보면 1년에 511.6억이 빠져나갔다.</p>": "<p class=\"g\">Nguồn làm tiền tăng lên là hoạt động tài chính. Chỉ nhìn hoạt động kinh doanh thì một năm đã chảy ra 51.16 tỷ won.</p>",
 "선급비용 차이의 큰 부분(4.04억)은 어디서 왔나?": "Phần lớn chênh lệch ở chi phí trả trước (404 triệu won) đến từ đâu?",
 "영업현금 ÷ 순손실 = 511.6 ÷ 581.2 = 0.88. 순손실 대부분이 실제로 나간 돈이다. 비현금 항목은 퇴직급여 10.9억, 광고선전비 충당부채 7.8억 정도로 작다.": "Dòng tiền từ hoạt động kinh doanh ÷ lỗ ròng = 511.6 ÷ 581.2 = 0.88. Phần lớn lỗ ròng là tiền thực sự đã chi ra. Các khoản không phải tiền mặt khá nhỏ: trợ cấp nghỉ việc khoảng 1.09 tỷ won, dự phòng chi phí quảng cáo khoảng 0.78 tỷ won.",
-"순손실 581.2억, 영업현금 −511.6억, 재무 +786.2억": "Lỗ ròng 58.12 tỷ, dòng tiền kinh doanh −51.16 tỷ, tài chính +78.62 tỷ"
+"순손실 581.2억, 영업현금 −511.6억, 재무 +786.2억": "Lỗ ròng 58.12 tỷ, dòng tiền kinh doanh −51.16 tỷ, tài chính +78.62 tỷ",
+"K-IFRS (한국채택국제회계기준)": "K-IFRS (Chuẩn mực Báo cáo tài chính quốc tế được chấp nhận tại Hàn Quốc)",
+"국제회계기준(IFRS)을 우리말로 옮겨 상장사 등이 따르도록 한 회계 기준.": "Chuẩn mực kế toán bản địa hóa từ IFRS, buộc các công ty niêm yết và các đơn vị khác phải tuân theo.",
+"손익계산서 구조와 이자·배당 분류를 바꾸는 새 국제회계기준. 국제 시행은 2027년 예정이며 국내 적용 시점은 회계기준원 확인이 필요하다.": "Chuẩn mực IFRS mới thay đổi cấu trúc báo cáo kết quả kinh doanh và cách phân loại lãi và cổ tức. Áp dụng quốc tế dự kiến từ 2027; thời điểm áp dụng trong nước cần xác nhận với Ủy ban Chuẩn mực Kế toán."
 }

@@ -974,5 +974,7 @@
 "Hinton 외(2012)는 특징 검출기의 공동 적응을 막으려 드롭아웃을 제안했다": "Hinton et al. (2012) proposed dropout to prevent co-adaptation of feature detectors",
 "드롭아웃 원 논문의 제목과 주장.": "The title and claim of the original dropout paper.",
 "Reon Ahn (2026). 하루의 실험실 : 뉴런의 드롭아웃. 하루의 실험실 (조수 하루의 3차원 실험실) EP.01, v1.1.": "Reon Ahn (2026). Haru's Lab: Neuron Dropout. Haru's Lab (Assistant Haru's 3D lab) EP.01, v1.1.",
-"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Line {2}\">{3}</button>"
+"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Line {2}\">{3}</button>",
+"<b>1-64-1</b><span>tanh · 60,000 스텝 · lr(학습률) 0.002 · p(끄는 확률) 0.5</span>": "<b>1-64-1</b><span>tanh · 60,000 steps · lr (learning rate) 0.002 · p (drop probability) 0.5</span>",
+"드롭아웃은 마스크 한 줄이에요. 0이면 꺼지고, 살아남은 뉴런에는 1/(1−p)를 곱해요. p가 0.5라서 2예요.": "Dropout is just a mask. A 0 switches a neuron off, and surviving neurons get multiplied by 1/(1−p). Since p is 0.5, that factor is 2."
 }

@@ -1686,7 +1686,8 @@
 " · <span style=\"color:var(--eye)\">아직 달라요. 만 원당 생산이 같아진 점에서 \"1 ÷ 만 원당 생산\"을 보세요.</span>": " · <span style=\"color:var(--eye)\">Still different. At the point where output per 10,000 KRW matches, look at \"1 ÷ output per 10,000 KRW.\"</span>",
 "사람과 기계의 만 원당 생산이 같다": "Worker and machine output per 10,000 KRW are equal",
 "만 원당 생산 맞추기, λ 예측": "Match output per 10,000 KRW, predict λ",
-"대 · 사람 만 원당 생산 <b>": "Robot · person · output per ten-thousand won <b>",
-"7.07만 원 늘어요! λ = 7.07이랑 똑같아요. λ는 1톤 더 만드는 비용, 한계비용이에요.": "It rises by 70,700 won! λ = 7.07, exactly. λ is the cost of making one more ton, the marginal cost.",
-"등고선은 높이 0.5 차이마다 그렸습니다. 선이 촘촘한 곳(바깥, 위아래)일수록 화살표가 깁니다. 같은 거리를 가도 높이가 많이 바뀌기 때문이에요.": "The contour lines are drawn every 0.5 of height difference. The closer the lines (outside, above and below), the longer the arrows, because the height changes a lot over the same distance."
+"대 · 사람 만 원당 생산 <b>": "Machine · per 10,000 won output <b>",
+"7.07만 원 늘어요! λ = 7.07이랑 똑같아요. λ는 1톤 더 만드는 비용, 한계비용이에요.": "That adds 70,700 won! λ = 7.07 is exactly the same. λ is the cost of making one more ton: the marginal cost.",
+"등고선은 높이 0.5 차이마다 그렸습니다. 선이 촘촘한 곳(바깥, 위아래)일수록 화살표가 깁니다. 같은 거리를 가도 높이가 많이 바뀌기 때문이에요.": "I drew contour lines every 0.5 in height. The denser the lines (outside, top and bottom), the longer the arrows. Even over the same distance, the height changes a lot there.",
+"<b>업무에서는 — 납품량이 정해진 견적</b> 고객이 \"하루 16톤\"을 정해 오면, 먼저 그 양을 가장 싸게 만드는 사람·기계 조합(11.3명·5.7대, 원가 113.1만 원)을 잡습니다. 사람이 싸다고 사람만 늘리면 기계가 모자라 생산이 잘 늘지 않습니다(예시값). 실제로 사람과 기계는 정수라서, 16톤을 맞추는 가장 싼 정수 조합은 사람 11명 + 기계 6대(또는 13명 + 5대)로 115만 원입니다. λ는 최종 견적이 아니라 길잡이이고, 정수로 맞추는 일은 정수 계획법이 맡습니다.": "<b>In business — a quote with a fixed output target</b> When the customer says \"16 tons a day,\" first find the cheapest mix of people and machines that delivers that amount (11.3 people and 5.7 machines, cost 1,131,000 won). If you simply add people because they're cheap, the machines become the bottleneck and output stops growing well (example values). In practice people and machines are whole numbers, so the cheapest whole-number mix that reaches 16 tons is 11 people + 6 machines (or 13 people + 5 machines), costing 1,150,000 won. λ is a guide rather than the final quote; choosing whole numbers is the job of integer programming."
 }

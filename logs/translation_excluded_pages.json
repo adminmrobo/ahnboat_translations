@@ -76,5 +76,11 @@
    "ch3/3-2_volatility-decomposition.html",
    "Cannot read properties of undefined (reading 'map')"
   ]
+ ],
+ "ax_for_product_lab": [
+  "chapters/ch09_harness_all.html"
+ ],
+ "ax_for_ulsan_lab": [
+  "common/chapters/ch02_llm.html"
  ]
 }

@@ -2038,5 +2038,9 @@
 "p값을 0.05 간격 스무 구간으로 나눈 막대그래프. 맨 왼쪽 막대가 p가 0.05보다 작은 실험 수다.": "A bar chart that splits the p-values into twenty bins of width 0.05. The leftmost bar counts the experiments where p was below 0.05.",
 "참 효과가 0이면 스무 개 막대가 거의 평평합니다. 맨 왼쪽(p &lt; 0.05) 막대에도 약 50개, 즉 5%가 들어갑니다. 이것이 잘못 울린 경보이고, 그 비율이 α입니다.": "If the true effect is zero, the twenty bars are almost flat. The leftmost bar (p &lt; 0.05) also gets about 50 experiments, that is 5%. This is the false alarm, and that rate is α.",
 "다트 스무 개 ↔ 다중 비교": "Twenty darts ↔ multiple comparisons",
-"다트 스무 개": "Twenty darts"
+"다트 스무 개": "Twenty darts",
+"자유도": "自由度",
+"평균처럼 이미 정한 값을 빼고 자유롭게 움직일 수 있는 자료의 개수. 두 집단 각 20명이면 20 + 20 − 2 = 38.": "平均などあらかじめ決めた値を除き、自由に変動できるデータの個数。2つの集団が各20人なら 20 + 20 − 2 = 38。",
+"t 분포": "t分布",
+"표본이 작을 때 쓰는, 정규분포보다 꼬리가 조금 더 두꺼운 종 모양 분포. 자유도가 클수록 정규분포에 가까워진다.": "標本が小さいときに使う、正規分布よりも裾がやや厚いベル型の分布。自由度が大きくなるほど正規分布に近づく。"
 }

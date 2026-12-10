@@ -885,7 +885,7 @@
 "흰색, 회색, 검정 (이 페이지에서는 \"진하기\")": "oq, kulrang, qora (bu sahifada \"qoraylik\")",
 "곱하기 삼": "koʻpaytirilgan uchga",
 "컬러 사진은 빨강·초록·파랑 세 장": "Rangli rasm — qizil, yashil, koʻk uchta qatlam",
-"<b>하루</b> 아, 고양이 그림이 그냥 숫자 표였네요. 이 페이지의 고양이는 검정 64개, 회색 몇 개, 나머지는 0이에요.": "<b>Haru</b> Ha, mushuk rasmi aslida oddiy sonlar jadvalmiş. Bu sahifadagi mushukda 64 ta qora, bir nechta kulrang, qolganlari 0.",
+"<b>하루</b> 아, 고양이 그림이 그냥 숫자 표였네요. 이 페이지의 고양이는 검정 64개, 회색 몇 개, 나머지는 0이에요.": "<b>Haru</b> Ha, mushuk rasmi oddiy sonlar jadvali ekan. Bu sahifadagi mushukda 64 ta qora, bir nechta kulrang, qolganlari esa 0.",
 "<span class=\"tag fly\">생물의 눈에서는</span>": "<span class=\"tag fly\">Tirik koʻzda</span>",
 "사람의 망막에는 빛을 받는 시각 세포가 촘촘히 늘어서 있고, 세포마다 받은 빛의 세기를 신호로 바꿉니다. 초파리의 겹눈은 낱눈 약 750~800개가 저마다 한 점의 밝기를 맡아요.": "Odam toʻriqpardasida yorugʻlikni qabul qiluvchi koʻrish hujayralari zich joylashgan, har biri qabul qilgan yorugʻlik kuchini signalga aylantiradi. Meva pashshasining murakkab koʻzida taxminan 750–800 ta boʻlak koʻz har biri bitta nuqta yorugʻligini oladi.",
 "<span class=\"tag nn\">신경망에서는</span>": "<span class=\"tag nn\">Neyron tarmoqda</span>",
@@ -1631,5 +1631,7 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Turi\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Qidiruv natijalari\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va qoʻshnilik grafigi\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Doira va shakl tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Doira\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplamni ZIP qilib yuklab olish</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Doira va shakl tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Doira\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplamni ZIP qilib yuklab olish</button><span class=\"note zc\"></span></div>",
+"캐릭터(박사·조수 하루·초파리 연구원·주판봇·인턴 시아·인턴 모아·X1~X3)의 이름·설정·그림 저작권은 안상선에게 있으며 허락 없이 쓸 수 없습니다. 이 페이지의 고양이·집 그림과 판정 숫자는 이 연구실이 만든 설명용 예시입니다.": "Personajlar (Doktor, yordamchi Haru, Meva pashshasi tadqiqotchisi, AbaBot, stajyor Sia, stajyor Moa, X1–X3) nomlari, sozlamalari va rasmlarining mualliflik huquqi Ahn Sangsunga tegishli va ruxsatsiz ishlatib boʻlmaydi. Bu sahifadagi mushuk va uy rasmlari hamda hukm raqamlari ushbu laboratoriya tomonidan yaratilgan tushuntirish uchun misollardir.",
+"<p class=\"a\">지붕의 비스듬한 선은 귀와, 아래 선은 입과 닮아 귀 둘과 입까지 찾았다고 나와요. 그래도 눈 둘을 찾지 못해 부품이 셋뿐이라 고양이는 아닙니다.</p>": "<p class=\"a\">Tomning qiya chiziqlari quloqqa, pastki chiziq esa ogʻizga oʻxshaydi, shuning uchun ikki quloq va ogʻiz topilgan deyilgan. Lekin ikkita koʻz topilmagani uchun qismlar faqat uchta, demak bu mushuk emas.</p>"
 }

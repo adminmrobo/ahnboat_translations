@@ -1850,5 +1850,11 @@
 "표본을 1,000명에서 4,000명으로 늘리면 원시 평균의 치우침(편향)은 어떻게 되나요?": "If we increase the sample from 1,000 to 4,000 people, what happens to the bias of the raw mean?",
 "표본을 1,000명에서 3,000명으로 늘린 것": "Increasing the sample from 1,000 to 3,000 people",
 "를 ": "to ",
-"연령 6 × 성별 2 × 시도 17 × 2025 대선 지난 투표 5 = 1,020칸": "Age 6 × Sex 2 × Province 17 × 2025 presidential election last vote 5 = 1,020 cells"
+"연령 6 × 성별 2 × 시도 17 × 2025 대선 지난 투표 5 = 1,020칸": "Age 6 × Sex 2 × Province 17 × 2025 presidential election last vote 5 = 1,020 cells",
+"새 조사가 들어올 때마다 어제까지의 추정과 오늘 조사를 오차 크기에 맞춰 섞어, 참값의 길을 고쳐 그리는 계산.": "A calculation that, each time new survey data comes in, blends yesterday's estimate with today's survey according to their error sizes, redrawing the path of the true value.",
+"MCMC (마르코프 연쇄 몬테카를로)": "MCMC (Markov chain Monte Carlo)",
+"답의 후보를 조금씩 옮겨 가며 수없이 뽑아, 그 모음으로 불확실성까지 한꺼번에 추정하는 베이지안 계산법.": "A Bayesian calculation method that nudges a candidate answer step by step, draws it countless times, and uses that collection to estimate uncertainty all at once.",
+"logit (로짓)": "logit",
+"척도": "Scale",
+"확률 p를 log(p ÷ (1 − p))로 바꾼 눈금. 0과 1 근처에서도 같은 크기로 옮길 수 있어 지지율을 함께 움직일 때 쓴다.": "A scale that converts a probability p into log(p ÷ (1 − p)). Because it treats differences near 0 and 1 at the same magnitude, it is used when moving support rates together."
 }

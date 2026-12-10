@@ -2646,5 +2646,6 @@
 "<b>&#x27;모아의 카디건&#x27;을 말로 풀면?</b>": "<b>How would you put &#x27;Moa's cardigan&#x27; into words?</b>",
 "5부 4단계: 화풍을 바꿀 때 주름의 &#x27;위치&#x27;는 그대로, &#x27;양&#x27;만 줄입니다. 3부 연습의 울 코트 하루를 픽셀아트로 옮겨 봅니다.": "Part 5, Step 4: When you change art style, keep the folds' &#x27;position&#x27; and reduce only the &#x27;amount.&#x27; Convert the wool-coat Haru from Part 3's practice into pixel art.",
 "<b>무엇을</b>: 실패한 옷 그림을 보고 &#x27;접점·흐름 → 핏 → 소재 → 빛 → 정보량·가림 영역&#x27; 중 어디가 빠졌는지 찾는 진단 순서를 배웁니다.": "<b>What</b>: Learn a diagnostic order for looking at a failed clothing drawing and finding which is missing among &#x27;contact points and flow → fit → material → light → amount of information and masked area.&#x27;",
-"<b>이렇게 푼다</b> — 주름이 &#x27;어디서 시작해 어디로 가나&#x27;부터 &#x27;얼마나 많나&#x27;까지, 큰 원리에서 작은 표현 순서로 점검합니다.": "<b>How to solve it</b> — Check from big principles to small expressions, from &#x27;where do the folds start and where do they go&#x27; to &#x27;how many are there.&#x27;"
+"<b>이렇게 푼다</b> — 주름이 &#x27;어디서 시작해 어디로 가나&#x27;부터 &#x27;얼마나 많나&#x27;까지, 큰 원리에서 작은 표현 순서로 점검합니다.": "<b>How to solve it</b> — Check from big principles to small expressions, from &#x27;where do the folds start and where do they go&#x27; to &#x27;how many are there.&#x27;",
+"<b style=\"color:var(--c-moa)\">모아</b>조끼는 0.5, 셔츠 소매는 4예요. 주름이 다 셔츠 소매로 갔어요!": "<b style=\"color:var(--c-moa)\">Moa</b>'s vest is 0.5, the shirt sleeve is 4. All the wrinkles went to the shirt sleeve!"
 }

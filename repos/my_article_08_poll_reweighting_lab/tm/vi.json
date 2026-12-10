@@ -1844,5 +1844,11 @@
 "개는 위에 있어요.": "câu nằm ở trên.",
 "모든 그래프는 <b>가상 세계</b>에서 계산한 값이에요. 브라우저 그림은 가상 유권자 약 6만 명, 비교표는 Python 프로그램이 만든 20만 명 세계의 결과예요. 후보는 <b>가상 후보 A와 B</b>, 실제 정당·후보와 관계없어요. 실제 자료에서 온 숫자에는 각주 번호가 붙어 있어요.": "Mọi biểu đồ đều là giá trị tính trong <b>thế giới ảo</b>. Hình trên trình duyệt được tính từ khoảng 60.000 cử tri ảo, còn bảng so sánh là kết quả của thế giới 200.000 người do chương trình Python tạo ra. Các ứng viên là <b>ứng viên ảo A và B</b>, không liên quan đến đảng hay ứng viên thực. Những con số lấy từ dữ liệu thực có ghi số chú thích.",
 "아래 모든 그림과 비교표는 같은 설정 파일(<code>pollcal/config.py</code>)에서 나와요. Python 프로그램 <b>pollcal</b>이 이 설정으로 유권자 20만 명의 세계를 만들고, 브라우저 안 그림은 같은 설정으로 6만 명을 만들어 돌려요. 설정값마다 근거를 세 종류로 표시했어요.": "Tất cả hình và bảng so sánh bên dưới đều lấy từ cùng một tệp cài đặt (<code>pollcal/config.py</code>). Chương trình Python <b>pollcal</b> dùng cài đặt này để tạo thế giới 200.000 cử tri, còn hình trong trình duyệt dùng cùng cài đặt để tạo và chạy 60.000 người. Mỗi giá trị cài đặt được ghi kèm một trong ba loại căn cứ.",
-"문화일보 2023-10-23 「조사협회 “ARS는 비과학적”」": "Munhwa Ilbo 2023-10-23 「Hiệp hội khảo sát: “ARS là phi khoa học”」"
+"문화일보 2023-10-23 「조사협회 “ARS는 비과학적”」": "Munhwa Ilbo 2023-10-23 「Hiệp hội khảo sát: “ARS là phi khoa học”」",
+"새 조사가 들어올 때마다 어제까지의 추정과 오늘 조사를 오차 크기에 맞춰 섞어, 참값의 길을 고쳐 그리는 계산.": "Mỗi khi có khảo sát mới, phép tính trộn ước lượng đến hôm qua với khảo sát hôm nay theo độ lớn sai số, rồi vẽ lại đường đi đến giá trị thật.",
+"MCMC (마르코프 연쇄 몬테카를로)": "MCMC (Markov chain Monte Carlo)",
+"답의 후보를 조금씩 옮겨 가며 수없이 뽑아, 그 모음으로 불확실성까지 한꺼번에 추정하는 베이지안 계산법.": "Phương pháp Bayes: liên tục dịch chuyển các ứng viên cho đáp án, lấy hàng nghìn mẫu, rồi từ tập mẫu đó ước lượng cả độ bất định cùng lúc.",
+"logit (로짓)": "logit",
+"척도": "Thang đo",
+"확률 p를 log(p ÷ (1 − p))로 바꾼 눈금. 0과 1 근처에서도 같은 크기로 옮길 수 있어 지지율을 함께 움직일 때 쓴다.": "Thang đo biến xác suất p thành log(p ÷ (1 − p)). Vì các khoảng gần 0 và 1 vẫn giữ được độ lớn ngang nhau, thang này thường được dùng khi cần dịch chuyển tỉ lệ ủng hộ cùng nhau."
 }

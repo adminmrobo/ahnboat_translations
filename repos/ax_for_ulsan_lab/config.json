@@ -1,0 +1,281 @@
+{
+ "projectDir": "..",
+ "pages": [
+  "common/chapters/ch01_genai_intro.html",
+  "common/chapters/ch03_prompt_basic.html",
+  "common/chapters/ch04_prompt_design.html",
+  "common/chapters/ch05_prompt_advanced.html",
+  "common/chapters/ch06_chatgpt.html",
+  "common/chapters/ch07_practice1.html",
+  "common/chapters/ch08_claude_gemini.html",
+  "common/chapters/ch09_image_ai.html",
+  "common/chapters/ch10_music_ai.html",
+  "common/chapters/ch11_slides_ai.html",
+  "common/chapters/ch12_genai_lab.html",
+  "common/chapters/ch13_industry.html",
+  "common/chapters/ch14_ethics.html",
+  "common/chapters/ch15_practice2.html",
+  "common/index.html",
+  "index.html",
+  "management/chapters/ch01_orientation_dx.html",
+  "management/chapters/ch02_genai_basics.html",
+  "management/chapters/ch03_prompt_basic.html",
+  "management/chapters/ch04_doc_writing.html",
+  "management/chapters/ch05_automation_intro.html",
+  "management/chapters/ch06_andragogy.html",
+  "management/chapters/ch07_addie1.html",
+  "management/chapters/ch08_addie2.html",
+  "management/chapters/ch09_tool_setup.html",
+  "management/chapters/ch10_common_workshop.html",
+  "management/chapters/ch11_docauto1.html",
+  "management/chapters/ch12_rag_concept.html",
+  "management/chapters/ch13_rag_chatbot.html",
+  "management/chapters/ch14_planning1.html",
+  "management/chapters/ch15_planning2.html",
+  "management/chapters/ch16_data1.html",
+  "management/chapters/ch17_data2.html",
+  "management/chapters/ch18_finance.html",
+  "management/chapters/ch19_hr.html",
+  "management/chapters/ch20_viz1.html",
+  "management/chapters/ch21_viz2.html",
+  "management/chapters/ch22_insight.html",
+  "management/chapters/ch23_nocode2.html",
+  "management/chapters/ch24_spec_project.html",
+  "management/chapters/ch25_case1.html",
+  "management/chapters/ch26_case2.html",
+  "management/chapters/ch27_curriculum1.html",
+  "management/chapters/ch28_curriculum2.html",
+  "management/chapters/ch29_slides1.html",
+  "management/chapters/ch30_slides2.html",
+  "management/chapters/ch31_slides3.html",
+  "management/chapters/ch32_rehearsal1.html",
+  "management/chapters/ch33_rehearsal2.html",
+  "management/chapters/ch34_portfolio1.html",
+  "management/chapters/ch35_portfolio2.html",
+  "management/chapters/ch36_demo_rehearsal1.html",
+  "management/chapters/ch37_demo_rehearsal2.html",
+  "management/chapters/ch38_demo_day1.html",
+  "management/chapters/ch39_demo_day2.html",
+  "management/chapters/ch40_graduation.html",
+  "management/index.html",
+  "manufacturing/chapters/ch01_orientation_dx.html",
+  "manufacturing/chapters/ch02_genai_prompt1.html",
+  "manufacturing/chapters/ch03_genai_prompt2.html",
+  "manufacturing/chapters/ch04_doc_intro.html",
+  "manufacturing/chapters/ch05_rag_workflow.html",
+  "manufacturing/chapters/ch06_andragogy.html",
+  "manufacturing/chapters/ch07_addie1.html",
+  "manufacturing/chapters/ch08_addie2.html",
+  "manufacturing/chapters/ch09_tool_setup.html",
+  "manufacturing/chapters/ch10_common_workshop.html",
+  "manufacturing/chapters/ch11_smart_factory.html",
+  "manufacturing/chapters/ch12_data_pipeline.html",
+  "manufacturing/chapters/ch13_kpi_oee.html",
+  "manufacturing/chapters/ch14_data_clean.html",
+  "manufacturing/chapters/ch15_analysis1.html",
+  "manufacturing/chapters/ch16_defect_cause.html",
+  "manufacturing/chapters/ch17_viz1.html",
+  "manufacturing/chapters/ch18_viz2.html",
+  "manufacturing/chapters/ch19_report1.html",
+  "manufacturing/chapters/ch20_report2.html",
+  "manufacturing/chapters/ch21_sop.html",
+  "manufacturing/chapters/ch22_improvement.html",
+  "manufacturing/chapters/ch23_scenario1.html",
+  "manufacturing/chapters/ch24_scenario2.html",
+  "manufacturing/chapters/ch25_spec_project.html",
+  "manufacturing/chapters/ch26_case1.html",
+  "manufacturing/chapters/ch27_case2.html",
+  "manufacturing/chapters/ch28_curriculum1.html",
+  "manufacturing/chapters/ch29_curriculum2.html",
+  "manufacturing/chapters/ch30_slides1.html",
+  "manufacturing/chapters/ch31_slides2.html",
+  "manufacturing/chapters/ch32_dataset.html",
+  "manufacturing/chapters/ch33_rehearsal1.html",
+  "manufacturing/chapters/ch34_rehearsal2.html",
+  "manufacturing/chapters/ch35_portfolio1.html",
+  "manufacturing/chapters/ch36_portfolio2.html",
+  "manufacturing/chapters/ch37_demo_rehearsal1.html",
+  "manufacturing/chapters/ch38_demo_rehearsal2.html",
+  "manufacturing/chapters/ch39_demo_day1.html",
+  "manufacturing/chapters/ch40_demo_day2.html",
+  "manufacturing/chapters/ch41_graduation.html",
+  "manufacturing/index.html"
+ ],
+ "distDir": "dist",
+ "layout": "suffix",
+ "langs": [
+  "en",
+  "zh",
+  "ja",
+  "ru",
+  "uz",
+  "vi"
+ ],
+ "runner": "api",
+ "bundleMaxTokens": 20000,
+ "tokensPerChar": 0.9,
+ "inlineRules": true,
+ "hintMaxLen": 20,
+ "hintChars": 30,
+ "metaFields": [
+  "title",
+  "series",
+  "suggestedCitation",
+  "todo"
+ ],
+ "dataBlocks": {
+  "kg": "kg-raw",
+  "meta": "page-meta"
+ },
+ "skipJsonIds": [
+  "kg-ld",
+  "refs-csl"
+ ],
+ "skipStrings": [
+  "한국어"
+ ],
+ "skipCallArgs": [],
+ "skipVars": [],
+ "codeTypes": [
+  "text/plain"
+ ],
+ "codeRunTimeout": 120,
+ "switcher": true,
+ "autoRedirect": true,
+ "hreflang": true,
+ "htmlLang": {
+  "zh": "zh-CN"
+ },
+ "langStorageKey": "ax_for_ulsan_lab_lang",
+ "menuSelect": true,
+ "banner": true,
+ "switcherHosts": [
+  [
+   "#langSw",
+   "append"
+  ],
+  [
+   "nav.top .brand",
+   "after"
+  ],
+  [
+   "nav .in",
+   "append"
+  ],
+  [
+   "nav",
+   "append"
+  ]
+ ],
+ "switcherExistsMarkers": [
+  "i18n:switcher",
+  "s.id='langSel'"
+ ],
+ "fontSelector": "body,button,input,select,textarea",
+ "fontVars": [],
+ "cssVarFallback": {
+  "vi": {
+   "--px": "\"IBM Plex Sans\""
+  }
+ },
+ "fonts": {
+  "en": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",\"IBM Plex Sans KR\",system-ui,sans-serif"
+  },
+  "ru": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "uz": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "vi": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "zh": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans SC\",system-ui,sans-serif"
+  },
+  "ja": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans JP\",system-ui,sans-serif"
+  }
+ },
+ "postReplace": {
+  "en": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ]
+  ],
+  "ru": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "uz": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "vi": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ]
+  ],
+  "zh": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans SC\","
+   ]
+  ],
+  "ja": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans JP\","
+   ]
+  ]
+ },
+ "postReplaceRegex": {},
+ "ccDeed": {
+  "en": "deed.en",
+  "zh": "deed.zh-hans",
+  "ja": "deed.ja",
+  "uz": "deed.en",
+  "ru": "deed.ru",
+  "vi": "deed.vi"
+ },
+ "models": {
+  "en": "haiku",
+  "zh": "haiku",
+  "ja": "haiku",
+  "ru": "sonnet",
+  "uz": "sonnet",
+  "vi": "sonnet",
+  "retry": "한 단계 위"
+ },
+ "apiModels": {
+  "haiku": "claude-haiku-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "opus": "claude-opus-5-5"
+ },
+ "apiMaxTokens": 32000,
+ "apiBatch": true,
+ "readme": "README.md",
+ "readmeLangSection": true,
+ "readmeIndex": "index.html",
+ "siteUrl": "https://adminmrobo.github.io/ax_for_ulsan_lab/",
+ "noJsPages": [
+  "common/chapters/ch07_practice1.html",
+  "common/chapters/ch09_image_ai.html",
+  "management/chapters/ch27_curriculum1.html",
+  "management/chapters/ch38_demo_day1.html",
+  "manufacturing/chapters/ch39_demo_day1.html"
+ ]
+}

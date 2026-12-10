@@ -1628,5 +1628,10 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"検索結果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"選んだ項目と隣接関係のグラフ\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>",
-"신경망은 고양이를 어떻게 &quot;볼까&quot; — 쪽지시험 대비반 | 신경망이 보는 법 연구실": "ニューラルネットワークは猫をどう「見る」のか — 小テスト対策クラス | ニューラルネットワークの見方 研究室"
+"신경망은 고양이를 어떻게 &quot;볼까&quot; — 쪽지시험 대비반 | 신경망이 보는 법 연구실": "ニューラルネットワークは猫をどうやって「見る」のか ― 小テスト対策クラス | ニューラルネットワークの見方 研究室",
+"캐릭터(박사·조수 하루·초파리 연구원·주판봇·인턴 시아·인턴 모아·X1~X3)의 이름·설정·그림 저작권은 안상선에게 있으며 허락 없이 쓸 수 없습니다. 이 페이지의 고양이·집 그림과 판정 숫자는 이 연구실이 만든 설명용 예시입니다.": "The characters (Dr., assistant Haru, the fruit-fly researcher, Abbot, intern Sia, intern Moa, X1–X3) — their names, settings, and illustration copyrights belong to Ahn Sangsun and may not be used without permission. The cat and house drawings and the verdict numbers on this page are explanatory examples made by this lab.",
+"<p class=\"a\">지붕의 비스듬한 선은 귀와, 아래 선은 입과 닮아 귀 둘과 입까지 찾았다고 나와요. 그래도 눈 둘을 찾지 못해 부품이 셋뿐이라 고양이는 아닙니다.</p>": "<p class=\"a\">The slanted line on the roof resembles an ear and the lower line resembles a mouth, so the detector found two ears and a mouth. Still, it could not find two eyes, so with only three parts it is not a cat.</p>",
+"필터·풀링 층을 쌓을수록 한 점이 원본에서 \\\"보는 범위\\\"는?": "フィルタとプーリング層を重ねるほど、一点が元画像で\\\"見ている範囲\\\"は？",
+"\\\"뒤섞인 고양이\\\"에 개수만 세는 판정기는 \\\"고양이\\\"라고 했습니다. 자리까지 보는 판정기는?": "\\\"混ざった猫\\\"に、数だけを数える判定器は\\\"猫\\\"と言いました。位置まで見る判定器は？",
+"판정 패널에서 \\\"뒤섞인 고양이\\\"를 눌러 보세요.": "判定パネルで\\\"混ざった猫\\\"を押してみてください。"
 }

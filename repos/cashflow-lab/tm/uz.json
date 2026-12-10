@@ -1439,7 +1439,7 @@
 "IFRS 18 국내 적용 시점 — 회계기준원 확인": "IFRS 18 Koreyada qoʻllanish sanasi — Koreya buxgalteriya standartlari kengashida tekshiriladi",
 "DOI — 모든 문헌 미기재": "DOI — barcha adabiyotda yoʻq",
 "출처 없는 주장은 꾸러미에 넣지 않았어요. 확인할 항목 ": "Manbasiz bayonotlar toʻplamga kiritilmadi. Tekshiriladigan bandlar ",
-"**회계·재무분석 연구실 10-1** · 글 · 안상선 ((주)M-Robo 대표) · 2026-11-06": "**Moliya va hisobot tadqiqoti 10-1** · Muallif · Ahn Sangsun (M-Robo kompaniyasi rahbari) · 2026-11-06",
+"**회계·재무분석 연구실 10-1** · 글 · 안상선 ((주)M-Robo 대표) · 2026-11-06": "**Buxgalteriya va moliyaviy tahlil laboratoriyasi 10-1** · Maqola · Ahn Sangsun (M-Robo kompaniyasi rahbari) · 2026-11-06",
 "▶ 페이지 보기: https://adminmrobo.github.io/cashflow-lab/": "▶ Sahifani koʻrish: https://adminmrobo.github.io/cashflow-lab/",
 "박사·조수 하루·초파리 연구원·주판봇이 진행하는 한 페이지 해설입니다. 계정과목을 한글 그대로 쓰면서 현금흐름표를 **직접법과 간접법** 두 길로 계산하고, 실제 공시 사례로 \"손실 회사의 현금\"을 읽은 뒤, 작성 원칙을 **프롬프트**로 바꿔 생성AI가 쓴 **파이썬 코드**를 공시 숫자로 **검산**합니다.": "Doktor, yordamchi Haru, Meva pashshasi tadqiqotchisi va AbaBot taqdim etgan bir sahifali tahlil. Hisob moddalari koreyscha nomlari bilan qolgan holda pul oqimi hisobotini **toʻgʻridan-toʻgʻri va bilvosita usul** bilan hisoblaymiz, haqiqiy oshkora misolda \"zararli kompaniya pulini\" oʻqiymiz, keyin tamoyillarni **prompt** ga aylantirib, generativ AI yozgan **Python kodini** oshkora raqamlar bilan **tekshiramiz**.",
 "언어": "Til",
@@ -1465,7 +1465,7 @@
 "(주)SG화학 2014 (10주차 예제)": "(Qisqa) SG kimyo 2014 (10-hafta misoli)",
 "항목별 실제 현금 — 잔액을 움직여 보는 조절기": "Har bir modda boʻyicha haqiqiy pul — qoldiqlarni surib koʻring",
 "SG화학": "SG kimyo",
-"당기순이익 170 → 영업현금 270, 다섯 계단": "Sof foyda 170 → operatsion pul 270, besh pogʻona",
+"당기순이익 170 → 영업현금 270, 다섯 계단": "Sof foyda 170 → operatsion pul 270, besh bosqich",
 "서울(주) 2014": "Seul (Qisqa) 2014",
 "④ 사례": "④ Misol",
 "(주)뤼튼테크놀로지스 2025 감사보고서 (DART, 2026-04-14)": "(Qisqa) Wrtn Technologies 2025 auditorlik hisobot (DART, 2026-04-14)",
@@ -1477,7 +1477,7 @@
 "K-IFRS 제1007호, 일반기업회계기준": "K-IFRS 1007, Umumiy buxgalteriya standarti",
 "원칙 + 검산 A~E + 출력 형식": "Tamoyil + tekshiruv A~E + chiqish shakli",
 "생성AI가 쓴 pandas 코드를 사람 말로 읽기": "Generativ AI yozgan pandas kodini odamcha oʻqish",
-"흔한 실수 네 가지를 켜고 검산이 잡는지 보기": "Keng tarqalgan toʻrt xatoni yoqib, tekshiruv ushlashini koʻring",
+"흔한 실수 네 가지를 켜고 검산이 잡는지 보기": "To'rtta odatiy xatoni yoqib, tekshiruv ularni ushlay oladimi, ko'ring",
 "공시 숫자": "Oshkora raqamlar",
 "대결": "Bahs",
 "맨 끝에 **지식 색인**(검색·관계 지도)과 **온톨로지·서지 꾸러미**(JSON-LD·Turtle·CSV·CSL-JSON·BibTeX·RIS, ZIP)가 있습니다.": "Oxirida **Bilimlar indeksi** (qidiruv va aloqa xaritasi) va **ontologiya va bibliografiya toʻplami** (JSON-LD·Turtle·CSV·CSL-JSON·BibTeX·RIS, ZIP) bor.",
@@ -1543,5 +1543,8 @@
 "미지급금 차이 81,214,922원의 원인 — 주석으로 미확인": "To'lanadigan qarzlar farqi 81 214 922 won sababi — izohlarda tasdiqlanmagan",
 "두 회사의 순손실에는 전환사채·SAFE(미래 지분 인수 계약) 같은 금융상품을 공정가치로 다시 재면서 생긴 <b>평가손실</b>이 크게 들어 있다고 보도됐다. 이 손실은 현금이 나간 것이 아니므로 간접법에서 다시 더한다. 그래서 Anthropic의 2025년 순손실 419.7억 달러에 비해 영업현금 유출은 26.4억 달러로 훨씬 작다. 뤼튼은 그런 평가손실이 없어 순손실과 영업현금 유출이 비슷하다.": "Ikkala kompaniyaning sof zararida konvertatsiyalanadigan obligatsiyalar va SAFE (kelajakda ulush olish shartnomasi) kabi moliyaviy vositalarni adolatli qiymatda qayta baholash natijasida paydo boʻlgan <b>baholash zarari</b> katta ulushga ega ekani maʼlum qilingan. Bu zarar pul chiqishi emas, shuning uchun bilvosita usulda qaytadan qoʻshiladi. Shu sababli Anthropicʼning 2025-yilgi 41.97 mlrd dollarlik sof zarariga nisbatan operatsion pul chiqimi 2.64 mlrd dollar bilan ancha kichik. Wrtnda bunday baholash zarari yoʻq, shuning uchun sof zarar va operatsion pul chiqimi bir-biriga yaqin.",
 "<p class=\"r\">\"투자를 받았다\"를 투자활동으로 적으면 회사가 자산을 팔아 700억을 번 것처럼 보인다. 합계는 같아서 등식은 통과한다 — 활동별 소계를 공시와 대조하는 검산 E가 필요한 이유다.</p>": "<p class=\"r\">«Investitsiya oldik»ni investitsion faoliyat deb yozsak, kompaniya aktivlarini sotib 70 mlrd von topganday koʻrinadi. Jami bir xil boʻlgani uchun tenglik oʻtib ketadi — faoliyat boʻyicha oraliq jamlarni e'lon qilingan bilan solishtiradigan E tekshiruvi shuning uchun kerak.</p>",
-"<p class=\"r\">부호 실수: 영업 자산 조정 합계(−34.4억)가 +34.4억이 되어 68.7억이 어긋난다. A·B·C가 함께 잡는다.</p>": "<p class=\"r\">Belgi xatosi: operatsion aktivlar tuzatishining jami (−3.44 mlrd) +3.44 mlrd boʻlib qoladi va 6.87 mlrd farq paydo boʻladi. A·B·C birgalikda ushlaydi.</p>"
+"<p class=\"r\">부호 실수: 영업 자산 조정 합계(−34.4억)가 +34.4억이 되어 68.7억이 어긋난다. A·B·C가 함께 잡는다.</p>": "<p class=\"r\">Belgi xatosi: operatsion aktivlar tuzatishining jami (−3.44 mlrd) +3.44 mlrd boʻlib qoladi va 6.87 mlrd farq paydo boʻladi. A·B·C birgalikda ushlaydi.</p>",
+"K-IFRS (한국채택국제회계기준)": "K-IFRS (Koreya xalqaro hisob standartlari)",
+"국제회계기준(IFRS)을 우리말로 옮겨 상장사 등이 따르도록 한 회계 기준.": "Xalqaro hisob standartlari (IFRS)ni koreyscha tarjima qilib, listingdagi kompaniyalar amal qilishi uchun belgilangan hisob standarti.",
+"손익계산서 구조와 이자·배당 분류를 바꾸는 새 국제회계기준. 국제 시행은 2027년 예정이며 국내 적용 시점은 회계기준원 확인이 필요하다.": "Daromad hisoboti tuzilishi va foiz hamda dividendlarning tasnifini o‘zgartiradigan yangi xalqaro hisob standarti. Xalqaro joriy etilishi 2027-yilga rejalashtirilgan; Koreyada qo‘llanish muddatini Hisob standartlari kengashidan aniqlash kerak."
 }

@@ -2038,5 +2038,9 @@
 "화분 10,000개면 1.25mm 차이도 p = 0.0004 / 0.049와 0.051 비교": "Với 10.000 chậu, chênh lệch 1.25 mm cũng cho p = 0.0004 / so sánh 0.049 và 0.051",
 "비료 나: d = 0.05(키 차이 0.125cm, 약 1.25mm), 화분 10,000개씩 → √5,000 = 70.71, t = 0.05 × 70.71 = 3.54 → <b>p = 0.0004</b>": "Phân bón Na: d = 0,05 (chênh lệch chiều cao 0,125 cm, khoảng 1,25 mm), mỗi nhóm 10.000 chậu → √5.000 = 70,71, t = 0,05 × 70,71 = 3,54 → <b>p = 0,0004</b>",
 "<b>조수 하루</b> “나 비료는 ‘확실히’ 다르지만 ‘조금’ 달라요. 1.25mm 키우자고 화분 2만 개 비용을 쓸 순 없겠어요.”": "<b>Trợ lý Haru</b> “Phân bón Na thì ‘chắc chắn’ khác nhau, nhưng chỉ ‘một chút’ thôi ạ. Chúng ta không thể tốn chi phí cho 20.000 chậu chỉ để tăng thêm 1,25 mm đâu.”",
-"로 좁히자 “적어도 하나”의 확률이 ": "Khi thu hẹp xuống còn "
+"로 좁히자 “적어도 하나”의 확률이 ": "Khi thu hẹp xuống còn ",
+"자유도": "bậc tự do",
+"평균처럼 이미 정한 값을 빼고 자유롭게 움직일 수 있는 자료의 개수. 두 집단 각 20명이면 20 + 20 − 2 = 38.": "Số lượng dữ liệu có thể thay đổi tự do sau khi đã cố định một giá trị như trung bình. Với hai nhóm mỗi nhóm 20 người: 20 + 20 − 2 = 38.",
+"t 분포": "Phân phối t",
+"표본이 작을 때 쓰는, 정규분포보다 꼬리가 조금 더 두꺼운 종 모양 분포. 자유도가 클수록 정규분포에 가까워진다.": "Phân phối hình chuông, dùng khi mẫu nhỏ, có đuôi dày hơn một chút so với phân phối chuẩn. Bậc tự do càng lớn thì càng gần phân phối chuẩn."
 }

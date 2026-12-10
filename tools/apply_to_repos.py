@@ -41,6 +41,28 @@ def git(args, cwd, check=True):
 WRAP_CSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'i18n_wrap.html'), encoding='utf-8').read().strip()
 
 
+def apply_patches(d, name):
+    """patches/<저장소>.json 의 원본(한국어) 고치기를 적용한다. 이미 고쳐져 있으면 건너뛴다(몇 번 다시 올려도 같음)."""
+    f = os.path.join(ROOT, 'patches', name + '.json')
+    if not os.path.exists(f):
+        return 0
+    n = 0
+    for p in json.load(open(f, encoding='utf-8')):
+        fp = os.path.join(d, p['file'])
+        if not os.path.exists(fp):
+            print('  고치기 건너뜀(파일 없음):', p['file']); continue
+        t = open(fp, encoding='utf-8').read()
+        if p['replace'] in t:
+            pass
+        elif t.count(p['find']) == 1:
+            open(fp, 'w', encoding='utf-8').write(t.replace(p['find'], p['replace'], 1)); n += 1
+        else:
+            print('  고치기 건너뜀(원문이 바뀜):', p['file'], p.get('why', ''))
+    if n:
+        print('  원본 고치기', n, '건')
+    return n
+
+
 def fix_cur(d):
     """저장소가 직접 만든 번역판의 언어 전환 설정이 '현재 언어 = ko'로 잘못 남아 있으면(자기 자신으로 계속 이동) 그 파일의 언어로 바로잡는다."""
     n = 0
@@ -100,6 +122,9 @@ def apply_one(name, work, token, dry):
         url = 'https://x-access-token:%s@github.com/%s/%s.git' % (token, OWNER, name)
     git(['clone', '-q', '--depth', '1', url, d], work)
     did = []
+    # 1-1. 리뷰 지적 등 원본 고치기 (번역보다 먼저 — 고친 문장이 번역판에도 들어가게)
+    if apply_patches(d, name):
+        did.append('원본 고치기')
     # 2. 지식 색인
     if os.path.isdir(os.path.join(pkg, 'kg')):
         shutil.copytree(os.path.join(pkg, 'kg'), os.path.join(d, 'kg'), dirs_exist_ok=True)

@@ -1,0 +1,14 @@
+[
+ {
+  "file": "section-09-01.html",
+  "find": "<div class=\"explain\"><b>하루의 풀이</b><p>${esc(c.note)}</p>",
+  "replace": "<div class=\"explain\"><b>하루의 풀이</b><p>${stage===2?esc(c.note):esc('결과 단계에서 열려요. 먼저 답을 예상해 보세요.')}</p>",
+  "why": "rv01: 풀이는 결과 단계에서"
+ },
+ {
+  "file": "section-09-01.html",
+  "find": "Math.abs(Number(value.replace(/,/g,''))-expected)<1e-6;",
+  "replace": "Math.abs(Number(value.replace(/,/g,''))-expected)<(Number.isInteger(expected)?1e-6:0.0051);",
+  "why": "rv01: 소수 둘째 자리 반올림 인정"
+ }
+]

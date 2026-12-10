@@ -975,5 +975,7 @@
 "Reon Ahn (2026). 하루의 실험실 : 뉴런의 드롭아웃. 하루의 실험실 (조수 하루의 3차원 실험실) EP.01, v1.1.": "Reon Ahn (2026). Haruning laboratoriyasi: neyronlarda dropout. Haruning laboratoriyasi (yordamchi Haruning 3 oʻlchamli laboratoriyasi) EP.01, v1.1.",
 "6만 스텝 뒤에는 점을 거의 외워 버렸어요. 이게 과적합이에요.": "60 ming qadamdan keyin nuqtalarni deyarli yodlab olibdi. Bu haddan tashqari moslashish.",
 "코드는 넘파이 16줄이에요. sin(3x)에 잡음을 더한 점 12개를 만들어요.": "Kod — 16 qator numpy. sin(3x) ga shovqin qoʻshilgan 12 ta nuqta yaratiladi.",
-"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Replik {2}\">{3}</button>"
+"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Replik {2}\">{3}</button>",
+"<b>1-64-1</b><span>tanh · 60,000 스텝 · lr(학습률) 0.002 · p(끄는 확률) 0.5</span>": "<b>1-64-1</b><span>tanh · 60 000 qadam · oʻrganish tezligi (lr) 0.002 · p (oʻchirish ehtimoli) 0.5</span>",
+"드롭아웃은 마스크 한 줄이에요. 0이면 꺼지고, 살아남은 뉴런에는 1/(1−p)를 곱해요. p가 0.5라서 2예요.": "Dropout — bu bitta maska qatori. 0 boʻlsa neyron oʻchadi, qolgan neyronlarga esa 1/(1−p) koʻpaytiriladi. p 0.5 boʻlgani uchun bu koʻpaytma 2 ga teng."
 }
