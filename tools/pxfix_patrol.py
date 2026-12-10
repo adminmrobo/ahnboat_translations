@@ -14,7 +14,7 @@
 CSS·JS에 pixelated(또는 crisp-edges)가 있으면 '보정 필요'. 조각 파일과 조립 원본 폴더는 건너뛴다.
 바뀌지 않은 저장소(pushed_at 같음)와 파일(sha 같음)은 다시 받지 않는다 — 상태는 logs/pxfix_state.json.
 """
-# 2026-12-11: 토큰 교체 뒤 다시 돌기
+# 2026-12-11: 토큰 교체 뒤 다시 돌기 (2)
 import argparse
 import concurrent.futures as cf
 import datetime as dt
