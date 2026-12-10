@@ -892,5 +892,448 @@
     "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/who_am_i.git/'\n"
    }
   }
+ },
+ {
+  "at": "2026-12-11 02:29",
+  "dry": false,
+  "need_repos": 108,
+  "need_pages": 2839,
+  "result": {
+   "실패": 108
+  },
+  "repos": {
+   "Regression_model_lab_01": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/Regression_model_lab_01.git/'\n"
+   },
+   "Regression_ridge_lasso": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/Regression_ridge_lasso.git/'\n"
+   },
+   "Stochastic_labs": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/Stochastic_labs.git/'\n"
+   },
+   "Tokenization-BPE-tutorial": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/Tokenization-BPE-tutorial.git/'\n"
+   },
+   "adminmrobo-lhopital_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/adminmrobo-lhopital_lab.git/'\n"
+   },
+   "adminmrobo-structure_first_drawing_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/adminmrobo-structure_first_drawing_lab.git/'\n"
+   },
+   "ahn_boat_lab_town": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ahn_boat_lab_town.git/'\n"
+   },
+   "ahnboat_lab_gallery": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ahnboat_lab_gallery.git/'\n"
+   },
+   "ahnboat_ontology_feed": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ahnboat_ontology_feed.git/'\n"
+   },
+   "ai-nlp-data-analysis": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ai-nlp-data-analysis.git/'\n"
+   },
+   "ai_cube_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ai_cube_lab.git/'\n"
+   },
+   "ai_in_3d": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ai_in_3d.git/'\n"
+   },
+   "ai_industry_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ai_industry_lab.git/'\n"
+   },
+   "ai_rendering": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ai_rendering.git/'\n"
+   },
+   "ai_text_read_ability": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ai_text_read_ability.git/'\n"
+   },
+   "ax_for_product_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ax_for_product_lab.git/'\n"
+   },
+   "ax_for_ulsan_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ax_for_ulsan_lab.git/'\n"
+   },
+   "backprop_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/backprop_lab.git/'\n"
+   },
+   "bayesian-statistics-for-data-scientists": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/bayesian-statistics-for-data-scientists.git/'\n"
+   },
+   "blockchain_finance_ch01": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/blockchain_finance_ch01.git/'\n"
+   },
+   "blockchain_finance_ch02": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/blockchain_finance_ch02.git/'\n"
+   },
+   "blockchain_finance_ch03": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/blockchain_finance_ch03.git/'\n"
+   },
+   "cashflow-lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/cashflow-lab.git/'\n"
+   },
+   "character_x_ai": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/character_x_ai.git/'\n"
+   },
+   "character_x_ai_classify": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/character_x_ai_classify.git/'\n"
+   },
+   "cost_theory_economic_view_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/cost_theory_economic_view_lab.git/'\n"
+   },
+   "curved_space_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/curved_space_lab.git/'\n"
+   },
+   "data_visualization_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/data_visualization_lab.git/'\n"
+   },
+   "deep_learning_00_neural_net_learns": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/deep_learning_00_neural_net_learns.git/'\n"
+   },
+   "deep_learning_model_design_lab_01": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/deep_learning_model_design_lab_01.git/'\n"
+   },
+   "defense_for_ai_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/defense_for_ai_lab.git/'\n"
+   },
+   "discrete_topology_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/discrete_topology_lab.git/'\n"
+   },
+   "drawing_lab_01": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_01.git/'\n"
+   },
+   "drawing_lab_02": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_02.git/'\n"
+   },
+   "drawing_lab_03": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_03.git/'\n"
+   },
+   "drawing_lab_04": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_04.git/'\n"
+   },
+   "drawing_lab_05": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_05.git/'\n"
+   },
+   "drawing_lab_06": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_06.git/'\n"
+   },
+   "drawing_lab_07": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_07.git/'\n"
+   },
+   "drawing_lab_08": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_08.git/'\n"
+   },
+   "drawing_lab_09": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_09.git/'\n"
+   },
+   "drawing_lab_10": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_10.git/'\n"
+   },
+   "drawing_lab_fun": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_fun.git/'\n"
+   },
+   "drawing_lab_fun_02": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_fun_02.git/'\n"
+   },
+   "fabric_ai_project": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/fabric_ai_project.git/'\n"
+   },
+   "fish_market_learning_epoch_etc": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/fish_market_learning_epoch_etc.git/'\n"
+   },
+   "functional_analysis_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/functional_analysis_lab.git/'\n"
+   },
+   "generative-ai-prompt-strategy": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/generative-ai-prompt-strategy.git/'\n"
+   },
+   "graph_theory_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/graph_theory_lab.git/'\n"
+   },
+   "haru_3d_classic_learning_model_01_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/haru_3d_classic_learning_model_01_lab.git/'\n"
+   },
+   "haru_3d_classic_learning_model_02_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/haru_3d_classic_learning_model_02_lab.git/'\n"
+   },
+   "haru_3d_fish_market_tuning_01_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/haru_3d_fish_market_tuning_01_lab.git/'\n"
+   },
+   "haru_3d_neural_net_learns_01_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/haru_3d_neural_net_learns_01_lab.git/'\n"
+   },
+   "haru_3d_optimization_01": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/haru_3d_optimization_01.git/'\n"
+   },
+   "haru_3d_reinforcement_learning_01_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/haru_3d_reinforcement_learning_01_lab.git/'\n"
+   },
+   "haru_3d_unsupervised_learning_01_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/haru_3d_unsupervised_learning_01_lab.git/'\n"
+   },
+   "hilbert_space_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/hilbert_space_lab.git/'\n"
+   },
+   "how_to_make_ai_model_factory_version": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/how_to_make_ai_model_factory_version.git/'\n"
+   },
+   "how_to_start_db": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/how_to_start_db.git/'\n"
+   },
+   "inference_engineering_study": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/inference_engineering_study.git/'\n"
+   },
+   "inference_engineering_study_week_03_article_01": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/inference_engineering_study_week_03_article_01.git/'\n"
+   },
+   "inference_engineering_study_week_03_textbook_ch02_p3_to_end": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/inference_engineering_study_week_03_textbook_ch02_p3_to_end.git/'\n"
+   },
+   "karpathy_method_korean": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/karpathy_method_korean.git/'\n"
+   },
+   "knn_svc_svm_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/knn_svc_svm_lab.git/'\n"
+   },
+   "labor_economics": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/labor_economics.git/'\n"
+   },
+   "lagrange_multiplier_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/lagrange_multiplier_lab.git/'\n"
+   },
+   "lagrangian_hamiltonian_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/lagrangian_hamiltonian_lab.git/'\n"
+   },
+   "likelihood_vs_probability": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/likelihood_vs_probability.git/'\n"
+   },
+   "llm_applied_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/llm_applied_lab.git/'\n"
+   },
+   "llm_memory_trilogy": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/llm_memory_trilogy.git/'\n"
+   },
+   "lock_and_key_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/lock_and_key_lab.git/'\n"
+   },
+   "machine_learning_in_3d": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/machine_learning_in_3d.git/'\n"
+   },
+   "machine_learning_model_atlas": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/machine_learning_model_atlas.git/'\n"
+   },
+   "markov_player": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/markov_player.git/'\n"
+   },
+   "math_basic_for_ai_dictionary": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/math_basic_for_ai_dictionary.git/'\n"
+   },
+   "minkowski_space_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/minkowski_space_lab.git/'\n"
+   },
+   "ml_project_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ml_project_lab.git/'\n"
+   },
+   "money-robo_news_rebuild": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/money-robo_news_rebuild.git/'\n"
+   },
+   "moving_factory_dashboard": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/moving_factory_dashboard.git/'\n"
+   },
+   "my_article_00_Korean_stockmarket_volatility_study": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/my_article_00_Korean_stockmarket_volatility_study.git/'\n"
+   },
+   "my_article_01_bitcoin_price_analytics": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/my_article_01_bitcoin_price_analytics.git/'\n"
+   },
+   "my_article_05_consumer_expenditure_predict": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/my_article_05_consumer_expenditure_predict.git/'\n"
+   },
+   "my_article_08_poll_reweighting_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/my_article_08_poll_reweighting_lab.git/'\n"
+   },
+   "neural_network_atlas": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/neural_network_atlas.git/'\n"
+   },
+   "neural_see_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/neural_see_lab.git/'\n"
+   },
+   "neuralink_animal_brain_ai": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/neuralink_animal_brain_ai.git/'\n"
+   },
+   "neuron_reaction": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/neuron_reaction.git/'\n"
+   },
+   "numpy_basic_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/numpy_basic_lab.git/'\n"
+   },
+   "optimization_test_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/optimization_test_lab.git/'\n"
+   },
+   "pacing_problem_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/pacing_problem_lab.git/'\n"
+   },
+   "polygon_series_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/polygon_series_lab.git/'\n"
+   },
+   "python_library_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/python_library_lab.git/'\n"
+   },
+   "python_machine_learning_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/python_machine_learning_lab.git/'\n"
+   },
+   "riemann_frontiers_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/riemann_frontiers_lab.git/'\n"
+   },
+   "riemann_hypothesis_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/riemann_hypothesis_lab.git/'\n"
+   },
+   "smart_factory_world": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/smart_factory_world.git/'\n"
+   },
+   "smart_product": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/smart_product.git/'\n"
+   },
+   "statistics_note": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/statistics_note.git/'\n"
+   },
+   "statistics_note_ch04_Statistical-Estimation_01_a": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/statistics_note_ch04_Statistical-Estimation_01_a.git/'\n"
+   },
+   "structure_first_drawing_lab_01": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/structure_first_drawing_lab_01.git/'\n"
+   },
+   "structure_first_drawing_lab_02": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/structure_first_drawing_lab_02.git/'\n"
+   },
+   "technomagia_chronicles": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/technomagia_chronicles.git/'\n"
+   },
+   "timeseries-trilogy": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/timeseries-trilogy.git/'\n"
+   },
+   "topology_ai_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/topology_ai_lab.git/'\n"
+   },
+   "valuation_without_revenue": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/valuation_without_revenue.git/'\n"
+   },
+   "what_is_p_value_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/what_is_p_value_lab.git/'\n"
+   },
+   "what_is_tensor": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/what_is_tensor.git/'\n"
+   },
+   "who_am_i": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/who_am_i.git/'\n"
+   }
+  }
  }
 ]
