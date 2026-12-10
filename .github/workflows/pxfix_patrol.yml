@@ -8,6 +8,9 @@ on:
   workflow_run:
     workflows: ["한 번에 올리기 (외국어판·지식 색인)"]
     types: [completed]
+  push:
+    branches: [main]
+    paths: [".github/workflows/pxfix_patrol.yml", "tools/pxfix_patrol.py", "tools/pxfix.py"]
   workflow_dispatch:
     inputs:
       only:
