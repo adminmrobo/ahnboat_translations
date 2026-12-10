@@ -1,0 +1,59 @@
+name: 그림 보정 순찰 (px-fix)
+
+# 모든 콘텐츠 저장소에서 픽셀 깨짐 보정 코드가 빠진 페이지를 찾아 다시 넣는다.
+# 하루 한 번, 그리고 '한 번에 올리기(외국어판·지식 색인)'가 끝날 때마다 돈다.
+on:
+  schedule:
+    - cron: "37 17 * * *"   # 매일 02:37 (서울)
+  workflow_run:
+    workflows: ["한 번에 올리기 (외국어판·지식 색인)"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "몇 곳만 (쉼표로, 비우면 전부)"
+        required: false
+        default: ""
+      dry:
+        description: "찾기만 하고 고치지 않기"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pxfix-patrol
+  cancel-in-progress: false
+
+jobs:
+  patrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 커밋 작성자를 이 저장소의 마지막 커밋 작성자로 맞추기
+        run: |
+          git config --global user.name  "$(git log -1 --format=%an)"
+          git config --global user.email "$(git log -1 --format=%ae)"
+      - name: 찾기·고치기·올리기
+        env:
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+        run: |
+          if [ -z "$PUSH_TOKEN" ]; then echo "Secrets에 PUSH_TOKEN이 없습니다"; exit 1; fi
+          ARGS=""
+          [ -n "${{ inputs.only }}" ] && ARGS="$ARGS --only ${{ inputs.only }}"
+          [ "${{ inputs.dry }}" = "true" ] && ARGS="$ARGS --dry"
+          python3 tools/pxfix_patrol.py $ARGS
+      - name: 순찰 기록 남기기
+        if: always()
+        run: |
+          git add logs/pxfix_state.json logs/pxfix_patrol_log.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "그림 보정 순찰 기록 $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
