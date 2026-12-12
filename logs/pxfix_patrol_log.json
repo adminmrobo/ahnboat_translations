@@ -1794,5 +1794,28 @@
   "need_pages": 0,
   "result": {},
   "repos": {}
+ },
+ {
+  "at": "2026-12-12 17:57",
+  "dry": false,
+  "need_repos": 3,
+  "need_pages": 25,
+  "result": {
+   "실패": 3
+  },
+  "repos": {
+   "ax_for_product_lab": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ax_for_product_lab.git/'\n"
+   },
+   "drawing_lab_13": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_13.git/'\n"
+   },
+   "drawing_lab_14": {
+    "state": "실패",
+    "error": "push: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/drawing_lab_14.git/'\n"
+   }
+  }
  }
 ]
