@@ -44,6 +44,10 @@ jobs:
         run: |
           git config --global user.name  "$(git log -1 --format=%an)"
           git config --global user.email "$(git log -1 --format=%ae)"
+      - name: 토큰 확인 (만료·권한)
+        env:
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+        run: bash tools/check_token.sh
       - name: 찾기·고치기·올리기
         env:
           PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}

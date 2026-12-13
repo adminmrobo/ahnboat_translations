@@ -24,6 +24,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: 토큰 확인 (만료·권한)
+        env:
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+        run: bash tools/check_token.sh
       - name: 저장소마다 조립·커밋·푸시
         env:
           PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}

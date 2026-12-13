@@ -228,7 +228,7 @@ def main():
     ap.add_argument('--token-env')
     ap.add_argument('--work', default=os.path.join(ROOT, 'work'))
     a = ap.parse_args()
-    token = os.environ.get(a.token_env) if a.token_env else None
+    token = (os.environ.get(a.token_env) or '').strip() or None if a.token_env else None
     os.makedirs(a.work, exist_ok=True)
     names = sorted(set(os.listdir(os.path.join(ROOT, 'repos'))) | (set(os.listdir(os.path.join(ROOT, 'partial'))) if os.path.isdir(os.path.join(ROOT, 'partial')) else set()))
     if a.only:
@@ -236,6 +236,7 @@ def main():
         names = [n for n in names if n in want]
     logp = os.path.join(a.work, 'apply_log.json')
     log = json.load(open(logp, encoding='utf-8')) if os.path.exists(logp) else {}
+    run_fail = 0
     for i, n in enumerate(names, 1):
         try:
             res = apply_one(n, a.work, token, a.dry)
@@ -244,11 +245,17 @@ def main():
         res['at'] = datetime.datetime.now().isoformat(timespec='seconds')
         log[n] = res
         json.dump(log, open(logp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        print('[%d/%d] %s — %s' % (i, len(names), n, res['state']), flush=True)
+        if res['state'] == '실패':
+            run_fail += 1
+        print('[%d/%d] %s — %s%s' % (i, len(names), n, res['state'],
+              (' ' + str(res.get('error', ''))[-200:].replace('\n', ' ')) if res['state'] == '실패' else ''), flush=True)
     c = {}
     for v in log.values():
         c[v['state']] = c.get(v['state'], 0) + 1
     print('끝:', c, '— 기록', logp)
+    if run_fail:
+        print('이번 실행에서 %d곳 실패' % run_fail)
+        sys.exit(1)
 
 
 if __name__ == '__main__':

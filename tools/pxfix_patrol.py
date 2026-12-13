@@ -174,7 +174,7 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
-    token = os.environ.get("PUSH_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    token = (os.environ.get("PUSH_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
     repos = json.loads(http(REPOS_URL, raw=True) or "[]")
     repos = [r for r in repos if r["repo"] not in SELF]
     if a.only:
