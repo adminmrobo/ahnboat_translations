@@ -44,13 +44,14 @@ jobs:
         run: |
           git config --global user.name  "$(git log -1 --format=%an)"
           git config --global user.email "$(git log -1 --format=%ae)"
-      - name: 토큰 확인 (만료·권한)
+      - name: 토큰 고르기 (PUSH_TOKEN → 관리실 토큰)
         env:
           PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
-        run: bash tools/check_token.sh
+          HUB_KEY: ${{ secrets.ADMIN_PASSWORD || secrets.HUB_KEY }}
+        run: pip install -q cryptography && python3 tools/pick_token.py
       - name: 찾기·고치기·올리기
         env:
-          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+          PUSH_TOKEN: ${{ env.GOOD_TOKEN }}
         run: |
           if [ -z "$PUSH_TOKEN" ]; then echo "Secrets에 PUSH_TOKEN이 없습니다"; exit 1; fi
           ARGS=""
