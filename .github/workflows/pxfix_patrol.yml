@@ -1,16 +1,10 @@
 name: 그림 보정 순찰 (px-fix)
 
 # 모든 콘텐츠 저장소에서 픽셀 깨짐 보정 코드가 빠진 페이지를 찾아 다시 넣는다.
-# 하루 한 번, 그리고 '한 번에 올리기(외국어판·지식 색인)'가 끝날 때마다 돈다.
+# (정기 순찰 위치 이동 — 아래 참고)
+# 정기 순찰은 ahnboat_lab_cover_status의 같은 이름 워크플로가 맡는다
+# (관리실 토큰을 여는 관리자 비밀번호가 그 저장소에 있음). 여기는 손으로 돌릴 때만.
 on:
-  schedule:
-    - cron: "37 17 * * *"   # 매일 02:37 (서울)
-  workflow_run:
-    workflows: ["한 번에 올리기 (외국어판·지식 색인)"]
-    types: [completed]
-  push:
-    branches: [main]
-    paths: [".github/workflows/pxfix_patrol.yml", "tools/pxfix_patrol.py", "tools/pxfix.py"]
   workflow_dispatch:
     inputs:
       only:
