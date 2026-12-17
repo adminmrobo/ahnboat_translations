@@ -1,0 +1,689 @@
+{
+ "version": "1.0",
+ "page": "w06_convolution",
+ "nodes": [
+  {
+   "id": "lab:concept/filter",
+   "type": "Concept",
+   "label": {
+    "ko": "필터(커널)",
+    "en": "Filter (kernel)"
+   },
+   "page": "w06_convolution",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "3×3 같은 작은 숫자 판. 그림 위를 밀며 곱해 더한다."
+   }
+  },
+  {
+   "id": "lab:method/cnn-junior",
+   "type": "Method",
+   "label": {
+    "ko": "CNN (후배, 6-4)",
+    "en": "CNN (junior, 6-4)"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s6",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "ml",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "작은 필터가 이웃 칸을 함께 보는 합성곱 신경망. 같은 시험지에서 봉인 97.6%를 기록한 6-4의 후배다."
+   }
+  },
+  {
+   "id": "lab:concept/mlp",
+   "type": "Method",
+   "label": {
+    "ko": "MLP",
+    "en": "Multi-layer perceptron"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s6",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "rl",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "분류 모델과 성적표"
+   }
+  },
+  {
+   "id": "lab:concept/padding",
+   "type": "Concept",
+   "label": {
+    "ko": "패딩(덧대기)",
+    "en": "Padding"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "입력 둘레에 0을 덧대는 것."
+   }
+  },
+  {
+   "id": "lab:concept/pooling",
+   "type": "Concept",
+   "label": {
+    "ko": "풀링",
+    "en": "Pooling"
+   },
+   "page": "w06_convolution",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "작은 구역의 대표값(최댓값·평균)만 남겨 크기를 줄인다."
+   }
+  },
+  {
+   "id": "lab:concept/channel",
+   "type": "Concept",
+   "label": {
+    "ko": "채널",
+    "en": "Channel"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "포개 놓은 판의 장 수. 돋보기 개수만큼 무늬 지도가 생긴다."
+   }
+  },
+  {
+   "id": "lab:concept/feature-map",
+   "type": "Concept",
+   "label": {
+    "ko": "특징 지도",
+    "en": "Feature map"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "dl",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "필터 하나가 그림 전체를 훑은 결과. 필터 4개면 지도 4장."
+   }
+  },
+  {
+   "id": "lab:method/max-pooling",
+   "type": "Method",
+   "label": {
+    "ko": "최대 풀링",
+    "en": "Max pooling"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "구역마다 가장 큰 값 하나만 남기는 요약."
+   }
+  },
+  {
+   "id": "lab:method/relu",
+   "type": "Method",
+   "label": {
+    "ko": "ReLU",
+    "en": "Rectified linear unit"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "llm",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "0보다 작은 값을 0으로 바꾸는 규칙. f(x) = max(0, x)."
+   }
+  },
+  {
+   "id": "lab:concept/data-augmentation",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터 증강",
+    "en": "Data augmentation"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s7",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "원본을 조금씩 바꿔 시료를 늘리는 것. 늘린 시료는 원본과 닮았다."
+   }
+  },
+  {
+   "id": "lab:concept/edge-map",
+   "type": "Concept",
+   "label": {
+    "ko": "경계 지도 (특징 지도)",
+    "en": "Edge map (feature map)"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "필터 점수를 자리마다 적은 14×14 표"
+   }
+  },
+  {
+   "id": "lab:metric/accuracy",
+   "type": "Metric",
+   "label": {
+    "ko": "정확도",
+    "en": "Accuracy"
+   },
+   "page": "w06_convolution",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "맞힌 비율. 불균형 데이터에서 속기 쉽다."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:method/s09-01",
+   "type": "Method",
+   "label": {
+    "ko": "SUM",
+    "en": "SUM"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "crime",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "범위의 숫자를 더하거나 평균을 구해요."
+   }
+  },
+  {
+   "id": "lab:method/average-pooling",
+   "type": "Method",
+   "label": {
+    "ko": "평균 풀링",
+    "en": "Average pooling"
+   },
+   "page": "w06_convolution",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "구역마다 평균을 남기는 요약."
+   }
+  },
+  {
+   "id": "lab:concept/conv-output-size",
+   "type": "Concept",
+   "label": {
+    "ko": "출력 크기 공식",
+    "en": "Convolution output size"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "⌊(H + 2P − K) ÷ S⌋ + 1. 돋보기가 설 수 있는 자리 수."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "w06_convolution",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "art",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:topic/convolution",
+   "type": "Topic",
+   "label": {
+    "ko": "합성곱·가중치 공유",
+    "en": "Convolution and weight sharing"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/mlp",
+   "type": "Topic",
+   "label": {
+    "ko": "다층 퍼셉트론",
+    "en": "Multilayer perceptron"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/pooling",
+   "type": "Topic",
+   "label": {
+    "ko": "풀링",
+    "en": "Pooling"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/activation-function",
+   "type": "Topic",
+   "label": {
+    "ko": "활성화 함수",
+    "en": "Activation function"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/data-augmentation",
+   "type": "Topic",
+   "label": {
+    "ko": "데이터 증강",
+    "en": "Data augmentation"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/spreadsheets-automation",
+   "type": "Topic",
+   "label": {
+    "ko": "스프레드시트 자동화",
+    "en": "Spreadsheet automation"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "w06_convolution",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/cnn-junior",
+   "p": "lab:broader",
+   "o": "lab:topic/convolution",
+   "anchor": "#s6",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mlp",
+   "p": "lab:broader",
+   "o": "lab:topic/mlp",
+   "anchor": "#s6",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/pooling",
+   "p": "lab:broader",
+   "o": "lab:topic/pooling",
+   "anchor": "#hero",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/feature-map",
+   "p": "lab:broader",
+   "o": "lab:topic/convolution",
+   "anchor": "#s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/max-pooling",
+   "p": "lab:broader",
+   "o": "lab:topic/pooling",
+   "anchor": "#s5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/relu",
+   "p": "lab:broader",
+   "o": "lab:topic/activation-function",
+   "anchor": "#s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/data-augmentation",
+   "p": "lab:broader",
+   "o": "lab:topic/data-augmentation",
+   "anchor": "#s7",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/edge-map",
+   "p": "lab:broader",
+   "o": "lab:topic/convolution",
+   "anchor": "#s5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:metric/accuracy",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#hero",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/s09-01",
+   "p": "lab:broader",
+   "o": "lab:topic/spreadsheets-automation",
+   "anchor": "#s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#s5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/relu",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/max-pooling",
+   "anchor": "#s1",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/max-pooling",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/channel",
+   "anchor": "#s5",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/average-pooling",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/max-pooling",
+   "anchor": "#hero",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/conv-output-size",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/padding",
+   "anchor": "#s3",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/filter",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/feature-map",
+   "anchor": "#hero",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

@@ -86,7 +86,7 @@
    "domain": [
     "biz",
     "llm",
-    "genai"
+    "data"
    ],
    "match": [],
    "auto": "autokg-2026-11-24",
@@ -259,8 +259,8 @@
    "id": "lab:method/self-consistency",
    "type": "Method",
    "label": {
-    "ko": "자기일관성",
-    "en": "self-consistency"
+    "ko": "자기 일관성(다수결)",
+    "en": "Self-consistency"
    },
    "page": "common__index",
    "anchor": "#srcmap",
@@ -274,10 +274,7 @@
     "llm"
    ],
    "match": [],
-   "auto": "autokg-2026-11-24",
-   "definition": {
-    "ko": "여러 답을 만들어 가장 일관된 결론을 고르는 방법. 교재는 세 접근의 가격 통합으로 응용한다."
-   }
+   "auto": "autokg-2026-11-24"
   },
   {
    "id": "lab:concept/classification",

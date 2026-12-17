@@ -1,0 +1,33 @@
+{
+ "title": "실전 연습장 · 조절판 앞에서 — 작화선생의 다음 의뢰 | 생성형 AI 시리즈 03",
+ "number": "01",
+ "series": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
+ "date": "2026-12-18",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/time-budget",
+  "lab:concept/candidate",
+  "lab:concept/reference-image",
+  "lab:concept/denoising-steps",
+  "lab:concept/vram-limit"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ai_series_03/practice/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개."
+}

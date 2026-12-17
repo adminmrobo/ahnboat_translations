@@ -35,7 +35,8 @@
   "chapters/ch33_curriculum.html",
   "chapters/ch34_demo_day.html",
   "index.html",
-  "practice/index.html"
+  "practice/index.html",
+  "slides/doc_automation.html"
  ],
  "distDir": "dist",
  "layout": "suffix",

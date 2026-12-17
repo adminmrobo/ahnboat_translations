@@ -1,0 +1,707 @@
+{
+ "version": "1.0",
+ "page": "w15_final_boss",
+ "nodes": [
+  {
+   "id": "lab:term/baseline",
+   "type": "Term",
+   "label": {
+    "ko": "기준선",
+    "en": "Baseline"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#grade",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "실험 결과가 나아졌는지 판단할 때 비교하는 기준 점수이다."
+   }
+  },
+  {
+   "id": "lab:concept/validation",
+   "type": "Concept",
+   "label": {
+    "ko": "검증",
+    "en": "validation"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#grade",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "하이퍼파라미터를 고르기 위한 채점. 시험과 구분한다."
+   }
+  },
+  {
+   "id": "lab:metric/rmse",
+   "type": "Metric",
+   "label": {
+    "ko": "RMSE",
+    "en": "Root mean squared error"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "평균 제곱근 오차. 목표와 같은 단위."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#task-a",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "art",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:concept/gradient",
+   "type": "Concept",
+   "label": {
+    "ko": "기울기",
+    "en": "gradient"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "dl",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다."
+   }
+  },
+  {
+   "id": "lab:method/standardization",
+   "type": "Method",
+   "label": {
+    "ko": "표준화",
+    "en": "standardization"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#task-a",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "art",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "길이와 무게처럼 크기가 다른 값을 같은 기준으로 맞춰 거리 기반 분류에 쓰는 처리이다."
+   }
+  },
+  {
+   "id": "lab:method/lstm",
+   "type": "Term",
+   "label": {
+    "ko": "LSTM",
+    "en": "long short-term memory"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN."
+   }
+  },
+  {
+   "id": "lab:concept/rag",
+   "type": "Concept",
+   "label": {
+    "ko": "RAG",
+    "en": "Retrieval-augmented generation"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "ml",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "찾아온 자료를 붙여 LLM이 답하게 하는 방식."
+   }
+  },
+  {
+   "id": "lab:concept/bottleneck",
+   "type": "Concept",
+   "label": {
+    "ko": "병목",
+    "en": "bottleneck"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "dl",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "상자 가운데 가장 좁은 층. 접은 지도."
+   }
+  },
+  {
+   "id": "lab:concept/attention",
+   "type": "Concept",
+   "label": {
+    "ko": "어텐션",
+    "en": "attention"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "ai",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "질의와 키의 맞음 정도로 가중치를 정해 값들을 가중 평균하는 계산."
+   }
+  },
+  {
+   "id": "lab:method/rnn",
+   "type": "Term",
+   "label": {
+    "ko": "RNN",
+    "en": "recurrent neural network"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#hero",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리."
+   }
+  },
+  {
+   "id": "lab:concept/vector",
+   "type": "Concept",
+   "label": {
+    "ko": "벡터",
+    "en": "Vector"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "숫자 한 줄. 데이터 한 행, 가중치, 임베딩"
+   }
+  },
+  {
+   "id": "lab:method/self-attention",
+   "type": "Concept",
+   "label": {
+    "ko": "셀프 어텐션",
+    "en": "self-attention"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "llm",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "같은 문장 안의 모든 단어가 서로를 Q·K·V로 보는 어텐션."
+   }
+  },
+  {
+   "id": "lab:term/gate",
+   "type": "Term",
+   "label": {
+    "ko": "게이트",
+    "en": "gate"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#exam-quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "정보를 얼마나 통과시킬지 0~1 사이로 정하는 문. LSTM·GRU가 기억을 고를 때 쓴다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/data-splitting",
+   "type": "Topic",
+   "label": {
+    "ko": "훈련·검증·시험 분리",
+    "en": "Train/validation/test split"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/llm-benchmarks",
+   "type": "Topic",
+   "label": {
+    "ko": "벤치마크",
+    "en": "Benchmarks"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "llm"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/feature-engineering",
+   "type": "Topic",
+   "label": {
+    "ko": "특징 공학",
+    "en": "Feature engineering"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/lstm-gru",
+   "type": "Topic",
+   "label": {
+    "ko": "LSTM·GRU",
+    "en": "LSTM and GRU"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rag",
+   "type": "Topic",
+   "label": {
+    "ko": "검색 증강 생성",
+    "en": "Retrieval-augmented generation"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/autoencoder",
+   "type": "Topic",
+   "label": {
+    "ko": "오토인코더",
+    "en": "Autoencoder"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/attention-mechanism",
+   "type": "Topic",
+   "label": {
+    "ko": "어텐션 메커니즘",
+    "en": "Attention mechanism"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rnn",
+   "type": "Topic",
+   "label": {
+    "ko": "순환 신경망",
+    "en": "Recurrent neural network"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/vector-spaces",
+   "type": "Topic",
+   "label": {
+    "ko": "벡터공간",
+    "en": "Vector spaces"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/self-attention",
+   "type": "Topic",
+   "label": {
+    "ko": "셀프 어텐션",
+    "en": "Self-attention"
+   },
+   "page": "w15_final_boss",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/baseline",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#grade",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/validation",
+   "p": "lab:broader",
+   "o": "lab:topic/data-splitting",
+   "anchor": "#grade",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:metric/rmse",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#exam-quiz",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#task-a",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/gradient",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#exam-quiz",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/standardization",
+   "p": "lab:broader",
+   "o": "lab:topic/feature-engineering",
+   "anchor": "#task-a",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/lstm",
+   "p": "lab:broader",
+   "o": "lab:topic/lstm-gru",
+   "anchor": "#exam-quiz",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/rag",
+   "p": "lab:broader",
+   "o": "lab:topic/rag",
+   "anchor": "#exam-quiz",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/bottleneck",
+   "p": "lab:broader",
+   "o": "lab:topic/autoencoder",
+   "anchor": "#exam-quiz",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/attention",
+   "p": "lab:broader",
+   "o": "lab:topic/attention-mechanism",
+   "anchor": "#exam-quiz",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/rnn",
+   "p": "lab:broader",
+   "o": "lab:topic/rnn",
+   "anchor": "#hero",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/vector",
+   "p": "lab:broader",
+   "o": "lab:topic/vector-spaces",
+   "anchor": "#exam-quiz",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/self-attention",
+   "p": "lab:broader",
+   "o": "lab:topic/self-attention",
+   "anchor": "#exam-quiz",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/rnn",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/lstm",
+   "anchor": "#hero",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:term/gate",
+   "p": "lab:partOf",
+   "o": "lab:method/lstm",
+   "anchor": "#exam-quiz",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/self-attention",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/rnn",
+   "anchor": "#exam-quiz",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/lstm",
+   "p": "lab:specialCaseOf",
+   "o": "lab:method/rnn",
+   "anchor": "#exam-quiz",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/rnn",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/attention",
+   "anchor": "#hero",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

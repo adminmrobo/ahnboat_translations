@@ -1,0 +1,521 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:concept/time-budget",
+   "type": "Concept",
+   "label": {
+    "ko": "시간 예산",
+    "en": "time-budget"
+   },
+   "page": "practice/index",
+   "anchor": "#night",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "정해진 시간 안에 그림 수, 단계 수, 후보 수에 따라 전체 작업을 끝낼 수 있는지를 따지는 제약이다."
+   }
+  },
+  {
+   "id": "lab:concept/candidate",
+   "type": "Concept",
+   "label": {
+    "ko": "후보",
+    "en": "candidate"
+   },
+   "page": "practice/index",
+   "anchor": "#night",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "art"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "한 장면마다 여러 장을 만들어 그중에서 고를 수 있게 하는 그림 후보이다."
+   }
+  },
+  {
+   "id": "lab:concept/reference-image",
+   "type": "Concept",
+   "label": {
+    "ko": "참고 그림",
+    "en": "reference-image"
+   },
+   "page": "practice/index",
+   "anchor": "#n_refs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "art"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "인물이 닮게 나오도록 생성 과정에 함께 넣는 그림으로, 장수가 늘면 메모리와 시간 부담도 커진다."
+   }
+  },
+  {
+   "id": "lab:concept/denoising-steps",
+   "type": "Concept",
+   "label": {
+    "ko": "단계 수",
+    "en": "denoising-steps"
+   },
+   "page": "practice/index",
+   "anchor": "#n_steps",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "그림 한 장을 만들 때 반복하는 계산 단계의 수로, 많을수록 시간이 더 걸린다."
+   }
+  },
+  {
+   "id": "lab:concept/vram-limit",
+   "type": "Concept",
+   "label": {
+    "ko": "그래픽 메모리 한계",
+    "en": "vram-limit"
+   },
+   "page": "practice/index",
+   "anchor": "#vram",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "16GB 같은 그래픽 메모리 용량을 넘으면 넘침이 생기므로 설정이 상자에 들어가는지 먼저 확인해야 한다."
+   }
+  },
+  {
+   "id": "lab:concept/image-tokens",
+   "type": "Concept",
+   "label": {
+    "ko": "그림 조각",
+    "en": "image-tokens"
+   },
+   "page": "practice/index",
+   "anchor": "#v_side",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "그림을 잘게 나눈 조각으로, 그림 크기와 참고 그림 수가 늘면 조각 수와 계산량도 함께 늘어난다."
+   }
+  },
+  {
+   "id": "lab:method/upscale",
+   "type": "Method",
+   "label": {
+    "ko": "키우기",
+    "en": "upscale"
+   },
+   "page": "practice/index",
+   "anchor": "#v_up",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "작게 그린 그림을 나중에 2배 등으로 키워 큰 결과물을 얻는 방법이다."
+   }
+  },
+  {
+   "id": "lab:method/reference-downscale",
+   "type": "Method",
+   "label": {
+    "ko": "참고 그림 줄여 넣기",
+    "en": "reference-downscale"
+   },
+   "page": "practice/index",
+   "anchor": "#v_refs",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "참고 그림의 긴 변을 1024px로 줄여 넣어 메모리 사용과 시간을 줄이는 방법이다."
+   }
+  },
+  {
+   "id": "lab:concept/timeout-overflow",
+   "type": "Limitation",
+   "label": {
+    "ko": "시간 초과와 넘침",
+    "en": "timeout-overflow"
+   },
+   "page": "practice/index",
+   "anchor": "#n_mp",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "참고 그림을 원본 크기로 많이 넣으면 메모리가 넘치고 시간이 초과되는 문제가 생긴다."
+   }
+  },
+  {
+   "id": "lab:concept/local-vs-api",
+   "type": "Framework",
+   "label": {
+    "ko": "로컬과 API 나누기",
+    "en": "local-vs-api"
+   },
+   "page": "practice/index",
+   "anchor": "#split",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "장면별 인물 수와 참고 그림 수를 보고 로컬 생성과 유료 API 중 어디서 만들지 나누는 판단이다."
+   }
+  },
+  {
+   "id": "lab:concept/api",
+   "type": "Concept",
+   "label": {
+    "ko": "API",
+    "en": "api"
+   },
+   "page": "practice/index",
+   "anchor": "#s_price",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "유료로 호출하는 외부 생성 서비스로, 여러 명이 나오는 장면에 강하고 한 장당 단가가 든다."
+   }
+  },
+  {
+   "id": "lab:limitation/local-multi-character",
+   "type": "Limitation",
+   "label": {
+    "ko": "로컬의 다인물 한계",
+    "en": "local-multi-character"
+   },
+   "page": "practice/index",
+   "anchor": "#s_rule",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "로컬 생성은 비용이 없고 기록과 재현이 되지만 여러 명이 나오는 장면에서는 불합격 위험이 커진다."
+   }
+  },
+  {
+   "id": "lab:method/replication",
+   "type": "Method",
+   "label": {
+    "ko": "재현",
+    "en": "replication"
+   },
+   "page": "practice/index",
+   "anchor": "#s_tbl",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "로컬은 설정을 기록해 두어 같은 결과를 다시 만들 수 있다는 장점이 있다."
+   }
+  },
+  {
+   "id": "lab:metric/expected-rejects",
+   "type": "Metric",
+   "label": {
+    "ko": "예상 불합격",
+    "en": "expected-rejects"
+   },
+   "page": "practice/index",
+   "anchor": "#s_score",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "장면 구성과 나누기 기준에 따라 검수에서 불합격될 것으로 예상되는 그림 장수이다."
+   }
+  },
+  {
+   "id": "lab:topic/asset-pipeline",
+   "type": "Topic",
+   "label": {
+    "ko": "에셋 파이프라인",
+    "en": "Asset pipelines"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  },
+  {
+   "id": "lab:topic/human-in-the-loop-creation",
+   "type": "Topic",
+   "label": {
+    "ko": "사람이 고르는 반복 제작",
+    "en": "Human-in-the-loop creation"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  },
+  {
+   "id": "lab:topic/latent-diffusion",
+   "type": "Topic",
+   "label": {
+    "ko": "잠재 확산",
+    "en": "Latent diffusion"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  },
+  {
+   "id": "lab:topic/style-consistency",
+   "type": "Topic",
+   "label": {
+    "ko": "캐릭터·스타일 일관성",
+    "en": "Character and style consistency"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/time-budget",
+   "p": "lab:broader",
+   "o": "lab:topic/human-in-the-loop-creation",
+   "anchor": "#night",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/candidate",
+   "p": "lab:broader",
+   "o": "lab:topic/human-in-the-loop-creation",
+   "anchor": "#night",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/reference-image",
+   "p": "lab:broader",
+   "o": "lab:topic/style-consistency",
+   "anchor": "#n_refs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/denoising-steps",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#n_steps",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/vram-limit",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#vram",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/image-tokens",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#v_side",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/upscale",
+   "p": "lab:broader",
+   "o": "lab:topic/asset-pipeline",
+   "anchor": "#v_up",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/reference-downscale",
+   "p": "lab:broader",
+   "o": "lab:topic/style-consistency",
+   "anchor": "#v_refs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/timeout-overflow",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#n_mp",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/local-vs-api",
+   "p": "lab:broader",
+   "o": "lab:topic/asset-pipeline",
+   "anchor": "#split",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/api",
+   "p": "lab:broader",
+   "o": "lab:topic/asset-pipeline",
+   "anchor": "#s_price",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/local-multi-character",
+   "p": "lab:broader",
+   "o": "lab:topic/style-consistency",
+   "anchor": "#s_rule",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/replication",
+   "p": "lab:broader",
+   "o": "lab:topic/asset-pipeline",
+   "anchor": "#s_tbl",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/expected-rejects",
+   "p": "lab:broader",
+   "o": "lab:topic/human-in-the-loop-creation",
+   "anchor": "#s_score",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/image-tokens",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/vram-limit",
+   "anchor": "#v_side",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/reference-image",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/timeout-overflow",
+   "anchor": "#n_refs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/upscale",
+   "p": "lab:solves",
+   "o": "lab:concept/timeout-overflow",
+   "anchor": "#v_up",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/reference-downscale",
+   "p": "lab:solves",
+   "o": "lab:concept/timeout-overflow",
+   "anchor": "#v_refs",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/api",
+   "p": "lab:addressedBy",
+   "o": "lab:limitation/local-multi-character",
+   "anchor": "#s_price",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/local-vs-api",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/expected-rejects",
+   "anchor": "#split",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/local-vs-api",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/api",
+   "anchor": "#split",
+   "confidence": "low"
+  }
+ ]
+}

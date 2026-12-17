@@ -1,0 +1,405 @@
+{
+ "version": "1.0",
+ "page": "practice/index",
+ "nodes": [
+  {
+   "id": "lab:method/kalman-filter",
+   "type": "Method",
+   "label": {
+    "ko": "칼만 필터",
+    "en": "Kalman filter"
+   },
+   "page": "practice/index",
+   "anchor": "#pane_kiln",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "잡음 섞인 측정값으로 현재 상태를 추정하는 필터를 가마, 드론, 태풍 현장에 적용해 운영해 본다."
+   }
+  },
+  {
+   "id": "lab:method/model-predictive-control",
+   "type": "Method",
+   "label": {
+    "ko": "모델 예측 제어(MPC)",
+    "en": "Model predictive control"
+   },
+   "page": "practice/index",
+   "anchor": "#pane_drone",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "앞으로의 움직임을 예측해 다음에 어디로 갈지 결정하는 제어 부품으로, 칼만 필터가 알려 준 현재 상태에서 출발한다."
+   }
+  },
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "Practice room"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ml"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "본문에서 만든 두 부품을 가마, 드론, 태풍 세 현장에 옮겨 직접 운영해 보는 연습 공간이다."
+   }
+  },
+  {
+   "id": "lab:concept/fixed-site-constraints",
+   "type": "Concept",
+   "label": {
+    "ko": "현장 조건",
+    "en": "Site constraints"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "초록 손잡이로 표시되는 현장 조건은 운영자가 바꿀 수 없는 값이다."
+   }
+  },
+  {
+   "id": "lab:concept/operator-decision-knobs",
+   "type": "Concept",
+   "label": {
+    "ko": "운영자의 결정 손잡이",
+    "en": "Operator decision knobs"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "파란 손잡이는 운영자가 직접 정하는 결정이며, 성적표와 그래프를 보며 조정한다."
+   }
+  },
+  {
+   "id": "lab:concept/kiln-scenario",
+   "type": "Concept",
+   "label": {
+    "ko": "가마 현장",
+    "en": "Kiln scenario"
+   },
+   "page": "practice/index",
+   "anchor": "#pane_kiln",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "가마를 대상으로 칼만 필터와 MPC를 적용해 보는 첫 번째 연습 현장이다."
+   }
+  },
+  {
+   "id": "lab:concept/drone-scenario",
+   "type": "Concept",
+   "label": {
+    "ko": "드론 현장",
+    "en": "Drone scenario"
+   },
+   "page": "practice/index",
+   "anchor": "#pane_drone",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "드론을 대상으로 칼만 필터와 MPC를 적용해 보는 두 번째 연습 현장이다."
+   }
+  },
+  {
+   "id": "lab:concept/typhoon-scenario",
+   "type": "Concept",
+   "label": {
+    "ko": "태풍 현장",
+    "en": "Typhoon scenario"
+   },
+   "page": "practice/index",
+   "anchor": "#pane_typhoon",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "태풍을 대상으로 칼만 필터와 MPC를 적용해 보는 세 번째 연습 현장이다."
+   }
+  },
+  {
+   "id": "lab:concept/tradeoff",
+   "type": "Concept",
+   "label": {
+    "ko": "맞바꿈(트레이드오프)",
+    "en": "Trade-off"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "숫자는 설명용 모형이지만, 무엇을 맞바꾸는지는 실제 현장과 같다."
+   }
+  },
+  {
+   "id": "lab:metric/scorecard",
+   "type": "Metric",
+   "label": {
+    "ko": "성적표",
+    "en": "Scorecard"
+   },
+   "page": "practice/index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "운영자가 성적표와 두 그래프를 보며 결정을 내리고 미션 통과 여부를 확인한다."
+   }
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  },
+  {
+   "id": "lab:topic/dynamical-systems-stability",
+   "type": "Topic",
+   "label": {
+    "ko": "동역학계와 안정성",
+    "en": "Dynamical systems and stability"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  },
+  {
+   "id": "lab:topic/optimal-control",
+   "type": "Topic",
+   "label": {
+    "ko": "최적제어(폰트랴긴)",
+    "en": "Optimal control (Pontryagin)"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  },
+  {
+   "id": "lab:topic/time-series",
+   "type": "Topic",
+   "label": {
+    "ko": "시계열 예측",
+    "en": "Time-series forecasting"
+   },
+   "page": "practice/index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/kalman-filter",
+   "p": "lab:broader",
+   "o": "lab:topic/time-series",
+   "anchor": "#pane_kiln",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/model-predictive-control",
+   "p": "lab:broader",
+   "o": "lab:topic/optimal-control",
+   "anchor": "#pane_drone",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/dynamical-systems-stability",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/fixed-site-constraints",
+   "p": "lab:broader",
+   "o": "lab:topic/dynamical-systems-stability",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/operator-decision-knobs",
+   "p": "lab:broader",
+   "o": "lab:topic/optimal-control",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/kiln-scenario",
+   "p": "lab:broader",
+   "o": "lab:topic/dynamical-systems-stability",
+   "anchor": "#pane_kiln",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/drone-scenario",
+   "p": "lab:broader",
+   "o": "lab:topic/optimal-control",
+   "anchor": "#pane_drone",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/typhoon-scenario",
+   "p": "lab:broader",
+   "o": "lab:topic/time-series",
+   "anchor": "#pane_typhoon",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/tradeoff",
+   "p": "lab:broader",
+   "o": "lab:topic/optimal-control",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:metric/scorecard",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/kalman-filter",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/model-predictive-control",
+   "anchor": "#pane_kiln",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/kalman-filter",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/kiln-scenario",
+   "anchor": "#pane_kiln",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/kalman-filter",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/drone-scenario",
+   "anchor": "#pane_kiln",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/kalman-filter",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/typhoon-scenario",
+   "anchor": "#pane_kiln",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/model-predictive-control",
+   "p": "lab:appliesIn",
+   "o": "lab:concept/drone-scenario",
+   "anchor": "#pane_drone",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/operator-decision-knobs",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/fixed-site-constraints",
+   "anchor": "#top",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/scorecard",
+   "anchor": "#top",
+   "confidence": "low"
+  }
+ ]
+}

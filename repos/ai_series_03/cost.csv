@@ -1,0 +1,7 @@
+lang,bundle,units,src_chars,tokens,tool_calls,model,runner,date,input_tokens,output_tokens,cache_write_tokens,cache_read_tokens
+en,en_001,74,4835,11072,1,claude-haiku-5-5,api-batch,2026-12-18,5529,3910,0,1633
+zh,zh_001,66,3557,8712,1,claude-haiku-5-5,api-batch,2026-12-18,4230,2854,0,1628
+ja,ja_001,61,2477,7480,1,claude-haiku-5-5,api-batch,2026-12-18,3333,2477,0,1670
+ru,ru_001,78,4991,12286,1,claude-haiku-5-5,api-batch,2026-12-18,5898,4698,0,1690
+uz,uz_001,63,3360,9965,1,claude-haiku-5-5,api-batch,2026-12-18,4027,4176,0,1762
+vi,vi_001,73,7973,16542,1,claude-haiku-5-5,api-batch,2026-12-18,7296,7512,0,1734

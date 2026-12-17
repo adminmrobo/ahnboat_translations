@@ -1,0 +1,33 @@
+{
+ "title": "7주 첫 CNN — LeNet-5 · 하루봇 2 두뇌 편",
+ "number": "11",
+ "series": "하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서",
+ "date": "2026-12-18",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/mlp",
+  "lab:method/relu",
+  "lab:method/cnn-junior",
+  "lab:term/tanh",
+  "lab:concept/pooling"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/deep_learning_class_lab/w07_lenet5.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 7주 첫 CNN — LeNet-5 · 하루봇 2 두뇌 편. 하루봇 2 · 두뇌 편 — 15주 딥러닝 기본서, v1.1."
+}

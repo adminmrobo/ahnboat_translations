@@ -1,0 +1,33 @@
+{
+ "title": "그림 한 장 계기판 — API와 로컬, 그리고 GPU 안 | 생성형 AI 시리즈 03",
+ "number": "01",
+ "series": "그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개",
+ "date": "2026-12-18",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/api-vs-local",
+  "lab:concept/vram",
+  "lab:concept/sm",
+  "lab:concept/seed",
+  "lab:method/text-encoder"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ai_series_03/dashboard.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 그림 한 장은 GPU 안에서 어떻게 만들어질까? — 긴급 미션 여섯 개."
+}

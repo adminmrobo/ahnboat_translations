@@ -1,0 +1,440 @@
+{
+ "version": "1.0",
+ "page": "dashboard",
+ "nodes": [
+  {
+   "id": "lab:concept/api-vs-local",
+   "type": "Concept",
+   "label": {
+    "ko": "API 생성과 로컬 생성",
+    "en": "api-vs-local"
+   },
+   "page": "dashboard",
+   "anchor": "#sec-lanes",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "같은 요청문이라도 API로 만들 때와 로컬로 만들 때는 숫자 계산을 누구의 GPU가 하는지가 다르다."
+   }
+  },
+  {
+   "id": "lab:concept/vram",
+   "type": "Concept",
+   "label": {
+    "ko": "VRAM",
+    "en": "vram"
+   },
+   "page": "dashboard",
+   "anchor": "#vram",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "GPU의 메모리로, 텍스트 인코더·그림 모델·VAE 같은 묶음이 올라가며 이 페이지의 GPU는 16GB가 한계다."
+   }
+  },
+  {
+   "id": "lab:concept/sm",
+   "type": "Concept",
+   "label": {
+    "ko": "SM(계산 단위)",
+    "en": "sm"
+   },
+   "page": "dashboard",
+   "anchor": "#sm",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "SM은 GPU 안에서 동시에 일하는 계산 단위이며, 이 GPU에는 36개가 있다."
+   }
+  },
+  {
+   "id": "lab:concept/seed",
+   "type": "Concept",
+   "label": {
+    "ko": "시드",
+    "en": "seed"
+   },
+   "page": "dashboard",
+   "anchor": "#seed",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "시드를 바꾸면 같은 인물을 그려도 다른 그림이 만들어진다."
+   }
+  },
+  {
+   "id": "lab:method/text-encoder",
+   "type": "Method",
+   "label": {
+    "ko": "텍스트 인코더",
+    "en": "text-encoder"
+   },
+   "page": "dashboard",
+   "anchor": "#vram",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "텍스트 인코더는 요청문을 모델이 쓸 수 있는 형태로 바꾸는 부분으로, 약 8,916MB가 VRAM에 올라와 있다."
+   }
+  },
+  {
+   "id": "lab:method/vae",
+   "type": "Method",
+   "label": {
+    "ko": "VAE",
+    "en": "vae"
+   },
+   "page": "dashboard",
+   "anchor": "#vram",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "VAE는 VRAM에 올라와 있는 묶음 중 약 644MB를 차지하는 구성 요소다."
+   }
+  },
+  {
+   "id": "lab:concept/neural-network",
+   "type": "Concept",
+   "label": {
+    "ko": "신경망",
+    "en": "neural-network"
+   },
+   "page": "dashboard",
+   "anchor": "#sec-cast",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "초파리가 알고리즘 쪽에서 설명하는 대상으로, 그림이 만들어지는 동안 지금 일하는 신경망을 지도로 보여 준다."
+   }
+  },
+  {
+   "id": "lab:concept/mc-noise",
+   "type": "Concept",
+   "label": {
+    "ko": "잡음에서 그림이 떠오름",
+    "en": "mc-noise"
+   },
+   "page": "dashboard",
+   "anchor": "#pv",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "재생을 누르면 잡음에서 그림이 점점 떠오르는 모습을 볼 수 있다."
+   }
+  },
+  {
+   "id": "lab:method/hold",
+   "type": "Method",
+   "label": {
+    "ko": "반복 단계",
+    "en": "hold"
+   },
+   "page": "dashboard",
+   "anchor": "#stages",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "그림 한 장은 25단계 반복으로 만들어지며, 한 단계에 약 1.03초가 걸린다."
+   }
+  },
+  {
+   "id": "lab:term/temperature",
+   "type": "Term",
+   "label": {
+    "ko": "온도",
+    "en": "temperature"
+   },
+   "page": "dashboard",
+   "anchor": "#vTemp",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "그림을 만드는 동안 GPU의 온도를 실측해 전력과 같은 시간대로 함께 재생해서 보여 준다."
+   }
+  },
+  {
+   "id": "lab:concept/memory-bandwidth",
+   "type": "Concept",
+   "label": {
+    "ko": "메모리 대역폭",
+    "en": "memory-bandwidth"
+   },
+   "page": "dashboard",
+   "anchor": "#sec-dash",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "그림 모델 6,920MB를 대역폭 448GB/s로 읽으면 약 0.015초라서, 시간을 쓰는 쪽은 읽기가 아니라 계산이다."
+   }
+  },
+  {
+   "id": "lab:concept/gpu-power-clock",
+   "type": "Concept",
+   "label": {
+    "ko": "전력과 SM 클럭",
+    "en": "gpu-power-clock"
+   },
+   "page": "dashboard",
+   "anchor": "#vPow",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "domain": [
+    "genai"
+   ],
+   "match": [],
+   "auto": "llmkg-2026-12-18",
+   "definition": {
+    "ko": "그림을 만드는 동안 전력(상한 180W)과 SM 클럭이 단계에 따라 변하는 것을 실측으로 볼 수 있다."
+   }
+  },
+  {
+   "id": "lab:topic/latent-diffusion",
+   "type": "Topic",
+   "label": {
+    "ko": "잠재 확산",
+    "en": "Latent diffusion"
+   },
+   "page": "dashboard",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  },
+  {
+   "id": "lab:topic/sampling-generation",
+   "type": "Topic",
+   "label": {
+    "ko": "샘플링과 온도",
+    "en": "Sampling and temperature"
+   },
+   "page": "dashboard",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  },
+  {
+   "id": "lab:topic/text-to-image",
+   "type": "Topic",
+   "label": {
+    "ko": "텍스트→이미지",
+    "en": "Text-to-image"
+   },
+   "page": "dashboard",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "medium",
+   "auto": "llmkg-2026-12-18"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/api-vs-local",
+   "p": "lab:broader",
+   "o": "lab:topic/text-to-image",
+   "anchor": "#sec-lanes",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/vram",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#vram",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/sm",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#sm",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/seed",
+   "p": "lab:broader",
+   "o": "lab:topic/sampling-generation",
+   "anchor": "#seed",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/text-encoder",
+   "p": "lab:broader",
+   "o": "lab:topic/text-to-image",
+   "anchor": "#vram",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/vae",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#vram",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/neural-network",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#sec-cast",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mc-noise",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#pv",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/hold",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#stages",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:term/temperature",
+   "p": "lab:broader",
+   "o": "lab:topic/sampling-generation",
+   "anchor": "#vTemp",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/memory-bandwidth",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#sec-dash",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/gpu-power-clock",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#vPow",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/text-encoder",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/hold",
+   "anchor": "#vram",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/mc-noise",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/hold",
+   "anchor": "#pv",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/vae",
+   "p": "lab:partOf",
+   "o": "lab:concept/vram",
+   "anchor": "#vram",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:method/text-encoder",
+   "p": "lab:partOf",
+   "o": "lab:concept/vram",
+   "anchor": "#vram",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/sm",
+   "p": "lab:appliesIn",
+   "o": "lab:method/hold",
+   "anchor": "#sm",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/seed",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/mc-noise",
+   "anchor": "#seed",
+   "confidence": "low"
+  }
+ ]
+}

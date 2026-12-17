@@ -1,0 +1,33 @@
+{
+ "title": "무한 차원 교실 — 함수해석학과 연산자 · 오리엔테이션",
+ "number": "02",
+ "series": "무한 차원 교실 · 함수해석학과 연산자 13장 + 실전 연습장",
+ "date": "2026-12-18",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/norm",
+  "lab:concept/hilbert-space",
+  "lab:concept/banach-space",
+  "lab:concept/curvature-eigenvalue",
+  "lab:concept/derivative"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/functional_analysis_lab/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 무한 차원 교실 — 함수해석학과 연산자 · 오리엔테이션. 무한 차원 교실 · 함수해석학과 연산자 13장 + 실전 연습장, v1.1."
+}
