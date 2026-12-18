@@ -1,67 +1,64 @@
 {
  "Dropout-neural-network-tutorial": {
   "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/Dropout-neural-network-tutorial.git/'\n",
-  "at": "2026-12-10T22:15:38"
+  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Permission to adminmrobo/Dropout-neural-network-tutorial.git denied to adminmrobo.\nfatal: unable to access 'https://github.com/adminmrobo/Dropout-neural-network-tutorial.git/': The requested URL returned error: 403\n",
+  "at": "2026-12-18T01:19:42"
  },
  "Tokenization-BPE-tutorial": {
   "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/Tokenization-BPE-tutorial.git/'\n",
-  "at": "2026-12-10T22:15:41"
+  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Permission to adminmrobo/Tokenization-BPE-tutorial.git denied to adminmrobo.\nfatal: unable to access 'https://github.com/adminmrobo/Tokenization-BPE-tutorial.git/': The requested URL returned error: 403\n",
+  "at": "2026-12-18T01:19:45"
+ },
+ "ai_series_03": {
+  "state": "실패",
+  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Permission to adminmrobo/ai_series_03.git denied to adminmrobo.\nfatal: unable to access 'https://github.com/adminmrobo/ai_series_03.git/': The requested URL returned error: 403\n",
+  "at": "2026-12-18T01:19:48"
  },
  "ax_for_product_lab": {
   "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ax_for_product_lab.git/'\n",
-  "at": "2026-12-10T22:17:10"
+  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Permission to adminmrobo/ax_for_product_lab.git denied to adminmrobo.\nfatal: unable to access 'https://github.com/adminmrobo/ax_for_product_lab.git/': The requested URL returned error: 403\n",
+  "at": "2026-12-18T01:20:38"
  },
  "ax_for_ulsan_lab": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/ax_for_ulsan_lab.git/'\n",
-  "at": "2026-12-10T22:30:40"
+  "state": "올림",
+  "commit": "745eb11",
+  "missing": {
+   "en": 108,
+   "zh": 64,
+   "ja": 286,
+   "ru": 116,
+   "uz": 117,
+   "vi": 154,
+   "README": 24
+  },
+  "at": "2026-12-18T01:27:09"
  },
  "cashflow-lab": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/cashflow-lab.git/'\n",
-  "at": "2026-12-10T22:30:47"
+  "state": "올림",
+  "commit": "62328ab",
+  "missing": {
+   "en": 27,
+   "zh": 27,
+   "ja": 27,
+   "ru": 49,
+   "uz": 57,
+   "vi": 32,
+   "README": 12
+  },
+  "at": "2026-12-18T01:27:16"
  },
  "catch_phishing": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/catch_phishing.git/'\n",
-  "at": "2026-12-10T22:30:57"
- },
- "google-sheets-lab": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/google-sheets-lab.git/'\n",
-  "at": "2026-12-10T22:31:32"
- },
- "graph_theory_lab": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/graph_theory_lab.git/'\n",
-  "at": "2026-12-10T22:31:41"
- },
- "lagrange_multiplier_lab": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/lagrange_multiplier_lab.git/'\n",
-  "at": "2026-12-10T22:31:45"
- },
- "my_article_08_poll_reweighting_lab": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/my_article_08_poll_reweighting_lab.git/'\n",
-  "at": "2026-12-10T22:31:53"
- },
- "neural_see_lab": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/neural_see_lab.git/'\n",
-  "at": "2026-12-10T22:31:58"
- },
- "structure_first_drawing_lab_01": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/structure_first_drawing_lab_01.git/'\n",
-  "at": "2026-12-10T22:32:07"
- },
- "what_is_p_value_lab": {
-  "state": "실패",
-  "error": "git -c user.name=adminmrobo -c user.email=sangsun.ahn@gmail.com push -q origin HEAD\nremote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/adminmrobo/what_is_p_value_lab.git/'\n",
-  "at": "2026-12-10T22:32:13"
+  "state": "올림",
+  "commit": "a61151e",
+  "missing": {
+   "en": 3,
+   "zh": 32,
+   "ja": 32,
+   "ru": 32,
+   "uz": 3,
+   "vi": 3,
+   "README": 6
+  },
+  "at": "2026-12-18T01:27:27"
  }
 }
