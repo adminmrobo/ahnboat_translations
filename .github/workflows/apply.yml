@@ -43,4 +43,14 @@ jobs:
         run: |
           mkdir -p logs && cp work/apply_log.json logs/apply_log.json 2>/dev/null || true
           git config user.name adminmrobo && git config user.email sangsun.ahn@gmail.com
-          git add logs && git commit -q -m "올리기 기록 $(date -u +%F)" && git push -q || true
+          git add logs && git commit -q -m "올리기 기록 $(date -u +%F)" && (git pull -q --rebase && git push -q) || true
+      - name: 현황판 번역률 바로 갱신 (표지 현황 수집 다시 돌리기)
+        if: always() && inputs.dry != true
+        env:
+          TOKEN: ${{ env.GOOD_TOKEN }}
+        run: |
+          [ -z "$TOKEN" ] && exit 0
+          git clone -q --depth 1 https://x-access-token:$TOKEN@github.com/adminmrobo/ahnboat_lab_cover_status /tmp/cs || exit 0
+          cd /tmp/cs && date -u +'{"applied": "%FT%TZ"}' > data/i18n_ping.json
+          git config user.name adminmrobo && git config user.email sangsun.ahn@gmail.com
+          git add data/i18n_ping.json && git commit -q -m "번역판 올림 → 현황 다시 수집" && (git push -q || (git pull -q --rebase && git push -q)) || true
