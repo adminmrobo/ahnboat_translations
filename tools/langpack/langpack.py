@@ -853,10 +853,21 @@ def lang_section():
         '- 언어판 파일은 %s 꼴이다.' % pat, '',
         '<!-- i18n:langtable -->', '| 언어 | 파일 이름 | 바로 보기 |', '|---|---|---|'] + rows + ['<!-- /i18n:langtable -->', '', ''])
 
+def unwrap_readme(t):
+    """이미 7개 언어로 조립된 README면 가장 안쪽 한국어 절만 꺼낸다 (다시 올릴 때 겹겹이 커지는 것 방지)."""
+    ko = '<a id="ko"></a>'
+    if ko not in t: return t
+    m = re.search(r'\n---\s*\n+<a id="(?:en|zh|ja|uz|ru|vi)"></a>', t)
+    end = m.start() if m else len(t)
+    s = t.rfind(ko, 0, end)
+    if s < 0: return t
+    body = t[s + len(ko):end].strip('\n')
+    return re.sub(r'\n+---\s*$', '', body).strip('\n') + '\n'
+
 def readme_source():
     p = readme_path()
     if not os.path.exists(p): print('README 없음:', rel(p)); return None
-    t = load(p)
+    t = unwrap_readme(load(p))
     if CFG.get('readmeLangSection', True) and not re.search(r'^##\s*언어\s*$', t, re.M):
         m = re.search(CFG.get('readmeLangSectionBefore', r'^## '), t, re.M)
         t = t[:m.start()] + lang_section() + t[m.start():] if m else t.rstrip('\n') + '\n\n' + lang_section()
