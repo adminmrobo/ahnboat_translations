@@ -1,0 +1,39 @@
+name: 번역 일괄 요청 (API)
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "요청 파일"
+        required: true
+        default: "batch_jobs/requests_2612.jsonl.gz"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: batch-translate
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q anthropic
+      - name: 보내고 기다리고 결과 받기
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          [ -n "$ANTHROPIC_API_KEY" ] || { echo "Secrets에 ANTHROPIC_API_KEY가 없습니다"; exit 1; }
+          python tools/run_batch_ci.py "${{ inputs.file }}"
+      - name: 진행 상태·결과 저장
+        if: always()
+        run: |
+          git config user.name adminmrobo && git config user.email sangsun.ahn@gmail.com
+          git add batch_jobs && git commit -q -m "번역 일괄 요청 결과 $(date -u +%F)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
