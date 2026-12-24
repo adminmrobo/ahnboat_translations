@@ -1,0 +1,32 @@
+{
+ "title": "활동지 5장 · 반딧불이 수학 연구실",
+ "number": "18",
+ "series": "반딧불이 수학 연구실 · creature_math_05_firefly",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/mean",
+  "lab:concept/vector-2d",
+  "lab:concept/base-value",
+  "lab:concept/norm"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_05_firefly/worksheet/ch05.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 활동지 5장 · 반딧불이 수학 연구실. 반딧불이 수학 연구실 · creature_math_05_firefly, v1.1."
+}

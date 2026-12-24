@@ -1,0 +1,204 @@
+{
+ "version": "1.0",
+ "page": "floors__f15_final_gd_linear_regression",
+ "nodes": [
+  {
+   "id": "lab:method/gradient-descent",
+   "type": "Method",
+   "label": {
+    "ko": "경사하강법",
+    "en": "Gradient descent"
+   },
+   "page": "floors__f15_final_gd_linear_regression",
+   "anchor": "#task1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "예측 → 오차 → 책임 나누기 → 반대 방향으로 조금 옮기기를 반복한다."
+   }
+  },
+  {
+   "id": "lab:term/google-colab",
+   "type": "Term",
+   "label": {
+    "ko": "Colab",
+    "en": "google colab"
+   },
+   "page": "floors__f15_final_gd_linear_regression",
+   "anchor": "#task1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "art",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구."
+   }
+  },
+  {
+   "id": "lab:dataset/fish-market",
+   "type": "Dataset",
+   "label": {
+    "ko": "Fish Market(도미 35·빙어 14)",
+    "en": "Fish Market (bream 35, smelt 14)"
+   },
+   "page": "floors__f15_final_gd_linear_regression",
+   "anchor": "#common",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "dl",
+    "stats",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "도미와 빙어의 길이(cm)·무게(g) 실측값. 교안 실습 데이터."
+   }
+  },
+  {
+   "id": "lab:concept/machine-learning",
+   "type": "Concept",
+   "label": {
+    "ko": "기계 학습",
+    "en": "machine learning"
+   },
+   "page": "floors__f15_final_gd_linear_regression",
+   "anchor": "#submit",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터에서 규칙을 배워 새 데이터를 다루는 방법."
+   }
+  },
+  {
+   "id": "lab:topic/gradient-descent",
+   "type": "Topic",
+   "label": {
+    "ko": "경사하강법",
+    "en": "Gradient descent"
+   },
+   "page": "floors__f15_final_gd_linear_regression",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "floors__f15_final_gd_linear_regression",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "floors__f15_final_gd_linear_regression",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rule-vs-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "규칙 기반 vs 학습 기반",
+    "en": "Rule-based vs learned systems"
+   },
+   "page": "floors__f15_final_gd_linear_regression",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/gradient-descent",
+   "p": "lab:broader",
+   "o": "lab:topic/gradient-descent",
+   "anchor": "#task1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/google-colab",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#task1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:dataset/fish-market",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#common",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/machine-learning",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#submit",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "title": "소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능",
+ "number": "10",
+ "series": "소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/mc-noise",
+  "lab:concept/rule-based",
+  "lab:method/gan",
+  "lab:concept/vector-2d"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/voice_x_ai/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능. 소리를 듣는 기계, 소리를 만드는 기계 — 음성 × 인공지능, v1.1."
+}

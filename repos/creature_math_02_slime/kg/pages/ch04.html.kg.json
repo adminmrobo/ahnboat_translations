@@ -1,0 +1,204 @@
+{
+ "version": "1.0",
+ "page": "ch04",
+ "nodes": [
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "ch04",
+   "anchor": "#prompt",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI에게 무엇을 만들지 알려 주는 글."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "ch04",
+   "anchor": "#prompt",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:concept/model-as-engine",
+   "type": "Concept",
+   "label": {
+    "ko": "엔진 (모델)",
+    "en": "Model as engine"
+   },
+   "page": "ch04",
+   "anchor": "#meaning",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "art",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "ch04",
+   "anchor": "#why",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "ch04",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "ch04",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "ch04",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "ch04",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#prompt",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#prompt",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/model-as-engine",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#meaning",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#why",
+   "confidence": "medium"
+  }
+ ]
+}

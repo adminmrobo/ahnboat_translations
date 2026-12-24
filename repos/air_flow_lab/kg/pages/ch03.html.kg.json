@@ -1,0 +1,155 @@
+{
+ "version": "1.0",
+ "page": "ch03",
+ "nodes": [
+  {
+   "id": "lab:concept/centroid",
+   "type": "Concept",
+   "label": {
+    "ko": "중심",
+    "en": "centroid"
+   },
+   "page": "ch03",
+   "anchor": "#cp",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "biz",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "묶음에 든 데이터들의 평균 위치."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "ch03",
+   "anchor": "#q1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:concept/norm",
+   "type": "Concept",
+   "label": {
+    "ko": "길이(노름)",
+    "en": "Norm"
+   },
+   "page": "ch03",
+   "anchor": "#tun3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "biz",
+    "math",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "‖w‖ = √(w₁² + w₂²)"
+   }
+  },
+  {
+   "id": "lab:topic/clustering",
+   "type": "Topic",
+   "label": {
+    "ko": "군집화",
+    "en": "Clustering"
+   },
+   "page": "ch03",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "ch03",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/normed-spaces",
+   "type": "Topic",
+   "label": {
+    "ko": "노름공간과 거리",
+    "en": "Normed spaces and metrics"
+   },
+   "page": "ch03",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/centroid",
+   "p": "lab:broader",
+   "o": "lab:topic/clustering",
+   "anchor": "#cp",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#q1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/norm",
+   "p": "lab:broader",
+   "o": "lab:topic/normed-spaces",
+   "anchor": "#tun3",
+   "confidence": "medium"
+  }
+ ]
+}

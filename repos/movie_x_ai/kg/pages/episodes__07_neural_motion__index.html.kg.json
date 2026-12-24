@@ -1,0 +1,698 @@
+{
+ "version": "1.0",
+ "page": "episodes__07_neural_motion__index",
+ "nodes": [
+  {
+   "id": "lab:method/gan",
+   "type": "Method",
+   "label": {
+    "ko": "GAN",
+    "en": "Generative adversarial network"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "genai",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "생성자와 판별자가 겨루며 학습하는 구조"
+   }
+  },
+  {
+   "id": "lab:concept/vector-2d",
+   "type": "Concept",
+   "label": {
+    "ko": "화살표(벡터)",
+    "en": "Vector"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "art",
+    "geom"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "자리가 아닌 이동. 같은 자리끼리 더한다."
+   }
+  },
+  {
+   "id": "lab:concept/loss",
+   "type": "Concept",
+   "label": {
+    "ko": "손실",
+    "en": "loss"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "genai",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그린 그림과 정답이 얼마나 다른지 나타내는 숫자. 이 페이지에서는 픽셀 차이의 제곱 평균."
+   }
+  },
+  {
+   "id": "lab:concept/diffusion",
+   "type": "Concept",
+   "label": {
+    "ko": "확산 모델",
+    "en": "Diffusion model"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "dl",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "섞인 그림 = √ᾱ 원본 + √(1−ᾱ) 잡음, 큰 구조부터"
+   }
+  },
+  {
+   "id": "lab:concept/latent-space",
+   "type": "Concept",
+   "label": {
+    "ko": "잠재공간",
+    "en": "Latent space"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "genai",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그림 하나 = 지도 위 점 하나"
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#p1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "stats",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:concept/candidate",
+   "type": "Term",
+   "label": {
+    "ko": "후보",
+    "en": "Candidate"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "genai",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "이번 걸음에 셀 상태에 적을 새 내용. tanh로 −1~1 사이 값이다."
+   }
+  },
+  {
+   "id": "lab:concept/turnaround",
+   "type": "Method",
+   "label": {
+    "ko": "돌려 보기(턴어라운드)",
+    "en": "Character turnaround"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#code",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "art",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "앞·옆·뒤의 폭과 두께를 한 모형에서 맞춘다"
+   }
+  },
+  {
+   "id": "lab:concept/video-generation",
+   "type": "Concept",
+   "label": {
+    "ko": "영상 생성",
+    "en": "Video generation"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#why",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "llm",
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/noise-temperature",
+   "type": "Concept",
+   "label": {
+    "ko": "흔들기(온도)",
+    "en": "Noise / temperature"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "dl",
+    "rl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가끔 일부러 아무 숫자로 바꿔 작은 웅덩이를 빠져나오는 것."
+   }
+  },
+  {
+   "id": "lab:concept/hidden-state",
+   "type": "Concept",
+   "label": {
+    "ko": "상태",
+    "en": "Hidden state"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#chars",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다."
+   }
+  },
+  {
+   "id": "lab:concept/multi-head",
+   "type": "Concept",
+   "label": {
+    "ko": "머리 (멀티헤드)",
+    "en": "Multi-head attention"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "셀프 어텐션을 서로 다른 Q·K·V로 여러 번 하는 갈래. 이 편은 머리 4개를 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/vector",
+   "type": "Concept",
+   "label": {
+    "ko": "벡터",
+    "en": "Vector"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "genai",
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "숫자 한 줄. 데이터 한 행, 가중치, 임베딩"
+   }
+  },
+  {
+   "id": "lab:concept/mc-noise",
+   "type": "Concept",
+   "label": {
+    "ko": "잡음",
+    "en": "Monte Carlo noise"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "genai",
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "광선이 적어 이웃 픽셀끼리 운이 달라 지글거리는 것. 광선 N배면 1/√N."
+   }
+  },
+  {
+   "id": "lab:topic/deepfake-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "딥페이크 범죄",
+    "en": "Deepfake crime"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/vectors-geometry",
+   "type": "Topic",
+   "label": {
+    "ko": "벡터와 내적의 기하",
+    "en": "Vectors and the geometry of inner products"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/diffusion",
+   "type": "Topic",
+   "label": {
+    "ko": "확산 모델",
+    "en": "Diffusion models"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/embedding-space",
+   "type": "Topic",
+   "label": {
+    "ko": "임베딩 공간",
+    "en": "Embedding space"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/human-in-the-loop-creation",
+   "type": "Topic",
+   "label": {
+    "ko": "사람이 고르는 반복 제작",
+    "en": "Human-in-the-loop creation"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/character-sheet",
+   "type": "Topic",
+   "label": {
+    "ko": "캐릭터 시트와 일관성",
+    "en": "Character sheets and consistency"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "art"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/video-generation",
+   "type": "Topic",
+   "label": {
+    "ko": "영상 생성",
+    "en": "Video generation"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/exploration",
+   "type": "Topic",
+   "label": {
+    "ko": "탐험과 활용",
+    "en": "Exploration–exploitation"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rnn",
+   "type": "Topic",
+   "label": {
+    "ko": "순환 신경망",
+    "en": "Recurrent neural network"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/multi-head-attention",
+   "type": "Topic",
+   "label": {
+    "ko": "멀티헤드 어텐션",
+    "en": "Multi-head attention"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/vector-spaces",
+   "type": "Topic",
+   "label": {
+    "ko": "벡터공간",
+    "en": "Vector spaces"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/latent-diffusion",
+   "type": "Topic",
+   "label": {
+    "ko": "잠재 확산",
+    "en": "Latent diffusion"
+   },
+   "page": "episodes__07_neural_motion__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/gan",
+   "p": "lab:broader",
+   "o": "lab:topic/deepfake-crime",
+   "anchor": "#s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/vector-2d",
+   "p": "lab:broader",
+   "o": "lab:topic/vectors-geometry",
+   "anchor": "#s3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/loss",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/diffusion",
+   "p": "lab:broader",
+   "o": "lab:topic/diffusion",
+   "anchor": "#s4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/latent-space",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#s3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#p1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/candidate",
+   "p": "lab:broader",
+   "o": "lab:topic/human-in-the-loop-creation",
+   "anchor": "#s4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/turnaround",
+   "p": "lab:broader",
+   "o": "lab:topic/character-sheet",
+   "anchor": "#code",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/video-generation",
+   "p": "lab:broader",
+   "o": "lab:topic/video-generation",
+   "anchor": "#why",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/noise-temperature",
+   "p": "lab:broader",
+   "o": "lab:topic/exploration",
+   "anchor": "#s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/hidden-state",
+   "p": "lab:broader",
+   "o": "lab:topic/rnn",
+   "anchor": "#chars",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/multi-head",
+   "p": "lab:broader",
+   "o": "lab:topic/multi-head-attention",
+   "anchor": "#s3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/vector",
+   "p": "lab:broader",
+   "o": "lab:topic/vector-spaces",
+   "anchor": "#s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mc-noise",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#s4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/latent-space",
+   "p": "lab:motivates",
+   "o": "lab:concept/diffusion",
+   "anchor": "#s3",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

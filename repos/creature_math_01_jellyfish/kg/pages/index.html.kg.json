@@ -1,0 +1,400 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/m11-integral",
+   "type": "Concept",
+   "label": {
+    "ko": "적분",
+    "en": "Integrals"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "미분의 반대 과정. 곡선 아래 넓이를 구한다. ∫xⁿ dx = xⁿ⁺¹/(n+1) + C (n ≠ −1)."
+   }
+  },
+  {
+   "id": "lab:concept/spherical",
+   "type": "Concept",
+   "label": {
+    "ko": "구면좌표(지구본 자)",
+    "en": "Spherical coordinates"
+   },
+   "page": "index",
+   "anchor": "#study",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "(r, θ, φ). 위도·경도의 뿌리."
+   }
+  },
+  {
+   "id": "lab:concept/derivative",
+   "type": "Concept",
+   "label": {
+    "ko": "미분",
+    "en": "Derivative"
+   },
+   "page": "index",
+   "anchor": "#study",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "dl",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "곡선 위 한 점에서의 기울기를 극한으로 다루는 개념이다."
+   }
+  },
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "Practice room"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "드론 속도계 공장, 복리 은행, AI 채점실이라는 세 사업장에서 극한을 직접 시뮬레이션해 보는 마지막 장이다."
+   }
+  },
+  {
+   "id": "lab:concept/limit",
+   "type": "Concept",
+   "label": {
+    "ko": "극한",
+    "en": "Limit"
+   },
+   "page": "index",
+   "anchor": "#study",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "fin",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "x를 어떤 값에 넣지 않고 다가가기만 해도 식의 값이 어디로 가는지 알 수 있는 개념이다."
+   }
+  },
+  {
+   "id": "lab:concept/vector-2d",
+   "type": "Concept",
+   "label": {
+    "ko": "화살표(벡터)",
+    "en": "Vector"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "자리가 아닌 이동. 같은 자리끼리 더한다."
+   }
+  },
+  {
+   "id": "lab:concept/norm",
+   "type": "Concept",
+   "label": {
+    "ko": "길이(노름)",
+    "en": "Norm"
+   },
+   "page": "index",
+   "anchor": "#blueprint",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "biz",
+    "math",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "‖w‖ = √(w₁² + w₂²)"
+   }
+  },
+  {
+   "id": "lab:concept/distributions",
+   "type": "Concept",
+   "label": {
+    "ko": "확률분포(정규·포아송·지수·균등·이항)",
+    "en": "Probability distributions"
+   },
+   "page": "index",
+   "anchor": "#study",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "dl",
+    "math",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "데이터 모양의 이름표. 확률 = 넓이"
+   }
+  },
+  {
+   "id": "lab:concept/curl",
+   "type": "Concept",
+   "label": {
+    "ko": "회전",
+    "en": "Curl"
+   },
+   "page": "index",
+   "anchor": "#blueprint",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "fin",
+    "math",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "∇×F. 작은 바람개비가 가장 빨리 도는 축과 세기(빠르기의 두 배)."
+   }
+  },
+  {
+   "id": "lab:topic/riemann-integral",
+   "type": "Topic",
+   "label": {
+    "ko": "적분",
+    "en": "Integration"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/coordinates",
+   "type": "Topic",
+   "label": {
+    "ko": "좌표계",
+    "en": "Coordinate systems"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/vectors-geometry",
+   "type": "Topic",
+   "label": {
+    "ko": "벡터와 내적의 기하",
+    "en": "Vectors and the geometry of inner products"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/normed-spaces",
+   "type": "Topic",
+   "label": {
+    "ko": "노름공간과 거리",
+    "en": "Normed spaces and metrics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/distribution-family-map",
+   "type": "Topic",
+   "label": {
+    "ko": "분포 사이의 관계",
+    "en": "Relationships among distributions"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/m11-integral",
+   "p": "lab:broader",
+   "o": "lab:topic/riemann-integral",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/spherical",
+   "p": "lab:broader",
+   "o": "lab:topic/coordinates",
+   "anchor": "#study",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/derivative",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#study",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/limit",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#study",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/vector-2d",
+   "p": "lab:broader",
+   "o": "lab:topic/vectors-geometry",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/norm",
+   "p": "lab:broader",
+   "o": "lab:topic/normed-spaces",
+   "anchor": "#blueprint",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/distributions",
+   "p": "lab:broader",
+   "o": "lab:topic/distribution-family-map",
+   "anchor": "#study",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/curl",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#blueprint",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/limit",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/derivative",
+   "anchor": "#study",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

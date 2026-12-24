@@ -1,0 +1,32 @@
+{
+ "title": "일할 사람이 줄어든다",
+ "number": "02",
+ "series": "일할 사람이 줄어든다",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/production-function",
+  "lab:concept/practice-room",
+  "lab:concept/hidden-state",
+  "lab:concept/demand"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/aging_ai_labor_research/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 일할 사람이 줄어든다. 일할 사람이 줄어든다, v1.1."
+}

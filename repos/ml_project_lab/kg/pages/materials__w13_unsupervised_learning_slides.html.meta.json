@@ -1,0 +1,33 @@
+{
+ "title": "이름표를 덮어도 물고기는 무리를 짓는다 — 지도학습·비지도학습·퍼셉트론",
+ "number": "06",
+ "series": "기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:term/label",
+  "lab:concept/supervised-learning",
+  "lab:concept/unsupervised-learning",
+  "lab:term/baseline",
+  "lab:method/perceptron"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ml_project_lab/materials/w13_unsupervised_learning_slides.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 이름표를 덮어도 물고기는 무리를 짓는다 — 지도학습·비지도학습·퍼셉트론. 기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설, v1.1."
+}

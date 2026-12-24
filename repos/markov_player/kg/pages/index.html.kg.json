@@ -1,0 +1,347 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:method/kalman-filter",
+   "type": "Method",
+   "label": {
+    "ko": "칼만 필터",
+    "en": "Kalman filter"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ml",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "잡음 섞인 측정값으로 현재 상태를 추정하는 필터를 가마, 드론, 태풍 현장에 적용해 운영해 본다."
+   }
+  },
+  {
+   "id": "lab:concept/dashboards",
+   "type": "Concept",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "dl",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/conditional-probability",
+   "type": "Concept",
+   "label": {
+    "ko": "조건부확률",
+    "en": "conditional probability"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "ml",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "B가 일어났다는 조건 아래에서 A가 일어날 확률. P(A|B) = P(A∩B)/P(B)."
+   }
+  },
+  {
+   "id": "lab:term/sorry-placeholder",
+   "type": "Term",
+   "label": {
+    "ko": "빈자리(sorry)",
+    "en": "sorry-placeholder"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "art",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다."
+   }
+  },
+  {
+   "id": "lab:concept/causation",
+   "type": "Concept",
+   "label": {
+    "ko": "인과",
+    "en": "causation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한쪽을 바꾸면 다른 쪽이 바뀌는 관계. 상관만으로는 말할 수 없고 설계나 가정이 필요."
+   }
+  },
+  {
+   "id": "lab:concept/hidden-state",
+   "type": "Concept",
+   "label": {
+    "ko": "상태",
+    "en": "Hidden state"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "stats",
+    "dl",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다."
+   }
+  },
+  {
+   "id": "lab:concept/estimation",
+   "type": "Concept",
+   "label": {
+    "ko": "추정",
+    "en": "estimation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "ml",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "표본의 결과를 모집단의 값으로 쓰는 일."
+   }
+  },
+  {
+   "id": "lab:topic/time-series",
+   "type": "Topic",
+   "label": {
+    "ko": "시계열 예측",
+    "en": "Time-series forecasting"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dashboards",
+   "type": "Topic",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/conditional-probability",
+   "type": "Topic",
+   "label": {
+    "ko": "조건부확률",
+    "en": "Conditional probability"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/direct-proof",
+   "type": "Topic",
+   "label": {
+    "ko": "직접 증명",
+    "en": "Direct proof"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "logic"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/potential-outcomes",
+   "type": "Topic",
+   "label": {
+    "ko": "잠재 결과",
+    "en": "Potential outcomes"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rnn",
+   "type": "Topic",
+   "label": {
+    "ko": "순환 신경망",
+    "en": "Recurrent neural network"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/unbiasedness",
+   "type": "Topic",
+   "label": {
+    "ko": "불편성",
+    "en": "Unbiasedness"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/kalman-filter",
+   "p": "lab:broader",
+   "o": "lab:topic/time-series",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/dashboards",
+   "p": "lab:broader",
+   "o": "lab:topic/dashboards",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/conditional-probability",
+   "p": "lab:broader",
+   "o": "lab:topic/conditional-probability",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/sorry-placeholder",
+   "p": "lab:broader",
+   "o": "lab:topic/direct-proof",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/causation",
+   "p": "lab:broader",
+   "o": "lab:topic/potential-outcomes",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/hidden-state",
+   "p": "lab:broader",
+   "o": "lab:topic/rnn",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/estimation",
+   "p": "lab:broader",
+   "o": "lab:topic/unbiasedness",
+   "anchor": "#kg",
+   "confidence": "medium"
+  }
+ ]
+}

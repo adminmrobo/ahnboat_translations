@@ -1,0 +1,746 @@
+{
+ "version": "1.0",
+ "page": "materials__w14_lstm_perceptron_slides",
+ "nodes": [
+  {
+   "id": "lab:method/lstm",
+   "type": "Term",
+   "label": {
+    "ko": "LSTM",
+    "en": "long short-term memory"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN."
+   }
+  },
+  {
+   "id": "lab:method/perceptron",
+   "type": "Method",
+   "label": {
+    "ko": "퍼셉트론",
+    "en": "Perceptron"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "neuro",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "여러 입력에 가중치를 곱해 더하고 편향을 더한 뒤 시그모이드로 0~1 확률로 바꾸는 뉴런 하나."
+   }
+  },
+  {
+   "id": "lab:term/baseline",
+   "type": "Term",
+   "label": {
+    "ko": "기준선",
+    "en": "Baseline"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "실험 결과가 나아졌는지 판단할 때 비교하는 기준 점수이다."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:concept/time-series",
+   "type": "Concept",
+   "label": {
+    "ko": "시계열",
+    "en": "time series"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "biz",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "시간 순서대로 쌓인 측정값."
+   }
+  },
+  {
+   "id": "lab:concept/connected",
+   "type": "Concept",
+   "label": {
+    "ko": "연결",
+    "en": "connected space"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "math",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "서로소인 공집합이 아닌 두 열린 집합으로 나뉘지 않는 공간."
+   }
+  },
+  {
+   "id": "lab:method/rnn",
+   "type": "Term",
+   "label": {
+    "ko": "RNN",
+    "en": "recurrent neural network"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리."
+   }
+  },
+  {
+   "id": "lab:term/gate",
+   "type": "Term",
+   "label": {
+    "ko": "게이트",
+    "en": "gate"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "dl",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "정보를 얼마나 통과시킬지 0~1 사이로 정하는 문. LSTM·GRU가 기억을 고를 때 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/rule-based",
+   "type": "Concept",
+   "label": {
+    "ko": "규칙 기반",
+    "en": "Rule-based system"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "neuro",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "사람(또는 진화)이 미리 규칙을 써 두는 방식. 설명은 쉽지만 환경이 바뀌면 직접 고쳐야 한다."
+   }
+  },
+  {
+   "id": "lab:method/seasonal-naive",
+   "type": "Method",
+   "label": {
+    "ko": "계절 나이브(작년 같은 달)",
+    "en": "seasonal naive"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "stats",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "작년 같은 달 값 + 최근 연간 증가분으로 예측하는 기준선."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "stats",
+    "art",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:term/tanh",
+   "type": "Term",
+   "label": {
+    "ko": "tanh",
+    "en": "hyperbolic tangent"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "dl",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "값을 −1과 1 사이로 눌러 주는 함수. 후보 내용(g)과 은닉 상태에 쓴다."
+   }
+  },
+  {
+   "id": "lab:method/lstm-gru",
+   "type": "Method",
+   "label": {
+    "ko": "LSTM·GRU",
+    "en": "LSTM and GRU"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "neuro",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "게이트로 기억을 얼마나 지우고 쓰고 꺼낼지 정하는 순환 신경망. GRU는 게이트가 둘이라 LSTM보다 가볍다."
+   }
+  },
+  {
+   "id": "lab:metric/rmse",
+   "type": "Metric",
+   "label": {
+    "ko": "RMSE",
+    "en": "Root mean squared error"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "fin",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "평균 제곱근 오차. 목표와 같은 단위."
+   }
+  },
+  {
+   "id": "lab:method/gru",
+   "type": "Method",
+   "label": {
+    "ko": "GRU (6-8)",
+    "en": "GRU (6-8)"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#deck",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "LSTM과 같은 목적의 더 간단한 후배. 이 편에서는 이름만 나온다."
+   }
+  },
+  {
+   "id": "lab:topic/lstm-gru",
+   "type": "Topic",
+   "label": {
+    "ko": "LSTM·GRU",
+    "en": "LSTM and GRU"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/perceptron",
+   "type": "Topic",
+   "label": {
+    "ko": "퍼셉트론",
+    "en": "Perceptron"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/accuracy-metrics",
+   "type": "Topic",
+   "label": {
+    "ko": "정확도·손실 지표",
+    "en": "Accuracy and loss metrics"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/time-series",
+   "type": "Topic",
+   "label": {
+    "ko": "시계열 예측",
+    "en": "Time-series forecasting"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rnn",
+   "type": "Topic",
+   "label": {
+    "ko": "순환 신경망",
+    "en": "Recurrent neural network"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rule-vs-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "규칙 기반 vs 학습 기반",
+    "en": "Rule-based vs learned systems"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/trend-seasonality",
+   "type": "Topic",
+   "label": {
+    "ko": "추세·계절",
+    "en": "Trend and seasonality"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/activation-function",
+   "type": "Topic",
+   "label": {
+    "ko": "활성화 함수",
+    "en": "Activation function"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/llm-benchmarks",
+   "type": "Topic",
+   "label": {
+    "ko": "벤치마크",
+    "en": "Benchmarks"
+   },
+   "page": "materials__w14_lstm_perceptron_slides",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "llm"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/lstm",
+   "p": "lab:broader",
+   "o": "lab:topic/lstm-gru",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/perceptron",
+   "p": "lab:broader",
+   "o": "lab:topic/perceptron",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/baseline",
+   "p": "lab:broader",
+   "o": "lab:topic/accuracy-metrics",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/time-series",
+   "p": "lab:broader",
+   "o": "lab:topic/time-series",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/connected",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/rnn",
+   "p": "lab:broader",
+   "o": "lab:topic/rnn",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/rule-based",
+   "p": "lab:broader",
+   "o": "lab:topic/rule-vs-learning",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/seasonal-naive",
+   "p": "lab:broader",
+   "o": "lab:topic/trend-seasonality",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/tanh",
+   "p": "lab:broader",
+   "o": "lab:topic/activation-function",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/lstm-gru",
+   "p": "lab:broader",
+   "o": "lab:topic/lstm-gru",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:metric/rmse",
+   "p": "lab:broader",
+   "o": "lab:topic/llm-benchmarks",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/gru",
+   "p": "lab:broader",
+   "o": "lab:topic/lstm-gru",
+   "anchor": "#deck",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/rnn",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/lstm-gru",
+   "anchor": "#deck",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/rnn",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/lstm",
+   "anchor": "#deck",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/rnn",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/gru",
+   "anchor": "#deck",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/lstm",
+   "p": "lab:contrastsWith",
+   "o": "lab:method/gru",
+   "anchor": "#deck",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:term/gate",
+   "p": "lab:partOf",
+   "o": "lab:method/lstm",
+   "anchor": "#deck",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/lstm",
+   "p": "lab:specialCaseOf",
+   "o": "lab:method/rnn",
+   "anchor": "#deck",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/gru",
+   "p": "lab:specialCaseOf",
+   "o": "lab:method/rnn",
+   "anchor": "#deck",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/gru",
+   "p": "lab:relatedTo",
+   "o": "lab:method/lstm",
+   "anchor": "#deck",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

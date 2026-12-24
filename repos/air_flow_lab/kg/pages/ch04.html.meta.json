@@ -1,0 +1,33 @@
+{
+ "title": "돌면서 보면 바람이 바뀐다",
+ "number": "05",
+ "series": "공기 흐름 연구실",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:term/true-change",
+  "lab:concept/curl",
+  "lab:term/judgment",
+  "lab:concept/covariant-derivative",
+  "lab:concept/derivative"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/air_flow_lab/ch04.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 돌면서 보면 바람이 바뀐다. 공기 흐름 연구실, v1.1."
+}

@@ -1,0 +1,793 @@
+{
+ "version": "1.0",
+ "page": "episodes__07_neural_speech__index",
+ "nodes": [
+  {
+   "id": "lab:method/discriminator",
+   "type": "Method",
+   "label": {
+    "ko": "판별자 (감별사)",
+    "en": "Discriminator"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "ai",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "글씨 64칸을 받아 진짜일 점수 1칸을 내는 분류기. 학습에만 쓰고 글씨를 쓸 때는 필요 없다."
+   }
+  },
+  {
+   "id": "lab:method/gan",
+   "type": "Method",
+   "label": {
+    "ko": "GAN",
+    "en": "Generative adversarial network"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "genai",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "생성자와 판별자가 겨루며 학습하는 구조"
+   }
+  },
+  {
+   "id": "lab:method/generator",
+   "type": "Method",
+   "label": {
+    "ko": "생성자 (위조범)",
+    "en": "Generator"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "잡음 z 16칸을 받아 글씨 64칸을 만드는 망. 진짜 글씨는 보지 못하고 감별사를 거쳐 오는 기울기로만 배운다."
+   }
+  },
+  {
+   "id": "lab:concept/loss",
+   "type": "Concept",
+   "label": {
+    "ko": "손실",
+    "en": "loss"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "genai",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그린 그림과 정답이 얼마나 다른지 나타내는 숫자. 이 페이지에서는 픽셀 차이의 제곱 평균."
+   }
+  },
+  {
+   "id": "lab:term/temperature",
+   "type": "Term",
+   "label": {
+    "ko": "온도",
+    "en": "Temperature"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "biz",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "점수를 나누어 고르기를 날카롭게 또는 고르게 하는 챗봇 설정값."
+   }
+  },
+  {
+   "id": "lab:concept/vector",
+   "type": "Concept",
+   "label": {
+    "ko": "벡터",
+    "en": "Vector"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s8",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "숫자 한 줄. 데이터 한 행, 가중치, 임베딩"
+   }
+  },
+  {
+   "id": "lab:concept/mc-noise",
+   "type": "Concept",
+   "label": {
+    "ko": "잡음",
+    "en": "Monte Carlo noise"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "광선이 적어 이웃 픽셀끼리 운이 달라 지글거리는 것. 광선 N배면 1/√N."
+   }
+  },
+  {
+   "id": "lab:concept/mean",
+   "type": "Concept",
+   "label": {
+    "ko": "평균",
+    "en": "mean"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "stats",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄."
+   }
+  },
+  {
+   "id": "lab:concept/tts",
+   "type": "Concept",
+   "label": {
+    "ko": "TTS (Orpheus)",
+    "en": "text-to-speech"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "미세조정한 LLM + 오디오 디코더."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s6",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "stats",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/cosine-similarity",
+   "type": "Concept",
+   "label": {
+    "ko": "코사인 유사도",
+    "en": "cosine similarity"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s8",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "data",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "두 벡터가 이루는 각도의 코사인. −1(반대)~1(같은 방향) 값을 가지며 벡터의 길이는 무시한다."
+   }
+  },
+  {
+   "id": "lab:method/quantization",
+   "type": "Method",
+   "label": {
+    "ko": "양자화",
+    "en": "Quantization"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "dl",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가중치를 2ᵇ개 눈금 중 가장 가까운 값으로"
+   }
+  },
+  {
+   "id": "lab:concept/connected",
+   "type": "Concept",
+   "label": {
+    "ko": "연결",
+    "en": "connected space"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "art",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "서로소인 공집합이 아닌 두 열린 집합으로 나뉘지 않는 공간."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#svOut",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:concept/embedding",
+   "type": "Concept",
+   "label": {
+    "ko": "임베딩",
+    "en": "embedding"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s7",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "data",
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것."
+   }
+  },
+  {
+   "id": "lab:concept/autoregressive",
+   "type": "Concept",
+   "label": {
+    "ko": "자기회귀 생성",
+    "en": "auto-regressive generation"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ai",
+    "genai",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "앞에서 만든 기호를 다음 기호를 만들 때 입력으로 다시 넣는 방식."
+   }
+  },
+  {
+   "id": "lab:term/degree",
+   "type": "Term",
+   "label": {
+    "ko": "차수",
+    "en": "degree"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "data",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "릴레이션의 속성 개수."
+   }
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deepfake-crime",
+   "type": "Topic",
+   "label": {
+    "ko": "딥페이크 범죄",
+    "en": "Deepfake crime"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "crime"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/loss-function",
+   "type": "Topic",
+   "label": {
+    "ko": "손실 함수",
+    "en": "Loss function"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/autoregressive-generation",
+   "type": "Topic",
+   "label": {
+    "ko": "자기회귀 생성",
+    "en": "Autoregressive generation"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/vector-spaces",
+   "type": "Topic",
+   "label": {
+    "ko": "벡터공간",
+    "en": "Vector spaces"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/latent-diffusion",
+   "type": "Topic",
+   "label": {
+    "ko": "잠재 확산",
+    "en": "Latent diffusion"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "genai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/central-tendency",
+   "type": "Topic",
+   "label": {
+    "ko": "대표값",
+    "en": "Measures of central tendency"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/embedding-space",
+   "type": "Topic",
+   "label": {
+    "ko": "임베딩 공간",
+    "en": "Embedding space"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/audio-signal",
+   "type": "Topic",
+   "label": {
+    "ko": "소리 신호의 수치화",
+    "en": "Digitizing audio"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/gnn",
+   "type": "Topic",
+   "label": {
+    "ko": "그래프 신경망",
+    "en": "Graph neural networks"
+   },
+   "page": "episodes__07_neural_speech__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/discriminator",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#s5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/gan",
+   "p": "lab:broader",
+   "o": "lab:topic/deepfake-crime",
+   "anchor": "#s5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/loss",
+   "p": "lab:broader",
+   "o": "lab:topic/loss-function",
+   "anchor": "#s4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/temperature",
+   "p": "lab:broader",
+   "o": "lab:topic/autoregressive-generation",
+   "anchor": "#s4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/vector",
+   "p": "lab:broader",
+   "o": "lab:topic/vector-spaces",
+   "anchor": "#s8",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mc-noise",
+   "p": "lab:broader",
+   "o": "lab:topic/latent-diffusion",
+   "anchor": "#s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/mean",
+   "p": "lab:broader",
+   "o": "lab:topic/central-tendency",
+   "anchor": "#s5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#s6",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/cosine-similarity",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#s8",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/quantization",
+   "p": "lab:broader",
+   "o": "lab:topic/audio-signal",
+   "anchor": "#map",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/connected",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#s1",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#svOut",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/embedding",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#s7",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/autoregressive",
+   "p": "lab:broader",
+   "o": "lab:topic/autoregressive-generation",
+   "anchor": "#s4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/degree",
+   "p": "lab:broader",
+   "o": "lab:topic/gnn",
+   "anchor": "#s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/embedding",
+   "anchor": "#s6",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/generator",
+   "p": "lab:partOf",
+   "o": "lab:method/gan",
+   "anchor": "#s5",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/discriminator",
+   "p": "lab:partOf",
+   "o": "lab:method/gan",
+   "anchor": "#s5",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/autoregressive",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/embedding",
+   "anchor": "#s4",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:concept/autoregressive",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/tts",
+   "anchor": "#s4",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

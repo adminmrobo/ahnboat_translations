@@ -1,0 +1,245 @@
+[
+ {
+  "id": "ahn2026fish",
+  "type": "report",
+  "title": "과제 1. 알고리즘 — 경사하강법 실습 보고서",
+  "author": [
+   {
+    "literal": "안상선"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "assets/source/original_report.html",
+  "lab": {
+   "work": "lab:work/ahn2026fish",
+   "role": "primary",
+   "supports": [],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김 (외부 대조 안 함)",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "ibm2024learning",
+  "type": "webpage",
+  "title": "What is learning rate",
+  "author": [
+   {
+    "literal": "IBM"
+   }
+  ],
+  "URL": "https://www.ibm.com/think/topics/learning-rate",
+  "lab": {
+   "work": "lab:work/ibm2024learning",
+   "role": "background",
+   "supports": [
+    "lab:claim/lr-definition"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": false,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김 (외부 대조 안 함)",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "google2024hyperparameters",
+  "type": "webpage",
+  "title": "Google ML Crash Course — Hyperparameters",
+  "author": [
+   {
+    "literal": "Google"
+   }
+  ],
+  "URL": "https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters",
+  "lab": {
+   "work": "lab:work/google2024hyperparameters",
+   "role": "background",
+   "supports": [
+    "lab:claim/lr-definition"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": false,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김 (외부 대조 안 함)",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "bengio2012practical",
+  "type": "chapter",
+  "title": "Practical recommendations for gradient-based training of deep architectures",
+  "author": [
+   {
+    "family": "Bengio",
+    "given": "Yoshua"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1206.5533",
+  "lab": {
+   "work": "lab:work/bengio2012practical",
+   "role": "background",
+   "supports": [
+    "lab:claim/batch-size-default"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김 (외부 대조 안 함)",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "masters2018revisiting",
+  "type": "article",
+  "title": "Revisiting Small Batch Training for Deep Neural Networks",
+  "author": [
+   {
+    "family": "Masters",
+    "given": "Dominic"
+   },
+   {
+    "family": "Luschi",
+    "given": "Carlo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1804.07612",
+  "lab": {
+   "work": "lab:work/masters2018revisiting",
+   "role": "background",
+   "supports": [
+    "lab:claim/batch-size-default"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김 (외부 대조 안 함)",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "kr2610185",
+  "type": "patent",
+  "title": "배치 경사하강법의 학습률 조정 장치 및 방법 (등록특허 10-2610185)",
+  "author": [
+   {
+    "literal": "주식회사 하나금융티아이"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "assets/source/applied/KR10-2610185B1.pdf",
+  "lab": {
+   "work": "lab:work/kr2610185",
+   "role": "primary",
+   "supports": [
+    "lab:claim/patent1-lr-search"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김 (외부 대조 안 함)",
+   "checkedSource": "page"
+  }
+ },
+ {
+  "id": "kr2689776",
+  "type": "patent",
+  "title": "경사하강법을 이용한 플래시 메모리 기반 저장 장치의 수명 예측 방법 및 시스템 (등록특허 10-2689776)",
+  "author": [
+   {
+    "literal": "백석대학교산학협력단"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "assets/source/applied/KR10-2689776B1.pdf",
+  "lab": {
+   "work": "lab:work/kr2689776",
+   "role": "primary",
+   "supports": [
+    "lab:claim/patent2-not-optimizer",
+    "lab:claim/patent2-13pct"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "페이지 출처 목록에서 옮김 (외부 대조 안 함)",
+   "checkedSource": "page"
+  }
+ }
+]

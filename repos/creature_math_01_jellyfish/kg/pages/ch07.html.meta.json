@@ -1,0 +1,33 @@
+{
+ "title": "7장 은은한 빛 번짐 — 가우시안 흐림 · 해파리 수학 연구실",
+ "number": "07",
+ "series": "해파리 수학 연구실 · creature_math_01_jellyfish",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/prompt",
+  "lab:method/s09-01",
+  "lab:concept/weights",
+  "lab:term/judgment",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_01_jellyfish/ch07.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 7장 은은한 빛 번짐 — 가우시안 흐림 · 해파리 수학 연구실. 해파리 수학 연구실 · creature_math_01_jellyfish, v1.1."
+}

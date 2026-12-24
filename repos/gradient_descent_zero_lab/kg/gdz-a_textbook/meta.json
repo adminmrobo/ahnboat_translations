@@ -1,0 +1,39 @@
+{
+ "title": "제로부터 시작하는 경사하강법 — 친절한 기본서",
+ "number": "gdz-a",
+ "series": "제로부터 시작하는 경사하강법",
+ "about": [
+  "lab:method/gradient-descent",
+  "lab:concept/learning-rate",
+  "lab:concept/batch",
+  "lab:concept/epoch",
+  "lab:method/calibration-scaling"
+ ],
+ "basedOn": [
+  "ahn2026fish"
+ ],
+ "educationalLevel": "입문",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-12-18",
+ "version": "1.1",
+ "language": [
+  "ko"
+ ],
+ "license": "",
+ "url": "https://adminmrobo.github.io/gradient_descent_zero_lab/textbook.html",
+ "registry": "KG_00_registry 0.2",
+ "learningResourceType": "interactive explainer",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 제로부터 시작하는 경사하강법 — 친절한 기본서. 제로부터 시작하는 경사하강법 gdz-a, v1.1."
+}

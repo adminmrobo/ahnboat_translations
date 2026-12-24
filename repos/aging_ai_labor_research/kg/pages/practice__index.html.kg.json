@@ -1,0 +1,398 @@
+{
+ "version": "1.0",
+ "page": "practice__index",
+ "nodes": [
+  {
+   "id": "lab:term/false-positive",
+   "type": "Term",
+   "label": {
+    "ko": "거짓 양성",
+    "en": "false positive"
+   },
+   "page": "practice__index",
+   "anchor": "#x-c4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "stats",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "실제로는 정상인데 이상이라고 판정한 경우. 과잉 경보."
+   }
+  },
+  {
+   "id": "lab:concept/standard-error",
+   "type": "Concept",
+   "label": {
+    "ko": "표준오차",
+    "en": "standard error"
+   },
+   "page": "practice__index",
+   "anchor": "#x-c4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "stats",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다."
+   }
+  },
+  {
+   "id": "lab:term/relationship",
+   "type": "Concept",
+   "label": {
+    "ko": "관계",
+    "en": "relationship"
+   },
+   "page": "practice__index",
+   "anchor": "#p-data",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "data",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "개체와 개체 사이의 연관. ERD에서 마름모."
+   }
+  },
+  {
+   "id": "lab:term/assumption",
+   "type": "Term",
+   "label": {
+    "ko": "가정",
+    "en": "assumption"
+   },
+   "page": "practice__index",
+   "anchor": "#p-bakery",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "분석을 위해 단순하게 정한 조건."
+   }
+  },
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "Practice room"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "드론 속도계 공장, 복리 은행, AI 채점실이라는 세 사업장에서 극한을 직접 시뮬레이션해 보는 마지막 장이다."
+   }
+  },
+  {
+   "id": "lab:concept/hidden-state",
+   "type": "Concept",
+   "label": {
+    "ko": "상태",
+    "en": "Hidden state"
+   },
+   "page": "practice__index",
+   "anchor": "#d-m2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다."
+   }
+  },
+  {
+   "id": "lab:concept/demographic-data",
+   "type": "Concept",
+   "label": {
+    "ko": "인구통계",
+    "en": "demographic data"
+   },
+   "page": "practice__index",
+   "anchor": "#c-m3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "fin"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "나이·성별·학력·소득처럼 고객이 \"어떤 사람인지\"를 나타내는 열."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "practice__index",
+   "anchor": "#x-m3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "econ",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:topic/type-i-ii-errors",
+   "type": "Topic",
+   "label": {
+    "ko": "오류 두 종류",
+    "en": "Type I and type II errors"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/sampling-distribution-mean",
+   "type": "Topic",
+   "label": {
+    "ko": "표본평균의 분포",
+    "en": "Sampling distribution of the mean"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/economic-models-assumptions",
+   "type": "Topic",
+   "label": {
+    "ko": "모형과 가정",
+    "en": "Economic models and assumptions"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rnn",
+   "type": "Topic",
+   "label": {
+    "ko": "순환 신경망",
+    "en": "Recurrent neural network"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/fintech-data",
+   "type": "Topic",
+   "label": {
+    "ko": "금융 데이터 분석",
+    "en": "Financial data analytics"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "practice__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/false-positive",
+   "p": "lab:broader",
+   "o": "lab:topic/type-i-ii-errors",
+   "anchor": "#x-c4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/standard-error",
+   "p": "lab:broader",
+   "o": "lab:topic/sampling-distribution-mean",
+   "anchor": "#x-c4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/relationship",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#p-data",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/assumption",
+   "p": "lab:broader",
+   "o": "lab:topic/economic-models-assumptions",
+   "anchor": "#p-bakery",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#kg",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/hidden-state",
+   "p": "lab:broader",
+   "o": "lab:topic/rnn",
+   "anchor": "#d-m2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/demographic-data",
+   "p": "lab:broader",
+   "o": "lab:topic/fintech-data",
+   "anchor": "#c-m3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#x-m3",
+   "confidence": "medium"
+  }
+ ]
+}

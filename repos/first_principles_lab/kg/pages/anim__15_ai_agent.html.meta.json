@@ -1,0 +1,31 @@
+{
+ "title": "꼭지 15. AI 에이전트와 함께 쓰기 — AI와 함께 키우는 사고력",
+ "number": "16",
+ "series": "AI와 함께 키우는 사고력 — 애니메이션 모음",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/ai-agent",
+  "lab:concept/policy-table",
+  "lab:concept/assumption-list"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/first_principles_lab/anim/15_ai_agent.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 꼭지 15. AI 에이전트와 함께 쓰기 — AI와 함께 키우는 사고력. AI와 함께 키우는 사고력 — 애니메이션 모음, v1.1."
+}

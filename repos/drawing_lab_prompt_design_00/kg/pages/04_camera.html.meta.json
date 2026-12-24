@@ -1,0 +1,33 @@
+{
+ "title": "프롬프트 설계 연구실 00 4부 — 카메라와 빛 — 주판봇의 정면 병",
+ "number": "04",
+ "series": "프롬프트 설계 연구실 00 — 그림 한 장을 일곱 갈래로 읽고, 우리 식구로 다시 찍기",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/facial-expression",
+  "lab:concept/reference-image",
+  "lab:method/gpt",
+  "lab:concept/prompt",
+  "lab:concept/pixel-art"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/04_camera.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 프롬프트 설계 연구실 00 4부 — 카메라와 빛 — 주판봇의 정면 병. 프롬프트 설계 연구실 00 — 그림 한 장을 일곱 갈래로 읽고, 우리 식구로 다시 찍기, v1.1."
+}

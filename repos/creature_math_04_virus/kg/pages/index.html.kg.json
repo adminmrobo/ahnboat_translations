@@ -1,0 +1,195 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/spike",
+   "type": "Concept",
+   "label": {
+    "ko": "스파이크",
+    "en": "Spike (action potential)"
+   },
+   "page": "index",
+   "anchor": "#blueprint",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ai",
+    "neuro"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "뉴런 막의 전압이 문턱을 넘을 때 나가는 크기가 일정한 전기 펄스."
+   }
+  },
+  {
+   "id": "lab:concept/segmentation",
+   "type": "Concept",
+   "label": {
+    "ko": "분할",
+    "en": "Segmentation"
+   },
+   "page": "index",
+   "anchor": "#blueprint",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:term/google-colab",
+   "type": "Term",
+   "label": {
+    "ko": "Colab",
+    "en": "google colab"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "math",
+    "dl",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구."
+   }
+  },
+  {
+   "id": "lab:concept/graph-theory",
+   "type": "Concept",
+   "label": {
+    "ko": "그래프 이론",
+    "en": "Graph theory"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:topic/biological-neuron",
+   "type": "Topic",
+   "label": {
+    "ko": "생물 뉴런과 스파이크",
+    "en": "Biological neurons and spikes"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/segmentation",
+   "type": "Topic",
+   "label": {
+    "ko": "분할",
+    "en": "Segmentation"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/reproducibility",
+   "type": "Topic",
+   "label": {
+    "ko": "재현성",
+    "en": "Reproducibility"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/graph-theory",
+   "type": "Topic",
+   "label": {
+    "ko": "그래프 이론",
+    "en": "Graph theory"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/spike",
+   "p": "lab:broader",
+   "o": "lab:topic/biological-neuron",
+   "anchor": "#blueprint",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/segmentation",
+   "p": "lab:broader",
+   "o": "lab:topic/segmentation",
+   "anchor": "#blueprint",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/google-colab",
+   "p": "lab:broader",
+   "o": "lab:topic/reproducibility",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/graph-theory",
+   "p": "lab:broader",
+   "o": "lab:topic/graph-theory",
+   "anchor": "#more",
+   "confidence": "medium"
+  }
+ ]
+}

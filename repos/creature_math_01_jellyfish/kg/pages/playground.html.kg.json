@@ -1,0 +1,152 @@
+{
+ "version": "1.0",
+ "page": "playground",
+ "nodes": [
+  {
+   "id": "lab:concept/spherical",
+   "type": "Concept",
+   "label": {
+    "ko": "구면좌표(지구본 자)",
+    "en": "Spherical coordinates"
+   },
+   "page": "playground",
+   "anchor": "#countBtns",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "(r, θ, φ). 위도·경도의 뿌리."
+   }
+  },
+  {
+   "id": "lab:concept/m11-integral",
+   "type": "Concept",
+   "label": {
+    "ko": "적분",
+    "en": "Integrals"
+   },
+   "page": "playground",
+   "anchor": "#countBtns",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "미분의 반대 과정. 곡선 아래 넓이를 구한다. ∫xⁿ dx = xⁿ⁺¹/(n+1) + C (n ≠ −1)."
+   }
+  },
+  {
+   "id": "lab:concept/model-as-engine",
+   "type": "Concept",
+   "label": {
+    "ko": "엔진 (모델)",
+    "en": "Model as engine"
+   },
+   "page": "playground",
+   "anchor": "#status",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "math",
+    "art",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종."
+   }
+  },
+  {
+   "id": "lab:topic/coordinates",
+   "type": "Topic",
+   "label": {
+    "ko": "좌표계",
+    "en": "Coordinate systems"
+   },
+   "page": "playground",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/riemann-integral",
+   "type": "Topic",
+   "label": {
+    "ko": "적분",
+    "en": "Integration"
+   },
+   "page": "playground",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/supervised-learning",
+   "type": "Topic",
+   "label": {
+    "ko": "지도 학습",
+    "en": "Supervised learning"
+   },
+   "page": "playground",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/spherical",
+   "p": "lab:broader",
+   "o": "lab:topic/coordinates",
+   "anchor": "#countBtns",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/m11-integral",
+   "p": "lab:broader",
+   "o": "lab:topic/riemann-integral",
+   "anchor": "#countBtns",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/model-as-engine",
+   "p": "lab:broader",
+   "o": "lab:topic/supervised-learning",
+   "anchor": "#status",
+   "confidence": "medium"
+  }
+ ]
+}

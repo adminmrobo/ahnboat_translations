@@ -1,0 +1,33 @@
+{
+ "title": "5장 두 배, 두 배, 또 두 배 — 지수 증가 · 바이러스 수학 연구실",
+ "number": "05",
+ "series": "바이러스 수학 연구실 · creature_math_04_virus",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/log-scale",
+  "lab:concept/prompt",
+  "lab:term/judgment",
+  "lab:concept/model-as-engine",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_04_virus/ch05.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 5장 두 배, 두 배, 또 두 배 — 지수 증가 · 바이러스 수학 연구실. 바이러스 수학 연구실 · creature_math_04_virus, v1.1."
+}

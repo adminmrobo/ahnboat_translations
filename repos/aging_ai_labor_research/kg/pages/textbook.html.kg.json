@@ -1,0 +1,812 @@
+{
+ "version": "1.0",
+ "page": "textbook",
+ "nodes": [
+  {
+   "id": "lab:concept/production-function",
+   "type": "Concept",
+   "label": {
+    "ko": "생산함수",
+    "en": "production function"
+   },
+   "page": "textbook",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "투입 묶음으로 만들 수 있는 최대 산출을 나타낸 함수."
+   }
+  },
+  {
+   "id": "lab:concept/standard-error",
+   "type": "Concept",
+   "label": {
+    "ko": "표준오차",
+    "en": "standard error"
+   },
+   "page": "textbook",
+   "anchor": "#s26",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "stats",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다."
+   }
+  },
+  {
+   "id": "lab:term/assumption",
+   "type": "Term",
+   "label": {
+    "ko": "가정",
+    "en": "assumption"
+   },
+   "page": "textbook",
+   "anchor": "#s9",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "crime",
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "분석을 위해 단순하게 정한 조건."
+   }
+  },
+  {
+   "id": "lab:term/relationship",
+   "type": "Concept",
+   "label": {
+    "ko": "관계",
+    "en": "relationship"
+   },
+   "page": "textbook",
+   "anchor": "#s14",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "data",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "개체와 개체 사이의 연관. ERD에서 마름모."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "textbook",
+   "anchor": "#s7",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:concept/cost-of-capital",
+   "type": "Concept",
+   "label": {
+    "ko": "자본비용",
+    "en": "Cost of capital"
+   },
+   "page": "textbook",
+   "anchor": "#s23",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/gradient",
+   "type": "Concept",
+   "label": {
+    "ko": "기울기",
+    "en": "gradient"
+   },
+   "page": "textbook",
+   "anchor": "#s12",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "math",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다."
+   }
+  },
+  {
+   "id": "lab:concept/hidden-state",
+   "type": "Concept",
+   "label": {
+    "ko": "상태",
+    "en": "Hidden state"
+   },
+   "page": "textbook",
+   "anchor": "#s23",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "stats",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다."
+   }
+  },
+  {
+   "id": "lab:concept/demand",
+   "type": "Concept",
+   "label": {
+    "ko": "수요",
+    "en": "demand"
+   },
+   "page": "textbook",
+   "anchor": "#s14",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "일정 기간 각 가격에서 살 의사와 능력이 있는 양의 관계."
+   }
+  },
+  {
+   "id": "lab:concept/policy-table",
+   "type": "Concept",
+   "label": {
+    "ko": "정책(받기·서기 표)",
+    "en": "Policy table"
+   },
+   "page": "textbook",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "상황 200개마다 받기·서기를 정한 표."
+   }
+  },
+  {
+   "id": "lab:concept/token",
+   "type": "Concept",
+   "label": {
+    "ko": "조각 (토큰)",
+    "en": "token"
+   },
+   "page": "textbook",
+   "anchor": "#s7",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "genai",
+    "stats"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다."
+   }
+  },
+  {
+   "id": "lab:concept/depreciation",
+   "type": "Concept",
+   "label": {
+    "ko": "감가상각",
+    "en": "depreciation"
+   },
+   "page": "textbook",
+   "anchor": "#s23",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "유형자산의 원가를 쓰는 기간에 걸쳐 비용으로 나누는 절차."
+   }
+  },
+  {
+   "id": "lab:concept/multi-head",
+   "type": "Concept",
+   "label": {
+    "ko": "머리 (멀티헤드)",
+    "en": "Multi-head attention"
+   },
+   "page": "textbook",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "dl",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "셀프 어텐션을 서로 다른 Q·K·V로 여러 번 하는 갈래. 이 편은 머리 4개를 쓴다."
+   }
+  },
+  {
+   "id": "lab:concept/optimization",
+   "type": "Concept",
+   "label": {
+    "ko": "최적화(최솟값 찾기)",
+    "en": "Optimization"
+   },
+   "page": "textbook",
+   "anchor": "#s12",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가장 좋은(여기서는 가장 낮은) 곳을 찾는 일."
+   }
+  },
+  {
+   "id": "lab:concept/vector-2d",
+   "type": "Concept",
+   "label": {
+    "ko": "화살표(벡터)",
+    "en": "Vector"
+   },
+   "page": "textbook",
+   "anchor": "#s19",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "art",
+    "geom"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "자리가 아닌 이동. 같은 자리끼리 더한다."
+   }
+  },
+  {
+   "id": "lab:concept/nominal-vs-real",
+   "type": "Concept",
+   "label": {
+    "ko": "명목과 실질",
+    "en": "nominal vs real"
+   },
+   "page": "textbook",
+   "anchor": "#s24",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "명목 산출은 물가 × 실질 산출. 실질은 물가 변화를 뺀 양."
+   }
+  },
+  {
+   "id": "lab:term/lagrange-multiplier",
+   "type": "Concept",
+   "label": {
+    "ko": "라그랑주 승수",
+    "en": "Lagrange multiplier"
+   },
+   "page": "textbook",
+   "anchor": "#s12",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "econ",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "제약을 1 늘릴 때 최적값의 변화. 비용최소화에서는 한계비용."
+   }
+  },
+  {
+   "id": "lab:topic/production-function",
+   "type": "Topic",
+   "label": {
+    "ko": "생산함수",
+    "en": "Production function"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/sampling-distribution-mean",
+   "type": "Topic",
+   "label": {
+    "ko": "표본평균의 분포",
+    "en": "Sampling distribution of the mean"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "stats"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/economic-models-assumptions",
+   "type": "Topic",
+   "label": {
+    "ko": "모형과 가정",
+    "en": "Economic models and assumptions"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/cost-of-capital",
+   "type": "Topic",
+   "label": {
+    "ko": "자본비용",
+    "en": "Cost of capital"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rnn",
+   "type": "Topic",
+   "label": {
+    "ko": "순환 신경망",
+    "en": "Recurrent neural network"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/demand-supply-curves",
+   "type": "Topic",
+   "label": {
+    "ko": "수요·공급 곡선",
+    "en": "Demand and supply curves"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/reward",
+   "type": "Topic",
+   "label": {
+    "ko": "보상",
+    "en": "Reward"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/tokenization",
+   "type": "Topic",
+   "label": {
+    "ko": "토큰화",
+    "en": "Tokenization"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/depreciation",
+   "type": "Topic",
+   "label": {
+    "ko": "감가상각",
+    "en": "Depreciation"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "acct"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/multi-head-attention",
+   "type": "Topic",
+   "label": {
+    "ko": "멀티헤드 어텐션",
+    "en": "Multi-head attention"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/vectors-geometry",
+   "type": "Topic",
+   "label": {
+    "ko": "벡터와 내적의 기하",
+    "en": "Vectors and the geometry of inner products"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/nominal-real",
+   "type": "Topic",
+   "label": {
+    "ko": "명목과 실질",
+    "en": "Nominal and real"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "econ"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/lagrange-multipliers",
+   "type": "Topic",
+   "label": {
+    "ko": "라그랑주 승수",
+    "en": "Lagrange multipliers"
+   },
+   "page": "textbook",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/production-function",
+   "p": "lab:broader",
+   "o": "lab:topic/production-function",
+   "anchor": "#s4",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/standard-error",
+   "p": "lab:broader",
+   "o": "lab:topic/sampling-distribution-mean",
+   "anchor": "#s26",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/assumption",
+   "p": "lab:broader",
+   "o": "lab:topic/economic-models-assumptions",
+   "anchor": "#s9",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/relationship",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#s14",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#s7",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/cost-of-capital",
+   "p": "lab:broader",
+   "o": "lab:topic/cost-of-capital",
+   "anchor": "#s23",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/gradient",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#s12",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/hidden-state",
+   "p": "lab:broader",
+   "o": "lab:topic/rnn",
+   "anchor": "#s23",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/demand",
+   "p": "lab:broader",
+   "o": "lab:topic/demand-supply-curves",
+   "anchor": "#s14",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/policy-table",
+   "p": "lab:broader",
+   "o": "lab:topic/reward",
+   "anchor": "#s3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/token",
+   "p": "lab:broader",
+   "o": "lab:topic/tokenization",
+   "anchor": "#s7",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/depreciation",
+   "p": "lab:broader",
+   "o": "lab:topic/depreciation",
+   "anchor": "#s23",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/multi-head",
+   "p": "lab:broader",
+   "o": "lab:topic/multi-head-attention",
+   "anchor": "#s2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/optimization",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#s12",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/vector-2d",
+   "p": "lab:broader",
+   "o": "lab:topic/vectors-geometry",
+   "anchor": "#s19",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/nominal-vs-real",
+   "p": "lab:broader",
+   "o": "lab:topic/nominal-real",
+   "anchor": "#s24",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/lagrange-multiplier",
+   "p": "lab:broader",
+   "o": "lab:topic/lagrange-multipliers",
+   "anchor": "#s12",
+   "confidence": "medium"
+  }
+ ]
+}

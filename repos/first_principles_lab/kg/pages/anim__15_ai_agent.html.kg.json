@@ -1,0 +1,154 @@
+{
+ "version": "1.0",
+ "page": "anim__15_ai_agent",
+ "nodes": [
+  {
+   "id": "lab:method/ai-agent",
+   "type": "Method",
+   "label": {
+    "ko": "AI 에이전트",
+    "en": "AI agent"
+   },
+   "page": "anim__15_ai_agent",
+   "anchor": "#ai",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "logic",
+    "llm",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "계획·행동·확인을 되풀이하며 여러 단계 일을 하는 시스템."
+   }
+  },
+  {
+   "id": "lab:concept/policy-table",
+   "type": "Concept",
+   "label": {
+    "ko": "정책(받기·서기 표)",
+    "en": "Policy table"
+   },
+   "page": "anim__15_ai_agent",
+   "anchor": "#c6",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "logic",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "상황 200개마다 받기·서기를 정한 표."
+   }
+  },
+  {
+   "id": "lab:concept/assumption-list",
+   "type": "Concept",
+   "label": {
+    "ko": "가정 목록",
+    "en": "assumption-list"
+   },
+   "page": "anim__15_ai_agent",
+   "anchor": "#ai",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "math",
+    "logic"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "증명이 기대는 가정의 목록으로, 몰래 넣은 가정이 없고 표준 가정뿐인지 검토자들이 확인한다."
+   }
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "anim__15_ai_agent",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/reward",
+   "type": "Topic",
+   "label": {
+    "ko": "보상",
+    "en": "Reward"
+   },
+   "page": "anim__15_ai_agent",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/axiomatic-method",
+   "type": "Topic",
+   "label": {
+    "ko": "공리적 방법",
+    "en": "Axiomatic method"
+   },
+   "page": "anim__15_ai_agent",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "logic"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:method/ai-agent",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#ai",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/policy-table",
+   "p": "lab:broader",
+   "o": "lab:topic/reward",
+   "anchor": "#c6",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/assumption-list",
+   "p": "lab:broader",
+   "o": "lab:topic/axiomatic-method",
+   "anchor": "#ai",
+   "confidence": "medium"
+  }
+ ]
+}

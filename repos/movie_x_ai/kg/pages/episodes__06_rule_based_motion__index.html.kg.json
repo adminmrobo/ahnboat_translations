@@ -1,0 +1,155 @@
+{
+ "version": "1.0",
+ "page": "episodes__06_rule_based_motion__index",
+ "nodes": [
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "episodes__06_rule_based_motion__index",
+   "anchor": "#o2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "llm",
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI에게 무엇을 만들지 알려 주는 글."
+   }
+  },
+  {
+   "id": "lab:concept/turnaround",
+   "type": "Method",
+   "label": {
+    "ko": "돌려 보기(턴어라운드)",
+    "en": "Character turnaround"
+   },
+   "page": "episodes__06_rule_based_motion__index",
+   "anchor": "#code",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "genai",
+    "art",
+    "ml"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "앞·옆·뒤의 폭과 두께를 한 모형에서 맞춘다"
+   }
+  },
+  {
+   "id": "lab:concept/dimension",
+   "type": "Concept",
+   "label": {
+    "ko": "차원",
+    "en": "dimension"
+   },
+   "page": "episodes__06_rule_based_motion__index",
+   "anchor": "#o3",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "genai",
+    "geom",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "작업대는 2차원 극좌표로, 지구는 공 모양의 곡면으로 보는 등 현장마다 단순화한 차원의 모형을 쓴다."
+   }
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "episodes__06_rule_based_motion__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/character-sheet",
+   "type": "Topic",
+   "label": {
+    "ko": "캐릭터 시트와 일관성",
+    "en": "Character sheets and consistency"
+   },
+   "page": "episodes__06_rule_based_motion__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "art"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/euclidean-space",
+   "type": "Topic",
+   "label": {
+    "ko": "유클리드 공간",
+    "en": "Euclidean space"
+   },
+   "page": "episodes__06_rule_based_motion__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#o2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/turnaround",
+   "p": "lab:broader",
+   "o": "lab:topic/character-sheet",
+   "anchor": "#code",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/dimension",
+   "p": "lab:broader",
+   "o": "lab:topic/euclidean-space",
+   "anchor": "#o3",
+   "confidence": "medium"
+  }
+ ]
+}

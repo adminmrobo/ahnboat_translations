@@ -1,0 +1,216 @@
+{
+ "version": "1.0",
+ "page": "ch04",
+ "nodes": [
+  {
+   "id": "lab:term/true-change",
+   "type": "Term",
+   "label": {
+    "ko": "진짜 변화",
+    "en": "true-change"
+   },
+   "page": "ch04",
+   "anchor": "#t0",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "geom"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "숫자가 변한 것과 실제로 변한 것을 구분해, 눈금(기준)이 돌아서 생긴 겉보기 변화를 걸러낸 변화이다."
+   }
+  },
+  {
+   "id": "lab:concept/curl",
+   "type": "Concept",
+   "label": {
+    "ko": "회전",
+    "en": "Curl"
+   },
+   "page": "ch04",
+   "anchor": "#t0",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "fin",
+    "math",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "∇×F. 작은 바람개비가 가장 빨리 도는 축과 세기(빠르기의 두 배)."
+   }
+  },
+  {
+   "id": "lab:term/judgment",
+   "type": "Term",
+   "label": {
+    "ko": "판단",
+    "en": "Judgment of results"
+   },
+   "page": "ch04",
+   "anchor": "#t2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ml",
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다."
+   }
+  },
+  {
+   "id": "lab:concept/covariant-derivative",
+   "type": "Concept",
+   "label": {
+    "ko": "공변미분",
+    "en": "Covariant derivative"
+   },
+   "page": "ch04",
+   "anchor": "#q2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "geom",
+    "math",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "숫자(성분) 변화에서 눈금이 돈 몫을 빼고 남은 진짜 변화. ∇ = ∂ + Γ."
+   }
+  },
+  {
+   "id": "lab:concept/derivative",
+   "type": "Concept",
+   "label": {
+    "ko": "미분",
+    "en": "Derivative"
+   },
+   "page": "ch04",
+   "anchor": "#q2",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "dl",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "곡선 위 한 점에서의 기울기를 극한으로 다루는 개념이다."
+   }
+  },
+  {
+   "id": "lab:topic/tensor-transformation",
+   "type": "Topic",
+   "label": {
+    "ko": "텐서의 변환 법칙",
+    "en": "Tensor transformation laws"
+   },
+   "page": "ch04",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "ch04",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/interpretability",
+   "type": "Topic",
+   "label": {
+    "ko": "설명 가능성·해석",
+    "en": "Interpretability"
+   },
+   "page": "ch04",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:term/true-change",
+   "p": "lab:broader",
+   "o": "lab:topic/tensor-transformation",
+   "anchor": "#t0",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/curl",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#t0",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/judgment",
+   "p": "lab:broader",
+   "o": "lab:topic/interpretability",
+   "anchor": "#t2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/covariant-derivative",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#q2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/derivative",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#q2",
+   "confidence": "medium"
+  }
+ ]
+}

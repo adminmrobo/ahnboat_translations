@@ -1,0 +1,32 @@
+{
+ "title": "부록 · 고리를 돌면 안쪽이 보인다",
+ "number": "09",
+ "series": "공기 흐름 연구실",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/curvature",
+  "lab:concept/vector-2d",
+  "lab:term/judgment",
+  "lab:concept/stokes-theorem"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/air_flow_lab/loop.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 부록 · 고리를 돌면 안쪽이 보인다. 공기 흐름 연구실, v1.1."
+}

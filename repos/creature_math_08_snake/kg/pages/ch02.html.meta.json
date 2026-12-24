@@ -1,0 +1,33 @@
+{
+ "title": "2장 물결은 왜 꼬리로 흘러갈까 — 진행파 · 뱀 수학 연구실",
+ "number": "02",
+ "series": "뱀 수학 연구실 · creature_math_08_snake",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/prompt",
+  "lab:concept/multi-head",
+  "lab:concept/norm",
+  "lab:term/judgment",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_08_snake/ch02.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 2장 물결은 왜 꼬리로 흘러갈까 — 진행파 · 뱀 수학 연구실. 뱀 수학 연구실 · creature_math_08_snake, v1.1."
+}

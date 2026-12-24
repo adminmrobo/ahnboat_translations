@@ -1,0 +1,33 @@
+{
+ "title": "7장 겉면은 정확히 어디? — 이분법 · 슬라임 수학 연구실",
+ "number": "07",
+ "series": "슬라임 수학 연구실 · creature_math_02_slime",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/norm",
+  "lab:concept/prompt",
+  "lab:term/judgment",
+  "lab:concept/model-as-engine",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_02_slime/ch07.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 7장 겉면은 정확히 어디? — 이분법 · 슬라임 수학 연구실. 슬라임 수학 연구실 · creature_math_02_slime, v1.1."
+}

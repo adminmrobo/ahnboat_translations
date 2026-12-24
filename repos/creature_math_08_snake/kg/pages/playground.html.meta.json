@@ -1,0 +1,31 @@
+{
+ "title": "뱀 놀이터 · creature_math_08_snake",
+ "number": "09",
+ "series": "뱀 수학 연구실 · creature_math_08_snake",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/curvature",
+  "lab:concept/norm",
+  "lab:concept/model-as-engine"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_08_snake/playground.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 뱀 놀이터 · creature_math_08_snake. 뱀 수학 연구실 · creature_math_08_snake, v1.1."
+}

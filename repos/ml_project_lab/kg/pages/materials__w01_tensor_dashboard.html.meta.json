@@ -1,0 +1,33 @@
+{
+ "title": "텐서 미분과 기계학습 최적화 · 안상선",
+ "number": "02",
+ "series": "기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/derivative",
+  "lab:concept/machine-learning",
+  "lab:concept/feature-vector",
+  "lab:concept/covariant-derivative",
+  "lab:concept/optimization"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/ml_project_lab/materials/w01_tensor_dashboard.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 텐서 미분과 기계학습 최적화 · 안상선. 기계학습 프로젝트 AI 소프트웨어 연구소 — 15층 강의 해설, v1.1."
+}

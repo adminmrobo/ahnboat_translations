@@ -1,0 +1,33 @@
+{
+ "title": "1장 누가 내 이웃일까 — 거리와 시야각 · 찌르레기 수학 연구실",
+ "number": "01",
+ "series": "찌르레기 수학 연구실 · creature_math_07_starling",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/prompt",
+  "lab:term/judgment",
+  "lab:metric/r2",
+  "lab:concept/multi-head",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_07_starling/ch01.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 1장 누가 내 이웃일까 — 거리와 시야각 · 찌르레기 수학 연구실. 찌르레기 수학 연구실 · creature_math_07_starling, v1.1."
+}

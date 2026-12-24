@@ -1,0 +1,33 @@
+{
+ "title": "3장 같은 쪽으로 — 맞추기와 벡터 평균 · 찌르레기 수학 연구실",
+ "number": "03",
+ "series": "찌르레기 수학 연구실 · creature_math_07_starling",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/mean",
+  "lab:concept/vector-2d",
+  "lab:concept/vector",
+  "lab:concept/prompt",
+  "lab:term/judgment"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_07_starling/ch03.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 3장 같은 쪽으로 — 맞추기와 벡터 평균 · 찌르레기 수학 연구실. 찌르레기 수학 연구실 · creature_math_07_starling, v1.1."
+}

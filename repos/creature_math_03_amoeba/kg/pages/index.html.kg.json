@@ -1,0 +1,566 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/gradient",
+   "type": "Concept",
+   "label": {
+    "ko": "기울기",
+    "en": "gradient"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "dl",
+    "art"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다."
+   }
+  },
+  {
+   "id": "lab:concept/vector-2d",
+   "type": "Concept",
+   "label": {
+    "ko": "화살표(벡터)",
+    "en": "Vector"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "art",
+    "geom",
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "자리가 아닌 이동. 같은 자리끼리 더한다."
+   }
+  },
+  {
+   "id": "lab:term/gradient-term",
+   "type": "Term",
+   "label": {
+    "ko": "그래디언트",
+    "en": "gradient term"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "높이 지도에서 가장 가파르게 오르는 방향과 가파름을 나타내는 화살표."
+   }
+  },
+  {
+   "id": "lab:concept/graph-theory",
+   "type": "Concept",
+   "label": {
+    "ko": "그래프 이론",
+    "en": "Graph theory"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/practice-room",
+   "type": "Concept",
+   "label": {
+    "ko": "실전 연습장",
+    "en": "Practice room"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "드론 속도계 공장, 복리 은행, AI 채점실이라는 세 사업장에서 극한을 직접 시뮬레이션해 보는 마지막 장이다."
+   }
+  },
+  {
+   "id": "lab:term/saddle-point",
+   "type": "Term",
+   "label": {
+    "ko": "안장",
+    "en": "saddle point"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "한쪽으로는 오르고 다른 쪽으로는 내려가는 기울기 0인 점."
+   }
+  },
+  {
+   "id": "lab:concept/recursive-self-improvement",
+   "type": "Concept",
+   "label": {
+    "ko": "재귀적 자기개선 (RSI)",
+    "en": "Recursive self-improvement"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ai",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI가 자기 결과를 보고 자기를 고치고, 고친 방식이 다음 고침에 다시 쓰이는 제안→실행→측정→갱신의 순환"
+   }
+  },
+  {
+   "id": "lab:concept/tree",
+   "type": "Concept",
+   "label": {
+    "ko": "트리",
+    "en": "tree"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "ml",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "사이클이 없는 연결 그래프. 점 n개면 선 n − 1개, 두 점 사이 경로는 하나뿐이다."
+   }
+  },
+  {
+   "id": "lab:concept/fintech",
+   "type": "Concept",
+   "label": {
+    "ko": "핀테크",
+    "en": "fintech"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "fin",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "금융과 기술의 결합. 금융 서비스를 인터넷·모바일로 옮기고 데이터로 운영하는 사업."
+   }
+  },
+  {
+   "id": "lab:concept/activation-function",
+   "type": "Concept",
+   "label": {
+    "ko": "활성화 함수",
+    "en": "Activation function"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "math",
+    "fin",
+    "dl"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다."
+   }
+  },
+  {
+   "id": "lab:concept/contour-line",
+   "type": "Concept",
+   "label": {
+    "ko": "등고선",
+    "en": "Contour line"
+   },
+   "page": "index",
+   "anchor": "#toc",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "dl",
+    "math",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "높이(목표 값)가 같은 점을 이은 선."
+   }
+  },
+  {
+   "id": "lab:concept/log-scale",
+   "type": "Concept",
+   "label": {
+    "ko": "로그 눈금",
+    "en": "Logarithmic scale"
+   },
+   "page": "index",
+   "anchor": "#more",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "domain": [
+    "math",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "10배마다 같은 간격인 축. 같은 비율의 변화가 직선으로 보인다."
+   }
+  },
+  {
+   "id": "lab:topic/calculus-optimization-math",
+   "type": "Topic",
+   "label": {
+    "ko": "미적분과 최적화 수학",
+    "en": "Calculus for optimization"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/vectors-geometry",
+   "type": "Topic",
+   "label": {
+    "ko": "벡터와 내적의 기하",
+    "en": "Vectors and the geometry of inner products"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "geom"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/gradient",
+   "type": "Topic",
+   "label": {
+    "ko": "그래디언트(∇)",
+    "en": "Gradient (nabla)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/graph-theory",
+   "type": "Topic",
+   "label": {
+    "ko": "그래프 이론",
+    "en": "Graph theory"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/unconstrained-optimization",
+   "type": "Topic",
+   "label": {
+    "ko": "제약 없는 최적화(1·2계 조건)",
+    "en": "Unconstrained optimization (first- and second-order conditions)"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "math"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ai-safety",
+   "type": "Topic",
+   "label": {
+    "ko": "안전성",
+    "en": "AI safety"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/knowledge-graph",
+   "type": "Topic",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graphs"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/fintech-data",
+   "type": "Topic",
+   "label": {
+    "ko": "금융 데이터 분석",
+    "en": "Financial data analytics"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "fin"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/activation-function",
+   "type": "Topic",
+   "label": {
+    "ko": "활성화 함수",
+    "en": "Activation function"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/chart-selection",
+   "type": "Topic",
+   "label": {
+    "ko": "차트 고르기",
+    "en": "Choosing charts"
+   },
+   "page": "index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/gradient",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/vector-2d",
+   "p": "lab:broader",
+   "o": "lab:topic/vectors-geometry",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/gradient-term",
+   "p": "lab:broader",
+   "o": "lab:topic/gradient",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/graph-theory",
+   "p": "lab:broader",
+   "o": "lab:topic/graph-theory",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/practice-room",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:term/saddle-point",
+   "p": "lab:broader",
+   "o": "lab:topic/unconstrained-optimization",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/recursive-self-improvement",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/tree",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/fintech",
+   "p": "lab:broader",
+   "o": "lab:topic/fintech-data",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/activation-function",
+   "p": "lab:broader",
+   "o": "lab:topic/activation-function",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/contour-line",
+   "p": "lab:broader",
+   "o": "lab:topic/gradient",
+   "anchor": "#toc",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/log-scale",
+   "p": "lab:broader",
+   "o": "lab:topic/chart-selection",
+   "anchor": "#more",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/contour-line",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/gradient",
+   "anchor": "#toc",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:term/gradient-term",
+   "p": "lab:partOf",
+   "o": "lab:concept/gradient",
+   "anchor": "#more",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}

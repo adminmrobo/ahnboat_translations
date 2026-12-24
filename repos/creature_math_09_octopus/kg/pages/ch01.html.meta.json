@@ -1,0 +1,33 @@
+{
+ "title": "1장 팔 끝은 어디에 있을까 — 마디 잇기 · 문어 수학 연구실",
+ "number": "01",
+ "series": "문어 수학 연구실 · creature_math_09_octopus",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/norm",
+  "lab:concept/prompt",
+  "lab:concept/curvature",
+  "lab:term/judgment",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_09_octopus/ch01.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 1장 팔 끝은 어디에 있을까 — 마디 잇기 · 문어 수학 연구실. 문어 수학 연구실 · creature_math_09_octopus, v1.1."
+}

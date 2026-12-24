@@ -262,7 +262,7 @@ def extract_page(text, U):
         if sid == DATA_IDS.get('kg'):
             for nd in json.loads(text[s:e]).get('nodes', []):
                 for f in ('label', 'definition'):
-                    v = (nd.get(f) or {}).get('ko')
+                    v = nd.get(f); v = v.get('ko') if isinstance(v, dict) else None   # 문자열 하나뿐인 꼬리표는 그대로 둔다
                     if v and HANGUL.search(v): U.add(v, 'kg')
             spans.append([s, e, 'data', sid, None]); continue
         if sid == DATA_IDS.get('meta'):
@@ -336,7 +336,7 @@ def js_escape(s, q):
         if c == '\\' and i + 1 < n: out.append(s[i:i+2]); i += 2; continue
         if c == '\\': out.append('\\\\'); i += 1; continue
         if c == q: out.append('\\' + c)
-        elif c == '\n': out.append('\\n')
+        elif c == '\n': out.append('\n' if q == '`' else '\\n')   # 템플릿 문자열은 실제 줄바꿈 그대로
         elif q == '`' and c == '$' and s.startswith('${', i) and not re.match(r'\$\{\d+\}', s[i:]): out.append('\\$')
         else: out.append(c)
         i += 1
@@ -376,7 +376,9 @@ def apply(text, spans, U, T, lang, page):
             if uid == DATA_IDS.get('kg'):
                 for nd in obj.get('nodes', []):
                     for f in ('label', 'definition'):
-                        d = nd.get(f) or {}; v = d.get('ko'); k = kgid.get(v)
+                        d = nd.get(f)
+                        if not isinstance(d, dict): continue
+                        v = d.get('ko'); k = kgid.get(v)
                         if not (k and k in T): continue
                         if lang != 'en': d[lang] = T[k]
                         elif f == 'definition' or HANGUL.search(d.get('en', '')): d['en'] = T[k]
@@ -756,6 +758,16 @@ def strip_previous(out):
     out = re.sub(r'<style data-i18n-(?:font|cjk)>.*?</style>|<style id="i18n-wrap">.*?</style>', '', out, flags=re.S)
     return out
 
+def self_canonical(out, page, L):
+    """외국어판의 대표 주소(canonical)·og:url이 한국어판을 가리키면 검색 엔진이 외국어판을 색인하지 않는다 → 자기 주소로."""
+    site = CFG.get('siteUrl', '').rstrip('/')
+    if not site: return out
+    me = site + '/' + out_name(page, L).replace(os.sep, '/')
+    out = re.sub(r'(<link\b[^>]*\brel=["\']canonical["\'][^>]*\bhref=["\'])[^"\']*', lambda m: m.group(1) + me, out, flags=re.I)
+    out = re.sub(r'(<link\b[^>]*\bhref=["\'])[^"\']*(["\'][^>]*\brel=["\']canonical)', lambda m: m.group(1) + me + m.group(2), out, flags=re.I)
+    out = re.sub(r'(<meta\b[^>]*\bproperty=["\']og:url["\'][^>]*\bcontent=["\'])[^"\']*', lambda m: m.group(1) + me, out, flags=re.I)
+    return out
+
 def decorate(out, page, L):
     """언어 속성, hreflang, 글꼴, 줄바꿈, CC deed, 언어 전환을 끼워 넣는다 (원본 HTML은 고치지 않는다)."""
     code = lang_code(L)
@@ -774,6 +786,7 @@ def decorate(out, page, L):
         head_add += '<style data-i18n-cjk>*{word-break:normal!important;line-break:strict}%s</style>' % ('h1,h2,h3{word-break:auto-phrase!important}' if L == 'ja' else '')
     if head_add: out = out.replace('</head>', head_add + '\n</head>', 1)
     if L != 'ko': out = css_var_patch(cc_deed(out, L), L)
+    if L != 'ko': out = self_canonical(out, page, L)
     out = post_replace(out, L)
     if CFG.get('switcher', True) and not any(m in out for m in CFG.get('switcherExistsMarkers', ['i18n:switcher'])):
         sw = switcher_js(page, L); m = re.search(r'<meta\s+charset[^>]*>', out, re.I) or re.search(r'<head[^>]*>', out, re.I)

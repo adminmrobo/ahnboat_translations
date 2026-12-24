@@ -1,0 +1,33 @@
+{
+ "title": "8장 해파리가 남기는 소용돌이 고리 — 스토크스 정리 · 해파리 수학 연구실",
+ "number": "08",
+ "series": "해파리 수학 연구실 · creature_math_01_jellyfish",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/curl",
+  "lab:method/s09-01",
+  "lab:concept/stokes-theorem",
+  "lab:concept/prompt",
+  "lab:concept/token"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_01_jellyfish/ch08.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 8장 해파리가 남기는 소용돌이 고리 — 스토크스 정리 · 해파리 수학 연구실. 해파리 수학 연구실 · creature_math_01_jellyfish, v1.1."
+}

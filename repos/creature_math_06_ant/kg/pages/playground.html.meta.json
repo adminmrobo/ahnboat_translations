@@ -1,0 +1,31 @@
+{
+ "title": "개미 놀이터 · creature_math_06_ant",
+ "number": "09",
+ "series": "1장 길을 모르면 아무 데로나 — 무작위 걷기 · 개미 수학 연구실",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/norm",
+  "lab:method/shortest-path",
+  "lab:concept/model-as-engine"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/creature_math_06_ant/playground.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 개미 놀이터 · creature_math_06_ant. 1장 길을 모르면 아무 데로나 — 무작위 걷기 · 개미 수학 연구실, v1.1."
+}

@@ -1,0 +1,33 @@
+{
+ "title": "플레이어의 다음 수 · 연구실",
+ "number": "01",
+ "series": "플레이어의 다음 수 · 연구실",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:method/kalman-filter",
+  "lab:concept/dashboards",
+  "lab:concept/conditional-probability",
+  "lab:term/sorry-placeholder",
+  "lab:concept/causation"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/markov_player/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 플레이어의 다음 수 · 연구실. 플레이어의 다음 수 · 연구실, v1.1."
+}

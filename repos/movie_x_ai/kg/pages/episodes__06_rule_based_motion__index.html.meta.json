@@ -1,0 +1,31 @@
+{
+ "title": "6회차 · 규칙으로 움직이기 — 영상을 보는 기계, 영상을 만드는 기계",
+ "number": "07",
+ "series": "영상을 보는 기계, 영상을 만드는 기계 (movie_x_ai)",
+ "date": "2026-12-25",
+ "version": "1.1",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "about": [
+  "lab:concept/prompt",
+  "lab:concept/turnaround",
+  "lab:concept/dimension"
+ ],
+ "basedOn": [],
+ "educationalLevel": "입문~중급",
+ "license": "",
+ "url": "https://adminmrobo.github.io/movie_x_ai/episodes/06_rule_based_motion/index.html",
+ "registry": "KG_00_registry 0.3",
+ "seeAlso": "",
+ "suggestedCitation": "안상선 (2026). 6회차 · 규칙으로 움직이기 — 영상을 보는 기계, 영상을 만드는 기계. 영상을 보는 기계, 영상을 만드는 기계 (movie_x_ai), v1.1."
+}
