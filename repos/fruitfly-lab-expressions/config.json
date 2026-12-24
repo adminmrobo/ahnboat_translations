@@ -2,6 +2,7 @@
  "projectDir": "..",
  "pages": [
   "characters3d.html",
+  "copyright.html",
   "design_handoff_expression_library/index.html",
   "factory.html",
   "gallery_import.html",
@@ -9,7 +10,10 @@
   "index.html",
   "motions.html",
   "phone.html",
-  "scenes.html"
+  "scenes.html",
+  "sheets.html",
+  "subtle.html",
+  "trademark.html"
  ],
  "distDir": "dist",
  "layout": "suffix",
@@ -56,7 +60,7 @@
  "htmlLang": {
   "zh": "zh-CN"
  },
- "langStorageKey": "fruitfly_lab_expressions_lang",
+ "langStorageKey": "fruitfly-lab-expressions_lang",
  "menuSelect": true,
  "banner": true,
  "switcherHosts": [
