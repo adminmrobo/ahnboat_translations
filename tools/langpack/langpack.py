@@ -43,6 +43,17 @@ WORK = os.path.join(PACK, 'work'); os.makedirs(WORK, exist_ok=True)
 DIST = os.path.join(PROJ, CFG.get('distDir', 'dist'))
 LANGS = CFG.get('langs', ['en', 'zh', 'ja', 'ru', 'uz', 'vi'])
 HANGUL = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
+_QMARK = '\'"‘’“”«»「」『』()[]<>《》〈〉`'
+def korean_as_subject(tr, src):
+    """한글 자체를 다루는 글(자모 ㅅ·ㅇ, 따옴표 속 '가')의 한글은 번역하지 않고 남기는 것이 맞다 → 검사에서 뺀다.
+    자모만으로 된 덩어리, 또는 따옴표·괄호에 붙은 두 글자 이하 덩어리이면서 원문에도 있는 것만."""
+    def ok(m):
+        w = m.group(0)
+        if w not in src: return w
+        if re.fullmatch('[ㄱ-ㅎㅏ-ㅣ]+', w): return ''
+        a, b = tr[m.start() - 1:m.start()], tr[m.end():m.end() + 1]
+        return '' if len(w) <= 2 and (a and a in _QMARK or b and b in _QMARK) else w
+    return re.sub('[가-힣ㄱ-ㅎㅏ-ㅣ]+', ok, tr)
 INLINE = set('b i em strong span sup sub a br small code u mark abbr q s del ins kbd var'.split())
 JSON_ATTRS = CFG.get('jsonAttrs', ['data-q', 'data-fx', 'data-rl'])
 ATTRS = CFG.get('attrs', ['alt', 'aria-label', 'placeholder', 'title', 'content', 'data-tip'])
@@ -564,7 +575,7 @@ def check_one(src, tr, L, ctx=''):
         cs, ct = re.findall(r'`[^`]+`', src), re.findall(r'`[^`]+`', tr)
         if links(src) != links(tr): errs.append('링크')
         if len(cs) != len(ct) or any(c not in ct for c in cs if not HANGUL.search(c)): errs.append('코드 조각')
-    if HANGUL.search(re.sub(r'<[^>]+>', '', tr).replace('한국어', '')): errs.append('한글 남음')   # (패치) 언어 목록의 '한국어'는 그대로 둠   # 태그 속 한글은 조립 때 속성 단위로 번역
+    if HANGUL.search(korean_as_subject(re.sub(r'<[^>]+>', '', tr).replace('한국어', ''), src)): errs.append('한글 남음')   # (패치) 언어 목록의 '한국어'는 그대로 둠   # 태그 속 한글은 조립 때 속성 단위로 번역
     if sorted(re.findall(r'\{\d+\}', src)) != sorted(re.findall(r'\{\d+\}', tr)): errs.append('자리표시')
     # (ahnboat_translations 패치) 태그 비교 때 번역 대상 속성 값(data-tip·title·alt 등)은 빼고 본다 — 조립 때 속성 단위로 따로 옮겨지므로
     tags = lambda s: sorted(re.sub(r'\s(%s)="[^"]*"' % '|'.join(map(re.escape, ATTRS)), r' \1=""', re.sub(r'\s+', ' ', t)) for t in re.findall(r'<[^>]+>', s))
@@ -592,7 +603,12 @@ def check_one(src, tr, L, ctx=''):
                 ra = ra2
         # (ahnboat_translations 패치) 달 이름: '12월' → 'December' 처럼 숫자가 낱말이 되는 경우 허용
         ra = [x for x in ra if not (x in ('11', '12') and re.search(r'(?<!\d)%s\s*월' % x, src))]
-        if big(ra) or big(rb): errs.append('숫자 %s→%s' % (ra, rb))
+        if big(ra) or big(rb):
+            # (패치) 만·억·조를 펼치지 않고 쓰인 그대로 견줘서 같으면 통과: '11.2조' → '11.2 trillion', '10억 단위' → 'in billions',
+            # 그리고 '조수'·'만화'처럼 낱말 속 글자를 단위로 잘못 읽은 경우
+            a0, b0 = nums(src), nums(tr)
+            ra0 = [x for x in a0 if x not in b0]; rb0 = [x for x in b0 if x not in a0]
+            if big(ra0) or big(rb0): errs.append('숫자 %s→%s' % (ra, rb))
     return errs
 
 def read_out(path): return read_out_text(open(path, encoding='utf-8').read())
