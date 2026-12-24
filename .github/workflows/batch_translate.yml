@@ -8,6 +8,10 @@ on:
         required: true
         default: "batch_jobs/requests_2612.jsonl.gz"
 
+  push:
+    branches: [main]
+    paths: ["batch_jobs/run.txt"]
+
 permissions:
   contents: write
 
@@ -30,7 +34,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           [ -n "$ANTHROPIC_API_KEY" ] || { echo "Secrets에 ANTHROPIC_API_KEY가 없습니다"; exit 1; }
-          python tools/run_batch_ci.py "${{ inputs.file }}"
+          python tools/run_batch_ci.py "${{ inputs.file || 'batch_jobs/requests_2612.jsonl.gz' }}"
       - name: 진행 상태·결과 저장
         if: always()
         run: |
