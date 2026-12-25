@@ -43,9 +43,9 @@ WORK = os.path.join(PACK, 'work'); os.makedirs(WORK, exist_ok=True)
 DIST = os.path.join(PROJ, CFG.get('distDir', 'dist'))
 LANGS = CFG.get('langs', ['en', 'zh', 'ja', 'ru', 'uz', 'vi'])
 HANGUL = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
-_QMARK = '\'"‘’“”«»「」『』()[]<>《》〈〉`'
+_QMARK = '\'"‘’“”«»「」『』()[]<>《》〈〉`（）'
 _VI = re.compile('[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹáàãéèíìóòõúùýĂÂĐÊÔƠƯ]')
-_EN_STOP = {'the', 'and', 'of', 'is', 'to', 'with', 'for', 'from', 'that', 'this', 'are', 'you', 'your', 'it', 'in', 'on', 'by', 'or'}
+_EN_STOP = {'the', 'and', 'of', 'is', 'to', 'with', 'for', 'from', 'that', 'this', 'are', 'you', 'your', 'it', 'in', 'on', 'by', 'or', 'what', 'which', 'how', 'when', 'why', 'can', 'be', 'was', 'will', 'not', 'as', 'at', 'an', 'if', 'we', 'its', 'has', 'have', 'do', 'does', 'one', 'only', 'here', 'there', 'than', 'then', 'into', 'out', 'up', 'so', 'but'}
 _UZ_MARK = re.compile(r"[ʻʼ‘’']|\b(va|bilan|uchun|emas|ham|yoki|bu|siz|qiling|bo|ning|lar|dan|ga|da|ni)\b", re.I)
 def wrong_lang(L, src, tr):
     """번역이 다른 언어(대개 영어)로 들어온 것을 잡는다. 원문에 한글이 있고, 번역에 영문 낱말이 3개 이상일 때만 본다."""
@@ -54,9 +54,10 @@ def wrong_lang(L, src, tr):
     plain = re.sub(r'<[^>]+>|&[a-z#0-9]+;|`[^`]*`|https?://\S+|\[[^\]]*\]\([^)]*\)', ' ', plain)
     words = re.findall(r'[A-Za-z]{2,}', plain)
     if len(words) < 3: return False
-    if L in ('zh', 'ja'): return not re.search('[\u3040-\u30ff\u4e00-\u9fff]', plain)
-    if L == 'ru': return not re.search('[\u0400-\u04ff]', plain)
-    if L == 'vi': return len(words) >= 4 and not _VI.search(plain)
+    sentence = len(words) >= 6 or any(w.lower() in _EN_STOP for w in words)   # 이름·서지는 문장이 아님
+    if L in ('zh', 'ja'): return sentence and not re.search('[\u3040-\u30ff\u4e00-\u9fff]', plain)
+    if L == 'ru': return sentence and not re.search('[\u0400-\u04ff]', plain)
+    if L == 'vi': return sentence and len(words) >= 4 and not _VI.search(plain)
     if L == 'uz':
         stop = sum(w.lower() in _EN_STOP for w in words)
         return stop >= 2 and not _UZ_MARK.search(plain)
@@ -70,7 +71,7 @@ def korean_as_subject(tr, src):
         if w not in src: return w
         if re.fullmatch('[ㄱ-ㅎㅏ-ㅣ]+', w): return ''
         a, b = tr[m.start() - 1:m.start()], tr[m.end():m.end() + 1]
-        return '' if len(w) <= 2 and (a and a in _QMARK or b and b in _QMARK) else w
+        return '' if len(w) <= 4 and (a and a in _QMARK or b and b in _QMARK) else w
     return re.sub('[가-힣ㄱ-ㅎㅏ-ㅣ]+', ok, tr)
 INLINE = set('b i em strong span sup sub a br small code u mark abbr q s del ins kbd var'.split())
 JSON_ATTRS = CFG.get('jsonAttrs', ['data-q', 'data-fx', 'data-rl'])
