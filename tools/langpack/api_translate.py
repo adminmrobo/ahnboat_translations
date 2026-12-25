@@ -48,10 +48,13 @@ def model_for(L, retry=False):
     m = CFG.get('apiModels', {}).get(tier, '')
     return tier, m
 
+NATIVE_NAME = {'en': 'English', 'zh': '简体中文', 'ja': '日本語', 'ru': 'русский', 'uz': 'oʻzbekcha (lotin)', 'vi': 'tiếng Việt'}
+
 def system_blocks(L):
     rules = '\n'.join(LP.rules_lines(L, True, True))   # 코드·README 규칙도 늘 넣어 캐시 앞부분을 같게
-    tail = ('Translate every unit into %s. Output ONE JSON object {"u0001":"translation", ...} with every id from "units", '
-            'and nothing else.' % LANG_NAME.get(L, L))
+    tail = ('TARGET LANGUAGE: %s (%s). Translate every unit from Korean into %s — never into English or any other language '
+            '(code, URLs and names stay as they are). Output ONE JSON object {"u0001":"translation", ...} with every id from "units", '
+            'and nothing else.' % (LANG_NAME.get(L, L), NATIVE_NAME.get(L, L), LANG_NAME.get(L, L)))
     # 규칙은 묶음마다 같은 순서로 맨 앞에 → 캐시 지정. 언어마다 다른 꼬리는 캐시 지점 뒤에.
     return [{'type': 'text', 'text': rules, 'cache_control': {'type': 'ephemeral'}}, {'type': 'text', 'text': tail}]
 
@@ -68,7 +71,7 @@ def user_payload(bundle_name):
 def params(L, bundle_name, retry=False):
     tier, model = model_for(L, retry)
     return {'model': model, 'max_tokens': CFG.get('apiMaxTokens', 32000), 'system': system_blocks(L),
-            'messages': [{'role': 'user', 'content': user_payload(bundle_name)}]}, tier
+            'messages': [{'role': 'user', 'content': 'Translate into %s (%s).\n' % (LANG_NAME.get(L, L), NATIVE_NAME.get(L, L)) + user_payload(bundle_name)}]}, tier
 
 def usage_dict(u):
     g = lambda k: int(getattr(u, k, 0) or 0) if not isinstance(u, dict) else int(u.get(k) or 0)
@@ -80,7 +83,7 @@ def usage_dict(u):
 class FakeMsg:
     def __init__(self, text, usage): self.content = [type('B', (), {'type': 'text', 'text': text})()]; self.usage = usage; self.stop_reason = 'end_turn'
 def fake_translate(p):
-    units = json.loads(p['messages'][0]['content'])['units']
+    c = p['messages'][0]['content']; units = json.loads(c[c.index('{'):])['units']
     out = {k: LP.HANGUL.sub('x', v) for k, v in units.items()}        # 한글 → x (태그·숫자·자리표시 유지)
     txt = json.dumps(out, ensure_ascii=False)
     sys_len = sum(len(b['text']) for b in p['system'])
@@ -164,7 +167,7 @@ def main_retry(fake, direct):
         tier, model = model_for(L, retry=True)
         if not model and not fake: sys.exit('apiModels.%s 가 비어 있습니다.' % tier)
         p = {'model': model or 'fake-' + tier, 'max_tokens': CFG.get('apiMaxTokens', 32000), 'system': system_blocks(L),
-             'messages': [{'role': 'user', 'content': json.dumps({'lang': L, **t}, ensure_ascii=False, indent=0)}]}
+             'messages': [{'role': 'user', 'content': 'Translate into %s (%s).\n' % (LANG_NAME.get(L, L), NATIVE_NAME.get(L, L)) + json.dumps({'lang': L, **t}, ensure_ascii=False, indent=0)}]}
         r = (run_direct if direct else run_batch)({'retry_' + L: (L, f, p, tier)}, fake)['retry_' + L]
         outs[L] = LP.read_out_text(r[0])
         LP.cost_add(L, os.path.basename(f), r[1]['total'], 1, p['model'], runner='api-retry' + ('-fake' if fake else ''),
