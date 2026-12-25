@@ -44,6 +44,24 @@ DIST = os.path.join(PROJ, CFG.get('distDir', 'dist'))
 LANGS = CFG.get('langs', ['en', 'zh', 'ja', 'ru', 'uz', 'vi'])
 HANGUL = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 _QMARK = '\'"‘’“”«»「」『』()[]<>《》〈〉`'
+_VI = re.compile('[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹáàãéèíìóòõúùýĂÂĐÊÔƠƯ]')
+_EN_STOP = {'the', 'and', 'of', 'is', 'to', 'with', 'for', 'from', 'that', 'this', 'are', 'you', 'your', 'it', 'in', 'on', 'by', 'or'}
+_UZ_MARK = re.compile(r"[ʻʼ‘’']|\b(va|bilan|uchun|emas|ham|yoki|bu|siz|qiling|bo|ning|lar|dan|ga|da|ni)\b", re.I)
+def wrong_lang(L, src, tr):
+    """번역이 다른 언어(대개 영어)로 들어온 것을 잡는다. 원문에 한글이 있고, 번역에 영문 낱말이 3개 이상일 때만 본다."""
+    if L in ('ko', 'en') or not HANGUL.search(src or ''): return False
+    plain = re.sub(r'<(code|pre|kbd|samp)\b[^>]*>.*?(</\1>|$)', ' ', tr or '', flags=re.S | re.I)   # 코드·프롬프트 원문은 영어가 맞음
+    plain = re.sub(r'<[^>]+>|&[a-z#0-9]+;|`[^`]*`|https?://\S+|\[[^\]]*\]\([^)]*\)', ' ', plain)
+    words = re.findall(r'[A-Za-z]{2,}', plain)
+    if len(words) < 3: return False
+    if L in ('zh', 'ja'): return not re.search('[\u3040-\u30ff\u4e00-\u9fff]', plain)
+    if L == 'ru': return not re.search('[\u0400-\u04ff]', plain)
+    if L == 'vi': return len(words) >= 4 and not _VI.search(plain)
+    if L == 'uz':
+        stop = sum(w.lower() in _EN_STOP for w in words)
+        return stop >= 2 and not _UZ_MARK.search(plain)
+    return False
+
 def korean_as_subject(tr, src):
     """한글 자체를 다루는 글(자모 ㅅ·ㅇ, 따옴표 속 '가')의 한글은 번역하지 않고 남기는 것이 맞다 → 검사에서 뺀다.
     자모만으로 된 덩어리, 또는 따옴표·괄호에 붙은 두 글자 이하 덩어리이면서 원문에도 있는 것만."""
@@ -575,6 +593,7 @@ def check_one(src, tr, L, ctx=''):
         cs, ct = re.findall(r'`[^`]+`', src), re.findall(r'`[^`]+`', tr)
         if links(src) != links(tr): errs.append('링크')
         if len(cs) != len(ct) or any(c not in ct for c in cs if not HANGUL.search(c)): errs.append('코드 조각')
+    if wrong_lang(L, src, tr): errs.append('다른 언어로 번역됨')
     if HANGUL.search(korean_as_subject(re.sub(r'<[^>]+>', '', tr).replace('한국어', ''), src)): errs.append('한글 남음')   # (패치) 언어 목록의 '한국어'는 그대로 둠   # 태그 속 한글은 조립 때 속성 단위로 번역
     if sorted(re.findall(r'\{\d+\}', src)) != sorted(re.findall(r'\{\d+\}', tr)): errs.append('자리표시')
     # (ahnboat_translations 패치) 태그 비교 때 번역 대상 속성 값(data-tip·title·alt 등)은 빼고 본다 — 조립 때 속성 단위로 따로 옮겨지므로
