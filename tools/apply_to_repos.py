@@ -161,6 +161,14 @@ def apply_one(name, work, token, dry):
         ext = json.load(open(os.path.join(pkg, 'ext_ui.json'), encoding='utf-8')) if os.path.exists(os.path.join(pkg, 'ext_ui.json')) else {}
         if ext:
             make_ext(d, ext)
+        # 바깥 JSON(그림 목록 등)의 글: 언어별 사전 파일을 만든다 (원본 JSON은 그대로)
+        ddp = os.path.join(pkg, 'data_dict.json')
+        if os.path.exists(ddp):
+            sys.path.insert(0, HERE)
+            import data_dict
+            tms = {L: json.load(open(os.path.join(pkg, 'tm', L + '.json'), encoding='utf-8')) for L in LANGS if os.path.exists(os.path.join(pkg, 'tm', L + '.json'))}
+            print('  그림 목록 사전, 번역 없음:', data_dict.write(d, json.load(open(ddp, encoding='utf-8')), tms))
+            did.append('그림 목록 사전')
         for L in LANGS:
             pr.setdefault(L, [])
             if ['</head>', WRAP_CSS + '</head>'] not in pr[L]:

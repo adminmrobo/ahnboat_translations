@@ -52,7 +52,8 @@ def wrong_lang(L, src, tr):
     if L in ('ko', 'en') or not HANGUL.search(src or ''): return False
     plain = re.sub(r'<(code|pre|kbd|samp)\b[^>]*>.*?(</\1>|$)', ' ', tr or '', flags=re.S | re.I)   # 코드·프롬프트 원문은 영어가 맞음
     plain = re.sub(r'<[^>]+>|&[a-z#0-9]+;|`[^`]*`|https?://\S+|\[[^\]]*\]\([^)]*\)', ' ', plain)
-    words = re.findall(r'[A-Za-z]{2,}', plain)
+    have = {w.lower() for w in re.findall(r'[A-Za-z]{2,}', re.sub(r'<[^>]+>', ' ', src))}   # (패치) 원문에 이미 있던 영문(프롬프트·서지)은 세지 않는다
+    words = [w for w in re.findall(r'[A-Za-z]{2,}', plain) if w.lower() not in have]
     if len(words) < 3: return False
     sentence = len(words) >= 6 or any(w.lower() in _EN_STOP for w in words)   # 이름·서지는 문장이 아님
     if L in ('zh', 'ja'): return sentence and not re.search('[\u3040-\u30ff\u4e00-\u9fff]', plain)
@@ -216,6 +217,27 @@ def js_key(text, a, b):
     if prev == '(' and re.search(r'\.(get|has|hasOwnProperty|indexOf|includes|getItem)\s*$', text[max(0, i - 20):i]): return True
     return False
 
+def nested_ok(expr, a, b, raw, skip_chars):
+    return HANGUL.search(raw) and raw not in skip_chars and not js_key(expr, a, b) and not re.search(r'(?:===?|!==?)\s*$', expr[max(0, a - 6):a])
+
+def add_nested(exprs, U, skip_chars):
+    """(패치) `…${조건?`${n}장 더 보기`:'없음'}…` 처럼 템플릿 식 안에 겹쳐 든 문자열도 단위로 뽑는다."""
+    for x in exprs:
+        if not HANGUL.search(x): continue
+        for a, b, q, raw, ex in js_strings(x, 0):
+            if nested_ok(x, a, b, raw, skip_chars): U.add(raw, 'js')
+            add_nested(ex, U, skip_chars)
+
+def tr_nested(exprs, jsT, skip_chars):
+    out = []
+    for x in exprs:
+        if HANGUL.search(x):
+            for a, b, q, raw, ex in sorted(js_strings(x, 0), key=lambda r: -r[0]):
+                t = jsT.get(raw, raw) if nested_ok(x, a, b, raw, skip_chars) else raw
+                x = x[:a] + ('`' + fill_template(t, tr_nested(ex, jsT, skip_chars)) + '`' if q == '`' else q + js_escape(t, q) + q if t != raw else x[a:b]) + x[b:]
+        out.append(x)
+    return out
+
 def ctx_tag(text, a):
     m = re.search(r'/\*i18n:([\w-]+)\*/\s*$', text[max(0, a - 40):a])   # 패치 3: /*i18n:문맥*/
     return m.group(1) if m else ''
@@ -320,9 +342,13 @@ def extract_page(text, U):
         if NOJS_NOW[0]: continue   # (ahnboat_translations 패치) 번역하면 스크립트가 깨지는 페이지: 스크립트 속 글은 그대로
         src = text[s:e]
         for a, b, q, raw, exprs in js_strings(src, s):
+            if exprs and not HANGUL.search(raw) and any(HANGUL.search(x) for x in exprs) and not skipped_js(text, a):
+                add_nested(exprs, U, skip_chars)
+                spans.append([a, b, 'jsx', None, {'q': q, 'exprs': exprs, 'raw': raw}]); continue
             if not HANGUL.search(raw) or raw in skip_chars or skipped_js(text, a): continue
             if js_key(text, a, b): continue   # (ahnboat_translations 패치) 조회 열쇠로 쓰는 문자열은 그대로
             spans.append([a, b, 'js', U.add(raw, 'js:' + ctx_tag(text, a) if ctx_tag(text, a) else 'js'), {'q': q, 'exprs': exprs}])
+            add_nested(exprs, U, skip_chars)
     return spans
 
 def add_hints(U, texts):
@@ -377,6 +403,7 @@ def fill_template(tr, exprs):
 def apply(text, spans, U, T, lang, page):
     byid = {u['id']: u for u in U.list()}
     kgid = {u['t']: u['id'] for u in U.list() if u['ctx'] == 'kg'}
+    jsT = {u['t']: T[u['id']] for u in U.list() if u['ctx'] == 'js' and u['id'] in T}   # 템플릿 식 안쪽 문자열용
     out = text
     for s, e, kind, uid, extra in sorted(spans, key=lambda x: -x[0]):
         if kind == 'json':
@@ -420,6 +447,11 @@ def apply(text, spans, U, T, lang, page):
                 obj['language'] = [lang]; obj['translationOf'] = os.path.basename(page)
             out = out[:s] + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + out[e:]; continue
         if lang is None: continue
+        if kind in ('jsx', 'js') and extra.get('exprs') and lang != '__rt':
+            extra = dict(extra, exprs=tr_nested(extra['exprs'], jsT, set(CFG.get('skipStrings', []))))
+        if kind == 'jsx':
+            if lang != '__rt': out = out[:s] + '`' + fill_template(extra['raw'], extra['exprs']) + '`' + out[e:]
+            continue
         tr = T.get(uid, byid[uid]['t'])
         if kind == 'html':
             new = tr

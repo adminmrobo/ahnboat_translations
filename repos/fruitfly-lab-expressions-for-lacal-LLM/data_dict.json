@@ -1,0 +1,21 @@
+{
+ "out": "i18n/{L}.json",
+ "files": {
+  "catalog.json": [
+   "characters",
+   "style",
+   "use",
+   "alt",
+   "alt_ref",
+   "qc"
+  ],
+  "taxonomy.json": [
+   "name"
+  ]
+ },
+ "parts": {
+  "catalog.json": [
+   "prompt_source"
+  ]
+ }
+}

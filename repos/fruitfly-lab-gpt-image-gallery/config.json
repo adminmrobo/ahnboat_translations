@@ -1,0 +1,303 @@
+{
+ "projectDir": "..",
+ "pages": [
+  "index.html",
+  "analysis.html",
+  "process.html",
+  "src/src_509.html",
+  "src/src_510.html",
+  "src/src_511.html",
+  "src/src_512.html",
+  "src/src_513.html",
+  "src/src_514.html",
+  "src/src_515.html",
+  "src/src_516.html",
+  "src/src_517.html",
+  "src/src_518.html",
+  "src/src_519.html",
+  "src/src_520.html",
+  "src/src_521.html",
+  "src/src_522.html",
+  "src/src_523.html",
+  "src/src_524.html",
+  "src/src_525.html",
+  "src/src_526.html",
+  "src/src_527.html",
+  "src/src_528.html",
+  "src/src_529.html",
+  "src/src_530.html",
+  "src/src_531.html",
+  "src/src_532.html",
+  "src/src_533.html",
+  "src/src_534.html",
+  "src/src_535.html",
+  "src/src_536.html",
+  "src/src_537.html",
+  "src/src_538.html",
+  "src/src_539.html",
+  "src/src_540.html",
+  "src/src_541.html",
+  "src/src_542.html",
+  "src/src_543.html",
+  "src/src_544.html",
+  "src/src_545.html",
+  "src/src_546.html",
+  "src/src_547.html",
+  "src/src_548.html",
+  "src/src_549.html",
+  "src/src_550.html",
+  "src/src_551.html",
+  "src/src_552.html",
+  "src/src_553.html",
+  "src/src_554.html",
+  "src/src_555.html",
+  "src/src_556.html",
+  "src/src_557.html",
+  "src/src_558.html",
+  "src/src_559.html",
+  "src/src_560.html",
+  "src/src_561.html",
+  "src/src_562.html",
+  "src/src_563.html",
+  "src/src_564.html",
+  "src/src_565.html",
+  "src/src_566.html",
+  "src/src_567.html",
+  "src/src_568.html",
+  "src/src_569.html",
+  "src/src_570.html",
+  "src/src_571.html",
+  "src/src_572.html",
+  "src/src_573.html",
+  "src/src_574.html",
+  "src/src_575.html",
+  "src/src_576.html",
+  "src/src_577.html",
+  "src/src_578.html",
+  "src/src_579.html",
+  "src/src_580.html",
+  "src/src_581.html",
+  "src/src_582.html",
+  "src/src_583.html",
+  "src/src_584.html",
+  "src/src_585.html",
+  "src/src_586.html",
+  "src/src_587.html",
+  "src/src_588.html",
+  "src/src_589.html",
+  "src/src_590.html"
+ ],
+ "distDir": "dist",
+ "layout": "suffix",
+ "langs": [
+  "en",
+  "zh",
+  "ja",
+  "ru",
+  "uz",
+  "vi"
+ ],
+ "runner": "api",
+ "bundleMaxTokens": 20000,
+ "tokensPerChar": 0.9,
+ "inlineRules": true,
+ "hintMaxLen": 20,
+ "hintChars": 30,
+ "metaFields": [
+  "title",
+  "series",
+  "suggestedCitation",
+  "todo"
+ ],
+ "dataBlocks": {
+  "kg": "kg-raw",
+  "meta": "page-meta"
+ },
+ "skipJsonIds": [
+  "kg-ld",
+  "refs-csl"
+ ],
+ "skipStrings": [
+  "한국어"
+ ],
+ "skipCallArgs": [],
+ "skipVars": [],
+ "codeTypes": [
+  "text/plain"
+ ],
+ "codeRunTimeout": 120,
+ "switcher": true,
+ "autoRedirect": true,
+ "hreflang": true,
+ "htmlLang": {
+  "zh": "zh-CN"
+ },
+ "langStorageKey": "fruitfly-lab-gpt-image-gallery_lang",
+ "menuSelect": true,
+ "banner": true,
+ "switcherHosts": [
+  [
+   "header.top .eyebrow",
+   "append"
+  ],
+  [
+   "header .eyebrow",
+   "append"
+  ],
+  [
+   "header.sh2 p.nav",
+   "append"
+  ],
+  [
+   "#langSw",
+   "append"
+  ],
+  [
+   "nav.top .brand",
+   "after"
+  ],
+  [
+   "nav .in",
+   "append"
+  ],
+  [
+   "nav",
+   "append"
+  ]
+ ],
+ "switcherExistsMarkers": [
+  "i18n:switcher",
+  "s.id='langSel'"
+ ],
+ "fontSelector": "body,button,input,select,textarea",
+ "fontVars": [],
+ "cssVarFallback": {
+  "vi": {
+   "--px": "\"IBM Plex Sans\""
+  }
+ },
+ "fonts": {
+  "en": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",\"IBM Plex Sans KR\",system-ui,sans-serif"
+  },
+  "ru": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "uz": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "vi": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "zh": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans SC\",system-ui,sans-serif"
+  },
+  "ja": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans JP\",system-ui,sans-serif"
+  }
+ },
+ "postReplace": {
+  "en": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ],
+   [
+    "esc(P.gname)",
+    "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ]
+  ],
+  "ru": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "esc(P.gname)",
+    "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ]
+  ],
+  "uz": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "esc(P.gname)",
+    "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ]
+  ],
+  "vi": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "esc(P.gname)",
+    "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ]
+  ],
+  "zh": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans SC\","
+   ],
+   [
+    "esc(P.gname)",
+    "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ]
+  ],
+  "ja": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans JP\","
+   ],
+   [
+    "esc(P.gname)",
+    "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ]
+  ]
+ },
+ "postReplaceRegex": {
+  "all": [
+   [
+    "(?:<style id=\"i18n-btn\">[^<]*</style>)?</head>",
+    "<style id=\"i18n-btn\">#i18nBanner>button,#i18nBanner a,.i18n-pick select{color:var(--fg)}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--bg)}</style></head>"
+   ]
+  ]
+ },
+ "ccDeed": {
+  "en": "deed.en",
+  "zh": "deed.zh-hans",
+  "ja": "deed.ja",
+  "uz": "deed.en",
+  "ru": "deed.ru",
+  "vi": "deed.vi"
+ },
+ "models": {
+  "en": "haiku",
+  "zh": "haiku",
+  "ja": "haiku",
+  "ru": "sonnet",
+  "uz": "sonnet",
+  "vi": "sonnet",
+  "retry": "한 단계 위"
+ },
+ "apiModels": {
+  "haiku": "claude-haiku-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "opus": "claude-opus-5-5"
+ },
+ "apiMaxTokens": 32000,
+ "apiBatch": true,
+ "readme": "README.md",
+ "readmeLangSection": true,
+ "readmeIndex": "index.html",
+ "siteUrl": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/"
+}

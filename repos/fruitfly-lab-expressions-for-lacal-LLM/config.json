@@ -1,0 +1,219 @@
+{
+ "projectDir": "..",
+ "pages": [
+  "index.html"
+ ],
+ "distDir": "dist",
+ "layout": "suffix",
+ "langs": [
+  "en",
+  "zh",
+  "ja",
+  "ru",
+  "uz",
+  "vi"
+ ],
+ "runner": "api",
+ "bundleMaxTokens": 20000,
+ "tokensPerChar": 0.9,
+ "inlineRules": true,
+ "hintMaxLen": 20,
+ "hintChars": 30,
+ "metaFields": [
+  "title",
+  "series",
+  "suggestedCitation",
+  "todo"
+ ],
+ "dataBlocks": {
+  "kg": "kg-raw",
+  "meta": "page-meta"
+ },
+ "skipJsonIds": [
+  "kg-ld",
+  "refs-csl"
+ ],
+ "skipStrings": [
+  "한국어"
+ ],
+ "skipCallArgs": [],
+ "skipVars": [],
+ "codeTypes": [
+  "text/plain"
+ ],
+ "codeRunTimeout": 120,
+ "switcher": true,
+ "autoRedirect": true,
+ "hreflang": true,
+ "htmlLang": {
+  "zh": "zh-CN"
+ },
+ "langStorageKey": "fruitfly-lab-expressions-for-lacal-LLM_lang",
+ "menuSelect": true,
+ "banner": true,
+ "switcherHosts": [
+  [
+   "header.top .eyebrow",
+   "append"
+  ],
+  [
+   "header .eyebrow",
+   "append"
+  ],
+  [
+   "header.sh2 p.nav",
+   "append"
+  ],
+  [
+   "#langSw",
+   "append"
+  ],
+  [
+   "nav.top .brand",
+   "after"
+  ],
+  [
+   "nav .in",
+   "append"
+  ],
+  [
+   "nav",
+   "append"
+  ]
+ ],
+ "switcherExistsMarkers": [
+  "i18n:switcher",
+  "s.id='langSel'"
+ ],
+ "fontSelector": "body,button,input,select,textarea",
+ "fontVars": [],
+ "cssVarFallback": {
+  "vi": {
+   "--px": "\"IBM Plex Sans\""
+  }
+ },
+ "fonts": {
+  "en": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",\"IBM Plex Sans KR\",system-ui,sans-serif"
+  },
+  "ru": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "uz": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "vi": {
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap",
+   "stack": "\"IBM Plex Sans\",system-ui,sans-serif"
+  },
+  "zh": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans SC\",system-ui,sans-serif"
+  },
+  "ja": {
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+   "stack": "\"Noto Sans JP\",system-ui,sans-serif"
+  }
+ },
+ "postReplace": {
+  "en": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ],
+   [
+    "fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{",
+    "fetch('taxonomy.json').then(x=>x.json()),fetch('i18n/en.json').then(x=>x.json()).catch(()=>({s:{},p:[]}))]).then(([c,t,D])=>{\n  /* 그림 목록 글: 번역 사전에 있으면 바꾸고, 없으면 한국어 그대로 */\n  c.forEach(r=>{['characters','style','use','alt','alt_ref','qc'].forEach(k=>{if(D.s[r[k]])r[k]=D.s[r[k]]});if(r.prompt_source)D.p.forEach(([a,b])=>{r.prompt_source=r.prompt_source.split(a).join(b)})});\n  (function w(o){if(Array.isArray(o))o.forEach(w);else if(o&&typeof o==='object')for(const k in o){if(k==='name'&&D.s[o[k]])o[k]=D.s[o[k]];else w(o[k])}})(t);"
+   ]
+  ],
+  "ru": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{",
+    "fetch('taxonomy.json').then(x=>x.json()),fetch('i18n/ru.json').then(x=>x.json()).catch(()=>({s:{},p:[]}))]).then(([c,t,D])=>{\n  /* 그림 목록 글: 번역 사전에 있으면 바꾸고, 없으면 한국어 그대로 */\n  c.forEach(r=>{['characters','style','use','alt','alt_ref','qc'].forEach(k=>{if(D.s[r[k]])r[k]=D.s[r[k]]});if(r.prompt_source)D.p.forEach(([a,b])=>{r.prompt_source=r.prompt_source.split(a).join(b)})});\n  (function w(o){if(Array.isArray(o))o.forEach(w);else if(o&&typeof o==='object')for(const k in o){if(k==='name'&&D.s[o[k]])o[k]=D.s[o[k]];else w(o[k])}})(t);"
+   ]
+  ],
+  "uz": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{",
+    "fetch('taxonomy.json').then(x=>x.json()),fetch('i18n/uz.json').then(x=>x.json()).catch(()=>({s:{},p:[]}))]).then(([c,t,D])=>{\n  /* 그림 목록 글: 번역 사전에 있으면 바꾸고, 없으면 한국어 그대로 */\n  c.forEach(r=>{['characters','style','use','alt','alt_ref','qc'].forEach(k=>{if(D.s[r[k]])r[k]=D.s[r[k]]});if(r.prompt_source)D.p.forEach(([a,b])=>{r.prompt_source=r.prompt_source.split(a).join(b)})});\n  (function w(o){if(Array.isArray(o))o.forEach(w);else if(o&&typeof o==='object')for(const k in o){if(k==='name'&&D.s[o[k]])o[k]=D.s[o[k]];else w(o[k])}})(t);"
+   ]
+  ],
+  "vi": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{",
+    "fetch('taxonomy.json').then(x=>x.json()),fetch('i18n/vi.json').then(x=>x.json()).catch(()=>({s:{},p:[]}))]).then(([c,t,D])=>{\n  /* 그림 목록 글: 번역 사전에 있으면 바꾸고, 없으면 한국어 그대로 */\n  c.forEach(r=>{['characters','style','use','alt','alt_ref','qc'].forEach(k=>{if(D.s[r[k]])r[k]=D.s[r[k]]});if(r.prompt_source)D.p.forEach(([a,b])=>{r.prompt_source=r.prompt_source.split(a).join(b)})});\n  (function w(o){if(Array.isArray(o))o.forEach(w);else if(o&&typeof o==='object')for(const k in o){if(k==='name'&&D.s[o[k]])o[k]=D.s[o[k]];else w(o[k])}})(t);"
+   ]
+  ],
+  "zh": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans SC\","
+   ],
+   [
+    "fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{",
+    "fetch('taxonomy.json').then(x=>x.json()),fetch('i18n/zh.json').then(x=>x.json()).catch(()=>({s:{},p:[]}))]).then(([c,t,D])=>{\n  /* 그림 목록 글: 번역 사전에 있으면 바꾸고, 없으면 한국어 그대로 */\n  c.forEach(r=>{['characters','style','use','alt','alt_ref','qc'].forEach(k=>{if(D.s[r[k]])r[k]=D.s[r[k]]});if(r.prompt_source)D.p.forEach(([a,b])=>{r.prompt_source=r.prompt_source.split(a).join(b)})});\n  (function w(o){if(Array.isArray(o))o.forEach(w);else if(o&&typeof o==='object')for(const k in o){if(k==='name'&&D.s[o[k]])o[k]=D.s[o[k]];else w(o[k])}})(t);"
+   ]
+  ],
+  "ja": [
+   [
+    "var FONT='\"IBM Plex Sans KR\",",
+    "var FONT='\"Noto Sans JP\","
+   ],
+   [
+    "fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{",
+    "fetch('taxonomy.json').then(x=>x.json()),fetch('i18n/ja.json').then(x=>x.json()).catch(()=>({s:{},p:[]}))]).then(([c,t,D])=>{\n  /* 그림 목록 글: 번역 사전에 있으면 바꾸고, 없으면 한국어 그대로 */\n  c.forEach(r=>{['characters','style','use','alt','alt_ref','qc'].forEach(k=>{if(D.s[r[k]])r[k]=D.s[r[k]]});if(r.prompt_source)D.p.forEach(([a,b])=>{r.prompt_source=r.prompt_source.split(a).join(b)})});\n  (function w(o){if(Array.isArray(o))o.forEach(w);else if(o&&typeof o==='object')for(const k in o){if(k==='name'&&D.s[o[k]])o[k]=D.s[o[k]];else w(o[k])}})(t);"
+   ]
+  ]
+ },
+ "postReplaceRegex": {
+  "all": [
+   [
+    "(?:<style id=\"i18n-btn\">[^<]*</style>)?</head>",
+    "<style id=\"i18n-btn\">#i18nBanner>button,#i18nBanner a,.i18n-pick select{color:var(--fg)}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--bg)}</style></head>"
+   ]
+  ]
+ },
+ "ccDeed": {
+  "en": "deed.en",
+  "zh": "deed.zh-hans",
+  "ja": "deed.ja",
+  "uz": "deed.en",
+  "ru": "deed.ru",
+  "vi": "deed.vi"
+ },
+ "models": {
+  "en": "haiku",
+  "zh": "haiku",
+  "ja": "haiku",
+  "ru": "sonnet",
+  "uz": "sonnet",
+  "vi": "sonnet",
+  "retry": "한 단계 위"
+ },
+ "apiModels": {
+  "haiku": "claude-haiku-5-5",
+  "sonnet": "claude-sonnet-5-5",
+  "opus": "claude-opus-5-5"
+ },
+ "apiMaxTokens": 32000,
+ "apiBatch": true,
+ "readme": "README.md",
+ "readmeLangSection": true,
+ "readmeIndex": "index.html",
+ "siteUrl": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/"
+}
