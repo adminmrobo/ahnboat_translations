@@ -211,6 +211,10 @@
    [
     "esc(P.gname)",
     "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ],
+   [
+    "process.html?embed=full",
+    "process.en.html?embed=full"
    ]
   ],
   "ru": [
@@ -221,6 +225,10 @@
    [
     "esc(P.gname)",
     "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ],
+   [
+    "process.html?embed=full",
+    "process.ru.html?embed=full"
    ]
   ],
   "uz": [
@@ -231,6 +239,10 @@
    [
     "esc(P.gname)",
     "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ],
+   [
+    "process.html?embed=full",
+    "process.uz.html?embed=full"
    ]
   ],
   "vi": [
@@ -241,6 +253,10 @@
    [
     "esc(P.gname)",
     "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ],
+   [
+    "process.html?embed=full",
+    "process.vi.html?embed=full"
    ]
   ],
   "zh": [
@@ -251,6 +267,10 @@
    [
     "esc(P.gname)",
     "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ],
+   [
+    "process.html?embed=full",
+    "process.zh.html?embed=full"
    ]
   ],
   "ja": [
@@ -261,6 +281,10 @@
    [
     "esc(P.gname)",
     "esc((GROUPS[P.group]||{}).name||P.gname)"
+   ],
+   [
+    "process.html?embed=full",
+    "process.ja.html?embed=full"
    ]
   ]
  },

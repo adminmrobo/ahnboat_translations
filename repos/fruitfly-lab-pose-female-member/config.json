@@ -112,36 +112,84 @@
    [
     "var FONT='\"IBM Plex Sans KR\",",
     "var FONT='\"IBM Plex Sans\",\"IBM Plex Sans KR\","
+   ],
+   [
+    "process.html?embed=full",
+    "process.en.html?embed=full"
+   ],
+   [
+    "</head>",
+    "<script src=\"i18n/data_text.js\"></script></head>"
    ]
   ],
   "ru": [
    [
     "var FONT='\"IBM Plex Sans KR\",",
     "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "process.html?embed=full",
+    "process.ru.html?embed=full"
+   ],
+   [
+    "</head>",
+    "<script src=\"i18n/data_text.js\"></script></head>"
    ]
   ],
   "uz": [
    [
     "var FONT='\"IBM Plex Sans KR\",",
     "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "process.html?embed=full",
+    "process.uz.html?embed=full"
+   ],
+   [
+    "</head>",
+    "<script src=\"i18n/data_text.js\"></script></head>"
    ]
   ],
   "vi": [
    [
     "var FONT='\"IBM Plex Sans KR\",",
     "var FONT='\"IBM Plex Sans\","
+   ],
+   [
+    "process.html?embed=full",
+    "process.vi.html?embed=full"
+   ],
+   [
+    "</head>",
+    "<script src=\"i18n/data_text.js\"></script></head>"
    ]
   ],
   "zh": [
    [
     "var FONT='\"IBM Plex Sans KR\",",
     "var FONT='\"Noto Sans SC\","
+   ],
+   [
+    "process.html?embed=full",
+    "process.zh.html?embed=full"
+   ],
+   [
+    "</head>",
+    "<script src=\"i18n/data_text.js\"></script></head>"
    ]
   ],
   "ja": [
    [
     "var FONT='\"IBM Plex Sans KR\",",
     "var FONT='\"Noto Sans JP\","
+   ],
+   [
+    "process.html?embed=full",
+    "process.ja.html?embed=full"
+   ],
+   [
+    "</head>",
+    "<script src=\"i18n/data_text.js\"></script></head>"
    ]
   ]
  },
