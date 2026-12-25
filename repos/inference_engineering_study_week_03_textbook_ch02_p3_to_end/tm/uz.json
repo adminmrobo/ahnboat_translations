@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1871,5 +1870,6 @@
 "직전 w개 토큰만 보므로 O(N²)이 O(Nw)가 됩니다. w는 흔히 8K–32K입니다.": "Faqat oldingi w ta tokenga qaraladi, shuning uchun O(N²) O(Nw) bo‘ladi. w odatda 8K–32K.",
 "슬라이딩 윈도우(창 8K–32K), 선형 어텐션, 맘바": "Sirg‘aluvchi oyna (8K–32K), chiziqli attention, Mamba",
 "⑥ 디코드·프리필·이미지 행렬곱의 크기(d = 4096, 3072 등)와 그 산술 강도": "⑥ Dekod, prefill va tasvir matritsa koʻpaytmalarining oʻlchamlari (d = 4096, 3072 va hokazo) hamda ularning arifmetik intensivligi",
-"해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Sinab koʻrish mumkin boʻlgan voqealar: VRAM yetishmasligi (OOM) · deadlock · issiqlik chegarasi (83°C, takt −15%) · 3 soatdan oshsa portlaydigan yordamchining sabr-toqati · davolash (FlashAttention, FP8, kam qadamlar) · 10 xil GPU solishtiruvi · jasorat rejimi (\"ajoyib!\" 360p → 4K)"
+"해 볼 수 있는 사건: VRAM 부족(OOM) · 데드락 · 열 제한(83°C, 클럭 −15%) · 3시간이 넘으면 폭발하는 조수의 인내심 · 처방(FlashAttention·FP8·적은 단계) · GPU 10종 비교 · 도전 모드(\"어쭈!\" 360p → 4K)": "Sinab koʻrish mumkin boʻlgan voqealar: VRAM yetishmasligi (OOM) · deadlock · issiqlik chegarasi (83°C, takt −15%) · 3 soatdan oshsa portlaydigan yordamchining sabr-toqati · davolash (FlashAttention, FP8, kam qadamlar) · 10 xil GPU solishtiruvi · jasorat rejimi (\"ajoyib!\" 360p → 4K)",
+"글을 다루던 트랜스포머를 그림에 쓴 것입니다. 글은 토큰을 줄 세우고, 그림은 밑그림(128×128)을 2×2칸씩 잘라 <b>조각(패치)</b>을 단어처럼 줄 세웁니다. 2×2로 자르면 64×64 = 4,096조각, 곧 4,096단어짜리 글을 읽는 셈이에요. 모든 조각이 서로를 보니(어텐션) 계산이 많습니다. 참고로 SDXL의 디노이저는 U-Net 안에 트랜스포머 블록을 넣은 구조이고, Qwen Image 같은 최신 모델은 통째로 확산 트랜스포머입니다.": "Matnni qayta ishlagan Transformerni rasmda qoʻllash mumkin. Matn tokenlarni ketma-ketlikka qoʻyadi, rasmda esa tasvir (128×128) 2×2 boʻlaklarga boʻlinadi va har bir boʻlak <b>boʻlak (patch)</b> sifatida soʻz kabi qatorga joylanadi. 2×2 boʻlishda 64×64 = 4 096 boʻlak, yaʼni 4 096 soʻzli matnni oʻqish demak. Har bir boʻlak bir-birini koʻradi (attention), shuning uchun hisoblash koʻp boʻladi. Aytish joizki, SDXL denoiserida U-Net ichiga Transformer bloklari qoʻyilgan, Qwen Image kabi eng yangi modellar esa butunlay diffuzion Transformerdir."
 }

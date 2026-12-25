@@ -80,3 +80,6 @@ vi,vi_r005,2,73,2013,1,claude-haiku-5-5,api-batch,2026-12-11,172,107,0,1734
 vi,vi_r004,2,73,2014,1,claude-haiku-5-5,api-batch,2026-12-11,172,108,0,1734
 vi,vi_r007,2,73,2012,1,claude-haiku-5-5,api-batch,2026-12-11,172,106,0,1734
 vi,vi_r006,2,73,2011,1,claude-haiku-5-5,api-batch,2026-12-11,172,105,0,1734
+ja,ja_001,2,821,2920,1,claude-haiku-5-5,api-batch,2026-12-25,707,543,0,1670
+zh,zh_001,1,13,1822,1,claude-haiku-5-5,api-batch,2026-12-25,168,26,0,1628
+ja,ja_001,1,198,2189,1,claude-haiku-5-5,api-batch,2026-12-25,354,165,0,1670

@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1601,5 +1600,8 @@
 "Colab 이면 브라우저가 파일을 내려받는다. 처음에는 '여러 파일 다운로드 허용' 창이 뜰 수 있다.": "在 Colab 中浏览器会下载文件。第一次可能会弹出“允许下载多个文件”的提示框。",
 "<a href=\"#cover\" title=\"표지로\">보면서 배우는 pandas</a>": "<a href=\"#cover\" title=\"返回封面\">边看边学 pandas</a>",
 "막대마다 시작 높이(bottom)와 길이(height). 사용(Used)은 11.5 에서 시작해 16.5 만큼 올라간다.": "每个条形的起点（bottom）和长度（height）。Used 从 11.5 开始，向上增加 16.5。",
-"1~2분 뒤 `https://<계정>.github.io/<repo>/` 에서 열립니다.": "约 1~2 分钟后可在 `https://<계정>.github.io/<repo>/` 打开。"
+"1~2분 뒤 `https://<계정>.github.io/<repo>/` 에서 열립니다.": "约 1~2 分钟后可在 `https://<계정>.github.io/<repo>/` 打开。",
+"같은 줄끼리 뺀다. 판매는 +, 지출은 − 가 된다. 8줄을 다 더하면 -3.6 천원.": "按同一行相减。销售为 +，支出为 −。8 行全部相加得 -3.6（千韩元）。",
+"import pandas as pd\ntag = pd.DataFrame({\"상품\": [\"티셔츠\", \"셔츠\", \"청바지\"], \"name_en\": [\"Tee\", \"Shirt\", \"Denim\"],\n                    \"krw\": [19000, 39000, 89000], \"usd\": [13.0, 27.0, 61.0]}).set_index(\"상품\")\ntag.to_csv(\"price_tag.csv\", encoding=\"utf-8-sig\")              # index(상품)도 함께 저장\nback = pd.read_csv(\"price_tag.csv\", encoding=\"utf-8-sig\")     # 다시 읽어 확인\nprint(back)": "import pandas as pd\ntag = pd.DataFrame({\"상품\": [\"티셔츠\", \"셔츠\", \"청바지\"], \"name_en\": [\"Tee\", \"Shirt\", \"Denim\"],\n                    \"krw\": [19000, 39000, 89000], \"usd\": [13.0, 27.0, 61.0]}).set_index(\"상품\")\ntag.to_csv(\"price_tag.csv\", encoding=\"utf-8-sig\")              # 索引(상품)一并保存\nback = pd.read_csv(\"price_tag.csv\", encoding=\"utf-8-sig\")     # 重新读取以确认\nprint(back)",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

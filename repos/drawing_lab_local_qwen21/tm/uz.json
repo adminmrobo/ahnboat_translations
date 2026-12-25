@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1682,5 +1681,8 @@
 "<b>Method</b> · 구도만 바꾸기 — 전신 한 장을 붙여 바스트를 만듦": "<b>Method</b> · Faqat kompozitsiyani o‘zgartirish — to‘liq bo‘y bitta rasm qo‘shilib yarim bo‘y yaratiladi",
 "<b>Concept</b> · 라이선스 — 2.1은 연구·평가 목적": "<b>Concept</b> · Litsenziya — 2.1 tadqiqot va baholash maqsadida",
 "<b>OpenQuestion</b> · 원인 추정 — 모델 내부에서 확인한 것은 아님": "<b>OpenQuestion</b> · Sabab taxmini — model ichida tekshirilmagan",
-"글 · 안상선 ((주)M-Robo 대표) · [저자 소개](https://adminmrobo.github.io/who_am_i/who_am_i.html)": "Muallif: Ahn Sangsun (M-Robo kompaniyasi rahbari) · [Muallif haqida](https://adminmrobo.github.io/who_am_i/who_am_i.html)"
+"글 · 안상선 ((주)M-Robo 대표) · [저자 소개](https://adminmrobo.github.io/who_am_i/who_am_i.html)": "Muallif: Ahn Sangsun (M-Robo kompaniyasi rahbari) · [Muallif haqida](https://adminmrobo.github.io/who_am_i/who_am_i.html)",
+"2.1만 참고 그림 바꿈": "2.1 da faqat malumot rasmini oʻzgartirish",
+"2.1만 문장 바꿈": "2.1 da faqat matnni oʻzgartirish",
+"비교 자료: 드로잉 연구실 13편 그림 124장을 2026-12-12 2511로 만든 기록(문장·참고 그림·시드)을 그대로 2.1에 다시 넣어 2026-12-17 만들었습니다. 짝 목록은 저장소 <code>data/pairs_124.csv</code>.": "Taqqoslash materiali: chizma laboratoriyasining 13 ta maqolasidagi 124 ta rasm 2026-yil 12-dekabrda 2511 modeli bilan yaratilgan yozuvlar (matn, malumot rasmi, seed) aynan shu holicha 2.1 ga qayta berilib, 2026-yil 12-17 kunlari yaratildi. Juftliklar roʻyxati repozitoriyada <code>data/pairs_124.csv</code> da."
 }

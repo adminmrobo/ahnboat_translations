@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -3308,5 +3307,10 @@
 "에셋 파이프라인": "Aktiv quvur liniyasi",
 "사람이 고르는 반복 제작": "Odam tanlaydigan takroriy ishlab chiqarish",
 "캐릭터·스타일 일관성": "Qahramon va uslub izchilligi",
-"넘쳤어. 그림은 100만 화소로 그리고 2배로 키우는 게 7-2의 답이야.": "Toʻlib ketdi. Rasmni 1 million piksel bilan chizib, keyin 2 marta kattalashtirish 7-2 dagi javob."
+"넘쳤어. 그림은 100만 화소로 그리고 2배로 키우는 게 7-2의 답이야.": "Toʻlib ketdi. Rasmni 1 million piksel bilan chizib, keyin 2 marta kattalashtirish 7-2 dagi javob.",
+"<span class=\"no\">단계 2</span> 조각마다 숫자 묶음이 붙는다<span class=\"tag\">방법: 숫자 묶음(임베딩)</span>": "<span class=\"no\">2-qadam</span> Har bir boʻlakka raqamlar toʻplami biriktiriladi<span class=\"tag\">usul: raqamlar toʻplami (embedding)</span>",
+"<b>숫자로 한 번 해 보기</b> (설명용 예시값, 교실 느낌 숫자 하나만)<br>\n        'classroom' 조각의 교실 느낌 = 0.9, 'cafe' 조각 = 0.1<br>\n        'classroom'이 자기 70%, 'cafe' 30%를 섞으면 → 0.7 × 0.9 + 0.3 × 0.1 = <b>0.66</b><br>\n        조건을 걸어도 교실 느낌이 0이 되지는 않는다": "<b>Raqamlar bilan bir marta sinab koʻring</b> (tushuntirish uchun misol qiymatlar, sinf ma'nosini beradigan bitta raqam)<br>\n        'classroom' boʻlagining sinf ma'nosi = 0.9, 'cafe' boʻlagi = 0.1<br>\n        'classroom' oʻzining 70% va 'cafe' 30% ni aralashtirsa → 0.7 × 0.9 + 0.3 × 0.1 = <b>0.66</b><br>\n        Shart qoʻyilsa ham sinf ma'nosi 0 boʻlib qolmaydi",
+"1 조각 나누기": "1-boʻlakka boʻlish",
+"2 조금씩 걷어내기": "2-bosqich: asta-sekin tozalash",
+"<b>상황.</b> 같은 서버, 같은 25단계에서 참고 그림 수만 다른 그림들의 시간입니다(모두 약 100만 화소).": "<b>Vaziyat.</b> Bir xil server, bir xil 25 qadam, faqat malumot rasmlar soni boshqacha boʻlgan rasmlarning vaqti (hammasi taxminan 1 million piksel)."
 }

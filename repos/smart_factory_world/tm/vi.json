@@ -1203,7 +1203,6 @@
 "기대값 의사결정": "Ra quyết định theo giá trị kỳ vọng",
 "설명 가능성·해석": "Khả năng giải thích·diễn giải",
 "선형 회귀": "Hồi quy tuyến tính",
-"안상선 (2026). 스마트 팩토리 World.": "Ahn Sangsun (2026). Smart Factory World.",
 "시멘트 공장 World — AI를 활용한 시멘트 공정 최적화": "Nhà máy xi măng World — Tối ưu hóa quy trình xi măng bằng AI",
 "안상선 ((주)M-Robo 대표) · Ahn Sangsun": "Ahn Sangsun (Giám đốc điều hành M-Robo) · Ahn Sangsun",
 "교육용 가상 공장. 데이터·단가·지연(37분)은 수업용 가상값이며 실제 공장 수치가 아니다.": "Nhà máy ảo phục vụ giảng dạy. Dữ liệu, đơn giá và độ trễ (37 phút) là giá trị ảo dùng cho lớp học, không phải số liệu nhà máy thật.",
@@ -1349,5 +1348,6 @@
 "가동률 94.6%는 ch08 데이터의 운전 기록에서 계산(3일 4,320분 중 정지 130분·기동 105분 제외). 유효 처리량 170×0.946=160.8 t/h로 가장 낮고, 앞(원료 사일로)에 재고 1,800 t가 쌓인다.": "Tỷ lệ vận hành 94,6% được tính từ dữ liệu vận hành ch08 (loại 130 phút dừng và 105 phút khởi động trong 4.320 phút của 3 ngày). Công suất hiệu dụng 170×0,946=160,8 t/h là thấp nhất, và kho nguyên liệu phía trước tích tụ 1.800 t.",
 "앞 재고 5,000 t는 완제품 사일로 — 의도적으로 쌓아 두는 완충 구간이라 병목 신호로 읽지 않는다.": "Kho 5.000 t phía trước là kho thành phẩm — đây là vùng đệm được tích trữ có chủ đích nên không được hiểu là tín hiệu nút thắt cổ chai.",
 "ch05 로트 데이터(3,000 로트 · 가마 6기) · ch08 가마 1분 데이터(4,320분) — 모두 교육용 가상 데이터": "Dữ liệu lô ch05 (3.000 lô · 6 lò nung) · Dữ liệu 1 phút lò nung ch08 (4.320 phút) — tất cả đều là dữ liệu giả lập phục vụ giảng dạy",
-"<button class=\"x\" aria-label=\"닫기\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}": "<button class=\"x\" aria-label=\"Đóng\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}"
+"<button class=\"x\" aria-label=\"닫기\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}": "<button class=\"x\" aria-label=\"Đóng\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}",
+"안상선 (2026). 스마트 팩토리 World.": "Ahn Sangsun (2026). Smart Factory World."
 }

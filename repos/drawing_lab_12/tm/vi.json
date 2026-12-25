@@ -974,7 +974,6 @@
 "<b style=\"color:var(--c-sia)\">시아</b>제가 대표 모델이에요. 셔츠부터 하나씩 입어 볼게요.": "<b style=\"color:var(--c-sia)\">Sia</b>Em là người mẫu chính. Em sẽ mặc từng món, bắt đầu từ áo sơ mi nhé.",
 "같은 과제를 네 모델이 섰습니다. 그림 설명: 넉넉한 롱코트를 입은 전신 — 내려온 어깨선과 손등을 덮는 소매": "Cùng một đề bài, bốn mẫu vẽ ra. Mô tả hình: toàn thân mặc áo khoác dài rộng — vai rơi xuống và tay áo che mu bàn tay",
 "AI에게 &#x27;큰 코트&#x27;를 요청했더니 인물이 커졌습니다. 어떻게 할까요?": "Tôi yêu cầu AI vẽ 'áo khoác lớn' nhưng nhân vật lại to lên. Phải làm sao?",
-"&#x27;the person keeps the same body size; only the coat is oversized: dropped shoulders, long sleeves covering half of the hands&#x27;라고 적습니다.": "Ghi: 'the person keeps the same body size; only the coat is oversized: dropped shoulders, long sleeves covering half of the hands'.",
 "<b>주의할 점</b> — 크기 단계 식은 예시입니다. 코트 소재가 두꺼우면 윤곽도 함께 커집니다.": "<b>Lưu ý</b> — Công thức bậc kích thước chỉ là ví dụ. Nếu chất liệu áo dày, đường viền cũng sẽ to lên.",
 "확인 퀴즈 — 크기 단계 3이면 소매가 손등을 덮는 비율은? (예시 식)": "Câu hỏi kiểm tra — Với bậc kích thước 3, tỉ lệ tay áo che mu bàn tay là bao nhiêu? (công thức ví dụ)",
 "<span class=\"qok\" hidden>20% × 3 = 60%입니다.</span><span class=\"qno\" hidden>40%는 단계 2입니다.</span>": "<span class=\"qok\" hidden>20% × 3 = 60%.</span><span class=\"qno\" hidden>40% là bậc 2.</span>",
@@ -3404,5 +3403,7 @@
 "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 5부 — 옷의 구조 — 몸 위에 천을 거는 순서": "Vẽ cấu trúc trước · Phòng thí nghiệm 12 · Lớp giải phẫu cơ thể của thầy Tác họa phần 5 — Cấu trúc trang phục — thứ tự khoác vải lên cơ thể",
 "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 6부 — 몸짓 — 일상 동작은 균형과 순서로 그린다": "Phòng nghiên cứu Vẽ cấu trúc trước 12 · Lớp học cơ thể người của thầy Jakhwa phần 6 — Cử chỉ — Động tác sinh hoạt hằng ngày được vẽ theo cân bằng và trình tự",
 "상자 아타리와 관절, 손가락 굽힘, 손목 꺾기, 손 포즈 12종.": "Ô định vị hộp và khớp, gập ngón tay, gập cổ tay, 12 dáng tay.",
-"4-1~4-4 상자·굽힘·손목·포즈 12종": "4-1~4-4 hộp, gập, cổ tay, 12 dáng"
+"4-1~4-4 상자·굽힘·손목·포즈 12종": "4-1~4-4 hộp, gập, cổ tay, 12 dáng",
+"<b style=\"color:var(--c-robo)\">주판봇</b>60°면 3분의 2니까 3분의 1만 보여요!": "<b style=\"color:var(--c-robo)\">AbaBot</b> với góc 60° thì 2/3 bị che, nên chỉ thấy 1/3 thôi nhé!",
+"&#x27;the person keeps the same body size; only the coat is oversized: dropped shoulders, long sleeves covering half of the hands&#x27;라고 적습니다.": "Ghi là 'the person keeps the same body size; only the coat is oversized: dropped shoulders, long sleeves covering half of the hands'."
 }

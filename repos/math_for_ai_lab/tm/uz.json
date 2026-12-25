@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -2774,5 +2773,7 @@
 "<span class=\"lv\">미션 1 · 따라 하기</span>아무 그릇에서나 &quot;출발!&quot;을 눌러 세 경로를 비교해 보세요.": "<span class=\"lv\">Topshiriq 1 · Takrorlash</span>Istalgan idishda \"Boshlash!\"ni bosib, uchta yoʻlni solishtiring.",
 "<b>말로 하면</b> — v는 &#x27;지금까지 내려온 속도&#x27;입니다. 새 기울기에 예전 속도를 β만큼 섞습니다. 헤시안은 2차 편미분을 모은 표로, 그릇이 얼마나 휘었는지(곡률)를 말합니다. 볼록은 그릇 바닥이 하나뿐인 모양입니다.": "<b>Oddiy tilda</b> — v «hozirgacha pasaygan tezlik». Yangi gradiyentga oldingi tezlikni β ulushida aralashtiramiz. Gessian — ikkinchi tartibli xususiy hosilalar jamlangan jadval boʻlib, idish qanchalik egilganini (egrilikni) bildiradi. Qavariq esa idish tubi bitta boʻlgan shakl.",
 "<b>조수</b> 결국 옵티마이저는 &#x27;그릇 모양에 맞게 걷는 법&#x27;이었어요. 길쭉하면 관성과 방향별 걸음, 안장점이면 흔들어서 탈출!": "<b>Yordamchi</b> Xulosa qilib aytganda, optimizator — «idish shakliga mos holda yurish usuli» ekan. Choʻziq boʻlsa inersiya va yoʻnalishga qarab qadam, egar nuqtasi boʻlsa silkitib chiqish!",
-"14 등고선": "14 sath chizigʻi"
+"14 등고선": "14 sath chizigʻi",
+"<b>학교 수학으로 보면</b> — 고등학교 행렬(선택)의 연장. 대학 1학년 선형대수의 고유값 단원입니다. 여기서는 2 × 2만 봅니다.": "<b>Maktab matematikasi bilan qaraganda</b> — oliy maktab matritsalari (ixtiyoriy) davomi. Birinchi kurs chiziqli algebrasidagi xos qiymatlar bobi. Bu yerda faqat 2 × 2 holni koʻrib chiqamiz.",
+"도미에 0.01만 줬다면 −ln 0.01 ≈ 4.61. 확률이 작아질수록 손실이 크게 뜁니다. 자신만만하게 틀리면 크게 벌받습니다.": "Domiyga 0.01 ehtimol bergan boʻlsak, −ln 0.01 ≈ 4.61. Ehtimol qancha kichik boʻlsa, yoʻqotish shuncha katta sakraydi. Oʻzini ishonchli his qilib xato qilsa, jazo ogʻir boʻladi."
 }

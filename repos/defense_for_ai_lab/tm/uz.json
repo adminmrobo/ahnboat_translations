@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1860,5 +1859,6 @@
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)": "[Ko‘rish](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)": "[Ko‘rish](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)",
 "사례 1 · \"패치를 무시해라\"고 시켜도 AI는 틀렸다 <span class=\"tag\">저자 연구실 초기 실험, 2026년 11월</span>": "1-misol · AI'ga \"yamoqni e'tiborsiz qoldir\" deyilsa ham xato qildi <span class=\"tag\">Muallifning laboratoriya tajribasi, 2026-yil noyabr</span>",
-"<b>이 단계의 한계:</b> 출처 신뢰도 값(0.25, 1.5 등)은 교육용 가정값입니다. 실제 AI의 행동은 모델·버전·질문 표현에 따라 달라지므로 모델마다 실험으로 확인해야 합니다.": "<b>Bu bosqichning cheklovi:</b> manba ishonchliligi qiymatlari (0,25, 1,5 va hokazo) o‘quv maqsadidagi taxminlardir. Haqiqiy AI xatti-harakati model, versiya va savol shakliga qarab o‘zgaradi, shuning uchun har bir model tajriba orqali alohida tekshirilishi kerak."
+"<b>이 단계의 한계:</b> 출처 신뢰도 값(0.25, 1.5 등)은 교육용 가정값입니다. 실제 AI의 행동은 모델·버전·질문 표현에 따라 달라지므로 모델마다 실험으로 확인해야 합니다.": "<b>Bu bosqichning cheklovi:</b> manba ishonchliligi qiymatlari (0,25, 1,5 va hokazo) o‘quv maqsadidagi taxminlardir. Haqiqiy AI xatti-harakati model, versiya va savol shakliga qarab o‘zgaradi, shuning uchun har bir model tajriba orqali alohida tekshirilishi kerak.",
+"왼쪽은 시험지 미리보기, 오른쪽 표는 공격자 넷의 '정답이 새어 나갈 확률'입니다. 차단율은 모두 <b>교육용 가정값</b>이며, 공개 AI의 패치 차단율 0.70만 사례 1의 '열 번에 일곱 번꼴'을 빌려 왔습니다.": "Chapda imtihon varag'i oldindan ko'rinishi, o'ngdagi jadval esa to'rt hujumchining «javoblar oqib chiqish ehtimoli». Barcha to'sish ko'rsatkichlari <b>o'quv maqsadidagi taxminiy qiymatlar</b>; ochiq AI uchun patch to'sish ko'rsatkichi 0.70 esa 1-misoldagi «o'nta holatdan yettitasi» qiymatidan olingan."
 }

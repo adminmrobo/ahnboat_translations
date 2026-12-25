@@ -759,7 +759,6 @@
 "이 길이에서는 두 방식이 비슷하다.": "Ở độ dài này hai cách tương đương nhau.",
 "시험 문장을 미리 봤다.": "Đã xem trước câu thi.",
 "확인 ": "Kiểm tra ",
-"서버실 지킴이 — Reon Ahn's Lab Server": "Server Room Guardians — Reon Ahn's Lab Server",
 "ahnboat.xyz 서버실을 지키는 조수 하루와 인턴 시아·모아의 픽셀아트 루프 영상": "Vòng lặp pixel-art về Haru, trợ lý giữ phòng máy chủ ahnboat.xyz, cùng thực tập sinh Sia và Moa",
 "서버실 지킴이": "Server Room Guardians",
 "ahnboat.xyz 서버실은 조수 하루와 인턴 시아·모아가 밤새 지킵니다.\n        하루는 모니터를, 시아는 점검표를, 모아는 화분과 찻잔을 챙깁니다.": "Phòng máy chủ ahnboat.xyz được Haru, trợ lý, cùng thực tập sinh Sia và Moa canh gác suốt đêm.\n        Haru trông màn hình, Sia ghi bảng kiểm tra, còn Moa chăm chậu cây và tách trà.",
@@ -842,5 +841,6 @@
 "`muted`와 `playsinline`은 모바일 자동재생 조건이라 꼭 넣습니다.": "`muted` và `playsinline` là điều kiện để tự phát trên di động, nên luôn thêm vào.",
 "고친 기록": "Nhật ký chỉnh sửa",
 "v2 (2026-11-14): 모아 루프를 13.38초 → 12초로 맞추고 끝 0.5초를 첫 장면으로 부드럽게 넘어가게 해 이음매 튐을 없앰. mp4·첫 화면 이미지 경량화(PNG → JPG).": "v2 (2026-11-14): Đưa vòng lặp của Moa từ 13,38 giây về 12 giây và làm mượt 0,5 giây cuối để chuyển sang cảnh đầu, loại bỏ hiện tượng giật ở điểm nối. Nén mp4 và ảnh khung hình đầu (PNG → JPG).",
-"글 · 안상선 ((주)M-Robo 대표)": "Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)"
+"글 · 안상선 ((주)M-Robo 대표)": "Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)",
+"서버실 지킴이 — Reon Ahn's Lab Server": "Người canh giữ phòng máy chủ — Reon Ahn's Lab Server"
 }

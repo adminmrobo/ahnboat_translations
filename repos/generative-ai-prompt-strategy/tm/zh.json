@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -2723,7 +2722,6 @@
 "PBR 재질": "PBR 材质",
 "실제 빛의 성질에 맞춰 만든 표면 재질 정보.": "按真实光的性质制作的表面材质信息。",
 "변경 내용을 한 단위로 기록하는 것.": "以一个单位记录变更内容。",
-"PR(풀 리퀘스트)": "PR（Pull Request）",
 "변경을 검토·승인받기 위해 올리는 요청.": "为了审阅与批准变更而提交的请求。",
 "외형 설계도는 그대로 복사하고 바꿀 칸 하나만 고치는 방식(초파리 쪽).": "外形设计图原样复制，只改一个要改的格子的方式（果蝇研究员一方）。",
 "장면마다 프롬프트를 처음부터 더 화려하게 다시 쓰는 방식(주판봇 쪽).": "每个场景都从头把提示词写得更华丽的方式（算盘宝一方）。",
@@ -6607,7 +6605,6 @@
 "좋은 프롬프트 4특징": "好提示词的 4 个特征",
 "구체·명확·구조·검증": "具体·明确·结构·可验证",
 "예시 개수": "示例数量",
-"제로·원·퓨샷": "Zero·One·Few-shot",
 "사고 사슬": "思维链",
 "단계적 풀이": "分步推导",
 "역할·프레임워크": "角色·框架",
@@ -8334,5 +8331,11 @@
 "조건 없음": "无条件",
 "사과에 대해 설명해줘": "请说明一下苹果",
 "다음 단계로 넘어간 비율": "进入下一阶段的比例",
-"기출문제 답만 외운 학생은 기출 시험에선 100점이지만, 숫자만 바꾼 문제엔 어떨까요? 모델도 똑같습니다.": "只背了考古题答案的学生，在原题中能拿 100 分，但换了数字的题目呢？模型也是一样。"
+"기출문제 답만 외운 학생은 기출 시험에선 100점이지만, 숫자만 바꾼 문제엔 어떨까요? 모델도 똑같습니다.": "只背了考古题答案的学生，在原题中能拿 100 分，但换了数字的题目呢？模型也是一样。",
+"<p><span class=\"tok\" style=\"border-color:#2f63c9\">생성<small>452</small></span><span class=\"tok\" style=\"border-color:#2f63c9\">형<small>12</small></span><span class=\"tok\" style=\"border-color:#138a55\">␣AI<small>899</small></span><span class=\"tok\" style=\"border-color:#d2457f\">를<small>34</small></span><span class=\"tok\" style=\"border-color:#b9770e\">␣배운<small>1023</small></span><span class=\"tok\" style=\"border-color:#b9770e\">다<small>5</small></span></p><p class=\"mut\">조각마다 사전에 정해진 번호를 붙입니다. 이 번호 자체에는 뜻이 없습니다. 452가 12보다 “더 큰 뜻”인 것도 아닙니다.</p>": "<p><span class=\"tok\" style=\"border-color:#2f63c9\">生成<small>452</small></span><span class=\"tok\" style=\"border-color:#2f63c9\">形<small>12</small></span><span class=\"tok\" style=\"border-color:#138a55\">␣AI<small>899</small></span><span class=\"tok\" style=\"border-color:#d2457f\">を<small>34</small></span><span class=\"tok\" style=\"border-color:#b9770e\">␣学ぶ<small>1023</small></span><span class=\"tok\" style=\"border-color:#b9770e\">ます<small>5</small></span></p><p class=\"mut\">每个片段都分配了预先定好的编号。这些编号本身没有含义，452也并不是比12“含义更大”。</p>",
+"제로·원·퓨샷": "零样本·单样本·少样本",
+"<span class=\"tag\">구도: 정면·측면·3/4</span><span class=\"tag\">앵글: 하이·로우</span><span class=\"tag\">샷: 교안 표 7-7</span><span class=\"tag\">조명 수치</span>": "<span class=\"tag\">构图：正面·侧面·3/4</span><span class=\"tag\">视角：俯视·仰视</span><span class=\"tag\">景别：教案表7-7</span><span class=\"tag\">光照数值</span>",
+"AI가 “회사 규정 제12조에 따르면…”이라며 없는 조항을 인용했다": "AI引用了“根据公司规定第12条……”，而这一条款实际上并不存在",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
+"PR(풀 리퀘스트)": "PR（Pull Request）"
 }

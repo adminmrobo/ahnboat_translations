@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1046,5 +1045,7 @@
 "F. Pedregosa 외, \"Scikit-learn: Machine Learning in Python\", *JMLR* 12, 2011": "F. Pedregosa 等，\"Scikit-learn: Machine Learning in Python\"，*JMLR* 12, 2011",
 "그림: 캐릭터 팩 [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/)": "图片：角色包 [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/)",
 "분할 하나로는 몰라요. 스무 번 다시 나눠서 두 방법을 비교해 봐요.": "仅凭一次划分是看不出来的。我们重新划分二十次，再来比较这两种方法吧。",
-"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"第 {2} 句台词\">{3}</button>"
+"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"第 {2} 句台词\">{3}</button>",
+"로치 vs 농어, 가중치 w1만 움직인 단면: 정답률은 계단 모양(기울기 0), 크로스 엔트로피 손실은 매끈한 비탈입니다.": "蟑螂与鲈鱼对比，仅移动权重 w1 的切面：准确率呈阶梯状（斜率为 0），交叉熵损失则是平滑的斜坡。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1353,5 +1352,8 @@
 "언어판 파일은 `이름.언어코드.html` 꼴이다.": "语言版文件名为 `名称.语言代码.html` 的形式。",
 "파일 이름": "文件名",
 "바로 보기": "直接查看",
-"`python -m <패키지> build-static`은 소개 페이지가 읽는 정적 API 사본(`api/v1/`)을 다시 만듭니다.": "`python -m <패키지> build-static`会重新生成介绍页面读取的静态 API 副本（`api/v1/`）。"
+"`python -m <패키지> build-static`은 소개 페이지가 읽는 정적 API 사본(`api/v1/`)을 다시 만듭니다.": "`python -m <패키지> build-static`会重新生成介绍页面读取的静态 API 副本（`api/v1/`）。",
+"문장은 이벤트마다 정해 둔 틀에 숫자를 끼우고, 받침에 따라 「은/는」, 「이/가」를 골라 자연스럽게 만듭니다.": "文案会按照每个事件预先设定的模板，填入数字，并根据末字是否有收尾音选择「은/는」「이/가」，使句子自然通顺。",
+"cd mrobo_legacy_01_kisa/KISA_API_2021\npython -m itsme scores        # 예시 학생 3명 점수\npython -m itsme tamper-demo   # 장부 한 칸을 고치면?\npython -m itsme serve --port 8021\ncurl -H \"X-API-Key: demo-key-2021\" http://localhost:8021/api/v1/students\ncurl -X POST http://localhost:8021/api/v1/records \\\n  -H \"X-Issuer: workplace\" -H \"X-Issuer-Key: demo-shop-key\" -H \"Content-Type: application/json\" \\\n  -d '{\"sid\":\"S-12d7b20fc908\",\"type\":\"WORK\",\"date\":\"2021-08-30\",\"hours\":4,\"status\":\"근무\"}'\npython -m unittest discover -s tests": "cd mrobo_legacy_01_kisa/KISA_API_2021\npython -m itsme scores        # 示例学生 3 人的分数\npython -m itsme tamper-demo   # 如果修改账本中的一条记录会怎样？\npython -m itsme serve --port 8021\ncurl -H \"X-API-Key: demo-key-2021\" http://localhost:8021/api/v1/students\ncurl -X POST http://localhost:8021/api/v1/records \\\n  -H \"X-Issuer: workplace\" -H \"X-Issuer-Key: demo-shop-key\" -H \"Content-Type: application/json\" \\\n  -d '{\"sid\":\"S-12d7b20fc908\",\"type\":\"WORK\",\"date\":\"2021-08-30\",\"hours\":4,\"status\":\"근무\"}'\npython -m unittest discover -s tests",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

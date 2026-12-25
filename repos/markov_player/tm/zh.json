@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1798,5 +1797,6 @@
 "</i> · 받은 값 <i>": "</i> · 收到的值 <i>",
 "% 작습니다.</p>": "% 更小。</p>",
 "베이즈 정리는 토머스 베이즈가 죽은 뒤 리처드 프라이스가 정리해 1763년에 발표한 글에서 나왔습니다<sup>[4]</sup>. 마르코프 체인(1906)보다 140년 넘게 앞섭니다.": "贝叶斯定理出自托马斯·贝叶斯去世后，由理查德·普莱斯整理并于1763年发表的文章<sup>[4]</sup>。它比马尔可夫链（1906年）早了140多年。",
-"<a href=\"markov_player.html#bayes\"><span class=\"no\">5</span><span><b>조건부확률과 베이즈로 다시 보기</b><span class=\"s\">조건 뒤집기 · 플레이 스타일 추정 · 빈자리 메우기</span></span><span class=\"go\">⑤</span></a>": "<a href=\"markov_player.html#bayes\"><span class=\"no\">5</span><span><b>用条件概率与贝叶斯再看一遍</b><span class=\"s\">条件反转 · 推断玩法风格 · 补全空缺</span></span><span class=\"go\">⑤</span></a>"
+"<a href=\"markov_player.html#bayes\"><span class=\"no\">5</span><span><b>조건부확률과 베이즈로 다시 보기</b><span class=\"s\">조건 뒤집기 · 플레이 스타일 추정 · 빈자리 메우기</span></span><span class=\"go\">⑤</span></a>": "<a href=\"markov_player.html#bayes\"><span class=\"no\">5</span><span><b>用条件概率与贝叶斯再看一遍</b><span class=\"s\">条件反转 · 推断玩法风格 · 补全空缺</span></span><span class=\"go\">⑤</span></a>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

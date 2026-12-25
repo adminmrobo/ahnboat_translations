@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -1288,5 +1287,6 @@
 "중심에서 2 m, 0.1만큼 돌림 → 2 × 0.1 = <b>0.2 m</b>": "半径2 m、0.1だけ回すと → 2 × 0.1 = <b>0.2 m</b>",
 "<b>주판봇</b>어디서든 0.1만큼이죠! 각도가 같으니까요!": "<b>アバボット</b>どこでも0.1だけですね！角度が同じですから！",
 "좌표 1만큼이 실제 거리 몇인가. 원통 (1, r, 1), 구면 (1, r, r sin θ).": "座標の1が実際の距離で何になるか。円柱 (1, r, 1)、球面 (1, r, r sin θ)。",
-"<div class=\"round\" data-i=\"{0}\"><b>{1}판 · {2}</b><div class=\"picks\"><div><img src=\"{3}\" alt=\"박사\">박사: <b>{4}</b></div><div><img src=\"{5}\" alt=\"하루\">하루: <b>{6}</b></div></div>\n  <div class=\"btns\"><button class=\"btn\" data-w=\"d\">박사가 맞다</button><button class=\"btn\" data-w=\"h\">하루가 맞다</button><button class=\"btn\" data-w=\"b\">둘 다 맞다</button></div><div class=\"fb\" style=\"margin-top:6px\"></div></div>": "<div class=\"round\" data-i=\"{0}\"><b>{1}判 · {2}</b><div class=\"picks\"><div><img src=\"{3}\" alt=\"博士\">博士: <b>{4}</b></div><div><img src=\"{5}\" alt=\"ハル\">ハル: <b>{6}</b></div></div>\n  <div class=\"btns\"><button class=\"btn\" data-w=\"d\">博士が正しい</button><button class=\"btn\" data-w=\"h\">ハルが正しい</button><button class=\"btn\" data-w=\"b\">両方正しい</button></div><div class=\"fb\" style=\"margin-top:6px\"></div></div>"
+"<div class=\"round\" data-i=\"{0}\"><b>{1}판 · {2}</b><div class=\"picks\"><div><img src=\"{3}\" alt=\"박사\">박사: <b>{4}</b></div><div><img src=\"{5}\" alt=\"하루\">하루: <b>{6}</b></div></div>\n  <div class=\"btns\"><button class=\"btn\" data-w=\"d\">박사가 맞다</button><button class=\"btn\" data-w=\"h\">하루가 맞다</button><button class=\"btn\" data-w=\"b\">둘 다 맞다</button></div><div class=\"fb\" style=\"margin-top:6px\"></div></div>": "<div class=\"round\" data-i=\"{0}\"><b>{1}判 · {2}</b><div class=\"picks\"><div><img src=\"{3}\" alt=\"博士\">博士: <b>{4}</b></div><div><img src=\"{5}\" alt=\"ハル\">ハル: <b>{6}</b></div></div>\n  <div class=\"btns\"><button class=\"btn\" data-w=\"d\">博士が正しい</button><button class=\"btn\" data-w=\"h\">ハルが正しい</button><button class=\"btn\" data-w=\"b\">両方正しい</button></div><div class=\"fb\" style=\"margin-top:6px\"></div></div>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

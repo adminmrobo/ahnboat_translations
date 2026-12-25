@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -2053,7 +2052,6 @@
 "건강검진은 혈압·혈당·간 수치를 항목별로 재고 기록해요. 아프기 전에 문제를 찾고, 다음 검진과 비교할 수 있게요. 데이터 품질 진단도 항목(차원)별로 재고 기록합니다.": "健康診断は血圧・血糖・肝機能の数値を項目ごとに測って記録します。病気になる前に問題を見つけ、次の検診と比べられるようにするためです。データ品質の診断も、項目（次元）ごとに測って記録します。",
 "교안의 정리: 품질 관리 프로세스(계획 → 측정 → 분석 → 개선의 주기), 오픈소스·상용 품질 도구 비교, 표준화 방법론(표준 용어·도메인·코드), 표준화 구현 전략, 일관성·정확성 보장, 그리고 효율적 관리 시스템(DB·저장 솔루션, 데이터 카탈로그·메타데이터, 생성 → 저장 → 활용 → 보관 → 폐기의 생명주기 관리).": "講義ノートの整理：品質管理プロセス（計画 → 測定 → 分析 → 改善のサイクル）、オープンソース・商用の品質ツール比較、標準化の方法論（標準用語・ドメイン・コード）、標準化の実装戦略、一貫性・正確性の保証、そして効率的な管理システム（DB・ストレージ、データカタログ・メタデータ、生成 → 保存 → 活用 → 保管 → 廃棄のライフサイクル管理）。",
 "이 강의가 쓴 데이터, 몇 가지 문제가 있었을까요?": "この講義が使ったデータには、いくつ問題があったでしょうか？",
-"공개 데이터잖아. 깨끗하겠지!": "<img class=\"who\" data-who=\"fl",
 "\"전체\"부터 봐. 118살 여행자, 똑같은 두 파일, 같은 문장에 다른 라벨…": "\"全体\"から見てみて。118歳の旅行者、同一の2つのファイル、同じ文に違うラベル…",
 "모두 src/analysis/compute.py가 원자료에서 실제로 센 숫자예요.": "すべて src/analysis/compute.py が元データから実際に数えた数字です。",
 "fintech-data 원자료 품질 진단": "fintech-data 元データの品質診断",
@@ -7610,5 +7608,10 @@
 "&quot;떠날 확률&quot;처럼 0과 1 사이의 확률을 내는 회귀, 질문을 이어 가는 나무, 좋은 특성을 만드는 법은? (10회차)": "「離れる確率」のように0と1の間の確率を出す回帰、質問をつなぐ木、良い特徴を作る方法は？（第10回）",
 "과거 10일의 주가를 다 보는 모델이 &quot;내일 = 오늘&quot;보다 내일 주가를 잘 맞힐까?": "過去10日の株価を全部見るモデルは、「明日＝今日」より明日の株価をうまく当てられるか？",
 "이동평균 매매 규칙은 &quot;사서 계속 보유&quot;보다 나을까?": "移動平均の売買ルールは「買って持ち続ける」より良いのか？",
-"<code id=\"cb8\">from google.colab import files\n\n# 위의 &quot;데이터를 Colab으로 받기&quot;를 먼저 실행한 뒤 쓰세요\nwebsite_phishing.to_csv(&#x27;Website Phishing.csv&#x27;, index=False)\nfiles.download(&#x27;Website Phishing.csv&#x27;)\ninsurance_claim.to_csv(&#x27;insurance_claims.csv&#x27;, index=False)\nfiles.download(&#x27;insurance_claims.csv&#x27;)\ninsurance.to_csv(&#x27;insurance.csv&#x27;, index=False)\nfiles.download(&#x27;insurance.csv&#x27;)\ntravel_insurance.to_csv(&#x27;travel insurance.csv&#x27;, index=False)\nfiles.download(&#x27;travel insurance.csv&#x27;)</code>": "<code id=\"cb8\">from google.colab import files\n\n# 上の「データをColabで受け取る」を先に実行してから使ってください\nwebsite_phishing.to_csv('Website Phishing.csv', index=False)\nfiles.download('Website Phishing.csv')\ninsurance_claim.to_csv('insurance_claims.csv', index=False)\nfiles.download('insurance_claims.csv')\ninsurance.to_csv('insurance.csv', index=False)\nfiles.download('insurance.csv')\ntravel_insurance.to_csv('travel insurance.csv', index=False)\nfiles.download('travel insurance.csv')</code>"
+"<code id=\"cb8\">from google.colab import files\n\n# 위의 &quot;데이터를 Colab으로 받기&quot;를 먼저 실행한 뒤 쓰세요\nwebsite_phishing.to_csv(&#x27;Website Phishing.csv&#x27;, index=False)\nfiles.download(&#x27;Website Phishing.csv&#x27;)\ninsurance_claim.to_csv(&#x27;insurance_claims.csv&#x27;, index=False)\nfiles.download(&#x27;insurance_claims.csv&#x27;)\ninsurance.to_csv(&#x27;insurance.csv&#x27;, index=False)\nfiles.download(&#x27;insurance.csv&#x27;)\ntravel_insurance.to_csv(&#x27;travel insurance.csv&#x27;, index=False)\nfiles.download(&#x27;travel insurance.csv&#x27;)</code>": "<code id=\"cb8\">from google.colab import files\n\n# 上の「データをColabで受け取る」を先に実行してから使ってください\nwebsite_phishing.to_csv('Website Phishing.csv', index=False)\nfiles.download('Website Phishing.csv')\ninsurance_claim.to_csv('insurance_claims.csv', index=False)\nfiles.download('insurance_claims.csv')\ninsurance.to_csv('insurance.csv', index=False)\nfiles.download('insurance.csv')\ntravel_insurance.to_csv('travel insurance.csv', index=False)\nfiles.download('travel insurance.csv')</code>",
+"숫자처럼 보이지만 \\\"$40K - $60K\\\" 같은 글자 범주예요. \\\"Unknown\\\" 1,112명.": "数字のように見えますが、\\\"$40K - $60K\\\" のような文字の区分です。\\\"Unknown\\\" 1,112人。",
+"깊이 2만으로 \"거래가 적고 잔액도 적은 고객\" 구역이 따로 생겨요. 로지스틱 곡선이 못 잡던 굴곡입니다.": "深さ2だけで「取引が少なく残高も少ない顧客」の領域が別に生まれます。ロジスティック曲線では捉えられなかった屈曲です。",
+"원자료의 문제풀기 3번 \"(가)에 들어갈 말은? 이것은?\"처럼 문장이 중복된 문항은 다듬어 옮겼습니다.": "原データの練習問題3番「(가)に入る言葉は？これは？」のように文が重複した設問は、整えて訳しました。",
+"공개 데이터잖아. 깨끗하겠지!": "公開データなんだから、きれいだろう！",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

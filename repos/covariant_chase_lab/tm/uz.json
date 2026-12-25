@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1959,7 +1958,6 @@
 "확인 퀴즈": "Tekshiruv savoli",
 "일본기상청, 태풍 진로 예보 연평균 오차 표 (2017~2025년). https://www.data.jma.go.jp/typhoon/verification/table_track.html": "Yaponiya meteorologiya agentligi, tayfun yo‘nalishi prognozining yillik o‘rtacha xatosi jadvali (2017–2025). https://www.data.jma.go.jp/typhoon/verification/table_track.html",
 "EMS Annual Meeting 2024, EMS2024-390 (2023년 태풍 카눈 진로 오차). https://meetingorganizer.copernicus.org/EMS2024/EMS2024-390.html": "EMS Annual Meeting 2024, EMS2024-390 (2023 yil Kanu tayfuni yo‘nalish xatosi). https://meetingorganizer.copernicus.org/EMS2024/EMS2024-390.html",
-"NASA NTRS 19840062482, The dynamics of a high-speed Jovian jet (최대 182 ± 10 m/s, 북위 23.7°). https://ntrs.nasa.gov/citations/19840062482": "NASA NTRS 19840062482, The dynamics of a high-speed Jovian jet (maksimal 182 ± 10 m/s, 23,7° shimoliy). https://ntrs.nasa.gov/citations/19840062482",
 "The Planetary Society, Wind speeds on Saturn (자전 주기 기준에 따라 바람 값이 달라짐). https://planetary.org/space-images/wind-speeds-on-saturn": "The Planetary Society, Wind speeds on Saturn (bulutlarning aylanish davriga qarab shamol qiymati o‘zgaradi). https://planetary.org/space-images/wind-speeds-on-saturn",
 "CNES, Neptune (최대 시속 2,100 km). https://cnes.fr/en/folders/planet-neptune": "CNES, Neptune (maksimal soatiga 2 100 km). https://cnes.fr/en/folders/planet-neptune",
 "Space.com, Neptune guide (반지름 24,622 km, 대흑점 서쪽 이동 약 시속 1,200 km). https://www.space.com/41-neptune-the-other-blue-planet-in-our-solar-system.html": "Space.com, Neptune guide (radius 24 622 km, Katta qora dog‘ g‘arbga soatiga taxminan 1 200 km). https://www.space.com/41-neptune-the-other-blue-planet-in-our-solar-system.html",
@@ -2637,5 +2635,6 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Qidiruv natijalari\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va qoʻshnilik grafigi\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Doirani va formatni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Doira\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplamni ZIP sifatida yuklab olish</button><span class=\"note zc\"></span></div>",
-"<b class=\"t\">GenCast</b><span class=\"yr\">구글 딥마인드 · Nature (2024년 12월 공개)</span>": "<b class=\"t\">GenCast</b><span class=\"yr\">Google DeepMind · Nature (2024-yil dekabr oyida eʼlon qilingan)</span>"
+"<b class=\"t\">GenCast</b><span class=\"yr\">구글 딥마인드 · Nature (2024년 12월 공개)</span>": "<b class=\"t\">GenCast</b><span class=\"yr\">Google DeepMind · Nature (2024-yil dekabr oyida eʼlon qilingan)</span>",
+"NASA NTRS 19840062482, The dynamics of a high-speed Jovian jet (최대 182 ± 10 m/s, 북위 23.7°). https://ntrs.nasa.gov/citations/19840062482": "NASA NTRS 19840062482, Yuqori tezlikli Yupiter oqimining dinamikasi (maksimal 182 ± 10 m/s, shimoliy kenglik 23.7°). https://ntrs.nasa.gov/citations/19840062482"
 }

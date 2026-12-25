@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1102,7 +1101,6 @@
 "이미지 제작 명세서": "Rasm ishlab chiqarish spetsifikatsiyasi",
 "표지·온톨로지 현황": "Muqova·ontologiya holati",
 "원자료": "Asl matn",
-"Pooja Pawar, 「20 NLP Algorithms — A Compact Cheatsheet with Ideas, Use Cases and Visualizations」 (인포그래픽). 원자료와 다르게 쓴 9곳은 페이지 안에 「바꿉니다」로 밝혔습니다.": "Pooja Pawar, «20 NLP Algorithms — A Compact Cheatsheet with Ideas, Use Cases and Visualizations» (infografika). Manbadan farq qiladigan 9 joy sahifada «almashtirildi» deb belgilangan.",
 "글 · 안상선 ([who_am_i](https://adminmrobo.github.io/who_am_i/who_am_i.html)) · (주)M-Robo 대표": "Muallif · Ahn Sangsun ([who_am_i](https://adminmrobo.github.io/who_am_i/who_am_i.html)) · M-Robo kompaniyasi rahbari",
 "비율을 고르게 나누면 공평하잖아. 다 똑같이 25%씩 보자.": "Teng ulushlarga teng bo‘lsak, bu adolatli bo‘lardi. Keling, hammasini 25%dan qilib ko‘ramiz.",
 "그럼 뜻이 그대로 어중간하지. 단서 낱말 점수 막대를 0으로 내려 봐.": "Unda ma’no shunchaki noaniq bo‘lib qoladi. Kalit so‘z ballari ustunini 0 ga tushirib ko‘ring.",
@@ -1252,7 +1250,6 @@
 "원자료와 참고 문헌": "Asl matn va adabiyot",
 "무엇": "Nima",
 "이 페이지에서 쓴 곳": "Bu sahifada ishlatilgan joy",
-"Pooja Pawar, 「20 NLP Algorithms — A Compact Cheatsheet with Ideas, Use Cases and Visualizations」 (소셜 미디어 게시 인포그래픽, 2026)": "Pooja Pawar, «20 NLP Algorithms — A Compact Cheatsheet with Ideas, Use Cases and Visualizations» (ijtimoiy tarmoq infografikasi, 2026)",
 "카드 20장 목록, AI 판단 코너의 문장": "20 kartochka ro‘yxati, AI hukm burchagidagi gaplar",
 "단어 임베딩·유추": "So‘z embeddingi·analogiya",
 "Mikolov 외 (2013), arXiv:1301.3781": "Mikolov va boshqalar (2013), arXiv:1301.3781",
@@ -1786,5 +1783,7 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Qidiruv natijalari\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va qoʻshnilik grafigi\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Doira va shaklni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Doira\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplamni ZIP sifatida yuklab olish</button><span class=\"note zc\"></span></div>",
-"1층 리뷰 4개, 2층 낱말 확률과 무게(0.4, 0.5, 1.2, −1.5 등), 3층 낱말 좌표 13개, 4층 어텐션 점수와 의미 비율, 5층 다음 낱말 점수와 공지 4개, 대결 리뷰 20개.": "1-qavatda 4 ta sharh, 2-qavatda so‘z ehtimollari va og‘irliklar (0.4, 0.5, 1.2, −1.5 va boshqalar), 3-qavatda 13 ta so‘z koordinatasi, 4-qavatda attention ballari va ma’no nisbatlari, 5-qavatda keyingi so‘z ballari va 4 ta e’lon, Bellashuvda 20 ta sharh."
+"1층 리뷰 4개, 2층 낱말 확률과 무게(0.4, 0.5, 1.2, −1.5 등), 3층 낱말 좌표 13개, 4층 어텐션 점수와 의미 비율, 5층 다음 낱말 점수와 공지 4개, 대결 리뷰 20개.": "1-qavatda 4 ta sharh, 2-qavatda so‘z ehtimollari va og‘irliklar (0.4, 0.5, 1.2, −1.5 va boshqalar), 3-qavatda 13 ta so‘z koordinatasi, 4-qavatda attention ballari va ma’no nisbatlari, 5-qavatda keyingi so‘z ballari va 4 ta e’lon, Bellashuvda 20 ta sharh.",
+"Pooja Pawar, 「20 NLP Algorithms — A Compact Cheatsheet with Ideas, Use Cases and Visualizations」 (소셜 미디어 게시 인포그래픽, 2026)": "Pooja Pawar, \"20 NLP Algorithms — A Compact Cheatsheet with Ideas, Use Cases and Visualizations\" (ijtimoiy tarmoqda e'lon qilingan infografika, 2026)",
+"Pooja Pawar, 「20 NLP Algorithms — A Compact Cheatsheet with Ideas, Use Cases and Visualizations」 (인포그래픽). 원자료와 다르게 쓴 9곳은 페이지 안에 「바꿉니다」로 밝혔습니다.": "Pooja Pawar, \"20 NLP Algorithms — A Compact Cheatsheet with Ideas, Use Cases and Visualizations\" (infografika). Asl manbadan farqli yozilgan 9 joy sahifada «oʻzgartirildi» deb belgilangan."
 }

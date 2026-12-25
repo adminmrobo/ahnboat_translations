@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1487,7 +1486,6 @@
 "아래 프롬프트의 &#x27;Art style&#x27; 줄만 바꿔 네 번 만들고, 주름의 위치는 그대로인데 양만 달라지는지 봅니다.": "Quyidagi promptdagi &#x27;Art style&#x27; qatorini o‘zgartirib, to‘rt marta yarating va burmalar joyi bir xil, faqat soni o‘zgarishini kuzating.",
 "픽셀아트 전신 시아 — 같은 자세, 화풍마다 주름의 양이 다름": "Pikselli to‘liq bo‘y Sia — bir xil poza, uslubga qarab burmalar soni boshqacha",
 "<b>B — 화풍 줄만 바꾸기(나머지는 그대로)</b>": "<b>B — faqat uslub qatorini o‘zgartirish (qolgani o‘zgarmaydi)</b>",
-"애니풍: Art style: high-quality anime illustration, clean lineart, two-tone cel shading; three to five large folds.\n반실사: Art style: semi-realistic 2.5D digital painting, six to eight folds including smaller ones, soft gradient shading.\n실사풍: Art style: photorealistic studio photograph of a fictional adult model in her early twenties cosplaying this original character; not resembling any real celebrity.": "Anime: Art style: high-quality anime illustration, clean lineart, two-tone cel shading; three to five large folds.\nYarim realistik: Art style: semi-realistic 2.5D digital painting, six to eight folds including smaller ones, soft gradient shading.\nFotorealistik: Art style: photorealistic studio photograph of a fictional adult model in her early twenties cosplaying this original character; not resembling any real celebrity.",
 "애니풍 전신 시아 — 같은 자세, 화풍마다 주름의 양이 다름": "Anime uslubidagi to‘liq bo‘y Sia — bir xil poza, uslubga qarab burmalar soni boshqacha",
 "반실사 전신 시아 — 같은 자세, 화풍마다 주름의 양이 다름": "Yarim realistik to‘liq bo‘y Sia — bir xil poza, uslubga qarab burmalar soni boshqacha",
 "실사풍 전신 시아 — 같은 자세, 화풍마다 주름의 양이 다름": "Fotorealistik to‘liq bo‘y Sia — bir xil poza, uslubga qarab burmalar soni boshqacha",
@@ -2363,7 +2361,6 @@
 "작업에서는 동작의 빠르기를 먼저 정하고, 그에 맞춰 밑단의 들림과 물결 크기를 정합니다. 프릴 선은 치마가 퍼지는 방향으로 넣습니다.": "Ishda avval harakat tezligini belgilang, shunga mos ravishda etak ko‘tarilishi va to‘lqin kattaligini aniqlang. Jabot chizig‘ini yubka yoyiladigan yo‘nalishga qo‘ying.",
 "메이드복을 입은 시아가 오른쪽으로 걷는 옆모습, 치마와 앞치마 밑단이 뒤쪽으로 부드럽게 물결치는 애니풍 그림": "Yo‘riqnoma: meydon kiygan Sia o‘ngga qarab yurgan yon ko‘rinishda, yubka va old fartuk etagi orqaga yumshoq to‘lqinlanayotgan anime uslubidagi rasm",
 "AI 그림에서 시아가 뛰고 있는데 치마가 서 있을 때처럼 곧게 내려와 있습니다. 문제일까요?": "AI rasmida Sia yugurmoqda, lekin yubka tik turgandek to‘g‘ri pastga tushgan. Bu muammomi?",
-"뛰는 장면이면 치마가 부풀고 밑단이 뒤로 흘러야 합니다. &#x27;skirt and apron hem lifted and flowing backward with the motion&#x27;처럼 움직임에 따라 옷이 어떻게 반응하는지 적어 줍니다.": "Yugurish sahnasida yubka shishib, etak orqaga oqishi kerak. &#x27;skirt and apron hem lifted and flowing backward with the motion&#x27; kabi harakatga kiyim qanday javob berishini yozing.",
 "<b>주의할 점</b> — 들림 2cm는 설명용 예시값입니다. 실제로는 천의 무게, 치마 길이, 바람에 따라 크게 달라집니다.": "<b>Eslatma</b> — 2 sm ko‘tarilish tushuntirish uchun misol qiymat. Haqiqatda matoning og‘irligi, yubka uzunligi va shamolga qarab keskin farq qiladi.",
 "확인 퀴즈 — 걷는 속도가 3배가 되면 밑단이 들리는 정도는 대략?": "Tekshiruv savoli — yurish tezligi 3 baravar bo‘lsa, etakning ko‘tarilishi taxminan qancha bo‘ladi?",
 "3배": "3 baravar",
@@ -2647,5 +2644,7 @@
 "<b>처음 결과</b> — 하루의 빳빳한 셔츠와 시아의 부드러운 블라우스는 구별되지만, 모아는 니트 스웨터 대신 원래의 카디건·앞치마 차림으로 나왔습니다. 캐릭터 고정값을 지키느라 옷 지시가 밀린 사례입니다. 모아만 따로 &#x27;Change only: chunky knit sweater&#x27;로 고쳐 보세요.": "<b>Birinchi natija</b> — Haruning qattiq ko'ylagi va Sianing yumshoq bluzkasi farqlanadi, lekin Moa trikotaj sviter o'rniga asl kardigan va fartuk bilan chiqdi. Personaj belgilarini saqlash kiyim ko'rsatmasini bosib qo'ygan holat. Faqat Moa uchun \"Change only: chunky knit sweater\" deb tuzating.",
 "<b>주의할 점</b> — 이 실험의 천은 작은 격자라서 실제 의상 시뮬레이션보다 주름이 굵게 나옵니다. 값의 &#x27;방향&#x27;만 보세요.": "<b>Eʼtibor bering</b> — bu tajribadagi mato kichik panjara boʻlgani uchun burmalar real kiyim simulyatsiyasidagiga qaraganda yoʻgʻonroq chiqadi. Faqat qiymatlarning yoʻnalishiga qarang.",
 "화풍을 바꿀 때 주름의 &#x27;위치&#x27;(접점·핏·소재가 정한 자리)는 그대로 두고 &#x27;양&#x27;만 바꿉니다.": "Uslubni o'zgartirganda burmalarning \"joyi\" (biriktirish nuqtalari, posada va mato belgilagan o'rin) o'zgarmaydi, faqat \"miqdori\" o'zgaradi.",
-"<b style=\"color:var(--c-moa)\">모아</b>조끼는 0.5, 셔츠 소매는 4예요. 주름이 다 셔츠 소매로 갔어요!": "<b style=\"color:var(--c-moa)\">Moa</b> jiletining qiymati 0.5, koʻylak yengining qiymati 4. Hamma burmalar koʻylak yengiga oʻtib ketdi!"
+"<b style=\"color:var(--c-moa)\">모아</b>조끼는 0.5, 셔츠 소매는 4예요. 주름이 다 셔츠 소매로 갔어요!": "<b style=\"color:var(--c-moa)\">Moa</b> jiletining qiymati 0.5, koʻylak yengining qiymati 4. Hamma burmalar koʻylak yengiga oʻtib ketdi!",
+"<b>실험 3-1</b><small>천 두께를 바꿔 보세요 · 같은 폭을 양쪽에서 밀어 생긴 주름</small>": "<b>Tajriba 3-1</b><small>Mato qalinligini o‘zgartirib ko‘ring · bir xil kenglikni ikki tomondan siqish natijasida hosil bo‘lgan burmalar</small>",
+"뛰는 장면이면 치마가 부풀고 밑단이 뒤로 흘러야 합니다. &#x27;skirt and apron hem lifted and flowing backward with the motion&#x27;처럼 움직임에 따라 옷이 어떻게 반응하는지 적어 줍니다.": "Yugurish sahnasi bo‘lsa, yubka shishib, etak orqaga oqishi kerak. “skirt and apron hem lifted and flowing backward with the motion” kabi harakatga qarab kiyimning qanday javob berishini yozing."
 }

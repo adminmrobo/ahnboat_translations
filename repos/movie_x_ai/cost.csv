@@ -163,3 +163,12 @@ vi,retry_001,11,569,3167,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,732,701,
 uz,retry_001,8,425,2926,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,549,615,1762,0
 vi,retry_002,1,63,1978,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,165,79,0,1734
 ja,retry_002,1,51,1862,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,145,47,0,1670
+ja,ja_001,2,480,2370,1,claude-haiku-5-5,api-batch,2026-12-25,403,297,0,1670
+uz,uz_001,2,995,2994,1,claude-haiku-5-5,api-batch,2026-12-25,661,571,0,1762
+ru,ru_001,201,11085,27188,1,claude-haiku-5-5,api-batch,2026-12-25,15149,10349,0,1690
+vi,vi_001,5,214,2265,1,claude-haiku-5-5,api-batch,2026-12-25,337,194,0,1734
+zh,zh_001,2,150,2031,1,claude-haiku-5-5,api-batch,2026-12-25,260,143,0,1628
+uz,uz_001,2,995,3089,1,claude-haiku-5-5,api-batch,2026-12-25,756,571,0,1762
+vi,vi_001,5,214,2339,1,claude-haiku-5-5,api-batch,2026-12-25,409,196,0,1734
+ru,ru_001,3,242,2335,1,claude-haiku-5-5,api-batch,2026-12-25,380,265,0,1690
+ja,ja_001,2,480,2438,1,claude-haiku-5-5,api-batch,2026-12-25,463,305,0,1670

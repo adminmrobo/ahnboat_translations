@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1036,5 +1035,6 @@
 "만화 그림이 없으면 표지가 대신 보입니다. Genspark 그림을 `images/comic/`에 넣고 `build_page.py`를 다시 실행하면 자동으로 씁니다.": "没有漫画插图时会显示封面代替。将 Genspark 图片放入 `images/comic/` 后重新运行 `build_page.py` 即会自动使用。",
 "원작 아이디어: 고전 머신러닝 인포그래픽 카드(MindFrame Labs 표기)의 비지도학습 주제를 EP.07 지도학습의 짝으로 다시 구성. 원본 그림·숫자·로고는 쓰지 않았습니다.": "原创构思：以经典机器学习信息图卡（MindFrame Labs 标注）的无监督学习主题，重新构成 EP.07 监督学习的对应篇。未使用原图的图样、数字或标志。",
 "그림: 캐릭터 팩 [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/)": "插图：角色包 [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/)",
-"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"第 {2} 句台词\">{3}</button>"
+"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"第 {2} 句台词\">{3}</button>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

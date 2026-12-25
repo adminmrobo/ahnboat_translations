@@ -1077,7 +1077,6 @@
 "<span class=\"lbl\">학교 수학으로 보면</span>삼각함수 sin·cos과 주기입니다. 1번 물결은 한 바퀴, 2번 물결은 두 바퀴 출렁여요.": "<span class=\"lbl\">Nhìn bằng toán phổ thông</span>Là hàm lượng giác sin·cos và chu kỳ. Sóng thứ 1 dao động một chu kỳ, sóng thứ 2 dao động hai chu kỳ.",
 "\"이 영 = 1 나누기 루트 2파이\" — 평평한 조각": "\"e₀ = 1 / √(2π)\" — mảnh phẳng",
 "평평한 조각 (상수항)": "Mảnh phẳng (hằng số)",
-"\"코사인 케이 엑스 나누기 루트 파이, 사인 케이 엑스 나누기 루트 파이\"": "\"cos(kx)/√π, sin(kx)/√π\"",
 "k번 출렁이는 물결 조각": "Mảnh sóng dao động k lần",
 "fₙ = c₀e₀ + Σₖ₌₁ⁿ (cos·sin 조각)": "fₙ = c₀e₀ + Σₖ₌₁ⁿ (mảnh cos·sin)",
 "\"에프 엔 = 씨 영 이 영 + 시그마 케이는 1부터 엔까지\" — n번 물결까지 더하기": "\"fₙ = c₀e₀ + Σₖ=₁ⁿ …\" — cộng đến sóng thứ n",
@@ -1298,7 +1297,6 @@
 "<a href=\"h2_wave_rooms.html#r7\">②편 7번</a>": "<a href=\"h2_wave_rooms.html#r7\">Phần ② phòng 7</a>",
 "14 커널 작업실": "14 Phòng Kernel",
 "끝없는 방의 그림자 = 휜 맞춤": "Bóng trong không gian vô hạn chiều = khớp mẫu cong",
-"커널 릿지 회귀, SVM": "Kernel ridge regression, SVM",
 "<a href=\"h2_wave_rooms.html#r10\">②편 10번</a>": "<a href=\"h2_wave_rooms.html#r10\">Phần ② phòng 10</a>",
 "12번 작업실은 좌표가 실수인 예만 다룹니다. 실제 양자 상태는 복소수 좌표를 쓰고, 겹침 점수의 규칙이 조금 다릅니다.": "Phòng 12 chỉ xử lý ví dụ với tọa độ thực. Trạng thái lượng tử thật dùng tọa độ phức, và quy tắc độ tương đồng hơi khác.",
 "11·14번의 신호와 데이터, 12번의 모의 측정은 모두 설명용 예시입니다.": "Tín hiệu và dữ liệu ở phòng 11·14, mô phỏng đo ở phòng 12 đều là ví dụ minh họa.",
@@ -2249,5 +2247,7 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Kết quả tìm kiếm\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Đồ thị mối quan hệ giữa mục đã chọn và các mục lân cận\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải xuống gói ZIP</button><span class=\"note zc\"></span></div>",
-"<b>쉽게 말하면</b> 곡선 하나가 \"1번 물결 1만큼, 3번 물결 0.5만큼\"이라는 막대 두 개가 됩니다(②편 8번 방).": "<b>Nói đơn giản</b> một đường cong trở thành hai thanh: \"sóng 1 với độ lớn 1, sóng 3 với độ lớn 0,5\" (phòng 8 trong phần ②)."
+"<b>쉽게 말하면</b> 곡선 하나가 \"1번 물결 1만큼, 3번 물결 0.5만큼\"이라는 막대 두 개가 됩니다(②편 8번 방).": "<b>Nói đơn giản</b> một đường cong trở thành hai thanh: \"sóng 1 với độ lớn 1, sóng 3 với độ lớn 0,5\" (phòng 8 trong phần ②).",
+"커널 릿지 회귀, SVM": "Hồi quy sườn nhân (kernel ridge), SVM",
+"\"코사인 케이 엑스 나누기 루트 파이, 사인 케이 엑스 나누기 루트 파이\"": "\"cos(kx) chia căn pi, sin(kx) chia căn pi\""
 }

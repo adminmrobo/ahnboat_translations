@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1525,5 +1524,7 @@
 "수식이 나오면 대신 물어보는 사람. \\\"식으로는요?\\\" 담당.": "Formula chiqsa, o'rniga so'raydigan odam. \\\"Formula bilan ayting-chi?\\\" mas'uli.",
 "\\\"왜요?\\\"를 묻는 인턴. 몰래 연습을 처음 발견했어요.": "\\\"Nega?\\\" deb so'raydigan stajyor. Mashqni yashirincha birinchi bo'lib topdi.",
 "\\\"어디에 써요?\\\"를 묻는 인턴. 실력에 가장 크게 놀라요.": "\\\"Bu qayerda ishlatiladi?\\\" deb so'raydigan stajyor. Mahoratdan eng ko'p hayratda qoladi.",
-"비유와 의심 담당. \\\"정말 그럴까?\\\"를 묻는 연구원.": "Tashbeh va shubha mas'uli. \\\"Haqiqatan shunday bo'ladimi?\\\" deb so'raydigan tadqiqotchi."
+"비유와 의심 담당. \\\"정말 그럴까?\\\"를 묻는 연구원.": "Tashbeh va shubha mas'uli. \\\"Haqiqatan shunday bo'ladimi?\\\" deb so'raydigan tadqiqotchi.",
+"연습장 대사 속 주판봇은 1등이 나오는 순간 \"그것만 쓰면 된다\"고 말합니다. 확인 질문은 이것입니다. ① 지형을 바꿔도 1등인가? ② 보폭을 0.01만 바꿔도 1등인가? 둘 중 하나라도 \"아니오\"면, 그 결론은 이 설정 하나에만 맞는 것입니다.": "Mashq daftari dialogidagi AbaBot birinchi o‘rin chiqqan zahoti «faqat shuni ishlatish kerak» deydi. Tekshiruv savollari shular: ① Relyefni o‘zgartirsak ham birinchi o‘rinmi? ② Qadam uzunligini atigi 0.01 ga o‘zgartirsak ham birinchi o‘rinmi? Ikkalasidan birida «yo‘q» javobi chiqsa, bu xulosa faqat shu bitta sozlamaga to‘g‘ri keladi.",
+"η를 0.01만 바꿔도 X1의 걸음 수가 수십 걸음씩 변해. 보폭 하나가 결과를 얼마나 흔드는지 봐.": "η ni atigi 0.01 ga o‘zgartirsak ham X1 ning qadamlar soni o‘nlab qadamga o‘zgaradi. Bitta qadam uzunligi natijani qanchalik silkitishini ko‘ring."
 }

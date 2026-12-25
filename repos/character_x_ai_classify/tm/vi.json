@@ -1714,7 +1714,6 @@
 "선생님의 &#x27;어딘가 이상해&#x27;를 숫자로 못 옮긴다는 것을 직접 확인했습니다.": "Đã trực tiếp xác nhận rằng \"có gì đó lạ\" của thầy không thể chuyển thành con số.",
 "<b style=\"color:#7a3fd6\">박사</b>평가단 점수는 이 페이지를 위한 예시값이에요. 처음 다툼으로 돌아가 볼까요? 주판봇 말대로 계산은 많은 것을 해냈어요. 425장, 그리고 데이터가 선을 긋자 94%까지요. 하지만 시아·모아 말대로, 선생님이 보는 눈매와 리본과 &#x27;어딘가 그 사람 같음&#x27;은 우리가 정한 숫자에 없었어요. 둘 다 옳았던 거예요. 다음 편에서는 무엇을 볼지까지 그림에서 배우게 해 봅시다.": "<b style=\"color:#7a3fd6\">Tiến sĩ</b>Điểm của hội đồng đánh giá chỉ là giá trị ví dụ cho trang này. Quay lại cuộc tranh luận ban đầu nhé? Như AbaBot nói, tính toán đã làm được nhiều việc: 425 ảnh, và khi dữ liệu vẽ đường thì đạt tới 94%. Nhưng như Sia và Moa nói, ánh mắt, nơ, và cảm giác \"hơi giống người đó\" của thầy không có trong những con số chúng ta đặt. Cả hai đều đúng. Phần sau, hãy để máy học cả việc nhìn vào cái gì từ ảnh.",
 "6-1 암묵지": "6-1 Tri thức ngầm",
-"틀림 27 = 시아→모아 12 · 하루→모아 9 · 하루→시아 3 · 모아→시아 2 · 시아→하루 1": "Sai 27 = Sia→Moa 12 · Haru→Moa 9 · Haru→Sia 3 · Moa→Sia 2 · Sia→Haru 1",
 "틀린 그림을 사람에게 보여 &#x27;무엇을 보고 알았는지&#x27; 받아 적는다.": "Cho người xem các ảnh sai và ghi lại \"đã nhận ra bằng cách nào\".",
 "6-2 지식 획득 병목": "6-2 Nút thắt thu thập tri thức",
 "시아 규칙 한 줄: 425 · 27 · 85 → 472 · 32 · 33": "Một dòng luật Sia: 425 · 27 · 85 → 472 · 32 · 33",
@@ -5769,5 +5768,14 @@
 "<b style=\"color:#3d3d52\">시아</b>2의 40제곱, 1조가 넘어요.": "<b style=\"color:#3d3d52\">Sia</b> 2 lũy thừa 40, vượt quá 1 nghìn tỷ.",
 "1-1장에서는 규칙 기반의 첫 번째 한계로 규칙 폭발을 듭니다. 예/아니오로 답하는 조건이 n개면 경우의 수는 2ⁿ이고, 조건이 40개면 1조를 넘습니다.": "Ở chương 1-1, điểm yếu thứ nhất của phương pháp dựa trên luật là bùng nổ luật. Nếu có n điều kiện trả lời có/không thì số trường hợp là 2ⁿ, và với 40 điều kiện con số đó vượt quá 1 nghìn tỷ.",
 "인물 초상 <small>23장</small>": "Chân dung nhân vật <small>23 tranh</small>",
-"<b style=\"color:#0b7a86\">주판봇</b>땡! 태엽 기계는 멈출 줄을 모릅니다. 저처럼 확신에 차서 틀리지요!": "<b style=\"color:#0b7a86\">AbaBot</b>Trúng! Máy đồng hồ thì không bao giờ dừng lại. Giống tôi đây, cứ tự tin mà sai đấy!"
+"<b style=\"color:#0b7a86\">주판봇</b>땡! 태엽 기계는 멈출 줄을 모릅니다. 저처럼 확신에 차서 틀리지요!": "<b style=\"color:#0b7a86\">AbaBot</b>Trúng! Máy đồng hồ thì không bao giờ dừng lại. Giống tôi đây, cứ tự tin mà sai đấy!",
+"<b style=\"color:#c42a6e\">조수 하루</b>0.01만 넓히면 맞힘이 433으로 조금 늘어요. 그런데 0.04면 모름은 11장이지만 틀림이 157장이에요. 새 화풍도 0.02부터 틀림이 확 늘어요.": "<b style=\"color:#c42a6e\">Trợ lý Haru</b>Nới thêm 0,01 thì số đúng tăng lên 433 một chút. Nhưng với 0,04 thì số \"không biết\" là 11 tấm, còn số sai là 157 tấm. Phong cách mới cũng vậy, từ 0,02 số sai tăng vọt.",
+"<b style=\"color:#3d3d52\">시아</b>모름은 줄고 틀림이 늘어요. 0.04만 넓혀도 틀림이 27장에서 157장이 돼요.": "<b style=\"color:#3d3d52\">Sia</b>Số \"không biết\" giảm nhưng số sai tăng. Chỉ nới 0,04 thôi, số sai đã tăng từ 27 tấm lên 157 tấm.",
+"<b style=\"color:#c42a6e\">조수 하루</b>같은 창가에서 찍은 사진 50장은 한꺼번에 노래지겠네요. 한 장씩 따로 틀리는 게 아니라 같이 틀려요. &#x27;독립&#x27;도 깨지는 거예요.": "<b style=\"color:#c42a6e\">Trợ lý Haru</b>50 tấm chụp cùng một cửa sổ sẽ đồng loạt ngả vàng. Chúng không sai riêng từng tấm mà sai cùng lúc. Vậy là tính \"độc lập\" cũng bị phá vỡ.",
+"<b style=\"color:#0b7a86\">주판봇</b>규칙을 다 읽었습니다. 노란빛이 0.02만 넘으면 모아지요? 그럼 하루 조수님 그림에 노란 점을 몇 개 찍으면…": "<b style=\"color:#0b7a86\">AbaBot</b>Đọc xong quy tắc rồi. Chỉ cần ánh vàng vượt 0,02 là thành Moa, đúng không? Vậy nếu tôi chấm vài chấm vàng lên tranh của trợ lý Haru thì…",
+"5-1 조건부 확률": "Mục 5-1 Xác suất có điều kiện",
+"5-3 조명·배경": "Mục 5-3 Ánh sáng · nền",
+"A와 B는 &#x27;말을 고르는 표정&#x27;과 &#x27;술술 설명하는 표정&#x27;으로 이 부의 핵심(암묵지)을 바꿔 그렸지만, 판정기 숫자로는 0.021 차이일 뿐입니다. 표정은 숫자 벡터에 없습니다.": "A và B vẽ lại trọng tâm của phần này (tri thức ngầm) bằng \"vẻ mặt đang chọn lời\" và \"vẻ mặt giảng trôi chảy\", nhưng với con số của bộ phán định thì chỉ chênh 0,021. Vẻ mặt không có trong vector số.",
+"틀림 27 = 시아→모아 12 · 하루→모아 9 · 하루→시아 3 · 모아→시아 2 · 시아→하루 1": "27 lần sai = Sia→Moa 12 · Haru→Moa 9 · Haru→Sia 3 · Moa→Sia 2 · Sia→Haru 1",
+"작게 줄여 밝기 차이로 0과 1 만들기": "Thu nhỏ ảnh rồi tạo 0 và 1 từ chênh lệch độ sáng"
 }

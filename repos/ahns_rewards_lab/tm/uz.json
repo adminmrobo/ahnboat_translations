@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -3846,5 +3845,12 @@
 "12조 3,450억 원": "12 trillion 3,450 milliard won",
 "백만 원 ÷ 100 = 억 원 → 12,345억 원 = 1조 2,345억 원.": "Million won ÷ 100 = milliard won → 12,345 milliard won = 1 trillion 2,345 milliard won.",
 "로, 실제(1조 2,345억 원)의 100배로 쓰였습니다.</b></p>": "— haqiqiy qiymat (1 trillion 2,345 milliard won)dan 100 barobar katta qilib yozilgan.</b></p>",
-"123억 4,500만 원": "123 yok 4 500 man von"
+"123억 4,500만 원": "123 yok 4 500 man von",
+"<b>530만 명</b><span>우리나라 개인 투자자 — 인구의 10%가 넘는 시장 (원자료 인용)<sup>[1]</sup></span>": "<b>5.3 million kishi</b><span>Mamlakatimizdagi individual investorlar — aholining 10% dan ortig‘i (manba keltirilgan)<sup>[1]</sup></span>",
+"<b>340만 명</b><span>그 가운데 20~40대 — Money-Robo의 주 독자층<sup>[1]</sup></span>": "<b>3.4 million kishi</b><span>Ulardan 20–40 yoshdagilar — Money-Robo ning asosiy o‘quvchi qatlami<sup>[1]</sup></span>",
+"<b>숫자로 한 번 해 보기</b> — 매출이 1,200억 원에서 1,380억 원이 되면 (1,380 − 1,200) ÷ 1,200 × 100 = <b>15%</b> 증가. 시장이 20% 증가를 기대했다면 놀람은 15 − 20 = <b>−5%포인트</b>. 늘었어도 기대보다 못해서 주가가 내릴 수 있습니다.": "<b>Raqamlar bilan sinab ko‘raylik</b> — savdo 1,200 hundred-million won dan 1,380 hundred-million won ga chiqsa, (1,380 − 1,200) ÷ 1,200 × 100 = <b>15%</b> o‘sish. Bozor 20% o‘sishni kutgan bo‘lsa, ajablanish 15 − 20 = <b>−5 foiz punkt</b>. O‘sgan bo‘lsa ham kutilganidan past bo‘lgani uchun aksiya narxi tushishi mumkin.",
+"340만 명": "3.4 million kishi",
+"독자 530만 명 전부를 넣으면 매출이 엄청나!": "Agar 5.3 million o‘quvchining hammasini qo‘ysak, savdo juda katta bo‘lib chiqadi!",
+"원자료: (주)M-Robo, 「Money-Robo — We Make Money」 핀테크 금융 API 해커톤 발표 자료 VER21 (2016, 30장). 개인 투자자 530만 명·20~40대 340만 명, 단기·단일 종목 선호 조사(금융투자협회·삼성증권 2013), 2016년 3월 말 실적 공시 시뮬레이션, 매출식은 원자료에서 옮겼습니다.": "Manba: M-Robo Co., Ltd., «Money-Robo — We Make Money» fintech moliyaviy API hakatonida taqdimot materiali VER21 (2016, 30 slayd). 5.3 million individual investor va 3.4 million 20–40 yoshli investor, qisqa muddatli va bitta aksiyaga moyillik so‘rovi (Financial Investment Association · Samsung Securities, 2013), 2016 yil mart oxiridagi hisobot asosidagi simulyatsiya; daromad formulasi manbadan olingan.",
+"개인 투자자 530만 명, 20~40대 340만 명(원자료 인용)": "Individual investorlar 5.3 million kishi, 20–40 yoshdagilar 3.4 million kishi (manbadan keltirilgan)"
 }

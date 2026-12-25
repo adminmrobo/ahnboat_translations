@@ -1207,6 +1207,6 @@
 "[바로 보기](https://adminmrobo.github.io/variational-ai/euler-lagrange/index.ru.html)": "[Xem ngay](https://adminmrobo.github.io/variational-ai/euler-lagrange/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/variational-ai/euler-lagrange/index.vi.html)": "[Xem ngay](https://adminmrobo.github.io/variational-ai/euler-lagrange/index.vi.html)",
 "<b>한 걸음의 시간 간격": "<b>Khoảng thời gian một bước",
-"① 재료: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)": "① Vật liệu: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)",
+"① 재료: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)": "① Nguyên liệu: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)",
 "\\[ T_{\\text{원판}} = \\tfrac12 M\\dot x^2 + \\tfrac34 M(R-r)^2\\dot\\varphi^2 + M(R-r)\\,\\dot x\\,\\dot\\varphi\\sin\\varphi \\]\n\\[ T_m = \\tfrac12 m(\\dot x_m^2 + \\dot y_m^2), \\qquad V = Mg\\,[\\,x + (R-r)(1-\\cos\\varphi)\\,] + mg\\,y_m + \\tfrac12 k x^2 \\]": "\\[ T_{\\text{đĩa}} = \\tfrac12 M\\dot x^2 + \\tfrac34 M(R-r)^2\\dot\\varphi^2 + M(R-r)\\,\\dot x\\,\\dot\\varphi\\sin\\varphi \\]\n\\[ T_m = \\tfrac12 m(\\dot x_m^2 + \\dot y_m^2), \\qquad V = Mg\\,[\\,x + (R-r)(1-\\cos\\varphi)\\,] + mg\\,y_m + \\tfrac12 k x^2 \\]"
 }

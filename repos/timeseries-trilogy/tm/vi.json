@@ -3618,8 +3618,6 @@
 "풀이 — 조각을 더해 곡선 만들기": "các đường nhạt, tổng của chúng là đường đậm\"> ⟦⟧ 1 nơ-ron: chỉ là một mảnh tanh nên chỉ vẽ được một hình chữ S, không bám được sóng",
 "경사하강 (GD)": "v class=\"group\" id=\"g2\"> cách đi ⟦⟧ quán tính <button type=\"button\" cla",
 "모멘텀": "hạ gradient | hạ gradient | tối ưu hóa | Phương pháp đi xuống từng chút theo hướng dốc làm mất mát giảm. | tốc độ học |",
-"학습률 η": "am\" aria-pressed=\"false\">Adam ⟦⟧ </sp",
-"▶ 다시 굴리기": ".005\"> ⟦⟧ <div class=\"insight\" id=\"ins2",
 "풀이 — 공이 어떻게 굴러가나": "v> ⟦⟧ Địa hình là một cái máng dài về một phía. Hướng dốc (trục ngắn)",
 "이 시리즈에서": "ghi chép: doanh thu quá khứ chính là đáp án mẫu tiếp cận điểm xuất phát hướng ⟦⟧ mô hình toán học truyền thống lý thuyết và giả định lý thuyết → mô hình → dữ",
 "학습률을 나타내는 기호.": "hạ gradient | hạ gradient | tối ưu hóa | Phương pháp đi xuống từng chút theo hướng dốc làm mất mát giảm. | tốc độ học |",
@@ -5361,8 +5359,6 @@
 "표지 4장(목차·1~3부, 1600·960 WebP), 목차 헤드 배경, 썸네일 21장, 공유 미리보기, `src/`에 받은 원본 PNG": "4 ảnh bìa (mục lục, Phần 1~3, WebP 1600·960), nền đầu mục lục, 21 ảnh thu nhỏ, ảnh xem trước chia sẻ, bản PNG gốc trong `src/`",
 "그림은 Genspark로 만들었습니다(2026-11-11).": "Hình ảnh được tạo bằng Genspark (2026-11-11).",
 "참고 문헌": "Tài liệu tham khảo",
-"Smyl 외 (2018), M4 Forecasting Competition: Introducing a New Hybrid ES-RNN Model, Uber Engineering Blog": "Smyl et al. (2018), M4 Forecasting Competition: Introducing a New Hybrid ES-RNN Model, Uber Engineering Blog",
-"Dorkenwald 외 (2024), Neuronal Wiring Diagram of an Adult Brain, Nature": "Dorkenwald et al. (2024), Neuronal Wiring Diagram of an Adult Brain, Nature",
 "라이선스": "Giấy phép",
 "글: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)": "Bài viết: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)",
 "캐릭터(박사 · 조수 하루 · 초파리 연구원 · 주판봇 · 인턴 시아 · 인턴 모아 · 미공개 X1~X3)의 이름·설정·그림은 저작권자 안상선에게 있으며 허락 없이 쓸 수 없습니다.": "Nhân vật (Tiến sĩ · Trợ lý Haru · Nhà nghiên cứu Ruồi giấm · AbaBot · Thực tập sinh Sia · Thực tập sinh Moa · Bí mật X1~X3) thuộc quyền của tác giả Ahn Sangsun về tên gọi, thiết lập và hình vẽ; không được sử dụng khi chưa có sự cho phép.",
@@ -5693,5 +5689,13 @@
 "15번째 날 = 2/2 + 14일 = 2/16.": "Ngày thứ 15 = 2/2 + 14 ngày = 2/16.",
 "**[한국어](#ko) · [English](#en) · [中文](#zh) · [日本語](#ja) · [Oʻzbekcha](#uz) · [Русский](#ru) · [Tiếng Việt](#vi)**": "**[한국어](#ko) · [English](#en) · [中文](#zh) · [日本語](#ja) · [Oʻzbekcha](#uz) · [Русский](#ru) · [Tiếng Việt](#vi)**",
 "<span class=\"chip\">lv2 · 계산</span> 시냅스 5,450만 개 ÷ 뉴런 139,255개는 대략?": "<span class=\"chip\">lv2 · Tính toán</span> Khoảng bao nhiêu? 54,500,000 synapse ÷ 139,255 neuron",
-"시냅스 5,450만 개 ÷ 뉴런 139,255개는 대략?": "Khoảng bao nhiêu? 54.500.000 synapse ÷ 139.255 neuron"
+"시냅스 5,450만 개 ÷ 뉴런 139,255개는 대략?": "Khoảng bao nhiêu? 54.500.000 synapse ÷ 139.255 neuron",
+"0 또는 1만 가진다": "Chỉ có giá trị 0 hoặc 1",
+"차분 예시 매출 기록: 시드 77, 하루 0.12만 원씩 늘어나는 추세를 더한 200일": "Ví dụ chênh lệch — bản ghi doanh thu: hạt giống 77, tăng dần 0,12 vạn won mỗi ngày, cộng xu hướng trong 200 ngày",
+"학습률 η": "tốc độ học η",
+"▶ 다시 굴리기": "▶ Quay lại",
+"<b>5,450만+</b><span>초파리 뇌 시냅스 수</span>": "<b>5.450 vạn+</b><span>số khớp thần kinh (synapse) trong não ruồi giấm</span>",
+"139,255 · 5,450만+": "139.255 · 5.450 vạn+",
+"Smyl 외 (2018), M4 Forecasting Competition: Introducing a New Hybrid ES-RNN Model, Uber Engineering Blog": "Smyl và cộng sự (2018), M4 Forecasting Competition: Introducing a New Hybrid ES-RNN Model, Uber Engineering Blog",
+"Dorkenwald 외 (2024), Neuronal Wiring Diagram of an Adult Brain, Nature": "Dorkenwald và cộng sự (2024), Neuronal Wiring Diagram of an Adult Brain, Nature"
 }

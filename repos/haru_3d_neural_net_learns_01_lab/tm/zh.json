@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1042,5 +1041,6 @@
 "연표: Cauchy 1847 (경사하강) · Rosenblatt 1958 (퍼셉트론) · Minsky & Papert 1969 (Perceptrons) · Rumelhart, Hinton & Williams 1986 (역전파) · Ioffe & Szegedy 2015 (Batch Normalization, arXiv:1502.03167)": "年表：Cauchy 1847（梯度下降）· Rosenblatt 1958（感知机）· Minsky & Papert 1969（Perceptrons）· Rumelhart, Hinton & Williams 1986（反向传播）· Ioffe & Szegedy 2015（Batch Normalization, arXiv:1502.03167）",
 "그림: 캐릭터 팩 [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/)": "图像：角色包 [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/)",
 "라이선스: CC BY-NC 4.0 — 안상선, 「조수 하루의 3차원 실험실 EP.11 틀리면서 배우는 주판봇」": "许可：CC BY-NC 4.0 —— 安尚善，《助手哈鲁的三维实验室 EP.11 边错边学的算盘宝》",
-"보폭 0.05면요? 같은 걸음에 0.489, 아직 그릇 중턱이네요.": "步幅0.05？同样一步的话是0.489，还在碗的中间位置。"
+"보폭 0.05면요? 같은 걸음에 0.489, 아직 그릇 중턱이네요.": "步幅0.05？同样一步的话是0.489，还在碗的中间位置。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

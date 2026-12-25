@@ -1373,7 +1373,6 @@
 "강원": "Gangwon",
 "경북": "Gyeongbuk",
 "전남": "Jeonnam",
-"세종특별자치시": "Sejong Special Self-Governing City",
 " <span class=\"small muted\">(기온 순위 ": " <span class=\"small muted\">(thứ hạng nhiệt độ ",
 "위)</span>": ")</span>",
 "</b> — 에너지 E ": "</b> — năng lượng E ",
@@ -1625,5 +1624,10 @@
 "2018년 (주)M-Robo의 폭염 피해 예보 프로젝트(Hot-Visor · Sun-Bot)를 지도와 움직이는 실험으로 다시 풀어 본 연구실 해설. 태양광 발전량으로 더위의 세기를 재고, 지역 정보를 더해 피해 위험 점수를 만들고, 챗봇으로 안전한 장소를 안내하는 생각을 따라가 봅니다.": "Phần giải thích của phòng thí nghiệm, tái hiện dự án dự báo thiệt hại do nắng nóng năm 2018 của M-Robo (Hot-Visor · Sun-Bot) dưới dạng bản đồ và thí nghiệm chuyển động. Chúng ta sẽ theo dõi ý tưởng dùng sản lượng điện mặt trời để đo mức độ nóng, thêm thông tin địa phương để tạo điểm rủi ro thiệt hại, và dùng chatbot để hướng dẫn đến nơi an toàn.",
 "2018년 여름, (주)M-Robo 팀은 공공데이터로 이 질문에 답해 보았습니다. 더위의 세기를 <span class=\"jt\">태양광 발전량</span>으로 재고, 노인 인구·도심 같은 지역 정보를 더해 <span class=\"jt\">위험 점수</span>를 만들고, 챗봇으로 안전한 장소를 알려 주는 생각입니다. 연구실 식구들과 지도와 움직이는 실험으로 다시 따라가 봅니다.": "Mùa hè năm 2018, nhóm M-Robo đã thử trả lời câu hỏi này bằng dữ liệu công. Họ đo mức độ nóng bằng <span class=\"jt\">sản lượng điện mặt trời</span>, thêm thông tin khu vực như tỷ lệ người cao tuổi và khu trung tâm để tạo <span class=\"jt\">điểm rủi ro</span>, rồi dùng chatbot chỉ nơi an toàn. Chúng ta sẽ cùng theo dõi lại bằng bản đồ và thí nghiệm chuyển động.",
 "낮 2~5시 야외 활동을 줄이고 그늘에서 쉬세요.": "Hãy giảm hoạt động ngoài trời từ 2 đến 5 giờ chiều và nghỉ ngơi trong bóng râm.",
-"e-지방지표 고령인구비율": "Chỉ số địa phương e-Chỉ số tỷ lệ dân số cao tuổi"
+"e-지방지표 고령인구비율": "Chỉ số địa phương e-Chỉ số tỷ lệ dân số cao tuổi",
+"<b class=\"n\">1</b><b>조용히 가장 많이 다치게 한다</b>": "<b class=\"n\">1</b><b>Âm thầm gây thương vong nhiều nhất</b>",
+"세종특별자치시": "Thành phố tự trị đặc biệt Sejong",
+"<b>+9.9%</b><span>진도 태양광 발전량, 2014년 → 2015년 여름(6.1~9.6)<sup>[2]</sup></span>": "<b>+9.9%</b><span>Sản lượng phát điện pin mặt trời Jindo, mùa hè 2014 → 2015 (6.1~9.6)<sup>[2]</sup></span>",
+"<b>숫자로 한 번 해 보기</b> — 진도 태양광 발전소의 여름(6.1~9.6) 발전량입니다.": "<b>Thử tính bằng số</b> — Đây là sản lượng phát điện mùa hè (6.1~9.6) của nhà máy điện mặt trời Jindo.",
+"구분 (6.1~9.6)": "Phân loại (6.1~9.6)"
 }

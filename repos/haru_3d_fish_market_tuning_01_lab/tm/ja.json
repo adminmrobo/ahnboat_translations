@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -1035,5 +1034,7 @@
 "그림: 캐릭터 팩 [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/)": "絵：キャラクターパック [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/)",
 "── 시험지 손실": "── テスト用データの損失",
 "학습률 · 배치 · 에포크 · C": "学習率 · バッチ · エポック · C",
-"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"セリフ {2}\">{3}</button>"
+"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"セリフ {2}\">{3}</button>",
+"로치 vs 농어, 가중치 w1만 움직인 단면: 정답률은 계단 모양(기울기 0), 크로스 엔트로피 손실은 매끈한 비탈입니다.": "ゴキブリ vs スズキ、重みw1だけを動かした断面：正答率は階段状（傾き0）、クロスエントロピー損失は滑らかな坂です。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

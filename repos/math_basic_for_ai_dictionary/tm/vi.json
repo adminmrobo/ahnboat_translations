@@ -1247,7 +1247,6 @@
 "<b>GD</b> <span>Gradient Descent</span> — 경사하강": "<b>GD</b> <span>Gradient Descent</span> — hạ gradient",
 "<b>SGD</b> <span>Stochastic Gradient Descent</span> — 확률적 경사하강": "<b>SGD</b> <span>Stochastic Gradient Descent</span> — hạ gradient ngẫu nhiên",
 "<b>MSE</b> <span>Mean Squared Error</span> — 평균 제곱 오차": "<b>MSE</b> <span>Mean Squared Error</span> — sai số bình phương trung bình",
-"<b>Adam</b> <span>Adaptive Moment Estimation</span> — 모멘텀 + RMSProp": "<b>Adam</b> <span>Adaptive Moment Estimation</span> — momentum + RMSProp",
 "<span class=\"hex\">13</span>손실을 줄이는 걸음": "<span class=\"hex\">13</span>Những bước giảm mất mát",
 "3장에서 화살표를 쫓았던 초파리가, 이번엔 화살표를 따라 그릇 바닥까지 날아가는 실험을 맡았습니다.": "Ruồi giấm từng đuổi theo mũi tên ở chương 3 nay được giao nhiệm vụ bay theo mũi tên xuống tận đáy bát trong thí nghiệm này.",
 "P(A|B) = P(A∩B)/P(B). 거꾸로 쓰면 곱셈 법칙 P(A∩B) = P(A|B)·P(B) = P(B|A)·P(A).": "P(A|B) = P(A∩B)/P(B). Viết ngược lại thì là quy tắc nhân P(A∩B) = P(A|B)·P(B) = P(B|A)·P(A).",
@@ -3528,7 +3527,6 @@
 "데이터 하나로 한 걸음씩 가는 경사하강은?": "Gradient descent đi từng bước với một mẫu dữ liệu là gì?",
 "확률적 경사하강(SGD)": "Gradient descent ngẫu nhiên (SGD)",
 "배치 경사하강": "Batch gradient descent",
-"미니배치 경사하강": "Mini-batch gradient descent",
 "Stochastic = 무작위 하나.": "Stochastic = ngẫu nhiên, chỉ một mẫu.",
 "빠르지만 흔들림.": "Nhanh nhưng dao động.",
 "모멘텀과 RMSProp을 합친 인기 있는 알고리즘은?": "Thuật toán phổ biến kết hợp Momentum và RMSProp là gì?",
@@ -4902,5 +4900,9 @@
 "너는 고등학생에게 확률을 가르치는 파이썬 선생님이야. 구글 코랩에서 실행되는 코드를 만들어 줘.\n주제: 확률 기초(고전적 확률, 여사건, 덧셈 법칙, 곱셈 법칙, 조건부 확률)를 시뮬레이션으로 확인하기\n요구 사항:\n1. 표본공간 S = {1,...,6}과 사건 A = {1,2,3}, B = {2,4,6}을 파이썬 set으로 만들고 P(A), P(B), P(A∩B), P(A∪B)를 분수(fractions.Fraction)로 계산해 줘.\n2. numpy로 주사위를 10번, 100번, 1000번, 100000번 던져(seed 고정) 짝수 비율이 0.5에 가까워지는 것을 표로 보여 주고, 던진 횟수에 따른 비율 변화를 선 그래프로 그려 줘(영어 라벨).\n3. 동전 두 번 던지기를 10만 번 시뮬레이션해서 &quot;두 번 다 앞면&quot;(1/4)과 &quot;적어도 한 번 앞면&quot;(3/4)을 확인해 줘.\n4. 카드 52장을 리스트로 만들고 P(킹 | 그림 카드) = 1/3을 직접 세어서 확인해 줘.\n5. 모든 줄에 한국어 주석.": "Bạn là giáo viên Python dạy xác suất cho học sinh cấp ba. Hãy viết mã chạy trên Google Colab.\nChủ đề: Kiểm chứng bằng mô phỏng các kiến thức cơ bản về xác suất (xác suất cổ điển, biến cố bù, quy tắc cộng, quy tắc nhân, xác suất có điều kiện).\nYêu cầu:\n1. Tạo không gian mẫu S = {1,...,6} và các biến cố A = {1,2,3}, B = {2,4,6} bằng set của Python, rồi tính P(A), P(B), P(A∩B), P(A∪B) dưới dạng phân số (fractions.Fraction).\n2. Dùng numpy gieo xúc xắc 10, 100, 1000, 100000 lần (cố định seed), hiển thị bảng cho thấy tỉ lệ số chẵn tiến gần 0.5, và vẽ biểu đồ đường thể hiện sự thay đổi tỉ lệ theo số lần gieo (nhãn tiếng Anh).\n3. Mô phỏng 100000 lần gieo hai đồng xu để kiểm chứng \"cả hai lần đều mặt sấp\" (1/4) và \"ít nhất một lần mặt sấp\" (3/4).\n4. Tạo danh sách gồm 52 lá bài và đếm trực tiếp để kiểm chứng P(K | lá hình) = 1/3.\n5. Mọi dòng mã đều có chú thích bằng tiếng Hàn.",
 "Q1(25번째 백분위수) = 2": "Q1 (phân vị thứ 25) = 2",
 "Q2(중앙값) = 6, Q3(75번째 백분위수) = 10": "Q2 (trung vị) = 6, Q3 (phân vị thứ 75) = 10",
-"평균 21.6만 원! 보통 고객은 21.6만 원!": "Trung bình 21.6 (mười nghìn won)! Khách hàng thông thường chi 21.6 (mười nghìn won)!"
+"평균 21.6만 원! 보통 고객은 21.6만 원!": "Trung bình 21.6 (mười nghìn won)! Khách hàng thông thường chi 21.6 (mười nghìn won)!",
+"이상치 함수가 [1, 2, 2, 3, 100]에서 100만 골라내는지 시험해 보세요.": "Hãy thử xem hàm phát hiện ngoại lai có chọn đúng 100 từ [1, 2, 2, 3, 100] hay không.",
+"픽셀아트. 술래잡기 하듯 \"얼음!\" 팻말 아래 y 이름표를 단 시아가 그대로 굳어 있고, x 이름표를 단 X1만 앞으로 뛰어간다. 하루가 초시계를 들고 \"∂f/∂x 측정 중\"이라고 적힌 보드를 든다.": "Pixel art. Như trò trốn tìm, Sia mang nhãn y đứng yên dưới biển \"Đóng băng!\", chỉ có X1 mang nhãn x chạy về phía trước. Haru cầm đồng hồ bấm giờ và giơ bảng ghi \"Đang đo ∂f/∂x\".",
+"조건 바꾸기: 겹침이 클 때(ρ ≥ 0.85) k = 1만으로도 90% 이상 남는지 확인": "Thay đổi điều kiện: khi độ chồng lấp lớn (ρ ≥ 0.85), kiểm tra xem chỉ với k = 1 có còn giữ được hơn 90% hay không",
+"미니배치 경사하강": "Gradient descent theo mini-batch"
 }

@@ -2035,9 +2035,7 @@
 "한 걸음에 기울기를 잴 때 쓰는 데이터 개수.": "Số dữ liệu dùng để đo độ dốc trong một bước.",
 "데이터 전체를 한 바퀴 다 보는 것.": "Xem toàn bộ dữ liệu một vòng.",
 "층의 수와 층마다의 뉴런 수.": "Số tầng và số neuron mỗi tầng.",
-"미니배치 경사하강": "Gradient descent mini-batch",
 "걸음마다 일부 데이터로만 기울기를 재어 걷는 방법.": "Phương pháp đo độ dốc chỉ bằng một phần dữ liệu ở mỗi bước.",
-"풀배치 경사하강": "Gradient descent full-batch",
 "걸음마다 데이터 전부로 정확한 기울기를 재는 방법.": "Phương pháp đo độ dốc chính xác bằng toàn bộ dữ liệu ở mỗi bước.",
 "걸음마다 오차가 커져 숫자가 끝없이 불어나는 것.": "Mỗi bước lỗi lớn dần khiến con số tăng vô hạn.",
 "다른 축은 고정하고 고른 방향으로만 자른 지형.": "Lát cắt địa hình chỉ theo một hoặc hai hướng đã chọn, giữ các trục khác cố định.",
@@ -4225,7 +4223,6 @@
 "기울기 0이면 바닥인가?": "Gradient bằng 0 có phải là đáy không?",
 "Baydin 외 2018 자동미분 개관": "Baydin và cộng sự 2018, tổng quan vi phân tự động",
 "matheorems — 그래프 곡면의 야코비안과 법선": "matheorems — Jacobi và pháp tuyến của mặt đồ thị",
-"ML from Scratch 39 — 미니배치": "ML from Scratch 39 — mini-batch",
 "ML from Scratch 43 — 하이퍼파라미터": "ML from Scratch 43 — siêu tham số",
 "Dauphin 외 2014": "Dauphin và cộng sự 2014",
 "Goodfellow 외 2016 Deep Learning": "Goodfellow và cộng sự 2016 Deep Learning",
@@ -4684,5 +4681,10 @@
 "둥근 그릇 L = w₁² + w₂². 출발점은 바닥에서 4만큼 떨어져 있어요. 매 걸음 거리가 <b>(1 − 2η)배</b>가 됩니다 — η = 0.25이면 4 → 2 → 1 → 0.5처럼 매번 절반이 돼요. <b>10걸음</b> 안에 넣으세요. 별 3개는 2걸음 이내.": "Chậu tròn L = w₁² + w₂². Điểm xuất phát cách đáy 4. Mỗi bước khoảng cách trở thành <b>(1 − 2η) lần</b> — với η = 0.25, 4 → 2 → 1 → 0.5, cứ mỗi bước giảm một nửa. Hãy đưa vào đích trong <b>10 bước</b>. 3 sao là trong 2 bước.",
 "4.2에서 목표를 16 → 17톤으로 올리면 비용이 λ ≈ 7.07만큼 늘었습니다.": "Từ 4.2, khi nâng mục tiêu từ 16 lên 17 tấn, chi phí tăng khoảng λ ≈ 7.07.",
 "<b>숫자로 한 번 해 보기</b> 답은 사람 11.31명, 기계 5.66대, 비용 113.14. 이때 사람 만 원당 생산 √0.5 ÷ 5 = 0.1414, 기계 만 원당 생산 √2 ÷ 10 = 0.1414로 같아요. λ = √(5 × 10) = 7.071이고, 실제로 17톤의 최소 비용은 120.21로 7.071만큼 늡니다.": "<b>Thử với con số</b> Đáp án là 11.31 người, 5.66 máy, chi phí 113.14. Khi đó sản lượng trên mỗi vạn won của người là √0.5 ÷ 5 = 0.1414, của máy là √2 ÷ 10 = 0.1414, bằng nhau. λ = √(5 × 10) = 7.071, và thực tế chi phí tối thiểu cho 17 tấn là 120.21, tăng thêm 7.071.",
-"가장 싼 점: MP<sub>L</sub>/w = MP<sub>K</sub>/r → K/L = w/r = 5/10 → L = 2K → 2√(2K²) = ": "Điểm rẻ nhất: MP<sub>L</sub>/w = MP<sub>K</sub>/r → K/L = w/r = 5/10 → L = 2K → 2√(2K²) = "
+"가장 싼 점: MP<sub>L</sub>/w = MP<sub>K</sub>/r → K/L = w/r = 5/10 → L = 2K → 2√(2K²) = ": "Điểm rẻ nhất: MP<sub>L</sub>/w = MP<sub>K</sub>/r → K/L = w/r = 5/10 → L = 2K → 2√(2K²) = ",
+"ML from Scratch 39 — 미니배치": "ML từ đầu 39 — Mini-batch",
+"\"학습률 세 가지\"를 보면 1편과 같은 이야기가 큰 신경망에서도 나옵니다. 0.00001은 2,500걸음을 가도 많이 남고, 10은 오르내리며 자리를 잡지 못합니다. 0.1만 목표 분산의 약 <span id=\"t-ratio\">—</span>까지 내려갑니다.": "Ba \"tốc độ học\" trong bảng cho thấy câu chuyện ở bài 1 vẫn đúng với mạng nơ-ron lớn. 0.00001 đi 2.500 bước vẫn còn xa đích, còn 10 thì dao động mãi không ổn định. Chỉ 0.1 là hạ được phương sai xuống khoảng <span id=\"t-ratio\">—</span> của mục tiêu.",
+"<b>학교 수학으로 보면</b> 고등학교 <b>미분(기울기)</b> 단원의 첫 식입니다. 할선 기울기 [s(2 + h) − s(2)] ÷ h를 풀면 4 + h가 되고, h를 0에 가깝게 하면 4만 남아요.": "<b>Nhìn theo toán phổ thông</b> đây là công thức đầu tiên của đơn vị <b>đạo hàm (độ dốc)</b> ở trung học. Khai triển độ dốc cát tuyến [s(2 + h) − s(2)] ÷ h ta được 4 + h, và khi h tiến về 0 chỉ còn lại 4.",
+"미니배치 경사하강": "Gradient descent theo mini-batch",
+"풀배치 경사하강": "Gradient descent theo full-batch"
 }

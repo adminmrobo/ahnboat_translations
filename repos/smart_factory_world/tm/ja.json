@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -1350,5 +1349,6 @@
 "ch05 로트 데이터(3,000 로트 · 가마 6기) · ch08 가마 1분 데이터(4,320분) — 모두 교육용 가상 데이터": "ch05 ロットデータ（3,000ロット・炉6基）· ch08 炉の1分データ（4,320分）— いずれも教育用の仮想データ",
 "<b>읽는 법</b> — 6기의 가마(K1~K6)가 만든 로트마다 시편이 수조에 들어가 28일을 보냅니다. 시편 위 기둥은 생산일에 AI가 말한 28일 강도이고, 반투명 판은 규격 42.5 MPa(초록)와 출하 기준(주황)입니다. 28일째 압축 시험기에서 실측이 나오면 시편 색이 바뀌고, 출하 또는 보류 쪽으로 이동합니다. 시편을 누르면 그 로트의 설명이 열립니다.<br>\n  <b>데이터</b> — <a href=\"https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/\">ch05</a> 실습 데이터(가상, 3,000 로트 · 가마 6기 · 2025년). 모델은 ch05와 같은 GradientBoostingRegressor(random_state=42), 입력 8개. 출하·보류 결정과 기록은 규칙을 보여 주는 장면입니다.<br>\n  글 · 안상선 ((주)M-Robo 대표) · Ahn Sangsun · 캐릭터 이름·설정 © 안상선. 실제 공장 수치가 아닙니다.": "<b>見方</b> — 6基の炉（K1〜K6）が作ったロットごとに、試験片が水槽に入って28日間過ごします。試験片の上の柱は生産日にAIが予測した28日強度で、半透明の板は規格42.5 MPa（緑）と出荷基準（オレンジ）です。28日目に圧縮試験機で実測値が出ると試験片の色が変わり、出荷または保留の側へ移動します。試験片を押すと、そのロットの説明が開きます。<br>\n  <b>データ</b> — <a href=\"https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/\">ch05</a> 実習データ（仮想、3,000ロット・炉6基・2025年）。モデルはch05と同じGradientBoostingRegressor(random_state=42)、入力8項目。出荷・保留の判定と記録は、ルールを見せるための場面です。<br>\n  文 · 安相善（株式会社M-Robo 代表）· Ahn Sangsun · キャラクター名・設定 © Ahn Sangsun。実際の工場の数値ではありません。",
 "보고서에 \\'사내 규격 Q-77\\' 인용": "レポートに\\'社内規格 Q-77\\'を引用",
-"<button class=\"x\" aria-label=\"닫기\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}": "<button class=\"x\" aria-label=\"閉じる\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}"
+"<button class=\"x\" aria-label=\"닫기\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}": "<button class=\"x\" aria-label=\"閉じる\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

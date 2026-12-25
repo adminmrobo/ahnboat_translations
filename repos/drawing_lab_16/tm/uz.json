@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1083,7 +1082,6 @@
 "large window light (광원 크기 → 2부 4단계)": "large window light (yorugʻlik manbai kattaligi → 2-qism 4-bosqich)",
 "warm bounce light from the floor (반사광 → 2부 2단계)": "warm bounce light from the floor (aks etgan yorugʻlik → 2-qism 2-bosqich)",
 "subtle rim light (가장자리 빛 → 3부 3단계)": "subtle rim light (chekka yorugʻligi → 3-qism 3-bosqich)",
-"soft glossy highlights on hair and skin (광택 → 4부 4단계)": "soft glossy highlights on hair and skin (yaltiroqlik → 4-qism 4-bosqich)",
 "detailed soft wool knit texture (짜임 → 4부 2단계)": "detailed soft wool knit texture (toʻqima → 4-qism 2-bosqich)",
 "낱말 하나가 손잡이 하나를 돌립니다. 빠진 낱말은 빠진 손잡이로 그림에 드러납니다.": "Har bir soʻz bitta tugmani buradi. Yetishmagan soʻz rasmda yetishmagan tugma sifatida koʻrinadi.",
 "셀 애니 프롬프트의 빛 낱말은 &#x27;2-tone shading&#x27;처럼 그림 약속이고, 실사풍 애니는 &#x27;창문 빛·반사광·뒤쪽 빛·광택&#x27;처럼 빛 자체를 적습니다.": "Cel anime promptidagi yorugʻlik soʻzlari &#x27;2-tone shading&#x27; kabi rasm kelishuvi, realistik animeda esa &#x27;deraza yorugʻligi, aks etgan yorugʻlik, orqa yorugʻlik, yaltiroqlik&#x27; kabi yorugʻlikning oʻzi yoziladi.",
@@ -1608,7 +1606,6 @@
 "<b>1회</b><br>불합격": "<b>1-bosqich</b><br>rad etildi",
 "하루가 흰 가운을 입었다. 코트가 사라졌다.": "Haru oq xalat kiydi. Palto yo‘qoldi.",
 "참고 그림이 하루 전신(후드티+흰 가운)이었다. 로컬 모델은 참고 그림의 옷을 그대로 따라 그린다.": "Malumot rasmi Haruning to‘liq tanasi edi (hudi + oq xalat). Mahalliy model malumot rasmidagi kiyimni aynan nusxalaydi.",
-"refs: 받은 그림 + haru_full + haru_face\nPictures 2 and 3 are the character design references (full body and face)": "refs: olingan rasm + haru_full + haru_face\nPictures 2 and 3 are the character design references (full body and face)",
 "<b>2회</b><br>불합격": "<b>2-bosqich</b><br>rad etildi",
 "여전히 흰 가운이고, 바닷가가 교실로 바뀌었다.": "yana oq xalat, dengiz bo‘yi sinfxonaga aylandi.",
 "① 얼굴 그림 아래쪽에 가운 깃이 보였다. ② 인물 설명의 &#x27;adult lab assistant&#x27;가 가운을 불렀다. ③ &#x27;교실이면 카페로&#x27; 규칙을 모든 그림에 넣어서, 교실이 아닌 그림에 교실이 생겼다.": "① Yuz rasmining pastki qismida xalat yoqasi ko‘rindi. ② Shaxs tavsifidagi «adult lab assistant» xalatni chaqirdi. ③ «Sinfxona bo‘lsa kafega» qoidasi barcha rasmlarga qo‘yildi, shu sababli sinf bo‘lmagan rasmlarda ham sinf paydo bo‘ldi.",
@@ -3280,5 +3277,11 @@
 "갤러리의 받은 그림(`build/gemini/src/`)은 다른 사람의 작품이라 저장소에 올리지 않습니다(.gitignore). 그림은 `assets/img/{키}.webp`로 넣으면 빌드 때 자리에 들어갑니다.": "Galereyadagi olingan rasmlar (`build/gemini/src/`) boshqa odamning asari boʻlgani uchun omborga yuklanmaydi (.gitignore). Rasmlar `assets/img/{kalit}.webp` sifatida qoʻyilsa, yigishda oʻz oʻrniga joylashadi.",
 "셀에서 디지털 채색으로의 전환 보도(Anime News Network 2013, AWN), 불쾌한 골짜기(Mori 1970), 피부 속 빛 모형(Jensen 외 2001), 확산 모델(Ho 외 2020; Rombach 외 2022), NovelAI(2022), Midjourney 5판 보도(2023). 실험 그림과 수식의 숫자는 모두 설명용 예시값입니다.": "Selldan raqamli boʻyoqqa oʻtish xabari (Anime News Network 2013, AWN), noxush vodiy (Mori 1970), teri ostidagi yorugʻlik modeli (Jensen va boshq. 2001), diffuziya modellari (Ho va boshq. 2020; Rombach va boshq. 2022), NovelAI (2022), Midjourney 5 xabari (2023). Tajriba rasmlari va formulalardagi raqamlar hammasi tushuntirish uchun namunaviy qiymatlar.",
 "빌드와 점검": "Yigish va tekshirish",
-"캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다. 캐릭터 그림: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)": "Qahramon ismlari, sozlamalari va rasmlari mualliflik huquqi egasi Ahn Sangsunning ruxsatisiz ishlatilishi mumkin emas. Qahramon rasmlari: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)"
+"캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다. 캐릭터 그림: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)": "Qahramon ismlari, sozlamalari va rasmlari mualliflik huquqi egasi Ahn Sangsunning ruxsatisiz ishlatilishi mumkin emas. Qahramon rasmlari: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)",
+"<b style=\"color:var(--c-robo)\">주판봇</b>&#x27;photorealistic anime, 8k, best quality&#x27;면 끝이죠.": "<b style=\"color:var(--c-robo)\">AbaBot</b>&#x27;photorealistic anime, 8k, best quality&#x27; bo‘lsa, bo‘ldi-ku.",
+"화풍 → 인물 → 옷 → 장면 → 빛 → 질감 → 사진 막기 → 기준 줄을 갖춘 문장과 &#x27;photorealistic anime, 8k&#x27;만 붙인 문장을 비교합니다.": "Uslub → shaxs → kiyim → sahna → yorugʻlik → tekstura → fotorealizmni taqiqlash → baholash qatorini o‘z ichiga olgan to‘liq jumla va faqat &#x27;photorealistic anime, 8k&#x27; qo‘shilgan jumla solishtiriladi.",
+"주판봇 문장 — &#x27;photorealistic anime, 8k, best quality&#x27;": "AbaBot jumlasi — &#x27;photorealistic anime, 8k, best quality&#x27;",
+"실제 결과(로컬): A는 완성 문장대로 실사풍 애니 전신입니다. B(&#x27;photorealistic anime, 8k&#x27;만)는 배경이 사라지고 3D 렌더처럼 매끈한 그림으로 넘어갔습니다.": "Haqiqiy natija (mahalliy): A to‘liq yozilgan jumlaga ko‘ra real ko‘rinishdagi anime tanasi. B (faqat &#x27;photorealistic anime, 8k&#x27;) orqa fon yo‘qolgan va 3D render kabi silliq rasmga aylangan.",
+"<b style=\"color:var(--c-teach)\">작화선생</b>주판봇은 &#x27;photorealistic anime, 8k&#x27;, 초파리는 &#x27;애니 화풍 + 효과 낱말 + 사진 막기 줄 + 기준 줄&#x27;로 세 사람을 그렸어요.": "<b style=\"color:var(--c-teach)\">Rassom o‘qituvchi</b>AbaBot &#x27;photorealistic anime, 8k&#x27;, Pashsha tadqiqotchisi esa &#x27;anime uslubi + effekt so‘zlari + fotorealizmni taqiqlash qatori + baholash qatori&#x27; bilan uchala shaxsni chizdi.",
+"refs: 받은 그림 + haru_full + haru_face\nPictures 2 and 3 are the character design references (full body and face)": "refs: qabul qilingan rasm + haru_full + haru_face\n2- va 3-rasmlar — qahramon dizaynining namunalari (to'liq tana va yuz)"
 }

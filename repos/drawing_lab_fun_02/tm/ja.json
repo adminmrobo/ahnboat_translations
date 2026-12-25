@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -2885,10 +2884,6 @@
 "AI에게 &#x27;웃기게 무너진 얼굴&#x27;을 요청했더니 머리 모양과 색까지 바뀌어 누구인지 모르겠습니다. 써도 될까요?": "AIに「おかしく崩れた顔」を頼んだら、髪型と色まで変わってしまい、誰だか分からなくなりました。使ってよいでしょうか。",
 "고정값까지 무너졌습니다. &#x27;keep the same long black hair and small silver earrings, only the eyes and mouth become comically simplified&#x27;처럼 남길 것을 먼저 적으세요.": "固定値まで崩れてしまいました。「keep the same long black hair and small silver earrings, only the eyes and mouth become comically simplified」のように、残すものを先に書いてください。",
 "<span class=\"qok\" hidden>고정값이 남으면 어느 단계에서도 같은 캐릭터로 읽힙니다.</span><span class=\"qno\" hidden>실험에서 &#x27;고정값 남기기&#x27;를 꺼 보세요.</span>": "<span class=\"qok\" hidden>固定値が残っていれば、どの段階でも同じキャラクターとして読めます。</span><span class=\"qno\" hidden>実験で「固定値を残す」をオフにしてみてください。</span>",
-"2.5등신 시아(의도적 실패) — 큰 머리에 넓은 이마와 작은 이목구비로, SD 몸에 사실 비율 얼굴을 얹은 어색함이 재현됨. 손은 단순하게 그려짐": "Shia (deliberate failure) — with a large head, wide forehead, and small features, the awkwardness of a realistic-proportion face placed on an SD body is reproduced. Hands are drawn simply.",
-"80년대 셀화, 맑은 유럽 선, 수묵 붓선, 2.5등신 SD, 무너진 개그 얼굴, 3D 피규어, 잡지 포스터까지. 하루·시아·모아·박사를 <b>여러 그림체로 즐겁게 바꿔 그리며</b>, 무엇을 바꾸고 무엇을 남겨야 같은 캐릭터로 보이는지 실험합니다. 출발점은 참고 그림 70여 장을 <b>정답 없이 비슷한 것끼리 넓게 묶은 스타일 지도</b>입니다.": "80s cel animation, clean European line, ink-brush strokes, 2.5-head-tall SD, collapsed comedic faces, 3D figure, even magazine posters. We <b>playfully redraw Haru, Shia, Moa, and the Doctor in many styles</b> and experiment with what must change and what must stay for them to still read as the same characters. The starting point is about 70 reference images <b>loosely grouped by similarity with no single correct answer</b> into a style map.",
-"8등신에서 2.5등신 SD, 마스코트 피규어, 등신별 움직임.": "From 8-head-tall to 2.5-head-tall SD, mascot figures, and movement by head ratio.",
-"<b>초파리 연구원</b><span>화가 B. 무엇을 바꾸고 무엇을 남길지부터 나눈다. &quot;이걸 눌러 봐&quot;</span>": "<b>Fruit fly researcher</b><span>Painter B. First we split what to change from what to keep. &quot;Try pressing this&quot;</span>",
 "80년대 셀화, 맑은 유럽 선, 흑백 러프와 수묵 붓선, 2.5등신 SD, 무너진 개그 얼굴, 3D 피규어, 잡지 포스터까지. 하루·시아·모아·박사를 여러 그림체로 즐겁게 바꿔 그리며, 무엇을 바꾸고 무엇을 남겨야 같은 캐릭터로 보이는지 실험으로 익힙니다. 출발점은 참고 그림 70여 장을 정답 없이 비슷한 것끼리 넓게 묶은 **스타일 지도**(k-평균 군집)입니다.": "80年代セル画、澄んだヨーロッパ線、白黒のラフと水墨の筆線、2.5頭身SD、崩れたギャグ顔、3Dフィギュア、雑誌ポスターまで。ハル・シア・モア・博士を複数の画風で楽しく描き変えながら、何を変えて何を残せば同じキャラクターに見えるかを実験で身につけます。出発点は参考の絵70枚余りを正解なしに似たものでゆるくまとめた**スタイル地図**（k-平均クラスタリング）です。",
 "0.1 차분 · 0.25 힘 있음 · 0.4 과장": "0.1 差分 · 0.25 力強さあり · 0.4 誇張",
 "<b style=\"color:var(--c-doc)\">박사</b>색을 빼고도 같은 사람으로 남았다. 다음은 몸의 비율, 등신이다. 8등신에서 2.5등신까지.": "<b style=\"color:var(--c-doc)\">博士</b>の色を抜いても、同じ人物のままです。次は体のプロポーション、頭身です。8頭身から2.5頭身まで。",
@@ -2907,5 +2902,10 @@
 "2.5등신 하루가 축구공을 차는 장면 — 다리를 크게 뻗고 다리 잔상 두 개와 공의 속도선이 있음": "2.5頭身のハルがサッカーボールを蹴る場面 — 脚を大きく伸ばし、脚の残像が二つとボールのスピード線がある",
 "같은 하루를 키를 맞춰 7.5등신부터 2.5등신까지 세우고, SD도 성인으로 보이는지 확인합니다.": "同じハルを身長を揃えて7.5頭身から2.5頭身まで並べ、SDでも成人に見えるかを確認します。",
 "<span class=\"chip\">목표</span>2.5등신 SD 하루를 만들되, 성인임을 적고 눈 위치·손을 SD 규칙으로 함께 바꿨는지 확인합니다.": "<span class=\"chip\">目標</span>2.5頭身SDのハルを作るが、成人であることを明記し、目の位置と手をSDの規則に合わせて一緒に変えたかを確認します。",
-"<b style=\"color:var(--c-doc)\">박사</b>하루를 2.5등신 스티커로. 주판봇은 8등신을 통째로 줄였고, 초파리는 등신부터 다시 짰다.": "<b style=\"color:var(--c-doc)\">博士</b>ハルを2.5頭身のシールに。アバボットは8頭身をまるごと縮め、ショウジョウバエは頭身から組み直しました。"
+"<b style=\"color:var(--c-doc)\">박사</b>하루를 2.5등신 스티커로. 주판봇은 8등신을 통째로 줄였고, 초파리는 등신부터 다시 짰다.": "<b style=\"color:var(--c-doc)\">博士</b>ハルを2.5頭身のシールに。アバボットは8頭身をまるごと縮め、ショウジョウバエは頭身から組み直しました。",
+"2.5등신 시아(의도적 실패) — 큰 머리에 넓은 이마와 작은 이목구비로, SD 몸에 사실 비율 얼굴을 얹은 어색함이 재현됨. 손은 단순하게 그려짐": "2.5頭身のシア（意図的な失敗）——大きな頭に広いおでこ、小さな目鼻立ちで、SDの体に写実的な比率の顔をのせた違和感を再現。手は単純に描かれている。",
+"80년대 셀화, 맑은 유럽 선, 수묵 붓선, 2.5등신 SD, 무너진 개그 얼굴, 3D 피규어, 잡지 포스터까지. 하루·시아·모아·박사를 <b>여러 그림체로 즐겁게 바꿔 그리며</b>, 무엇을 바꾸고 무엇을 남겨야 같은 캐릭터로 보이는지 실험합니다. 출발점은 참고 그림 70여 장을 <b>정답 없이 비슷한 것끼리 넓게 묶은 스타일 지도</b>입니다.": "80年代のセル画、澄んだヨーロッパ風の線、水墨の筆致、2.5頭身SD、崩れたギャグ顔、3Dフィギュア、雑誌のポスターまで。ハル・シア・モア・博士を<b>いろいろな絵柄で楽しく描き分けながら</b>、何を変えて何を残せば同じキャラクターに見えるのかを試します。出発点は参考画像70枚あまりを<b>正解のない、似たもの同士を大きくまとめたスタイルマップ</b>にすることです。",
+"8등신에서 2.5등신 SD, 마스코트 피규어, 등신별 움직임.": "8頭身から2.5頭身SD、マスコットフィギュア、頭身ごとの動き。",
+"<b>초파리 연구원</b><span>화가 B. 무엇을 바꾸고 무엇을 남길지부터 나눈다. &quot;이걸 눌러 봐&quot;</span>": "<b>ショウジョウバエ研究員</b><span>画家B。何を変えて何を残すかから分けてみる。「これを押してみて」</span>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

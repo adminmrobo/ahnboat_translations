@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -1508,5 +1507,6 @@
 "명세: `specs/trademark/README.md` · 설정값: `specs/trademark/trademark.json` · 요청서: `specs/trademark/PROMPTS_final.md`·`PROMPTS_v2.md`": "仕様： `specs/trademark/README.md` · 設定値： `specs/trademark/trademark.json` · 依頼書： `specs/trademark/PROMPTS_final.md`・`PROMPTS_v2.md`",
 "그림은 모두 시안입니다. 고른 안은 사람이 벡터로 다시 그리고 KIPRIS 선행 조사를 거쳐 하루 → 시아모아 → AHNBOAT 순서로 41류·개인 명의 출원합니다. DB `v1.21`의 `trademark_drafts` 탭. 외국어판은 아직 없습니다(한국어 원본만).": "絵はすべて案です。選んだ案は人がベクターで描き直し、KIPRIS の先行調査を経て ハル → シアモア → AHNBOAT の順に、第41類・個人名義で出願します。DB `v1.21` の `trademark_drafts` タブ。外国語版はまだありません（韓国語の原本のみ）。",
 "명세: `specs/sheets/README.md` · 설정값: `specs/sheets/sheets.json` · 프롬프트: `specs/sheets/PROMPTS.md` · Genspark 요청문: `specs/sheets/requests/R1~R5`": "仕様：`specs/sheets/README.md` · 設定値：`specs/sheets/sheets.json` · プロンプト：`specs/sheets/PROMPTS.md` · Genspark依頼文：`specs/sheets/requests/R1~R5`",
-"현재 상태: 15장 **generated** (2026-11-19, 768×1360) + 컷 45장. P3 팔 3~4개였던 5장(하루 G0·G1·G2, 모아 G2·G3)은 2026-11-27 P3만 단독 재생성해 고침(`specs/phone/PROMPTS_p3_fix.md`, 원본 `images/_sheets/phone/p3_regen/`); 남은 선택 재생성 1장(모아 G1, 벡터판인데 픽셀풍) — 하루·모아 P3는 v1.3부터 삼각대 타이머 촬영": "現在の状態：15枚 **generated**（2026-11-19、768×1360）＋カット45枚。P3で腕が3〜4本になっていた5枚（ハル G0・G1・G2、モア G2・G3）は、2026-11-27にP3だけを単独で再生成して修正した（`specs/phone/PROMPTS_p3_fix.md`、元データ `images/_sheets/phone/p3_regen/`）。残る任意の再生成は1枚（モア G1、ベクター版なのにピクセル調）。ハル・モアのP3はv1.3から三脚タイマー撮影"
+"현재 상태: 15장 **generated** (2026-11-19, 768×1360) + 컷 45장. P3 팔 3~4개였던 5장(하루 G0·G1·G2, 모아 G2·G3)은 2026-11-27 P3만 단독 재생성해 고침(`specs/phone/PROMPTS_p3_fix.md`, 원본 `images/_sheets/phone/p3_regen/`); 남은 선택 재생성 1장(모아 G1, 벡터판인데 픽셀풍) — 하루·모아 P3는 v1.3부터 삼각대 타이머 촬영": "現在の状態：15枚 **generated**（2026-11-19、768×1360）＋カット45枚。P3で腕が3〜4本になっていた5枚（ハル G0・G1・G2、モア G2・G3）は、2026-11-27にP3だけを単独で再生成して修正した（`specs/phone/PROMPTS_p3_fix.md`、元データ `images/_sheets/phone/p3_regen/`）。残る任意の再生成は1枚（モア G1、ベクター版なのにピクセル調）。ハル・モアのP3はv1.3から三脚タイマー撮影",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

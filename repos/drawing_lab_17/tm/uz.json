@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1564,7 +1563,6 @@
 "작업에서는 곤란 컷에서 눈썹과 입이 서로 다른 감정을 말하게 하고, 땀은 하나만 둡니다.": "Ishda noqulaylik kadrida qosh va og‘iz turli hissiyotni aytsin, ter faqat bitta bo‘lsin.",
 "작화선생의 곤란 — 八자 눈썹에 억지로 웃는 입, 뺨에 땀 한 방울, 손가락으로 볼을 긁으며 두툼한 스케치북 더미를 받는 얼굴": "Ssenariy rassomining noqulayligi — 八 qosh, majburan kulgan og‘iz, yonoqda bir tomchi ter, barmoq bilan yonoqni qashib qalin eskiz daftarlar to‘plamini qabul qilayotgan yuz",
 "곤란을 부탁했는데 제미나이가 활짝 웃는 얼굴을 그렸습니다. 무엇을 바꿀까요?": "Noqulaylikni so‘radim, Gemini keng jilmaygan yuz chizdi. Nimani o‘zgartiraman?",
-"눈썹을 먼저 적고 웃음의 크기를 줄입니다. &#x27;inner brows raised and drawn together in trouble, ONLY a small forced polite smile, one sweat drop&#x27;처럼 엇갈림을 분명히 적습니다.": "Avval qoshni yozing, kulish kuchini kamaytiring. «inner brows raised and drawn together in trouble, ONLY a small forced polite smile, one sweat drop» kabi nomuvofiqlikni aniq yozing.",
 "<b>주의할 점</b> — 억지 미소는 그림체에 따라 진짜 미소처럼 보이기도 합니다. 그럴 때는 입꼬리를 한쪽만 올리거나 입을 살짝 물결치게 합니다.": "<b>Ehtiyot bo‘ling</b> — majburiy kulimsirash chizma uslubiga qarab haqiqiy kulimsirashga o‘xshab ketishi mumkin. Shunda bitta lab burchagini ko‘taring yoki og‘izni ozgina to‘lqinlantiring.",
 "확인 퀴즈 — 곤란 얼굴에서 八자 눈썹을 풀면 어떻게 읽힐까?": "Tekshiruv savoli — noqulaylik yuzida 八 qoshni yechsangiz, qanday o‘qiladi?",
 "그냥 미소": "Oddiy kulimsirash",
@@ -3265,5 +3263,6 @@
 "실패 5 · 곤란인데 기쁨": "Muvaffaqiyatsizlik 5 · noqulay oʻrniga quvonch",
 "<span class=\"chip\">요청</span>백 장의 그림을 부탁받은 작화선생": "<span class=\"chip\">Soʻrov</span>yuz rasmini bajarish soʻralgan Rassom ustoz",
 "참고한 표정 작법서의 싫음 쪽 10장을 배우 <b>작화선생</b>(으)로 다시 그렸습니다. <b>컷1</b>은 쪽의 배치·머리 각도(정면·비스듬·옆·아래에서·위에서)·표정을 그대로 두고 인물만 바꾼 그림, <b>컷2</b>는 그 쪽의 가장 큰 얼굴을 표정 카드 한 장으로 옮긴 그림입니다. 아이디어 모음 쪽은 다섯 배우가 나눠 맡습니다.": "Men o'qigan ifoda qo'llanmasining \"yoqmaslik\" bo'limidagi 10 ta tasvirni <b>rassom-o'qituvchi</b> uchun qayta chizdim. <b>1-kadr</b> — sahifadagi joylashuv, bosh burchagi (old, qiyshiq, yon, pastdan, yuqoridan) va ifodani saqlab, faqat shaxsni almashtirgan rasm; <b>2-kadr</b> — shu sahifadagi eng katta yuzni bitta ifoda kartasiga ko'chirgan rasm. G'oyalar to'plami sahifasini besh aktyor o'rtasida bo'lib oldilar.",
-"<span class=\"kicker\">연구실 특별편 · 그리기와 렌더링 · 열일곱 번째 편</span>": "<span class=\"kicker\">Laboratoriya maxsus bo'limi · Chizish va renderlash · o'n yettinchi bo'lim</span>"
+"<span class=\"kicker\">연구실 특별편 · 그리기와 렌더링 · 열일곱 번째 편</span>": "<span class=\"kicker\">Laboratoriya maxsus bo'limi · Chizish va renderlash · o'n yettinchi bo'lim</span>",
+"눈썹을 먼저 적고 웃음의 크기를 줄입니다. &#x27;inner brows raised and drawn together in trouble, ONLY a small forced polite smile, one sweat drop&#x27;처럼 엇갈림을 분명히 적습니다.": "Avval qoshlarni yozing va tabassumning kattaligini kamaytiring. \"inner brows raised and drawn together in trouble, ONLY a small forced polite smile, one sweat drop\" kabi ziddiyatni aniq yozing."
 }

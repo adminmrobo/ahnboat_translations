@@ -1678,9 +1678,7 @@
 " — 주장에 출처가 없음 (질문으로 돌릴 것)": " — tuyên bố không có nguồn (chuyển thành câu hỏi)",
 "KG_00_registry.json 미포함": "Không kèm KG_00_registry.json",
 "<button class=\"bt primary\" data-zip=\"1\">꾸러미 ZIP (": "<button class=\"bt primary\" data-zip=\"1\">ZIP gói (",
-"},\\n  author = {안상선},\\n  year = {2026},\\n  note = {": "},\\n  author = {Ahn Sangsun},\\n  year = {2026},\\n  note = {",
 "},\\n  howpublished = {온라인 해설 페이지}\\n}": "},\\n  howpublished = {Trang giải thích trực tuyến}\\n}",
-"TY  - ELEC\\nAU  - 안상선\\nTI  - ": "TY  - ELEC\\nAU  - Ahn Sangsun\\nTI  - ",
 "복사했습니다.": "Đã sao chép.",
 "복사가 막혀 있습니다. 위 글을 직접 선택해 주세요.": "Không thể sao chép. Hãy chọn trực tiếp đoạn trên.",
 "위 글이 선택됐습니다. 직접 복사해 주세요.": "Đoạn trên đã được chọn. Hãy sao chép thủ công.",
@@ -2042,5 +2040,6 @@
 "자유도": "bậc tự do",
 "평균처럼 이미 정한 값을 빼고 자유롭게 움직일 수 있는 자료의 개수. 두 집단 각 20명이면 20 + 20 − 2 = 38.": "Số lượng dữ liệu có thể thay đổi tự do sau khi đã cố định một giá trị như trung bình. Với hai nhóm mỗi nhóm 20 người: 20 + 20 − 2 = 38.",
 "t 분포": "Phân phối t",
-"표본이 작을 때 쓰는, 정규분포보다 꼬리가 조금 더 두꺼운 종 모양 분포. 자유도가 클수록 정규분포에 가까워진다.": "Phân phối hình chuông, dùng khi mẫu nhỏ, có đuôi dày hơn một chút so với phân phối chuẩn. Bậc tự do càng lớn thì càng gần phân phối chuẩn."
+"표본이 작을 때 쓰는, 정규분포보다 꼬리가 조금 더 두꺼운 종 모양 분포. 자유도가 클수록 정규분포에 가까워진다.": "Phân phối hình chuông, dùng khi mẫu nhỏ, có đuôi dày hơn một chút so với phân phối chuẩn. Bậc tự do càng lớn thì càng gần phân phối chuẩn.",
+"},\\n  author = {안상선},\\n  year = {2026},\\n  note = {": "},\\n  author = {Ahn Sangsun},\\n  year = {2026},\\n  note = {"
 }

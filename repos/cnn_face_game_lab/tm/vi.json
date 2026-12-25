@@ -886,7 +886,6 @@
 "확신 점수 (confidence score)": "Điểm tự tin (confidence score)",
 "모형이 그 답에 준 확률. 기준보다 낮은 상자는 버립니다.": "Xác suất mà mô hình gán cho câu trả lời đó. Khung dưới ngưỡng sẽ bị bỏ.",
 "상자": "Khung",
-"경계 상자 (bounding box)": "Khung bao (bounding box)",
 "찾은 물체를 두른 네모. 자리와 크기, 이름, 확신 점수가 함께 붙습니다.": "Hình chữ nhật bao quanh vật thể đã tìm thấy. Vị trí, kích thước, tên và điểm tự tin đi kèm.",
 "IoU (겹친 비율)": "IoU (tỷ lệ chồng nhau)",
 "두 상자가 겹친 넓이 ÷ 둘을 합친 넓이. 0이면 안 겹침, 1이면 같은 상자.": "Diện tích chồng nhau của hai khung ÷ diện tích hợp của hai khung. Bằng 0 là không chồng, bằng 1 là cùng một khung.",
@@ -2843,5 +2842,6 @@
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Xem ngay](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)",
 "ResNet — 건너뛰는 연결, 50·101·152층, ResNet-50 파라미터 약 2,560만 (arXiv 공개 2015)": "ResNet — kết nối nhảy cóc, 50·101·152 lớp, ResNet-50 có khoảng 25.6 triệu tham số (công bố trên arXiv năm 2015)",
 "<b>하루 얼굴</b> · 8×8칸 · 숫자 64개<br><span class=\"small muted\">설명용 모형 · 실제 데이터 아님. 0과 1만 쓴 점 얼굴</span>": "<b>Khuôn mặt Haru</b> · 8×8 ô · 64 số<br><span class=\"small muted\">Mô hình minh họa · không phải dữ liệu thật. Khuôn mặt chấm chỉ gồm số 0 và 1</span>",
-"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — vô địch cuộc thi ImageNet năm 2012, 8 lớp học, khoảng 60 triệu tham số"
+"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — vô địch cuộc thi ImageNet năm 2012, 8 lớp học, khoảng 60 triệu tham số",
+"경계 상자 (bounding box)": "Hộp giới hạn (bounding box)"
 }

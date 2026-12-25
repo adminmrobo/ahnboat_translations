@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -2856,7 +2855,6 @@
 "바로 앞만 보기 때문에 긴 이야기는 기억하지 못합니다.": "直前しか見ないので、長い話は覚えていられません。",
 "모든 등장인물은 20대 성인입니다(박사는 성인 남성). 연구실 공통 수위 기준(방송 수준)을 따릅니다.": "登場人物はすべて20代の成人です（博士は成人男性）。研究室共通の表現基準（放送レベル）に従います。",
 "조각은 네 배, 어텐션 짝은 열여섯 배입니다.": "断片は四倍、アテンションのペアは十六倍になります。",
-"@misc{ref1,\n  note = {Huang, Z., Zhang, T., Heng, W., Shi, B., & Zhou, S. (2022). Real-time intermediate flow estimation for video frame interpolation (RIFE). ECCV.}\n}\n@misc{ref2,\n  note = {Ho, J., Jain, A., & Abbeel, P. (2020). Denoising diffusion probabilistic models. NeurIPS.}\n}\n@misc{ref3,\n  note = {motion_ai_series 6-3 사이를 채워라},\n  url = {https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-3_inbetween.html}\n}": "@misc{ref1,\n  note = {Huang, Z., Zhang, T., Heng, W., Shi, B., & Zhou, S. (2022). Real-time intermediate flow estimation for video frame interpolation (RIFE). ECCV.}\n}\n@misc{ref2,\n  note = {Ho, J., Jain, A., & Abbeel, P. (2020). Denoising diffusion probabilistic models. NeurIPS.}\n}\n@misc{ref3,\n  note = {motion_ai_series 6-3 Fill in the gaps},\n  url = {https://adminmrobo.github.io/motion_ai_series_lab/ai_series_02/6-3_inbetween.html}\n}",
 "<b>하루</b>0에서 0.25초까지는 190에서 169.5로 20.5만 움직이는데, 0.25에서 0.5초까지는 49.5나 움직여요!": "<b>ハル</b>0から0.25秒までは190から169.5へ20.5しか動かないのに、0.25から0.5秒までは49.5も動きます！",
 "<b>주판봇</b>16장이니까 16분의 1, 1.25만 남겠죠.": "<b>アバボット</b>16枚だから16分の1、1.25だけ残るでしょ。",
 "30분: 단계 1·2만 다루고 영상 두 개를 함께 봅니다.": "30分：ステップ1・2だけを扱い、動画を2本いっしょに見ます。",
@@ -2864,5 +2862,6 @@
 "<span class=\"badge tag\">단계 1</span><span class=\"badge\">조각내기</span>": "<span class=\"badge tag\">ステップ1</span><span class=\"badge\">パッチ分割</span>",
 "한 시점의 14 × 14 조각을 보였습니다. 회색이 가린 조각입니다(전체는 시간 방향 8묶음, 1,568개).": "ある時点の14 × 14個のパッチを示しています。灰色は隠されたパッチです（全体は時間方向8まとまり、1,568個）。",
 "30분: 단계 1·4만. 영상 두 개를 나란히 봅니다.": "30分：ステップ1・4だけ。動画を2本並べて見ます。",
-"30분: 단계 2·4만 다루고 영상을 봅니다.": "30分：ステップ2・4だけを扱い、動画を見ます。"
+"30분: 단계 2·4만 다루고 영상을 봅니다.": "30分：ステップ2・4だけを扱い、動画を見ます。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

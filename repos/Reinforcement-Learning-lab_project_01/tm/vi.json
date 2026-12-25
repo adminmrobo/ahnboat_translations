@@ -1480,7 +1480,6 @@
 "먼저 로봇에게 보여 줄 문장을 모읍니다. ① 원래 명령, ② 유의어, ③ 모양이 틀린 오타는 <b>정답(라벨 0)</b>으로 받아 줍니다. ④ 발음은 비슷하지만 뜻이 다른 문장은 <b>함정(라벨 1)</b>으로 막습니다.": "Trước hết, thu thập các câu để cho robot xem. ① Câu lệnh gốc, ② câu đồng nghĩa, ③ câu lỗi hình dạng thì <b>chấp nhận làm đúng (nhãn 0)</b>. ④ Câu phát âm giống nhưng nghĩa khác thì <b>chặn làm bẫy (nhãn 1)</b>.",
 "데이터 카드 분류해 보기 <span class=\"stamp real\">발표 자료의 예시 문장</span>": "Thử phân loại thẻ dữ liệu <span class=\"stamp real\">Câu ví dụ trong tài liệu trình bày</span>",
 "카드를 눌러 정답(0)·함정(1) 중 어디인지 맞혀 보세요.": "Bấm vào thẻ để đoán xem nó là đúng (0) hay bẫy (1).",
-"퓨샷으로 생성": "Sinh theo few-shot",
 "생성 AI에게 예시 몇 개를 보여 주고 수천 건의 변형 문장을 만들게 합니다.": "Cho AI sinh xem vài ví dụ rồi tạo hàng nghìn câu biến thể.",
 "무관한 문장도": "Cả câu không liên quan",
 "사람이 다시 검사": "Người kiểm tra lại",
@@ -1991,7 +1990,6 @@
 "데이터 증강": "Tăng cường dữ liệu",
 "있는 데이터를 살짝 바꾸거나 생성 AI로 비슷한 예를 더 만들어 학습 재료를 늘리는 일입니다.": "Thay đổi nhẹ dữ liệu có sẵn, hoặc dùng AI tạo để làm ví dụ tương tự, nhằm tăng tài liệu học.",
 "퓨샷": "Few-shot",
-"퓨샷 (few-shot)": "Few-shot (few-shot)",
 "생성 AI에게 예시 몇 개를 먼저 보여 주고 \\\"이런 식으로 더 만들어 줘\\\"라고 시키는 방법입니다.": "Cho AI xem trước vài ví dụ và yêu cầu \\\"hãy tạo thêm theo kiểu này\\\".",
 "라벨": "Nhãn",
 "데이터마다 붙인 정답 표시. 이 프로젝트는 정답(실행)을 0, 오답(함정)을 1로 붙였습니다.": "Dấu đáp án gắn cho mỗi dữ liệu. Dự án này gắn đáp án đúng (thực thi) là 0, đáp án sai (bẫy) là 1.",
@@ -4046,5 +4044,8 @@
 "<b>다중 라벨 · 소프트 타깃</b> 한 문장이 \"앞으로 가의 오답\"이면서 \"멈춰의 정답\"이 되도록 라벨 구조를 바꿈": "<b>Đa nhãn · mục tiêu mềm</b> Đổi cấu trúc nhãn để một câu vừa là \"sai với Tiến lên\" vừa là \"đúng với Dừng lại\"",
 "<b>실제 데이터에서도 보였습니다</b> 코드와 함께 올라온 CSV 다섯 개를 맞대 보면 \"앞으로 갸\", \"앞으로 고\", \"전방으로\", \"출발\" 등 <b>9문장</b>이 파일마다 다른 라벨을 달고 있습니다(2-1). 시뮬레이터 사전도 \"멈춰\"는 1, \"정지\"는 0입니다. 그리고 부정 표현은 데이터에 세 문장뿐이어서, \"앞으로 가지마\"를 61.1%로 실행했습니다(7-2). 라벨 오류와 빈 칸은 강화학습 보상으로도 메우지 못합니다.": "<b>Cũng thấy trong dữ liệu thực</b> Khi đối chiếu năm file CSV đi kèm mã, có <b>9 câu</b> như \"Tiến lêu\", \"Tiến lên gô\", \"Về phía trước\", \"Xuất phát\" mang nhãn khác nhau theo từng file (2-1). Từ điển mô phỏng cũng ghi \"Dừng lại\" là 1, \"Đứng yên\" là 0. Và dữ liệu chỉ có ba câu phủ định, nên \"Đừng tiến lên\" được thực thi với 61,1% (7-2). Lỗi nhãn và chỗ trống không thể lấp bằng phần thưởng học tăng cường.",
 "synonyms = [\"전진\", \"직진\", \"앞으로 이동\"]  # Label 0\ntypos = [\"앞으루 가\", \"압으로 가\", \"아프로 가\"]  # Label 0\nsound_alike = [\"악으로 가\", \"암으로 가\", \"옆으로 가\"]  # Label 1": "synonyms = [\"Tiến\", \"Đi thẳng\", \"Di chuyển về phía trước\"]  # Label 0\ntypos = [\"Tiến lênn\", \"Tiếnn lên\", \"Tíến lên\"]  # Label 0\nsound_alike = [\"Lên trái\", \"Sang trái\", \"Sang ngang\"]  # Label 1",
-"if \"멈춰\" in msg: status = \"[STOP]\"  # Emergency Stop\nelse:\n    for _ in range(40): car_y -= 6": "if \"Dừng lại\" in msg: status = \"[STOP]\"  # Emergency Stop\nelse:\n    for _ in range(40): car_y -= 6"
+"if \"멈춰\" in msg: status = \"[STOP]\"  # Emergency Stop\nelse:\n    for _ in range(40): car_y -= 6": "if \"Dừng lại\" in msg: status = \"[STOP]\"  # Emergency Stop\nelse:\n    for _ in range(40): car_y -= 6",
+"퓨샷으로 생성": "Tạo bằng few-shot",
+"퓨샷 (few-shot)": "Few-shot",
+"6-3 천하제일 지능대회": "6-3 Đại hội Trí tuệ Đệ nhất Thiên hạ"
 }

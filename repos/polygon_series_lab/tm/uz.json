@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1515,5 +1514,10 @@
 "%</b><span>출처 있는 주장</span></div></div>": "%</b><span>Manbali da'volar</span></div></div>",
 "인턴 모아가 수업 포스터에 나선을 크게 넣으려고 합니다. 도형 넓이 가운데 <b>나선이 칠하는 몫</b>이 가장 큰 도형을 고르고 싶어요. 주판봇은 S가 가장 큰 십이각형(S ≈ 14.9)을, 초파리 연구원은 삼각형(S ≈ 1.33)을 고릅니다. 판정 기준은 <b>도형 넓이 중 나선이 차지하는 비율</b>이고, 심판은 인턴 시아가 맡습니다.": "Stajyor Moa dars posteri uchun spiralni katta joylashtirmoqchi. Yuzlar orasida <b>spiral bo'yaydigan ulush</b> eng katta bo'lgan shaklni tanlamoqchi. AbaBot S qiymati eng katta bo'lgan o'n ikki burchakli shaklni (S ≈ 14.9), Meva pashshasi tadqiqotchisi uchburchakni (S ≈ 1.33) tanlaydi. Hakamlik qoidasi <b>shakl yuzida spiral egallagan ulush</b>, hakam esa Stajyor Sia.",
 "(힌트 카드를 들어 보인다) \\\"길이가 cos배면, 넓이는 cos²배\\\"": "(maslahat kartasini ko'rsatadi) \\\"Uzunlik cos marta bo'lsa, yuz cos² marta bo'ladi\\\"",
-"\\\"매출 300% 성장!\\\" 이 말만 듣고 투자해도 될까요? 먼저 무엇을 100으로 뒀는지 물어야겠죠.": "\\\"Savdo 300% o'sdi!\\\" degan gapga qarab sarmoya kiritsak bo'ladimi? Avval 100 deb nimani olganini so'rash kerak-ku."
+"\\\"매출 300% 성장!\\\" 이 말만 듣고 투자해도 될까요? 먼저 무엇을 100으로 뒀는지 물어야겠죠.": "\\\"Savdo 300% o'sdi!\\\" degan gapga qarab sarmoya kiritsak bo'ladimi? Avval 100 deb nimani olganini so'rash kerak-ku.",
+"import numpy as np, matplotlib.pyplot as plt\nr = np.cos(np.pi/4)**2                  # 정사각형의 공비 0.5\nk = np.arange(1, 31)                    # 칠한 조각 수 1~30\nS = np.cumsum(r**(k-1))                 # 부분합\nplt.plot(k, S, marker='o')\nplt.axhline(1/(1-r), linestyle='--')    # 끝값 점선\nplt.show()": "import numpy as np, matplotlib.pyplot as plt\nr = np.cos(np.pi/4)**2                  # kvadrat uchun nisbat 0.5\nk = np.arange(1, 31)                    # bo‘yalgan bo‘laklar soni 1–30\nS = np.cumsum(r**(k-1))                 # qisman yig‘indi\nplt.plot(k, S, marker='o')\nplt.axhline(1/(1-r), linestyle='--')    # oxirgi qiymat chiziғi\nplt.show()",
+"<small>AI 도우미의 답 (예시)</small>\"분석 결과, 십이각형의 나선 넓이는 14.93으로 삼각형(1.33)의 약 <b>11.2배</b>입니다. 따라서 꼭짓점이 많을수록 나선이 도형을 더 많이 덮습니다. 또 그림을 보면 30단계쯤에서 조각이 사라지므로, 나선은 <b>30조각에서 끝납니다</b>.\"": "<small>AI yordamchisining javobi (misol)</small>\"Tahlil natijasi: o‘n ikki burchakli spiralning yuzi 14.93 bo‘lib, uchburchakning (1.33) taxminan <b>11.2 barobar</b>. Demak, uchlari qancha ko‘p bo‘lsa, spiral shuncha ko‘p shaklni qoplaydi. Rasmga qarasangiz, 30-bosqich atrofida bo‘laklar yo‘qoladi, shuning uchun spiral <b>30 bo‘lakda tugaydi</b>.\"",
+"<b>가정이 맞는가?</b> \"나선은 30조각에서 끝난다\"는 말은?": "<b>Taxmin to‘g‘rimi?</b> \"Spiral 30 bo‘lakda tugaydi\" degan gap-chi?",
+"\"나선은 30조각에서 끝나며 그 뒤는 0이다.\"": "\"Spiral 30 bo‘lakda tugaydi va undan keyin 0 bo‘ladi.\"",
+"맞아요. 30조각쯤에서 조각이 화면의 점보다 작아질 뿐, 수학에서는 끝없이 이어집니다. 그래서 끝값을 그림이 아니라 식으로 구합니다.": "To‘g‘ri. 30-bo‘lak atrofida bo‘laklar ekrandagi nuqtadan ham kichik bo‘lib qoladi, xolos; matematikada esa ular cheksiz davom etadi. Shuning uchun oxirgi qiymatni rasmdan emas, formuladan topamiz."
 }

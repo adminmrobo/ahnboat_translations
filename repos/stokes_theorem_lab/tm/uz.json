@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -2163,5 +2162,14 @@
 "테두리가 없는 닫힌 공 겉면에서 회전 흐름의 \\\"안쪽 합\\\"은?": "Chegarasi yoʻq yopiq shar sirtida aylanish oqimining \\\"ichki yigʻindisi\\\" nechaga teng?",
 "\\\"회전 × 넓이\\\"를 떠올려 보세요.": "\\\"aylanish × yuza\\\"ni eslang.",
 "주판봇은 \\\"45°면 값이 반\\\"이라고 했다. 맞나?": "Hisob-bot \\\"45° da qiymat yarmi bo‘ladi\\\" degan edi. To‘g‘rimi?",
-"실습의 \\\"회전 · n = 2 × cos θ\\\" 줄.": "Amaliyotdagi \\\"aylanish · n = 2 × cos θ\\\" qatori."
+"실습의 \\\"회전 · n = 2 × cos θ\\\" 줄.": "Amaliyotdagi \\\"aylanish · n = 2 × cos θ\\\" qatori.",
+"바닥을 2 × 2 = 4조각으로 나눴어요. 조각마다 반시계 고리를 돌면 값은 회전 2 × 넓이 1 = 2. 네 조각을 더하면 8이에요.": "Tagni 2 × 2 = 4 boʻlakka boʻldik. Har bir boʻlakdagi soat yoʻnalishiga teskari halqa aylanishi 2 × yuza 1 = 2 beradi. Toʻrt boʻlakni qoʻshsak, 8 chiqadi.",
+"4 × 4 조각의 공유 경계 수는?": "4 × 4 boʻlakli panjarada umumiy chegaralar necha ta?",
+"겉면 전체로 나가는 양은 여전히 1이에요. 그런데 <b>정상 출구로는 0.8만</b> 나갔으니, 나머지 0.2는 어딘가 새는 거예요. 원천을 공 밖(x = 1.5)에 두면 들어오는 양 = 나가는 양이라 합은 0이 됩니다.": "Tashqi yuzadan chiqqan oqim yana 1. Biroq <b>normal chiqishdan faqat 0,8</b> chiqdi, demak qolgan 0,2 qayerdadir oqib ketyapti. Manbani shar tashqarisiga (x = 1,5) qoʻysak, kirgan oqim = chiqqan oqim va yigʻindi 0 boʻladi.",
+"겉면을 경도 45°씩 8조각으로 나눴습니다. 묶음마다 \"들어온 양 − 나간 양\"을 늘 계산하고, 평소 흔들림 범위(정상 범위)를 벗어나면 경보를 울립니다.": "Yuzani kenglik boʻyicha 45° dan 8 boʻlakka boʻldik. Har bir guruh uchun «kirgan − chiqqan» doim hisoblanadi va odatdagi tebranish chegarasidan (normal oraliq) chiqsa, signal chaladi.",
+"1 → 4 → 16 → 64조각. 공유 경계의 화살표 짝은 서로 반대라 지워지고, 바깥 주황 고리만 남습니다.": "1 → 4 → 16 → 64 boʻlak. Umumiy chegaradagi oʻq juftliklari bir-biriga qarama-qarshi boʻlgani uchun oʻchib ketadi va faqat tashqi toʻq sariq halqa qoladi.",
+"조각 하나쯤이야. 64조각 중 하나면 오차 1.5%다. 무시.": "Bitta boʻlak arzimas. 64 tadan biri — xato 1,5%. Eʼtibor bermaymiz.",
+"어… 1이 들어왔는데 0.8만 나갔으면, 0.2는 어디로 갔죠?": "Hmm… 1 kirdi-yu, faqat 0,8 chiqdi, unda qolgan 0,2 qayerga ketdi?",
+"물은 눌려서 줄어들지 않습니다. 겉면 전체로는 반드시 1이 나가야 해요. 정상 출구로 0.8만 나왔다면 — 어딘가 새고 있습니다.": "Suyuqlik siqilib kamaymaydi. Tashqi yuza boʻylab doim 1 chiqishi kerak. Normal chiqishdan faqat 0,8 chiqsa — qayerdadir oqib ketyapti.",
+"묶음 하나에 든 조각 수(8조각 ÷ 묶음 수)": "Bitta guruhdagi boʻlaklar soni (8 boʻlak ÷ guruhlar soni)"
 }

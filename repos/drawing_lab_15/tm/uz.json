@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -2492,7 +2491,6 @@
 "작업에서는 감정 시트를 첨부하고 &#x27;use the joy expression from the attached sheet&#x27;처럼 감정 이름으로 부릅니다.": "Ishda hissiyot varag‘ini biriktirib «use the joy expression from the attached sheet» kabi hissiyot nomi bilan murojaat qilinadi.",
 "하루 감정 시트 — 기본의상, 여섯 감정과 꼬마 한 컷을 모은 스티커 시트(참고 그림 59 컨버팅)": "Haru hissiyot varag‘i — asosiy kiyim, oltita hissiyot va bolali bitta kadr yig‘ilgan stiker varag‘i (etalon rasm 59 konvertatsiyasi)",
 "감정 시트를 첨부했는데 결과가 시트의 그림을 그대로 복사해 붙인 것처럼 나왔습니다. 어떻게 할까요?": "Hissiyot varag‘ini biriktirdim, natija varaqdagi rasmni nusxalab qo‘ygandek chiqdi. Nima qilaylik?",
-"시트는 표정 기준으로만 쓰라고 적습니다. &#x27;use the attached sheet only as an expression reference; new pose and camera as described&#x27;처럼 씁니다.": "Varaqni faqat ifoda etaloni sifatida ishlating deb yozing. «use the attached sheet only as an expression reference; new pose and camera as described» kabi yoziladi.",
 "<b>주의할 점</b> — 감정 시트의 일곱 감정은 원고 7.3.1의 예시입니다. 작품마다 필요한 감정의 종류와 개수는 다릅니다.": "<b>Diqqat</b> — hissiyot varag‘idagi yetti hissiyot matn 7.3.1 dagi misol. Loyihaga kerakli hissiyot turi va soni boshqacha bo‘lishi mumkin.",
 "확인 퀴즈 — 감정 시트를 만들 때 컷마다 같게 둘 것은?": "Tekshiruv savoli — hissiyot varag‘ini tayyorlashda har kadrda bir xil qolishi kerak bo‘lgan narsa?",
 "카메라와 빛": "Kamera va yorug‘lik",
@@ -2768,7 +2766,6 @@
 "작업에서는 &#x27;medium shot, from the head to the waist, both hands visible&#x27;처럼 자르는 위치와 손을 적습니다.": "Ishda &#x27;medium shot, from the head to the waist, both hands visible&#x27; kabi kesish joyi va qo‘llar yoziladi.",
 "하루 피팅 컷 — 교복풍 프레피 블레이저, 손 흔들며 달려오는 미디엄 샷(참고 그림 33 컨버팅)": "Doktor fitting kadri — maktab uslubidagi preppi bleyzer, qo‘l silkitib yugurib kelayotgan o‘rta plan (ma’lumot rasmi 33 konvertatsiyasi)",
 "&#x27;medium shot&#x27;이라고 했더니 가슴에서 잘렸습니다. 무엇을 적을까요?": "&#x27;medium shot&#x27; deb yozdim, lekin kadr ko‘krakdan kesildi. Nima yozamiz?",
-"자르는 위치를 적습니다. &#x27;medium shot from the top of the head to just below the waist&#x27;처럼 씁니다.": "Kesish joyini yozing. &#x27;medium shot from the top of the head to just below the waist&#x27; kabi yozing.",
 "<b>주의할 점</b> — 샷 이름이 자르는 위치는 현장·나라마다 조금씩 다릅니다. 그래서 이름보다 &#x27;어디까지&#x27;를 적는 편이 안전합니다.": "<b>Ehtiyot bo‘ling</b> — plan nomi kesish joyini har bir studiya va mamlakatda biroz boshqacha belgilaydi. Shuning uchun nomdan ko‘ra &#x27;qayergacha&#x27;ni yozish xavfsizroq.",
 "확인 퀴즈 — 미디엄 샷이 잘 맞는 컷은?": "Tekshiruv savoli — o‘rta plan qaysi kadrga yaxshi mos keladi?",
 "표정과 상의를 함께 보여 줄 때": "Yuz ifodasi va ustki kiyimni birga ko‘rsatish kerak bo‘lganda",
@@ -3451,7 +3448,6 @@
 "앵글 보정 켜기": "Burchak tuzatishni yoqish",
 "하이 앵글에서는 입 곡선이 위로 휘어 더 웃어 보이고, 로우 앵글에서는 아래로 휘어 덜 웃어 보입니다.": "Yuqori burchakda lab egri chizigʻi yuqoriga egilib, koʻproq kulgan koʻrinadi; pastki burchakda pastga egilib, kamroq kulgan koʻrinadi.",
 "같은 장면에서 앵글을 바꾸면 표정 %도 함께 다시 봐야 &#x27;같은 표정&#x27;이 유지됩니다.": "Bir sahnada burchakni oʻzgartirsangiz, &#x27;bir xil ifoda&#x27; saqlanishi uchun ifoda % ni ham qayta koʻrib chiqish kerak.",
-"작업에서는 로우 앵글 컷에 &#x27;smile slightly stronger to read as gentle from below&#x27;처럼 보정 의도를 적습니다.": "Ishda pastki burchakdagi kadrga &#x27;smile slightly stronger to read as gentle from below&#x27; kabi tuzatish niyati yoziladi.",
 "하루 미소 10% 두 컷 — 같은 미소를 위아래 +30°(하이)와 −30°(로우)에서 찍어 나란히 놓은 비교": "Haru tabassum 10% ikki kadr — bir xil tabassum yuqoridan +30° (yuqori) va pastdan −30° (past) burchakda olingan yonma-yon taqqoslash",
 "로우 앵글 컷만 인물이 시무룩해 보입니다. 무엇을 고칠까요?": "Faqat past burchakdagi kadrda inson gʻamgin koʻrinadi. Nimani tuzatamiz?",
 "앵글 보정을 적습니다. &#x27;low angle 30 degrees; keep a gentle smile visible from below (smile about 20%)&#x27;처럼 씁니다.": "Burchak tuzatishini yozing. &#x27;low angle 30 degrees; keep a gentle smile visible from below (smile about 20%)&#x27; kabi yoziladi.",
@@ -3828,5 +3824,8 @@
 "구조 먼저 그리기 연구실 15 · 카메라 앵글 편 6부 — 표정 세기 × 앵글": "Tuzilmani avval chizish laboratoriyasi 15 · Kamera burchagi qismi 6 — Ifoda kuchi × burchak",
 "<b style=\"color:var(--c-doc)\">촬영기사 박사</b>컷이 수십 장이 됐다. 무엇을 어떻게 찍었는지 남겨야 다시 찍는다.": "<b style=\"color:var(--c-doc)\">Doktor</b>, rasmga tushgan kadrlar o‘nlab bo‘ldi. Nimani qanday suratga olganimizni yozib qo‘yish kerak, shunda qayta suratga olish mumkin bo‘ladi.",
 "<b style=\"color:var(--c-fly)\">감독 초파리</b>샷 시트와 사양서다.": "<b style=\"color:var(--c-fly)\">Rejissyor Meva pashshasi</b>Kadr jadvali va spetsifikatsiya hujjati.",
-"<b style=\"color:var(--c-x)\">스텝 X2</b>제 슬레이트가 주인공이에요! 8부로 가요.": "<b style=\"color:var(--c-x)\">Yordamchi X2</b>Mening slayt taxtam bosh rolda! 8-qismga o‘tamiz."
+"<b style=\"color:var(--c-x)\">스텝 X2</b>제 슬레이트가 주인공이에요! 8부로 가요.": "<b style=\"color:var(--c-x)\">Yordamchi X2</b>Mening slayt taxtam bosh rolda! 8-qismga o‘tamiz.",
+"시트는 표정 기준으로만 쓰라고 적습니다. &#x27;use the attached sheet only as an expression reference; new pose and camera as described&#x27;처럼 씁니다.": "Faqat ifoda uchun ishlating deb yozing. Masalan: &#x27;use the attached sheet only as an expression reference; new pose and camera as described&#x27;.",
+"<b style=\"color:var(--c-x)\">스텝 X1</b>조명비 1:1.5라 미소 10%도 그림자에 묻히지 않아요.": "<b style=\"color:var(--c-x)\">X1-qadam</b> yoritish nisbati 1:1.5, shuning uchun 10% tabassum ham soyada yo&#x27;qolmaydi.",
+"<b>스텝 X1</b><span>조명 담당. 색온도와 조명비를 맞추고 빛을 채점한다</span>": "<b>X1-qadam</b><span>Yoritish mas&#x27;uli. Rang haroratini va yoritish nisbatini moslaydi, yorug&#x27;likni baholaydi</span>"
 }

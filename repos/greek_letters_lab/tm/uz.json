@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -3108,7 +3107,7 @@
 "열일곱째부터 스무째 글자를 배워요. 밀도와 상관계수를 맡은 ρ, 합계 Σ와 표준편차 σ를 함께 가진 시그마, 돌리는 힘과 세율의 τ, 그리고 거의 쉬는 글자 υ입니다. 마지막 단계에서는 닮은 글자들을 한 줄에 세워 비교해요.": "O'n yettinchidan yigirmanchigacha bo'lgan harflarni o'rganasiz. Zichlik va korrelyatsiya koeffitsiyenti uchun ρ, yig'indi Σ va standart og'ish σ bilan birga sigma, aylantiruvchi kuch va soliq stavkasi uchun τ, hamda deyarli ishlatilmaydigan υ. Oxirgi bosqichda o'xshash harflar bir qatorda solishtiriladi.",
 "그리스 문자 열일곱째~스무째 글자 ρ σ τ υ의 이름, 모양, 자주 쓰는 뜻을 익혀요.": "Yunon alifbosining o'n yettinchidan yigirmanchigacha bo'lgan ρ σ τ υ harflari nomi, shakli va odatda qanday ma'noda ishlatilishini o'rganing.",
 "해석: &quot;β = 3&quot;은 &#x27;이 자료 범위에서 광고비가 백만 원 늘 때 매출이 평균 3백만 원 늘었다&#x27;는 뜻이에요. 원인이라고 단정하려면 따로 확인이 필요해요.": "Talqin: «β = 3» — «bu maʼlumotlar doirasida reklama xarajati bir million von oshganda savdo oʻrtacha uch million vonga oshgan» degani. Buni sabab deb qatʼiy aytish uchun alohida tekshiruv kerak.",
-"대문자 Γ는 한글 &#x27;ㄱ&#x27;을 좌우로 뒤집은 모양이에요. 영문에 없는 모양이라 기호로 잘 쓰여요.": "Bosh harfli Γ — koreyscha 'ㄱ' harfining teskari aksi. Inglizcha alifboda bunday shakl yoʻq, shuning uchun belgi sifatida tez-tez ishlatiladi.",
-"Γ는 'ㄱ'을 뒤집은 모양, γ는 y랑 다르게 아래가 둥글다! 이제 안 헷갈려요.": "Γ — 'ㄱ' ning teskari shakli, γ esa y dan farqli oʻlaroq pastki qismi doira shaklida! Endi chalkashmaysiz.",
-"대문자 Λ는 한글 'ㅅ'처럼 생겼어요. 이건 바로 기억했어요.": "Bosh harfli Λ koreyscha «ㅅ» harfiga oʻxshaydi. Buni darhol esladingiz."
+"대문자 Γ는 한글 &#x27;ㄱ&#x27;을 좌우로 뒤집은 모양이에요. 영문에 없는 모양이라 기호로 잘 쓰여요.": "Bosh harf Γ koreyscha «ㄱ» harfining chapga-oʻngga oʻgirilgan shakliga oʻxshaydi. Ingliz alifbosida bunday shakl yoʻqligi uchun belgi sifatida yaxshi ishlatiladi.",
+"Γ는 'ㄱ'을 뒤집은 모양, γ는 y랑 다르게 아래가 둥글다! 이제 안 헷갈려요.": "Γ — «ㄱ»ning teskari shakli, γ esa y dan farqli oʻlaroq pastki qismi yumaloq! Endi adashmayman.",
+"대문자 Λ는 한글 'ㅅ'처럼 생겼어요. 이건 바로 기억했어요.": "Bosh harf Λ koreyscha «ㅅ» harfiga oʻxshaydi. Buni darrov eslab qoldim."
 }

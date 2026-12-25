@@ -761,8 +761,6 @@
 "확인 ": "Kiểm tra ",
 "보면서 배우는 pandas": "Học pandas qua hình ảnh",
 "보면서 배우는 pandas — 카페·편의점·쇼핑몰 장부로 보는 명령어 72장. 표가 단계별로 움직이는 그림과 Colab 코드로 익힌다.": "Học pandas qua hình ảnh — 72 lệnh qua sổ sách quán cà phê, cửa hàng tiện lợi và trung tâm thương mại. Học qua hình minh họa bảng chuyển động từng bước và mã Colab.",
-"안상선 (Ahn, Sang-Sun), sangsun.ahn@gmail.com": "Ahn Sangsun (Ahn, Sang-Sun), sangsun.ahn@gmail.com",
-"© 2026 안상선 (Ahn, Sang-Sun). All rights reserved.": "© 2026 Ahn Sangsun (Ahn, Sang-Sun). All rights reserved.",
 "<span>!!! 장부 도착 !!! 저녁 7시 · 발신: 카페 Koi · 동네 편의점 · 의류 쇼핑몰 · 내용: \"표를 이렇게 저렇게 바꿔 주세요\" · 명령어 72장 · 장부 상담소 전원 출근 !!!</span>": "<span>!!! Sổ đã đến !!! 7 giờ tối · Gửi từ: Quán cà phê Koi · Cửa hàng tiện lợi gần nhà · Shop thời trang · Nội dung: \"Làm ơn đổi bảng thành thế này thế kia\" · 72 lệnh · Toàn bộ đội Phòng Sổ sách có mặt !!!</span>",
 "<a href=\"#ch-list\">목차 보기</a>": "<a href=\"#ch-list\">Xem mục lục</a>",
 "<span class=\"tag\">도착</span><span>보면서 배우는 pandas</span><span>· 명령어 72장 · 0장 ~ 9장</span>": "<span class=\"tag\">Đã đến</span><span>Học pandas qua hình ảnh</span><span>· 72 lệnh · Chương 0 ~ 9</span>",
@@ -951,7 +949,6 @@
 "맞아요. 그래서 estimator=\"sum\" 을 꼭 넣어요.": "Đúng vậy. Vì thế phải thêm estimator=\"sum\".",
 "장부 한 줄씩": "Từng dòng sổ",
 "x=month, hue=Type, y=K. 색은 Type(Sales/Cost)이다.": "x=month, hue=Type, y=K. Màu theo Type (Sales/Cost).",
-"(month, Type) 로 나누기": "Chia theo (month, Type)",
 "막대 하나 = 조각 하나. 4월 Sales 조각에는 장부 3줄이 들어 있다.": "Một cột = một mảnh. Mảnh Sales tháng 4 chứa 3 dòng sổ.",
 "mean 과 sum": "mean và sum",
 "조각마다 두 가지로 계산해 본다. 4월 Sales: 평균 57.9, 합계 173.7. barplot 기본값은 mean 이다.": "Tính cả hai cách cho từng mảnh. Sales tháng 4: trung bình 57,9, tổng 173,7. Mặc định của barplot là mean.",
@@ -1600,5 +1597,7 @@
 "<a href=\"#cover\" title=\"표지로\">보면서 배우는 pandas</a>": "<a href=\"#cover\" title=\"Về trang bìa\">Học pandas qua hình ảnh</a>",
 "막대마다 시작 높이(bottom)와 길이(height). 사용(Used)은 11.5 에서 시작해 16.5 만큼 올라간다.": "Mỗi cột có điểm bắt đầu (bottom) và chiều cao (height). Used bắt đầu từ 11.5 và cao thêm 16.5.",
 "다시 읽으면 상품이 보통 열로 돌아온다. 3줄, 숫자가 그대로인지 확인한다.": "Khi đọc lại, cột sản phẩm thường quay về thành một cột bình thường. Có 3 dòng, hãy kiểm tra xem các con số có còn nguyên không.",
-"같은 줄끼리 뺀다. 판매는 +, 지출은 − 가 된다. 8줄을 다 더하면 -3.6 천원.": "Trừ các dòng cùng loại. Doanh thu bán hàng là +, chi là −. Cộng cả 8 dòng được -3.6 nghìn won."
+"같은 줄끼리 뺀다. 판매는 +, 지출은 − 가 된다. 8줄을 다 더하면 -3.6 천원.": "Trừ các dòng cùng loại. Doanh thu bán hàng là +, chi là −. Cộng cả 8 dòng được -3.6 nghìn won.",
+"(month, Type) 로 나누기": "Chia theo (month, Type)",
+"import pandas as pd\ntag = pd.DataFrame({\"상품\": [\"티셔츠\", \"셔츠\", \"청바지\"], \"name_en\": [\"Tee\", \"Shirt\", \"Denim\"],\n                    \"krw\": [19000, 39000, 89000], \"usd\": [13.0, 27.0, 61.0]}).set_index(\"상품\")\ntag.to_csv(\"price_tag.csv\", encoding=\"utf-8-sig\")              # index(상품)도 함께 저장\nback = pd.read_csv(\"price_tag.csv\", encoding=\"utf-8-sig\")     # 다시 읽어 확인\nprint(back)": "import pandas as pd\ntag = pd.DataFrame({\"상품\": [\"티셔츠\", \"셔츠\", \"청바지\"], \"name_en\": [\"Tee\", \"Shirt\", \"Denim\"],\n                    \"krw\": [19000, 39000, 89000], \"usd\": [13.0, 27.0, 61.0]}).set_index(\"상품\")\ntag.to_csv(\"price_tag.csv\", encoding=\"utf-8-sig\")              # lưu cả index(상품)\nback = pd.read_csv(\"price_tag.csv\", encoding=\"utf-8-sig\")     # đọc lại để kiểm tra\nprint(back)"
 }

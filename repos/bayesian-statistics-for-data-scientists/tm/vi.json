@@ -3875,7 +3875,6 @@
 "사슬의 고리가 아무리 튼튼해도, 하나가 약하면 거기서 끊어져요. 고리가 많을수록 위험한 고리도 늘어납니다.": "Mắt xích dù khỏe đến đâu, nếu có một mắt yếu thì chuỗi đứt ở đó. Càng nhiều mắt xích, càng nhiều chỗ yếu.",
 "정시 확률 0.9인 독립 부품 다섯 개가 모두 제때 올 확률은?": "Năm linh kiện độc lập, mỗi cái có xác suất đúng hạn 0,9. Xác suất cả năm đều đến đúng hạn là bao nhiêu?",
 "병목 부품 하나에 이중 공급을 두는 것이, 모든 부품 재고를 똑같이 늘리는 것보다 나은 이유는?": "Vì sao đặt nguồn cung kép cho một linh kiện nút thắt lại tốt hơn là tăng tồn kho đều cho mọi linh kiện?",
-"MCMC(마르코프 체인 몬테카를로)": "MCMC (Markov Chain Monte Carlo)",
 "다음 표본이 현재 표본에만 의존하는 마르코프 체인을 만들어, 그 정상분포가 목표 사후분포가 되도록 표본을 뽑는 방법. 메트로폴리스-헤이스팅스가 대표적.": "Phương pháp tạo một chuỗi Markov trong đó mẫu tiếp theo chỉ phụ thuộc mẫu hiện tại, sao cho phân phối dừng của chuỗi chính là phân phối hậu nghiệm mục tiêu. Metropolis-Hastings là ví dụ tiêu biểu.",
 "표본이 서로 이어져 있어 수렴 진단이 필요": "Các mẫu nối tiếp nhau nên cần kiểm tra hội tụ",
 "MCMC 표본은 바로 앞 표본과 이어져 있어 독립 표본보다 정보가 적어요. 수렴했는지 궤적을 꼭 확인해야 하고, 원인과 결과가 얽힌 구조 자체를 그리는 일은 다음 회차의 베이지안 네트워크가 맡습니다.": "Mẫu MCMC nối với mẫu ngay trước nó nên chứa ít thông tin hơn mẫu độc lập. Phải kiểm tra quỹ đạo để xem đã hội tụ chưa. Việc vẽ cấu trúc đan xen giữa nguyên nhân và kết quả thuộc về mạng Bayes ở buổi sau.",
@@ -5283,7 +5282,6 @@
 "층별 안내판": "Bảng chỉ dẫn tầng",
 "처음 믿음(Prior)에 증거(Evidence)를 더해 결정을 고치는 회사. 열세 부서가 한 층씩 쓰고, 7층과 8층 사이 라운지와 옥상 전망대에서 요약정리와 퀴즈를 봅니다. 건물의 층을 누르거나 아래 안내판에서 골라 올라가세요.": "Công ty sửa quyết định bằng cách thêm bằng chứng (Evidence) vào niềm tin ban đầu (Prior). Mười ba phòng ban chiếm mỗi tầng một, và phòng chờ giữa tầng 7 và 8 cùng sân thượng là nơi ôn tóm tắt và câu đố. Nhấn tầng trong tòa nhà hoặc chọn trong bảng bên dưới để đi lên.",
 "세계 지사 시각": "Giờ các chi nhánh trên thế giới",
-"<span data-tz=\"Asia/Seoul\"><b>서울</b><i>--:--</i></span><span data-tz=\"Europe/London\"><b>런던</b><i>--:--</i></span><span data-tz=\"America/New_York\"><b>뉴욕</b><i>--:--</i></span><span data-tz=\"Asia/Singapore\"><b>싱가포르</b><i>--:--</i></span>": "<span data-tz=\"Asia/Seoul\"><b>Seoul</b><i>--:--</i></span><span data-tz=\"Europe/London\"><b>London</b><i>--:--</i></span><span data-tz=\"America/New_York\"><b>New York</b><i>--:--</i></span><span data-tz=\"Asia/Singapore\"><b>Singapore</b><i>--:--</i></span>",
 "<a href=\"13f_final_review.html\"><span class=\"tw-badge\" style=\"--c:#138a52\">R</span><b>옥상 전망대</b><span>8~13회차 점검 · 기말 요약정리 및 퀴즈 — 8~13회차</span></a>": "<a href=\"13f_final_review.html\"><span class=\"tw-badge\" style=\"--c:#138a52\">R</span><b>Sân thượng</b><span>Ôn Chương 8–13 · Tóm tắt cuối kỳ và câu đố — Chương 8–13</span></a>",
 "<a href=\"13_capstone.html\"><span class=\"tw-badge\" style=\"--c:#b77800\">13F</span><b>경영전략실 · 이사회</b><span>13회차 · 종합 프로젝트 — 실전 데이터 사이언스</span></a>": "<a href=\"13_capstone.html\"><span class=\"tw-badge\" style=\"--c:#b77800\">13F</span><b>Ban chiến lược · Hội đồng quản trị</b><span>Chương 13 · Dự án tổng hợp — Khoa học dữ liệu thực chiến</span></a>",
 "<a href=\"12_hierarchical_bayes.html\"><span class=\"tw-badge\" style=\"--c:#a8329f\">12F</span><b>글로벌 매장운영본부</b><span>12회차 · 기업 데이터 분석 — 계층적 베이지안 모델</span></a>": "<a href=\"12_hierarchical_bayes.html\"><span class=\"tw-badge\" style=\"--c:#a8329f\">12F</span><b>Ban vận hành cửa hàng toàn cầu</b><span>Chương 12 · Phân tích dữ liệu doanh nghiệp — Mô hình Bayes phân cấp</span></a>",
@@ -6383,5 +6381,8 @@
 "보고서에 \"5년 뒤 45억\"이라고만 쓰면 안 돼요?": "Có được chỉ viết trong báo cáo \"5 năm nữa là 4.5 tỷ\" không?",
 "44억 하나만 쓰면 \"틀렸다\"로 끝나지만, 범위와 대응을 쓰면 \"P10 쪽으로 가고 있으니 계획 B\"처럼 행동이 이어지네요.": "Chỉ ghi 4.4 tỷ thì coi như \"sai\" ngay, nhưng khi ghi cả khoảng và cách ứng phó, ta có thể hành động tiếp: \"đang đi về phía P10 nên chuyển sang kế hoạch B\".",
 "1만 번 시뮬레이션의 \"평균 60억, 중앙값 45억\"의 의미는?": "\"Trung bình 6 tỷ, trung vị 4.5 tỷ\" trong 10.000 lần mô phỏng có nghĩa là gì?",
-"45억 아래는 없다": "Không có trường hợp nào dưới 4.5 tỷ"
+"45억 아래는 없다": "Không có trường hợp nào dưới 4.5 tỷ",
+"보고서엔 P90만 크게 쓰자. 경영진은 큰 숫자를 좋아해!": "Trong báo cáo chỉ ghi P90 thôi nhé. Ban lãnh đạo thích con số lớn!",
+"MCMC(마르코프 체인 몬테카를로)": "MCMC (Markov Chain Monte Carlo)",
+"<span data-tz=\"Asia/Seoul\"><b>서울</b><i>--:--</i></span><span data-tz=\"Europe/London\"><b>런던</b><i>--:--</i></span><span data-tz=\"America/New_York\"><b>뉴욕</b><i>--:--</i></span><span data-tz=\"Asia/Singapore\"><b>싱가포르</b><i>--:--</i></span>": "<span data-tz=\"Asia/Seoul\"><b>Seoul</b><i>--:--</i></span><span data-tz=\"Europe/London\"><b>London</b><i>--:--</i></span><span data-tz=\"America/New_York\"><b>New York</b><i>--:--</i></span><span data-tz=\"Asia/Singapore\"><b>Singapore</b><i>--:--</i></span>"
 }

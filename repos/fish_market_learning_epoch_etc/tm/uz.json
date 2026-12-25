@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -3014,5 +3013,7 @@
 "<p class=\"a\">한 마리씩 고쳐 업데이트가 11,800번입니다. 손실은 가장 낮지만 한 번 한 번의 방향은 흔들립니다.</p>": "<p class=\"a\">Bir dona-bir dona yangilanib, 11,800 marta yangilanish boʻladi. Yoʻqotish eng past, lekin har bir qadam yoʻnalishi tebranadi.</p>",
 "실험 스크립트 값으로 옮긴 것: SVC, 스태킹, Gradient Boosting, 2,000에포크 결과. 페이지에 `scikit-learn 값`으로 표시했습니다.": "Tajriba skripti qiymatlaridan olingan: SVC, stacking, Gradient Boosting, 2,000 epoxa natijalari. Sahifada `scikit-learn qiymati` deb koʻrsatildi.",
 "a ← a − η · dMSE/da. 이 그릇은 2차 함수라 걸음 뒤 오차가 (1 − η·2·평균(u²)) 배가 됩니다. 2·평균(u²) ≈ 3,156이므로 η &lt; 2/3,156 ≈ 0.00063이면 바닥으로 모이고, 0.00032보다 크면 지그재그로 모입니다.": "a ← a − η · dMSE/da. Bu idish 2-darajali funksiya boʻlgani uchun, har qadamdan keyin xato (1 − η·2·oʻrtacha(u²)) marta oʻzgaradi. 2·oʻrtacha(u²) ≈ 3,156 boʻlgani uchun η &lt; 2/3,156 ≈ 0.00063 boʻlsa tubga yaqinlashadi, 0.00032 dan katta boʻlsa zigzag chizib yaqinlashadi.",
-"를 줬습니다. 정답 확률이 낮을수록 손실이 급격히 커집니다.</p>": "berdi. Toʻgʻri javob ehtimoli qanchalik past boʻlsa, yoʻqotish shunchalik keskin oshadi.</p>"
+"를 줬습니다. 정답 확률이 낮을수록 손실이 급격히 커집니다.</p>": "berdi. Toʻgʻri javob ehtimoli qanchalik past boʻlsa, yoʻqotish shunchalik keskin oshadi.</p>",
+"<tr><td>KNN k=5</td><td>k</td><td class=\"num\">0 (계수 없음)</td><td class=\"num\">—</td><td class=\"num\">": "<tr><td>KNN k=5</td><td>k</td><td class=\"num\">0 (koeffitsient yoʻq)</td><td class=\"num\">—</td><td class=\"num\">",
+"1→2에포크에 손실이 0.160 줄었지만, 200→300에포크에는 0.049만 줄었습니다. 처음에 크게 배우고 갈수록 덜 배웁니다.": "1→2 epoxada yoʻqotish 0.160 ga kamaydi, lekin 200→300 epoxada atigi 0.049 ga kamaydi. Dastlab katta oʻrganadi, keyin esa kamroq oʻrganadi."
 }

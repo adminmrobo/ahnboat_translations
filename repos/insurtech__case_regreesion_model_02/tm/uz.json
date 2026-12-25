@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -990,7 +989,6 @@
 "그대로는 안 됩니다. 모델 계수만 옮기면 다른 답이 나옵니다.": "Shundayligicha boʻlmaydi. Faqat model koeffitsientlarini koʻchirsangiz boshqa javob chiqadi.",
 "<span class=\"l\">상호작용 규칙을 빼먹으면</span><span class=\"v\">279명 (20.9%)</span>": "<span class=\"l\">Oʻzaro taʼsir qoidasi tushib qolsa</span><span class=\"v\">279 kishi (20.9%)</span>",
 "<span class=\"l\">지역 열 순서가 바뀌면</span><span class=\"v\">272명 (20.3%)</span>": "<span class=\"l\">Hudud ustun tartibi oʻzgarsa</span><span class=\"v\">272 kishi (20.3%)</span>",
-"함께 내보낼 것<span class=\"en\">What to ship with the model</span>": "Birga eksport qilinadigan narsalar<span class=\"en\">What to ship with the model</span>",
 "브라우저가 sklearn 과 같은 계산을 하려면 필요한 것 전부.": "Brauzer sklearn bilan bir xil hisob qilishi uchun kerak boʻladigan hammasi.",
 "내보낼 것": "Eksport qilinadigan",
 "상호작용 선형 (deploy_linear.json)": "Oʻzaro taʼsirli chiziqli (deploy_linear.json)",
@@ -1315,7 +1313,6 @@
 "Q4. 1부 시험 데이터에서 그래디언트 부스팅의 MAE 는 $2,470, 2부 5-Fold 평균은 $2,448 ± $144 입니다. 왜 다를까요?": "S4. 1-qism test maʼlumotida gradient boostingning MAE $2 470, 2-qism 5-Fold oʻrtachasi $2 448 ± $144. Nega farq qiladi?",
 "둘 중 하나가 계산 실수다": "Ikkisidan biri hisoblash xatosi",
 "2부가 데이터를 늘렸기 때문": "2-qism maʼlumotni koʻpaytirgani uchun",
-"실무로 잇기<span class=\"en\">From page to Colab</span>": "Amaliyotga ulash<span class=\"en\">From page to Colab</span>",
 "이 페이지의 숫자를 만든 코드.": "Bu sahifadagi raqamlarni yaratgan kod.",
 "e1.py 는 함수 · 반복문 · if · 들여쓰기 없이 <span class=\"mono\">cross_validate</span> 로 선형 · 그래디언트 부스팅의 fold 점수와 로그 타깃(TransformedTargetRegressor)을 냅니다. f1.py 는 모델 다섯 × 타깃 둘 · 분할 비교 · 1부 비교, 그리고 2 · 3편이 쓸 검증 예측 <span class=\"mono\">data/oof_predictions.csv</span> 까지 만듭니다.": "e1.py funksiya · takrorlash · if · tabulyatsiya ishlatmasdan <span class=\"mono\">cross_validate</span> bilan chiziqli va gradient boosting fold ballarini hamda log maqsadni (TransformedTargetRegressor) chiqaradi. f1.py esa 5 model × 2 maqsad, boʻlish taqqoslash va 1-qism taqqoslashini, shuningdek 2 · 3-qism ishlatadigan tekshiruv bashoratlari <span class=\"mono\">data/oof_predictions.csv</span> ni yaratadi.",
 ".py 받기": ".ipynb yuklab olish",
@@ -1908,7 +1905,6 @@
 "그럼 이 고친 모델, HTML 하나에 그대로 넣으면 돼요? 저는 작은 손으로 들 수 있는 파일이 좋아요.": "Demak, bu tuzatilgan modelni HTML faylga shunday qoʻyish mumkinmi? Men kichik qoʻl bilan koʻtariladigan fayl xohlayman.",
 "<a class=\"btn\" href=\"2_group_errors.html\">← 이전 편</a><a class=\"btn\" href=\"index.html\">처음 화면</a><a class=\"btn primary\" href=\"4_html_deploy.html\">다음 편: 그 모델, HTML에 그대로 넣어도 될까 →</a>": "<a class=\"btn\" href=\"2_group_errors.html\">← Oldingi qism</a><a class=\"btn\" href=\"index.html\">Bosh sahifa</a><a class=\"btn primary\" href=\"4_html_deploy.html\">Keyingi qism: Bu modelni HTML ga shunday qoʻysa boʻladimi →</a>",
 "<b>그 숫자를 성능이라 부르면 생기는 일</b> · AI(인공지능) x 비즈니스 #1 인슈어테크_04_회귀모델_실전": "<b>Bu raqamni samaradorlik deb atasak nima boʻladi</b> · AI(sun'iy intellekt) x Biznes #1 Insurtech_04_Regressiya_amaliyot",
-"<b>참고:</b> scikit-learn User Guide (Linear Models, Nearest Neighbors, Decision Trees, Ensembles, Model evaluation) · Duan, N. (1983). Smearing Estimate: A Nonparametric Retransformation Method. Journal of the American Statistical Association, 78(383), 605–610": "<b>Manbalar:</b> scikit-learn User Guide (Linear Models, Nearest Neighbors, Decision Trees, Ensembles, Model evaluation) · Duan, N. (1983). Smearing Estimate: A Nonparametric Retransformation Method. Journal of the American Statistical Association, 78(383), 605–610",
 "# AI(인공지능) x 비즈니스 #1 인슈어테크_04_회귀모델_실전 · 초보용 코드 e3.py": "# AI(sun'iy intellekt) x Biznes #1 Insurtech_04_Regressiya_amaliyot · Boshlangʻich kod e3.py",
 "# 과제 문항 3 「그 숫자를 성능이라 부르면 생기는 일」 — 개선 두 가지를 직접 해 봅니다": "# Topshiriq 3-savol «Bu raqamni samaradorlik deb atasak nima boʻladi» — ikki tuzatishni oʻzingiz bajaring",
 "#  (1) 흡연 x 비만 상호작용 특성 추가  (2) 로그 타깃의 스미어링 보정": "#  (1) Chekish x semizlik oʻzaro taʼsir xususiyatini qoʻshish  (2) Log maqsadning smearing tuzatishi",
@@ -2364,5 +2360,9 @@
 "<b>1부는 268명을 한 번, 2부는 1,337명 전부를 다섯 번에 나눠 잰 평균이라서. 1부 값이 2부의 평균 ± 표준편차 근처면 정상 ✔ 정답</b>": "<b>1-qism 268 kishini bir marta, 2-qism 1 337 kishining hammasini besh marta bo‘lib o‘lchagan o‘rtacha bo‘lgani uchun. 1-qism qiymati 2-qismning o‘rtacha ± standart og‘ishi yaqinida bo‘lsa, bu normal ✔ To‘g‘ri javob</b>",
 "2부가 데이터를 늘렸기 때문<br><span class=cap>오해: 증강은 쓰지 않았습니다. 같은 1,337행을 다르게 나눴을 뿐입니다.</span>": "2-qism ma’lumotni ko‘paytirgani uchun<br><span class=cap>Noto‘g‘ri tushuncha: kengaytirish ishlatilmagan. Xuddi shu 1 337 qator boshqacha bo‘lingan, xolos.</span>",
 "모든 견적이 ÷ 1.1386 만큼 내려감": "Barcha narxlar ÷ 1.1386 ga pasayadi",
-"<b>1건 뺌</b> (원본 582번째 행이 196번째 행과 7개 열 모두 같음)": "<b>1 ta olib tashlandi</b> (asl 582-qator 196-qator bilan 7 ta ustunda ham bir xil)"
+"<b>1건 뺌</b> (원본 582번째 행이 196번째 행과 7개 열 모두 같음)": "<b>1 ta olib tashlandi</b> (asl 582-qator 196-qator bilan 7 ta ustunda ham bir xil)",
+"실무로 잇기<span class=\"en\">From page to Colab</span>": "Sahifadan Colab'gacha<span class=\"en\">From page to Colab</span>",
+"함께 내보낼 것<span class=\"en\">What to ship with the model</span>": "Model bilan birga jo'natiladigan narsalar<span class=\"en\">What to ship with the model</span>",
+"선형 규칙은 30 이상을 비만으로, 트리는 30.01 에서 갈랐다 → 같은 사람에 $14,771 차이": "Chiziqli qoida 30 dan katta bo'lsa semizlik deb hisoblaydi, daraxt esa 30.01 da bo'ladi → bir xil odamda $14,771 farq",
+"<b>해설</b> 같은 예측이라도 채점 척도가 다르면 R² 가 0.253 차이 납니다. 보험사가 내는 돈은 달러입니다.": "<b>Izoh:</b> Bir xil bashorat, lekin baholash shkalasi boshqacha bo'lsa, R² 0.253 ga farq qiladi. Sug'urta kompaniyasi to'laydigan pul esa dollarda."
 }

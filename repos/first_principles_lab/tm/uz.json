@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1177,5 +1176,7 @@
 "재료가 일찍 떨어짐": "Mahsulot erta tugadi",
 "결제 줄이 너무 김": "Toʻlov navbati juda uzun",
 "부스가 구석이라 안 보임": "Stend burchakda boʻlib koʻrinmadi",
-"한 줄 규칙 · 시작 전에 <b>실패 이유</b>를 먼저 적고, 대비책으로 바꾼다": "Bir qatorli qoida · boshlashdan oldin <b>muvaffaqiyatsizlik sababini</b> yozing va tayyorgarlikka aylantiring"
+"한 줄 규칙 · 시작 전에 <b>실패 이유</b>를 먼저 적고, 대비책으로 바꾼다": "Bir qatorli qoida · boshlashdan oldin <b>muvaffaqiyatsizlik sababini</b> yozing va tayyorgarlikka aylantiring",
+"<span class=\"tag\" style=\"color:var(--green)\">해결</span><b>자료 마감 = 금요일 오후 5시</b>": "<span class=\"tag\" style=\"color:var(--green)\">Solved</span><b>Data deadline = Friday 5 p.m.</b>",
+"이건 우리가 직접 바꿀 수 있어요. 자료 마감을 금요일 오후 5시로 정하면 끝!": "This is something we can change ourselves. Set the data deadline to Friday 5 p.m. and that's it!"
 }

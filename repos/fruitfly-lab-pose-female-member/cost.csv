@@ -49,3 +49,11 @@ ja,retry_002,1,143,2017,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,221,126,0
 ru,retry_002,1,143,2044,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,220,134,1690,0
 uz,retry_002,1,143,2158,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,227,169,0,1762
 vi,retry_002,1,143,2128,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,223,171,0,1734
+ja,ja_001,1,143,2038,1,claude-haiku-5-5,api-batch,2026-12-25,241,127,0,1670
+ru,ru_001,1,143,2056,1,claude-haiku-5-5,api-batch,2026-12-25,240,126,0,1690
+uz,uz_001,1,143,2169,1,claude-haiku-5-5,api-batch,2026-12-25,247,160,0,1762
+zh,zh_001,1,143,1991,1,claude-haiku-5-5,api-batch,2026-12-25,245,118,0,1628
+zh,zh_001,1,143,2058,1,claude-haiku-5-5,api-batch,2026-12-25,315,115,0,1628
+ja,ja_001,1,143,2096,1,claude-haiku-5-5,api-batch,2026-12-25,301,125,0,1670
+ru,ru_001,1,143,2115,1,claude-haiku-5-5,api-batch,2026-12-25,296,129,0,1690
+uz,uz_001,1,143,2277,1,claude-haiku-5-5,api-batch,2026-12-25,342,173,0,1762

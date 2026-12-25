@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1803,7 +1802,6 @@
 "뒤로 순서: (8,1) 층이 받은 d로 back을 만들어 (8,8) 층에 → 그 back을 (2,8) 층에": "Orqaga tartib: (8,1) qatlami olgan d bilan back yasaydi → (8,8) qatlamiga, so‘ng bu back (2,8) qatlamiga",
 "<b>하루:</b> 층2는 층3이 넘겨준 몫이 있어야 계산할 수 있으니, 거꾸로밖에 못 가는군요.": "<b>Haru:</b> qatlam2 qatlam3 yuborgan ulushga ega bo‘lmaguncha hisoblay olmaydi, demak faqat teskari yurish mumkin ekan.",
 "양말 → 신발로 신고, 신발 → 양말로 벗기. 나중에 한 일을 먼저 되돌린다.": "Paypoq → poyabzal kiyish, poyabzal → paypoq yechish. Keyin qilingan ish avval qaytariladi.",
-"for layer in net: forward / for layer in reversed(net): backward. sizes 한 줄이 모양 전체.": "for layer in net: forward / for layer in reversed(net): backward. sizes qatori butun shaklni belgilaydi.",
 "sizes를 바꿔 보면서 짝과 앞·뒤 순서가 어떻게 따라 바뀌는지 봐.": "sizes ni o‘zgartirib, juftliklar va oldinga-orqaga tartib qanday o‘zgarishini kuzating.",
 "실험 패널 — sizes 한 줄이 만드는 짝과 순서": "Tajriba paneli — sizes qatori hosil qiladigan juftliklar va tartib",
 "층 부품이 앞으로 갈 때와 뒤로 갈 때의 순서를 화살표로 보인 그림": "Qatlam qismlari oldinga va orqaga yurganda tartibini ko‘rsatuvchi rasm",
@@ -2071,5 +2069,6 @@
 "<span class=\"glabel\">숨은 뉴런 수</span>": "<span class=\"glabel\">Yashirin neyronlar soni</span>",
 "<b id=\"kStep\">0</b><span>지금 걸음</span>": "<b id=\"kStep\">0</b><span>hozirgi qadam</span>",
 "맞히긴 했지. 그런데 보폭 1이면 58걸음에 갈 곳을 1149걸음 걸렸어.": "To'g'ri topdingiz. Lekin qadam uzunligi 1 bo'lsa, 58 qadamda boriladigan joyga 1149 qadam bosdingiz.",
-"\\\"보폭이 클수록 빠르다\\\"가 맞는 범위는?": "\\\"Katta qadam tez\\\" qoidasi qaysi oraliqda to‘g‘ri?"
+"\\\"보폭이 클수록 빠르다\\\"가 맞는 범위는?": "\\\"Katta qadam tez\\\" qoidasi qaysi oraliqda to‘g‘ri?",
+"이 표 한 줄을 판 위의 점 하나로 옮겨요. 가로 위치는 커피, 세로 위치는 차. 0과 1만 있으니 점이 네 모서리에 놓여요.": "Bu jadvalning bitta qatorini doskadagi bitta nuqtaga aylantiramiz. Gorizontal o‘rin — qahva, vertikal o‘rin — choy. Faqat 0 va 1 bo‘lgani uchun nuqtalar to‘rt burchakka joylashadi."
 }

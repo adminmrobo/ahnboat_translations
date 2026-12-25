@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -2626,5 +2625,6 @@
 "수수료가 0이면 33번째 반감기 뒤 블록 수입도 0이에요. 채굴할 이유가 사라져요.": "Komissiya 0 bo‘lsa, 33-yarimlanishdan keyin blok daromadi ham 0 bo‘ladi. Qazishning sababi yo‘qoladi.",
 "과 ": "va ",
 "은 거래 ": "bitimni ",
-"실제로는 사토시(1억분의 1 BTC) 단위 정수로 나누므로 끝자리가 잘린다. 33번째 반감기에 보상이 0사토시가 되고, 합계는 20,999,999.9769 BTC다.": "Amalda mukofot butun satoshi (1 BTC ning 100 millionidan biri) bilan hisoblanadi, shuning uchun oxirgi raqamlar kesiladi. 33-yarimlashuvda mukofot 0 satoshi bo‘ladi va jami 20 999 999,9769 BTC ni tashkil etadi."
+"실제로는 사토시(1억분의 1 BTC) 단위 정수로 나누므로 끝자리가 잘린다. 33번째 반감기에 보상이 0사토시가 되고, 합계는 20,999,999.9769 BTC다.": "Amalda mukofot butun satoshi (1 BTC ning 100 millionidan biri) bilan hisoblanadi, shuning uchun oxirgi raqamlar kesiladi. 33-yarimlashuvda mukofot 0 satoshi bo‘ladi va jami 20 999 999,9769 BTC ni tashkil etadi.",
+"2024년 4월 19일 840,000번째 블록에서 보상이 6.25에서 3.125 BTC로 줄었다": "2024-yil 19-aprelda 840 000-chi blokda mukofot 6,25 dan 3,125 BTC ga tushdi"
 }

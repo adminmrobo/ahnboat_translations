@@ -1340,7 +1340,6 @@
 "흔들림 η를 3.5 이상으로 올리고 다시 맞추기": "Tăng độ rung η lên từ 3.5 trở lên rồi khớp lại",
 "\n  <div class=\"sit\"><h2>{0}</h2><p style=\"margin:0\">{1}</p></div>\n  <div class=\"ctlgrid\"><div class=\"ctlbox env\"><h3>환경 조건 (초록)</h3>{2}</div><div class=\"ctlbox dec\"><h3>내 결정 (파랑)</h3>{3}</div></div>\n  <div class=\"cards\" id=\"cards\"></div>\n  <div class=\"graphs\"><figure><div id=\"g1\"></div><figcaption id=\"g1c\"></figcaption></figure><figure><div id=\"g2\"></div><figcaption id=\"g2c\"></figcaption></figure></div>\n  <div class=\"talk\" id=\"talk\"></div>\n  <h2 style=\"margin-top:28px\">미션</h2><ul class=\"missions\" id=\"ms\"></ul>\n  <p class=\"back\">배운 곳 다시 보기: {4}</p>": "\n  <div class=\"sit\"><h2>{0}</h2><p style=\"margin:0\">{1}</p></div>\n  <div class=\"ctlgrid\"><div class=\"ctlbox env\"><h3>Điều kiện môi trường (xanh lá)</h3>{2}</div><div class=\"ctlbox dec\"><h3>Quyết định của tôi (xanh dương)</h3>{3}</div></div>\n  <div class=\"cards\" id=\"cards\"></div>\n  <div class=\"graphs\"><figure><div id=\"g1\"></div><figcaption id=\"g1c\"></figcaption></figure><figure><div id=\"g2\"></div><figcaption id=\"g2c\"></figcaption></figure></div>\n  <div class=\"talk\" id=\"talk\"></div>\n  <h2 style=\"margin-top:28px\">Nhiệm vụ</h2><ul class=\"missions\" id=\"ms\"></ul>\n  <p class=\"back\">Xem lại chỗ đã học: {4}</p>",
 "<li><span class=\"st\">!</span><div><small>값을 직접 움직이면 판정이 시작됩니다.</small></div></li>": "<li><span class=\"st\">!</span><div><small>Phán quyết bắt đầu khi bạn trực tiếp di chuyển các giá trị.</small></div></li>",
-"가로 시네마틱 렌더링 · creature_math_07_starling": "Render cinematic ngang · creature_math_07_starling",
 "숫자와 자모로 만든 찌르레기 600마리": "600 con sáo làm từ chữ số và phụ âm Hangul",
 "creature_math_07 · 찌르레기 수학 연구실": "creature_math_07 · Phòng nghiên cứu Đàn sáo toán học",
 "대장은 없습니다 · 새마다 이웃만 보고 떨어지기 · 맞추기 · 모이기": "Không có thủ lĩnh · mỗi con chỉ nhìn láng giềng để đẩy ra · khớp hướng · tụ về",
@@ -1348,7 +1347,6 @@
 "수학 일곱 가지가 만든 군무": "Đàn bay do bảy công thức toán tạo nên",
 "이웃 찾기 · 떨어지기 · 맞추기 · 모이기": "Tìm láng giềng · đẩy ra · khớp hướng · tụ về",
 "세 힘의 합 · 질서 지표 · 일곱 이웃": "Tổng ba lực · chỉ số trật tự · bảy láng giềng",
-"영상 렌더링 · creature_math_07_starling": "Render video · creature_math_07_starling",
 "새 300마리, 수학 몇 줄": "300 con sáo, vài dòng toán",
 "<i style=\"background:#ff6b6b\"></i><i style=\"background:#ffd166\"></i><i style=\"background:#06d6a0\"></i>&nbsp; starling_summary.py — 장별 요약 코드": "<i style=\"background:#ff6b6b\"></i><i style=\"background:#ffd166\"></i><i style=\"background:#06d6a0\"></i>&nbsp; starling_summary.py — mã tóm tắt theo chương",
 "코드 몇 줄 = 수학 일곱 가지": "Vài dòng mã = bảy công thức toán",
@@ -1964,5 +1962,7 @@
 "끌면 돌아가고, 휠이나 두 손가락으로 가까이 가면 새 한 마리가 몸(숫자 = 지금 보고 있는 이웃 수), 머리(모음), 날개 끝(자음 ㅅ)으로 되어 있는 것이 보입니다. 값을 바꾸며(넓은 화면은 오른쪽, 폰은 아래) 수학이 무리를 어떻게 바꾸는지 확인해 보세요.": "Kéo để xoay, lăn con lăn chuột hoặc dùng hai ngón tay để lại gần, bạn sẽ thấy mỗi con chim gồm thân (con số = số hàng xóm đang nhìn), đầu (nguyên âm) và đầu cánh (phụ âm ㅅ). Hãy đổi các giá trị (màn hình rộng ở bên phải, điện thoại ở bên dưới) để xem phép toán làm đàn chim thay đổi thế nào.",
 "몸통 숫자는 그 새가 보고 있는 이웃 수(9 이상은 9), 머리는 모음, 양 날개는 ㅅ입니다. 가까이 가 보면 보입니다.": "Con số trên thân là số hàng xóm con chim đó đang nhìn (từ 9 trở lên tính là 9), đầu là nguyên âm, hai cánh là ㅅ. Lại gần là bạn sẽ thấy.",
 "이웃이 아니라 전체 무리의 가운데를 쓰는지 — 무리 수가 11이 아니라 1만 나오면 의심하세요.": "Kiểm tra xem có đang dùng tâm của cả đàn thay vì tâm của hàng xóm hay không — nếu số nhóm chỉ ra 1 thay vì 11 thì hãy nghi ngờ.",
-"3배 퍼졌을 때 무리 수: 거리 기준 <b>93</b>조각, 7마리 기준 <b>1</b>무리 그대로": "Số nhóm khi đàn giãn ra gấp 3 lần: theo khoảng cách có <b>93</b> mảnh, theo 7 con gần nhất vẫn là <b>1</b> nhóm"
+"3배 퍼졌을 때 무리 수: 거리 기준 <b>93</b>조각, 7마리 기준 <b>1</b>무리 그대로": "Số nhóm khi đàn giãn ra gấp 3 lần: theo khoảng cách có <b>93</b> mảnh, theo 7 con gần nhất vẫn là <b>1</b> nhóm",
+"가로 시네마틱 렌더링 · creature_math_07_starling": "Kết xuất điện ảnh ngang · creature_math_07_starling",
+"영상 렌더링 · creature_math_07_starling": "Kết xuất video · creature_math_07_starling"
 }

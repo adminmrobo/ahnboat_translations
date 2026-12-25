@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1434,7 +1433,6 @@
 "검정·흰색·회색처럼 채도가 낮은 색은 각도보다 밝기로 갈립니다. 시아의 흑발은 밝기 축이 맡습니다(1단계).": "Qora, oq va kulrang kabi to‘yinganligi past ranglar burchak bilan emas, yorqinlik bilan ajraladi. Sianing qora sochida yorqinlik o‘qi xizmat qiladi (1-bosqich).",
 "옥상에서 셀카를 찍으며 껴안은 하루·시아·모아 — 셋의 대표색(분홍·검정·베이지)이 겉옷 색까지 뚜렷하게 나뉜 그림": "Tomda selfi olayotgan Haru, Sia va Moa bir-birini quchoqlagan — uchalasining vakil ranglari (pushti, qora, bej) ust kiyimgacha aniq ajralgan rasm",
 "셀카 구도로 셋을 그렸더니 옷이 모두 비슷한 파스텔이라 한 덩어리로 보입니다. 어떻게 고칠까요?": "Selfi kompozitsiyasida uchalasini chizdik, lekin kiyimlar bir xil pastel bo‘lgani uchun bitta bo‘lakka o‘xshaydi. Qanday tuzatamiz?",
-"사람마다 대표색 하나를 크게 적습니다. &#x27;Haru in a pink cardigan, Sia in a charcoal-black blazer, Moa in a beige trench jacket&#x27;처럼 옷의 큰 면적에 대표색을 두면 무리가 갈립니다.": "Har bir kishiga bittadan vakil rang katta chizing. &#x27;Haru in a pink cardigan, Sia in a charcoal-black blazer, Moa in a beige trench jacket&#x27; kabi, kiyimning katta yuzasiga vakil rang berilsa, guruhlar ajraladi.",
 "<b>주의할 점</b> — 60° 기준과 각도 값은 예시입니다. 실제로는 밝기와 채도 차이도 함께 보아야 하고, 색각 차이가 있는 독자를 위해 색만으로 구별하게 하지 않는 것이 좋습니다(실루엣·장식과 함께 쓰기).": "<b>Diqqat qiling</b> — 60° chegarasi va burchak qiymatlari misol. Haqiqatda yorqinlik va to‘yinganlik farqini ham ko‘rish kerak. Rang ko‘rish xususiyati farqli o‘quvchilar uchun faqat rang bilan ajratmang (siluet va bezak bilan birga ishlating).",
 "확인 퀴즈 — 대표색이 10°와 350°면 색 차이는?": "Tekshiruv savoli — vakil ranglar 10° va 350° bo‘lsa, rang farqi qancha?",
 "<span class=\"qok\" hidden>|10 − 350| = 340, 360 − 340 = 20°입니다.</span><span class=\"qno\" hidden>원을 반대로 도는 길을 생각해 보세요.</span>": "<span class=\"qok\" hidden>|10 − 350| = 340, 360 − 340 = 20°.</span><span class=\"qno\" hidden>Doiraning teskari yo‘nalishini o‘ylab ko‘ring.</span>",
@@ -2768,5 +2766,7 @@
 "복원 오차 지도": "Tiklash xatosi xaritasi",
 "약도": "Yoʻl xaritasi",
 "갈림길과 큰 건물만 그려도 찾아간다": "Burilishlar va yirik binolarni chizsangiz ham yetib borasiz",
-"ICML 2021. arXiv:2103.00020 — 낱말과 그림을 함께 배우기(낱말이 묶음을 끌고 오는 까닭)": "ICML 2021. arXiv:2103.00020 — so‘z va rasmni birga o‘rganish (so‘z guruhni qanday tortadi)"
+"ICML 2021. arXiv:2103.00020 — 낱말과 그림을 함께 배우기(낱말이 묶음을 끌고 오는 까닭)": "ICML 2021. arXiv:2103.00020 — so‘z va rasmni birga o‘rganish (so‘z guruhni qanday tortadi)",
+"셋 모두 은빛 가발(밝기 0.9)을 쓰면 하루와 모아는 세로 차이 0.15만 남아 거리 0.15": "Uchalasi ham kumush parik kiyganda (yorugʻlik 0.9) Haru bilan Moa oʻrtasida faqat vertikal farq 0.15 qoladi, masofa 0.15",
+"사람마다 대표색 하나를 크게 적습니다. &#x27;Haru in a pink cardigan, Sia in a charcoal-black blazer, Moa in a beige trench jacket&#x27;처럼 옷의 큰 면적에 대표색을 두면 무리가 갈립니다.": "Har bir kishi uchun bitta asosiy rang katta yoziladi. «Haru in a pink cardigan, Sia in a charcoal-black blazer, Moa in a beige trench jacket» kabi — kiyimning katta yuzasiga asosiy rang qoʻyilsa, guruhlar ajralib qoladi."
 }

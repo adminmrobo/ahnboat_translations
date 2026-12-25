@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1352,7 +1351,5 @@
 "「17억 늘었다」만으로는 큰지 작은지 알 수 없습니다. 원래 크기에 견줘야 의미가 생깁니다. 그래서 <b>늘어난 양을 원래 양으로 나눈 비율</b>, 증감률을 제목에 씁니다.": "\"Gained 1.7 billion won\" alone doesn't tell us whether that's big or small. It only means something compared with the original amount. So the headline uses the <b>rate of change, the increase divided by the original amount</b>.",
 "다시 구현하던 중 실제로 이런 문장이 나왔습니다. 「순이익은 -9억원으로 전년 동기 9억원과 비교해 실적이 부진했다.」": "Qayta amalga oshirayotganimda haqiqatan ham shunday gap chiqdi: «Sof foyda -900 million wonni tashkil etdi, oʻtgan yilning shu davri 900 million wonga nisbatan moliyaviy natijalar sust boʻldi.»",
 "지금 서버는 「순손실 9억원을 냈다. 전년 동기(순이익 9억원)와 비교하면 실적이 부진했다.」로 씁니다. 위 실험에서 가람게임즈(가상)를 골라 확인해 보세요.": "Hozir server «900 million won sof zarar koʻrdi. Oʻtgan yilning shu davri (sof foyda 900 million won) bilan solishtirganda moliyaviy natijalar sust boʻldi.» deb yozadi. Yuqoridagi tajribada Garam Games (xayoliy)ni tanlab, tekshirib koʻring.",
-"{\n \"headline\": \"한빛반도체(가상), 2017년 3분기 영업이익 39.7% 늘어… 61억원\",\n \"paragraphs\": [\"한빛반도체(가상)는 2017년 3분기 연결 기준 매출 412억원, …\"],\n \"uri\": \".../lod/article/A20171101000101\",\n \"source\": \".../lod/disclosure/20171101000101\"\n}": "{\n \"headline\": \"Hanbit Semiconductor (fictional), Q3 2017 operating profit up 39.7%… 6.1 billion won\",\n \"paragraphs\": [\"Hanbit Semiconductor (fictional) recorded revenue of 41.2 billion won on a consolidated basis for Q3 2017, …\"],\n \"uri\": \".../lod/article/A20171101000101\",\n \"source\": \".../lod/disclosure/20171101000101\"\n}",
-"2. 매출이 335억에서 412억이 되었다면 증감률은 약 얼마일까요?": "2. If revenue went from 33.5 billion won to 41.2 billion won, roughly what is the rate of change?",
 "(412 − 335) ÷ 335 = 77 ÷ 335 ≈ 0.230 → 23.0%입니다.": "(412 − 335) ÷ 335 = 77 ÷ 335 ≈ 0.230 → 23.0%."
 }

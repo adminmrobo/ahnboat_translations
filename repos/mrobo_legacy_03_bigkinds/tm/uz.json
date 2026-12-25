@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1426,5 +1425,12 @@
 "백만 원짜리 묶음 100개가 1억 원 한 묶음": "100 ta million won tanga 1 milliard won bitta toʻplam",
 "<span class=\"f\">억 원 = 백만 원 ÷ 100</span>": "<span class=\"f\">mlrd so‘m = mln so‘m ÷ 100</span>",
 "100,000,000 = 백만(1,000,000)의 100배": "100,000,000 = 1,000,000 (million) ning 100 barobari",
-"독자는 기사에서 익숙한 단위를 기대합니다. 「412,000백만원」보다 「4,120억원」이 한눈에 들어옵니다. 봇은 가장 많이 쓰인 단위를 골라 2차 버전부터 씁니다.": "O‘quvchi maqolada tanish birliklarni kutadi. «412 000 million won» o‘rniga «412 milliard won» bir qarashda ko‘rinadi. Bot 2-versiyadan boshlab eng ko‘p ishlatiladigan birlikni tanlab qo‘llaydi."
+"독자는 기사에서 익숙한 단위를 기대합니다. 「412,000백만원」보다 「4,120억원」이 한눈에 들어옵니다. 봇은 가장 많이 쓰인 단위를 골라 2차 버전부터 씁니다.": "O‘quvchi maqolada tanish birliklarni kutadi. «412 000 million won» o‘rniga «412 milliard won» bir qarashda ko‘rinadi. Bot 2-versiyadan boshlab eng ko‘p ishlatiladigan birlikni tanlab qo‘llaydi.",
+"<b>숫자로 한 번 해 보기</b> 크기는 |−540| = 540, 방향은 「줄었다」. 둘을 나눠 쓰면 「순이익이 5.4억원 줄었다」가 됩니다.": "<b>Raqamlar bilan sinab ko‘raylik</b> Kattalik |−540| = 540, yo‘nalish «kamaydi». Ularni alohida yozsak, «sof foyda 5,4 milliard so‘m kamaydi» bo‘ladi.",
+"1억": "1 milliard",
+"2.75억원": "2,75 milliard so‘m",
+"2,750억원": "2,750 milliard so‘m",
+"275억원": "275 milliard so‘m",
+"27,500 ÷ 100 = 275억원입니다.": "27,500 ÷ 100 = 275 milliard so‘m.",
+"{\n \"group\": \"실적발표\", \"item\": \"사업 실적\",\n \"facts\": [{\"field\": \"영업이익\", \"cur_text\": \"23.1억원\", \"word\": \"흑자전환\"}, …],\n \"compare\": {\"what\": \"영업이익률(영업이익 ÷ 매출액)\", \"mine\": 12.5, \"peer_avg\": 9.5},\n \"market\": {\"close\": 27025, \"change_pct\": 5.58, \"volume_x5d\": 4.87},\n \"goodbad\": {\"label\": \"GOOD\", \"car\": 4.941, \"t\": 2.15},\n \"suggested_headline\": \"누리바이오(가상), 3분기 영업이익 흑자전환… 23.1억원\"\n}": "{\n \"group\": \"Moliyaviy hisobot e’loni\", \"item\": \"Biznes ko‘rsatkichlari\",\n \"facts\": [{\"field\": \"Operatsion foyda\", \"cur_text\": \"23,1 milliard so‘m\", \"word\": \"Zarardan foydaga o‘tish\"}, …],\n \"compare\": {\"what\": \"Operatsion foyda marjasi (operatsion foyda ÷ savdo hajmi)\", \"mine\": 12.5, \"peer_avg\": 9.5},\n \"market\": {\"close\": 27025, \"change_pct\": 5.58, \"volume_x5d\": 4.87},\n \"goodbad\": {\"label\": \"GOOD\", \"car\": 4.941, \"t\": 2.15},\n \"suggested_headline\": \"Nuriбio (fiktiv), 3-chorak operatsion foydasi zarardan foydaga o‘tdi… 23,1 milliard so‘m\"\n}"
 }

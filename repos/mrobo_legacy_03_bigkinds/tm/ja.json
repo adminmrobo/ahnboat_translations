@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -1425,12 +1424,13 @@
 "[바로 보기](https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.uz.html)": "[すぐ見る](https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.uz.html)",
 "[바로 보기](https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.ru.html)": "[すぐ見る](https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.vi.html)": "[すぐ見る](https://adminmrobo.github.io/mrobo_legacy_03_bigkinds/index.vi.html)",
-"<b>조수 하루</b>중점 구하기였네요! 50%가 아니라 47.75%인 이유가 예시에 있었어요.": "<b>Assistant Haru</b> — so it was finding the midpoint! The reason it's 47.75% and not 50% is in the example.",
-"읽힌 예시 기사 보기": "Example article that was read",
-"<b>그 결과</b> 1차(학습 전) → 2차(학습 중반) → 3차(학습 뒤) 증권뉴스 봇으로 개선. 자세한 과정은 03편": "<b>As a result</b>, it improved from the 1st (before training) → 2nd (mid-training) → 3rd (after training) stock news bot. See part 03 for the details of the process.",
 "1차 봇은 기사를 한 편도 읽어 보지 않은 상태였습니다. 받침을 모르니 「은(는)」을 둘 다 적었고, 숫자를 계산한 그대로(음수 포함) 문장에 넣었습니다.": "The first bot had not read a single article. Not knowing the final-consonant rules, it wrote both 「は」 and 「が」 forms, and put the computed number, negative sign included, straight into the sentence.",
 "① 조사는 앞말 마지막 글자의 받침으로 고릅니다(받침 있으면 「은·이·을」, 없으면 「는·가·를」). 괄호 속 (가상)은 읽지 않으므로 그 앞말에 맞춥니다.": "① Particles are chosen by the final sound of the preceding word (with a final consonant: 「は」「が」「を」 variants used accordingly; without: the other forms). The parenthetical (virtual) is not read, so match the word before it.",
 "바른기계(가상)는": "バルキカイ(仮想)は",
 "바른기계(가상)은(는)": "バルキカイ(仮想)は(は)",
-"앞말 「바른기계」의 마지막 글자 「계」에 받침이 없으므로 「는」입니다.": "Preceding word 「バルキカイ」 ends in 「イ」, which has no final consonant, so 「は」."
+"앞말 「바른기계」의 마지막 글자 「계」에 받침이 없으므로 「는」입니다.": "Preceding word 「バルキカイ」 ends in 「イ」, which has no final consonant, so 「は」.",
+"<b>조수 하루</b>중점 구하기였네요! 50%가 아니라 47.75%인 이유가 예시에 있었어요.": "<b>助手のハル</b>中点（ちゅうてん）を求める話でしたね！50%ではなく47.75%になる理由が例にありましたね。",
+"읽힌 예시 기사 보기": "読まれた例文の記事を見る",
+"<b>그 결과</b> 1차(학습 전) → 2차(학습 중반) → 3차(학습 뒤) 증권뉴스 봇으로 개선. 자세한 과정은 03편": "<b>その結果</b>、1版（学習前）→2版（学習の中盤）→3版（学習後）と、証券ニュースボットは改善されました。詳しい過程は03話で。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

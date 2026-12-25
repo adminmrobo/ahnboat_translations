@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1667,5 +1666,8 @@
 "<b>업무에서는</b> · 단, 2025년 11월부터 설명서가 \"오래된 저장소, 지원 종료\"라며 nanochat을 쓰라고 안내합니다.": "<b>Ishda</b> · Lekin 2025-yil noyabridan boshlab hujjatda \"eski repozitoriy, qo'llab-quvvatlash tugagan\" deyilgan va nanochat ishlatish tavsiya qilingan.",
 "nanoGPT 설명서는 2025년 11월부터 지원 종료를 알리고 nanochat을 안내한다": "nanoGPT hujjati 2025-yil noyabridan qo'llab-quvvatlash tugaganini e'lon qiladi va nanochat ni tavsiya qiladi",
 "셰익스피어와 같은 111만 자 분량의 한국어 리뷰로 토크나이저를 학습했습니다. 사전 크기를 512개부터 16,384개까지 바꿔 가며 같은 문장이 어떻게 잘리는지 쟀습니다. 사전 크기별 측정은 시간이 오래 걸려, 같은 BPE 방식을 빠르게 구현한 7단계의 rustbpe로 했습니다. minbpe로 사전 1,024개를 만든 결과(토큰당 1.22자)는 rustbpe(1.20자)와 거의 같았습니다.": "Shekspir matniga o‘xshash 1 110 000 belgilik koreyscha sharhlar bilan tokenizator o‘rgatildi. Lugʻat hajmi 512 dan 16 384 gacha o‘zgartirilib, bir xil jumla qanday bo‘linishi o‘lchandi. Har bir hajm uchun o‘lchov uzoq davom etgani sababli, 7-bosqichdagi tez amalga oshirilgan rustbpe ishlatildi. minbpe bilan 1 024 ta lugʻat tuzilganda (token boshiga 1,22 belgi) natija rustbpe (1,20 belgi) bilan deyarli bir xil chiqdi.",
-"<b class=\"t\">이 단계의 한계</b><br>파이썬이라 느립니다. 18만 자에 6~10초, 111만 자에 사전 1,024개를 만들 때는 171초가 걸렸습니다. 실제 공정에는 더 빠른 언어로 짠 토크나이저를 씁니다(아래 대결). 또 조각을 만들었을 뿐, 조각을 읽고 이어 쓰는 모델은 아직 없습니다.": "<b class=\"t\">Bu bosqichning cheklovi</b><br>Python tilida yozilgan, shuning uchun sekin: 180 ming belgiga 6–10 soniya, 1 110 000 belgi bilan 1 024 lugʻat tuzish 171 soniya oldi. Haqiqiy jarayonda tezroq tilda yozilgan tokenizator ishlatiladi (pastdagi bellashuv). Bundan tashqari, bu faqat boʻlaklar yaratadi; boʻlaklarni oʻqib davom ettiradigan model hali yoʻq."
+"<b class=\"t\">이 단계의 한계</b><br>파이썬이라 느립니다. 18만 자에 6~10초, 111만 자에 사전 1,024개를 만들 때는 171초가 걸렸습니다. 실제 공정에는 더 빠른 언어로 짠 토크나이저를 씁니다(아래 대결). 또 조각을 만들었을 뿐, 조각을 읽고 이어 쓰는 모델은 아직 없습니다.": "<b class=\"t\">Bu bosqichning cheklovi</b><br>Python tilida yozilgan, shuning uchun sekin: 180 ming belgiga 6–10 soniya, 1 110 000 belgi bilan 1 024 lugʻat tuzish 171 soniya oldi. Haqiqiy jarayonda tezroq tilda yozilgan tokenizator ishlatiladi (pastdagi bellashuv). Bundan tashqari, bu faqat boʻlaklar yaratadi; boʻlaklarni oʻqib davom ettiradigan model hali yoʻq.",
+"사전 1,024개로는 \"강\"이라는 글자 하나도 토큰이 되지 못하고 바이트 조각으로 쪼개졌어요. 글자 종류(2,140종)가 사전 크기보다 많기 때문이에요.": "1 024 ta lug'at bilan \"강\" degan bitta harf ham token bo'la olmadi va bayt bo'laklariga bo'linib ketdi. Sababi: harf turlari (2 140 ta) lug'at hajmidan ko'p.",
+"원조하긴 외국영화..\n매씨의 막장면에 그런 어쩌라면 끝까지 힘이 1점 나서 다르겠어도 일본지...ㅠ\n평점ㅋㅋㅋㅋㅋㅋ\n눈물 쓰는 그런 제작가 했다ㅜ\nㅋㅋㅋㅋㅋㅋㅋ 재미없는데": "Asl ishlab chiqarilgan xorijiy film.. Mexxis Matt sahnasida...\n Baribir yakunigacha kuch bilan 1 ball chiqib, boshqacha bo'lardi-yu, yapon...ㅠ\nBaho ㅋㅋㅋㅋㅋ\nKo'z yoshi to'kadigan bunday ishlab chiqaruvchi qildi ㅜ\nㅋㅋㅋㅋㅋ Zerikarli",
+"\"평점ㅋㅋㅋㅋ\", \"재미없는데\"는 진짜 리뷰 같네. 그런데 \"매씨의 막장면\"은 무슨 말이야.": "\"Baho ㅋㅋㅋㅋ\" va \"Zerikarli\" haqiqiy sharhga o'xshaydi. Lekin \"Mexxis Matt sahnasi\" nima degani?"
 }

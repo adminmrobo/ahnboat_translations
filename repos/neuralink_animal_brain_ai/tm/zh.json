@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1812,5 +1811,6 @@
 "<span class=\"glabel\">잡음</span><span id=\"nzBtns\" class=\"group\" role=\"group\" aria-label=\"잡음 크기\"></span>": "<span class=\"glabel\">噪声</span><span id=\"nzBtns\" class=\"group\" role=\"group\" aria-label=\"噪声大小\"></span>",
 "<span class=\"glabel\">가끔 모험(ε)</span><span id=\"epsBtns\" class=\"group\" role=\"group\" aria-label=\"탐험 비율\"></span>": "<span class=\"glabel\">偶尔冒险(ε)</span><span id=\"epsBtns\" class=\"group\" role=\"group\" aria-label=\"探索比例\"></span>",
 "<span class=\"glabel\">회피 시작</span><span class=\"group\" id=\"trigBtns\" role=\"group\" aria-label=\"회피 시작 거리\"></span>": "<span class=\"glabel\">开始躲避</span><span class=\"group\" id=\"trigBtns\" role=\"group\" aria-label=\"开始躲避的距离\"></span>",
-"<span class=\"glabel\">코스</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"코스 고르기\"></span>": "<span class=\"glabel\">赛道</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"选择赛道\"></span>"
+"<span class=\"glabel\">코스</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"코스 고르기\"></span>": "<span class=\"glabel\">赛道</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"选择赛道\"></span>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

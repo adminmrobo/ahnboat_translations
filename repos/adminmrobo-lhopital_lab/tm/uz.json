@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -3372,5 +3371,7 @@
 "AI 답변: x = 10일 때 x⁵ = 100,000이고 e¹⁰ ≈ 22,026이므로 x⁵가 더 빨리 자랍니다. 따라서 lim (x→∞) x⁵/eˣ = ∞입니다.": "AI javobi: x = 10 boʻlganda x⁵ = 100,000, e¹⁰ ≈ 22,026, shuning uchun x⁵ tezroq oʻsadi. Demak lim (x→∞) x⁵/eˣ = ∞.",
 "n을 1부터 1,000,000까지 올려 보세요. 막대가 초록 점선을 넘나요?": "n ni 1 dan 1,000,000 gacha oshirib koʻring. Ustun yashil nuqtali chiziqdan oshadimi?",
 "2에서 0.1, 0.01, 0.001만큼 떨어진 곳에 넣으면 3.9, 3.99, 3.999와 4.1, 4.01, 4.001.": "2 dan 0.1, 0.01, 0.001 uzoqlikdagi joylarga qoʻysak, 3.9, 3.99, 3.999 va 4.1, 4.01, 4.001 hosil boʻladi.",
-"2026년 11월 28일 토요일": "2026-yil 28-noyabr, shanba"
+"2026년 11월 28일 토요일": "2026-yil 28-noyabr, shanba",
+"x = 2만 빼고 모든 곳에서 x + 2와 같은 값": "x = 2 dan tashqari hamma joyda x + 2 ga teng qiymat",
+"<b>학교 수학으로 보면:</b> 중학교 약분: (3k)/(5k) = 3/5 (k ≠ 0). 극한에서는 x ≠ a인 곳만 보니 x − a ≠ 0.": "<b>Maktab matematikasi bilan:</b> o‘rta maktabda qisqartirish: (3k)/(5k) = 3/5 (k ≠ 0). Limitda esa faqat x ≠ a bo‘lgan joylar qaraladi, shuning uchun x − a ≠ 0."
 }

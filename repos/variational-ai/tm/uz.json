@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1207,6 +1206,6 @@
 "[바로 보기](https://adminmrobo.github.io/variational-ai/euler-lagrange/index.ru.html)": "[Koʻrish](https://adminmrobo.github.io/variational-ai/euler-lagrange/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/variational-ai/euler-lagrange/index.vi.html)": "[Koʻrish](https://adminmrobo.github.io/variational-ai/euler-lagrange/index.vi.html)",
 "18세기에 레온하르트 오일러와 조제프루이 라그랑주는 다른 길을 냈습니다. 방향이 있는 화살표(힘) 대신, 방향이 없는 숫자 하나(에너지)를 봅니다. 움직임의 에너지에서 위치의 에너지를 뺀 값 \\(L = T - V\\)를 적고, 정해진 규칙대로 미분하면 움직임의 식이 나옵니다. 모르는 힘은 처음부터 식에 들어오지 않습니다.": "18-asrda Leonhard Eyler va Jozef-Lui Lagranj boshqa yoʻl ochdilar. Yoʻnalishli strelka (kuch) oʻrniga yoʻnalishsiz bitta son (energiya)ga qaraydilar. Harakat energiyasidan joy energiyasini ayirib \\(L = T - V\\) yozadilar va belgilangan qoida boʻyicha differensiallasak, harakat tenglamasi chiqadi. Noma'lum kuchlar tenglamaga dastlabdan kirmaydi.",
-"① 재료: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)": "① Asos: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)",
+"① 재료: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)": "① Maʼlumotlar: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)",
 "\\[ T_{\\text{원판}} = \\tfrac12 M\\dot x^2 + \\tfrac34 M(R-r)^2\\dot\\varphi^2 + M(R-r)\\,\\dot x\\,\\dot\\varphi\\sin\\varphi \\]\n\\[ T_m = \\tfrac12 m(\\dot x_m^2 + \\dot y_m^2), \\qquad V = Mg\\,[\\,x + (R-r)(1-\\cos\\varphi)\\,] + mg\\,y_m + \\tfrac12 k x^2 \\]": "\\[ T_{\\text{disk}} = \\tfrac12 M\\dot x^2 + \\tfrac34 M(R-r)^2\\dot\\varphi^2 + M(R-r)\\,\\dot x\\,\\dot\\varphi\\sin\\varphi \\]\n\\[ T_m = \\tfrac12 m(\\dot x_m^2 + \\dot y_m^2), \\qquad V = Mg\\,[\\,x + (R-r)(1-\\cos\\varphi)\\,] + mg\\,y_m + \\tfrac12 k x^2 \\]"
 }

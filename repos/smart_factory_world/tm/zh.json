@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1350,5 +1349,6 @@
 "단가 ±10%에서 배합 유지 · 슬래그 분기점 55,500원": "单价±10%时配比保持不变 · 炉渣分界点55,500韩元",
 "슬래그 단가를 20,000원으로 고친다": "将炉渣单价改为20,000韩元",
 "ch05 로트 데이터(3,000 로트 · 가마 6기) · ch08 가마 1분 데이터(4,320분) — 모두 교육용 가상 데이터": "ch05 批次数据（3,000批 · 6座窑炉）· ch08 窑炉1分钟数据（4,320分钟）—— 均为教学用虚构数据",
-"<button class=\"x\" aria-label=\"닫기\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}": "<button class=\"x\" aria-label=\"关闭\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}"
+"<button class=\"x\" aria-label=\"닫기\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}": "<button class=\"x\" aria-label=\"关闭\" onclick=\"this.parentNode.classList.add('hidden')\">×</button>\n    <h3>{0}{1}</h3>\n    <div class=\"chips\">{2}{3}</div>\n    <p>{4}</p>{5}{6}\n    {7}\n    {8}\n    {9}\n    {10}",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

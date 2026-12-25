@@ -2509,7 +2509,6 @@
 "출처·참고": "Nguồn·tài liệu tham khảo",
 "자료": "Tài liệu",
 "어디에 썼나": "Dùng ở đâu",
-"5th Berkeley Symposium — k-평균": "5th Berkeley Symposium — k-means",
 "IEEE Trans. Information Theory 28(2) — k-평균 반복 계산": "IEEE Trans. Information Theory 28(2) — lặp tính toán k-means",
 "Science 313 — 오토인코더로 차원 줄이기": "Science 313 — giảm chiều bằng autoencoder",
 "ICLR 2014. arXiv:1312.6114 — 잠재 공간과 보간": "ICLR 2014. arXiv:1312.6114 — không gian ẩn và nội suy",
@@ -2767,5 +2766,7 @@
 "실험은 모두 페이지 안에서 직접 계산해 그리며, 실험의 데이터와 기준은 원리를 보이기 위한 예시값입니다. 그림 95장(표지 9장은 픽셀풍, 본문 28장·참고 갤러리 44장·직접 만들기 B 14장은 셀 애니풍·반실사·플랫·펜 낙서·극화체·TV 만화풍·3D 만화풍·실사 합성 등)은 Genspark로 만들었습니다(2026-11-30). 요청과 다르게 나온 곳 — 모아 여섯 명의 머리 모양이 바뀌지 않은 표지, 보조 연구원 대신 셋이 여러 번 그려진 단체 사진, 초파리 인형이 병아리처럼 나온 플랫 그림, 앞모습 그림에서 노을의 금귀걸이가 반대쪽 귀로 뒤집힌 것 등 — 은 그림 설명과 '실제 결과'에 있는 그대로 적었습니다. 첫 결과가 그림 방침(교복 느낌·노출·어린 체형)에 걸린 갤러리 그림 4장은 싣지 않고 다시 만들고 있습니다. 요청문은 저장소 <code>docs/image_requests/</code>에 있습니다.": "Các thí nghiệm đều được tính toán và vẽ trực tiếp trên trang, dữ liệu và tiêu chuẩn trong thí nghiệm chỉ là giá trị ví dụ để minh họa nguyên lý. 95 bức tranh (9 bìa theo kiểu pixel, 28 trong bài, 44 trong thư viện tham khảo và 14 trong phần tự làm B theo các phong cách anime cel, bán thực, phẳng, bút vẽ nguệch ngoạc, kiểu truyện tranh, hoạt hình TV, 3D anime, ảnh thực tổng hợp…) được tạo bằng Genspark (2026-11-30). Những chỗ không đúng yêu cầu — bìa không giữ kiểu tóc của sáu người Moa, ảnh nhóm ba người vẽ nhiều lần thay vì trợ lý, búp bê ruồi giấm trông như gà con trong tranh phẳng, khuyên tai vàng của Noeul bị lật sang tai đối diện trong tranh chính diện — được ghi đúng trong mô tả tranh và \"kết quả thực tế\". Bốn tranh trong thư viện, vốn vướng vào quy định về tranh (phong cách đồng phục, hở hang, dáng trẻ con) từ kết quả đầu tiên, không được đăng và đang được làm lại. Yêu cầu nằm trong kho <code>docs/image_requests/</code>.",
 "B에서 따라 나온 소품을 세어 보면 몇 개인가 <a href=\"#s2\">원리 보기</a>": "Nếu đếm các đạo cụ được mang ra từ B thì có bao nhiêu? <a href=\"#s2\">Xem nguyên lý</a>",
 "2단계 k-평균": "Bước 2: k-trung bình",
-"배운 곳 다시 보기: <a href=\"../01_cluster.html#s1\">1부 1단계 거리</a> · <a href=\"../01_cluster.html#s2\">1부 2단계 k-평균</a>": "Xem lại chỗ đã học: <a href=\"../01_cluster.html#s1\">Phần 1 bước 1: khoảng cách</a> · <a href=\"../01_cluster.html#s2\">Phần 1 bước 2: k-trung bình</a>"
+"배운 곳 다시 보기: <a href=\"../01_cluster.html#s1\">1부 1단계 거리</a> · <a href=\"../01_cluster.html#s2\">1부 2단계 k-평균</a>": "Xem lại chỗ đã học: <a href=\"../01_cluster.html#s1\">Phần 1 bước 1: khoảng cách</a> · <a href=\"../01_cluster.html#s2\">Phần 1 bước 2: k-trung bình</a>",
+"셋 모두 은빛 가발(밝기 0.9)을 쓰면 하루와 모아는 세로 차이 0.15만 남아 거리 0.15": "Khi cả ba đều đội tóc bạc (độ sáng 0,9), Haru và Moa chỉ còn cách nhau 0,15 theo chiều dọc nên khoảng cách là 0,15",
+"5th Berkeley Symposium — k-평균": "Hội nghị chuyên đề Berkeley lần thứ 5 — k-means"
 }

@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -2499,5 +2498,7 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"Turi\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"Qidiruv natijalari\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"Tanlangan element va qoʻshnilik grafigi\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Qamrov va formatni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Qamrov\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplam ZIPni yuklab olish</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Qamrov va formatni tanlash</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Qamrov\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Toʻplam ZIPni yuklab olish</button><span class=\"note zc\"></span></div>",
+"판정: 시그모이드 마지막 문은 0~1만 냅니다. 여기서는 시간을 100으로 나눠 맞췄지만, 범위를 벗어나는 값은 표현할 수 없어요. 숫자 예측에는 \"그대로\"가 맞습니다.": "Hukm: sigmoid oxirgi qatori faqat 0 dan 1 gacha qiymat beradi. Bu yerda vaqtni 100 ga boʻlib moslashtirilgan, ammo diapazondan tashqari qiymatlarni ifodalab boʻlmaydi. Raqamli bashorat uchun «toʻgʻridan-toʻgʻri» variant toʻgʻri keladi.",
+"≈ 0.00000095 (약 100만분의 1)": "≈ 0.00000095 (taxminan 1 milliondan 1)"
 }

@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -1789,5 +1788,6 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"検索結果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"選んだ項目と隣接関係のグラフ\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>範囲と形式を選ぶ</h3><div class=\"tools sc\" role=\"group\" aria-label=\"範囲\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">パッケージZIPをダウンロード</button><span class=\"note zc\"></span></div>",
-"1층 리뷰 4개, 2층 낱말 확률과 무게(0.4, 0.5, 1.2, −1.5 등), 3층 낱말 좌표 13개, 4층 어텐션 점수와 의미 비율, 5층 다음 낱말 점수와 공지 4개, 대결 리뷰 20개.": "1階レビュー4件、2階の単語確率と重み（0.4、0.5、1.2、−1.5など）、3階の単語座標13個、4階のアテンションスコアと意味の割合、5階の次単語スコアとお知らせ4件、対決レビュー20件。"
+"1층 리뷰 4개, 2층 낱말 확률과 무게(0.4, 0.5, 1.2, −1.5 등), 3층 낱말 좌표 13개, 4층 어텐션 점수와 의미 비율, 5층 다음 낱말 점수와 공지 4개, 대결 리뷰 20개.": "1階レビュー4件、2階の単語確率と重み（0.4、0.5、1.2、−1.5など）、3階の単語座標13個、4階のアテンションスコアと意味の割合、5階の次単語スコアとお知らせ4件、対決レビュー20件。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

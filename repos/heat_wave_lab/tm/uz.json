@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1637,5 +1636,6 @@
 "고령 비율을 얼마나 무겁게 볼지 (막대로 조절)": "Keksalar ulushi qanchalik ogʻir hisoblansin (ustun bilan sozlanadi)",
 "도심 열섬으로 10% 더 위험하다고 가정": "Shahar issiqlik oroli tufayli 10% xavfliroq deb faraz qilinadi",
 "<b>숫자로 한 번 해 보기</b> — E = 8, w = 0.3일 때 고령비율 27.2%(전남): 8 × (1 + 0.3 × 0.72) = 8 × 1.216 = <b>9.73</b>. 고령비율 16.6%(경기): 8 × (1 − 0.3 × 0.34) = 8 × 0.898 = <b>7.18</b>.": "<b>Sonlar bilan bir marta koʻrib chiqamiz</b> — E = 8, w = 0,3 boʻlsa, keksalar ulushi 27,2% (Jeonnam): 8 × (1 + 0,3 × 0,72) = 8 × 1,216 = <b>9,73</b>. Keksalar ulushi 16,6% (Gyeonggi): 8 × (1 − 0,3 × 0,34) = 8 × 0,898 = <b>7,18</b>.",
-"페이지 안의 노란 도장 `설명용 모형`이 붙은 그림의 숫자는 실제 통계가 아니라 원리를 보여 주는 예시값입니다.": "Sahifadagi sariq muhr `Tushuntirish modeli` bilan belgilangan rasmlardagi raqamlar haqiqiy statistika emas, qonuniyatni koʻrsatuvchi namunaviy qiymatlar."
+"페이지 안의 노란 도장 `설명용 모형`이 붙은 그림의 숫자는 실제 통계가 아니라 원리를 보여 주는 예시값입니다.": "Sahifadagi sariq muhr `Tushuntirish modeli` bilan belgilangan rasmlardagi raqamlar haqiqiy statistika emas, qonuniyatni koʻrsatuvchi namunaviy qiymatlar.",
+"<b class=\"n\">1</b><b>조용히 가장 많이 다치게 한다</b>": "<b class=\"n\">1</b><b>Jimgina eng koʻp odamni jim zarar yetkazadi</b>"
 }

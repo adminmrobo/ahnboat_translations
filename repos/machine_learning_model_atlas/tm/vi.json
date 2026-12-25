@@ -1079,7 +1079,6 @@
 "판정 규칙을 사람에게 보여 줘야 한다": "Phải cho người xem được quy tắc phán định",
 "\"A이면서 B이면 승인\" 같은 규칙이 그대로 나온다.": "Quy tắc kiểu \"nếu A và B thì duyệt\" hiện thẳng ra.",
 "데이터가 적다": "Dữ liệu ít",
-"SVM, 나이브 베이즈, 가우시안 프로세스": "SVM, Naive Bayes, Gaussian process",
 "적은 점으로도 경계가 안정적이다. 가우시안 프로세스는 불확실성까지 알려 준다.": "Ranh giới vẫn ổn định với ít điểm. Gaussian process còn cho biết cả độ bất định.",
 "정답 없이 비슷한 것끼리 묶기": "Gom nhóm các điểm giống nhau khi không có đáp án",
 "k-평균, DBSCAN": "k-means, DBSCAN",
@@ -1734,5 +1733,6 @@
 "\n<div class=\"dlrow\"><span class=\"no\">{0}</span><div><b>{1}</b><span class=\"k\">{2}</span><p>{3}</p>\n<div class=\"ref\">출발점 · {4} <span title=\"서지 검증 {5}\">{6}</span></div></div></div>": "\n<div class=\"dlrow\"><span class=\"no\">{0}</span><div><b>{1}</b><span class=\"k\">{2}</span><p>{3}</p>\n<div class=\"ref\">Điểm xuất phát · {4} <span title=\"Kiểm chứng thư mục {5}\">{6}</span></div></div></div>",
 "\n<details class=\"model\"><summary><span class=\"no\">{0}</span><span class=\"nm\">{1}</span>\n<span class=\"legacy\" aria-label=\"기존 점수 {2}\">{3} / <s>{4}</s> <span class=\"tag t-n\">활용도 미측정</span></span></summary>\n<div class=\"body\"><p class=\"src\">구현 사실 · <a href=\"{5}\">{6}</a><br>출발점 연구 · {7} <span style=\"font-size:12.5px;color:var(--muted)\">{8}</span> · {9} <span class=\"tag {10}\">{11}</span>{12}{13}</p>\n<div class=\"tbl\"><table><thead><tr><th>평가축</th><th>기존</th><th>판정 근거와 적용 한계</th><th>상태</th></tr></thead><tbody>\n{14}\n</tbody></table></div><div class=\"guide\"><b>재판정 지침</b> · {15}</div></div></details>": "\n<details class=\"model\"><summary><span class=\"no\">{0}</span><span class=\"nm\">{1}</span>\n<span class=\"legacy\" aria-label=\"Điểm cũ {2}\">{3} / <s>{4}</s> <span class=\"tag t-n\">Mức ứng dụng chưa đo</span></span></summary>\n<div class=\"body\"><p class=\"src\">Sự thật triển khai · <a href=\"{5}\">{6}</a><br>Nghiên cứu xuất phát · {7} <span style=\"font-size:12.5px;color:var(--muted)\">{8}</span> · {9} <span class=\"tag {10}\">{11}</span>{12}{13}</p>\n<div class=\"tbl\"><table><thead><tr><th>Trục đánh giá</th><th>Cũ</th><th>Căn cứ phán định và giới hạn áp dụng</th><th>Trạng thái</th></tr></thead><tbody>\n{14}\n</tbody></table></div><div class=\"guide\"><b>Hướng dẫn tái phán định</b> · {15}</div></div></details>",
 "<svg viewBox=\"0 0 {0} {1}\" width=\"{2}\" xmlns=\"{3}\" role=\"img\" aria-label=\"{4} 그림\">{5}</svg>": "<svg viewBox=\"0 0 {0} {1}\" width=\"{2}\" xmlns=\"{3}\" role=\"img\" aria-label=\"Hình {4}\">{5}</svg>",
-"ID3·C4.5 등 다른 트리 계보도 있습니다.": "Cũng có các dòng cây quyết định khác như ID3 và C4.5."
+"ID3·C4.5 등 다른 트리 계보도 있습니다.": "Cũng có các dòng cây quyết định khác như ID3 và C4.5.",
+"SVM, 나이브 베이즈, 가우시안 프로세스": "SVM, Naive Bayes, Gaussian Process"
 }

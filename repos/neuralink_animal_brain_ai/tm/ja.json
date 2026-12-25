@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -1810,5 +1809,6 @@
 "<span class=\"glabel\">잡음</span><span id=\"nzBtns\" class=\"group\" role=\"group\" aria-label=\"잡음 크기\"></span>": "<span class=\"glabel\">ノイズ</span><span id=\"nzBtns\" class=\"group\" role=\"group\" aria-label=\"ノイズの大きさ\"></span>",
 "<span class=\"glabel\">가끔 모험(ε)</span><span id=\"epsBtns\" class=\"group\" role=\"group\" aria-label=\"탐험 비율\"></span>": "<span class=\"glabel\">たまの冒険(ε)</span><span id=\"epsBtns\" class=\"group\" role=\"group\" aria-label=\"探索の割合\"></span>",
 "<span class=\"glabel\">회피 시작</span><span class=\"group\" id=\"trigBtns\" role=\"group\" aria-label=\"회피 시작 거리\"></span>": "<span class=\"glabel\">回避の開始</span><span class=\"group\" id=\"trigBtns\" role=\"group\" aria-label=\"回避を始める距離\"></span>",
-"<span class=\"glabel\">코스</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"코스 고르기\"></span>": "<span class=\"glabel\">コース</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"コースを選ぶ\"></span>"
+"<span class=\"glabel\">코스</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"코스 고르기\"></span>": "<span class=\"glabel\">コース</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"コースを選ぶ\"></span>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

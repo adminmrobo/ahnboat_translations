@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -2645,5 +2644,9 @@
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"搜索结果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"所选项目及其邻接关系图\"></canvas></div><div class=\"legend\"></div>",
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载资料包 ZIP</button><span class=\"note zc\"></span></div>",
-"피싱을 정상으로 놓치는 실수를 더 무겁게 (기준선·가중치 조정). 5-2 혼동행렬 기준 피싱→정상으로 놓친 수: 시아 9 · 모아 12 · 하루 8 — 맞힌 수는 모아가 시아보다 많아도(240 대 219) 놓친 피싱은 가장 많아요.": "加重漏判钓鱼网站为正常的错误（调整基准线与权重）。按5-2混淆矩阵，钓鱼被判为正常的数量：西娅9 · 茉雅12 · 哈鲁8——虽然茉雅判对的数量多于西娅（240 对 219），但漏掉的钓鱼最多。"
+"피싱을 정상으로 놓치는 실수를 더 무겁게 (기준선·가중치 조정). 5-2 혼동행렬 기준 피싱→정상으로 놓친 수: 시아 9 · 모아 12 · 하루 8 — 맞힌 수는 모아가 시아보다 많아도(240 대 219) 놓친 피싱은 가장 많아요.": "加重漏判钓鱼网站为正常的错误（调整基准线与权重）。按5-2混淆矩阵，钓鱼被判为正常的数量：西娅9 · 茉雅12 · 哈鲁8——虽然茉雅判对的数量多于西娅（240 对 219），但漏掉的钓鱼最多。",
+"having_IP_Address는 0 = IP 주소 안 씀, 1 = IP 주소 씀 (예/아니오)<br>age_of_domain은 0 없이 −1과 1만": "having_IP_Address：0 = 不使用 IP 地址，1 = 使用 IP 地址（是/否）<br>age_of_domain：没有 0，只有 −1 和 1",
+"0이 없고 −1과 1만 있습니다.": "没有 0，只有 −1 和 1。",
+"의심 F1만 보면 모아 0.7907 1위": "只看可疑 F1 时，茉雅以 0.7907 排名第一。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

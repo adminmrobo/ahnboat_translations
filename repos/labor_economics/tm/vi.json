@@ -2551,7 +2551,6 @@
 "로 줄이고 자본을 ": ", để đạt cùng sản lượng doanh nghiệp giảm lao động xuống ",
 "노동과 AI 자본: 생산함수에 따라 달라지는 노동수요": "Lao động và vốn AI: cầu lao động phụ thuộc vào hàm sản xuất",
 "생산함수": "Hàm sản xuất",
-"레온티에프 min(aL, bK)": "Leontief min(aL, bK)",
 "선형 aL + bK": "Tuyến tính aL + bK",
 "콥-더글러스": "Cobb-Douglas",
 "AI·자본 사용료 r": "Giá thuê AI·vốn r",
@@ -3202,7 +3201,6 @@
 "부스 안내판": "Bảng hướng dẫn gian hàng",
 "부스를 한 곳씩 들르며 임금과 일자리가 정해지는 원리를 읽는 일자리 장터. 아홉 강의실이 부스 하나씩을 쓰고, 북쪽 줄 끝 쉼터A와 남쪽 줄 끝 쉼터B에서 요약정리와 퀴즈를, 장터 끝 광장에서 실전 연습장을 봅니다. 시장의 부스를 누르거나 아래 안내판에서 골라 들어가세요.": "Chợ việc làm nơi bạn ghé từng gian để đọc vì sao lương và việc làm được quyết định. Chín lớp học mỗi lớp chiếm một gian, Tòa A ở cuối dãy phía Bắc và Tòa B ở cuối dãy phía Nam làm tóm tắt và câu đố, còn quảng trường cuối chợ là sân thực hành. Nhấn gian hàng trong chợ hoặc chọn trong bảng hướng dẫn bên dưới để vào.",
 "세계 주요 시장 시각": "Giờ các thị trường lớn trên thế giới",
-"<span data-tz=\"Asia/Seoul\"><b>서울</b><i>--:--</i></span><span data-tz=\"Europe/London\"><b>런던</b><i>--:--</i></span><span data-tz=\"America/New_York\"><b>뉴욕</b><i>--:--</i></span><span data-tz=\"Asia/Singapore\"><b>싱가포르</b><i>--:--</i></span>": "<span data-tz=\"Asia/Seoul\"><b>Seoul</b><i>--:--</i></span><span data-tz=\"Europe/London\"><b>London</b><i>--:--</i></span><span data-tz=\"America/New_York\"><b>New York</b><i>--:--</i></span><span data-tz=\"Asia/Singapore\"><b>Singapore</b><i>--:--</i></span>",
 "<a href=\"index.html\"><span class=\"tw-badge\" style=\"--c:#5d6278\">입구</span><b>장터 입구 · 안내소</b><span>목차 · 노동경제학 해설 쪽으로</span></a>": "<a href=\"index.html\"><span class=\"tw-badge\" style=\"--c:#5d6278\">Cổng</span><b>Cổng chợ · Quầy hướng dẫn</b><span>Đến mục lục · trang giải thích kinh tế lao động</span></a>",
 "<a href=\"01_what_is_labor_econ.html\"><span class=\"tw-badge\" style=\"--c:#3f5fa8\">1호</span><b>오리엔테이션 부스</b><span>CH01 · CH01 노동경제학이란</span></a>": "<a href=\"01_what_is_labor_econ.html\"><span class=\"tw-badge\" style=\"--c:#3f5fa8\">1</span><b>Gian định hướng</b><span>CH01 · CH01 Kinh tế lao động là gì</span></a>",
 "<a href=\"02_labor_supply.html\"><span class=\"tw-badge\" style=\"--c:#138a52\">2호</span><b>노동공급 부스</b><span>CH02 · CH02 노동공급 (1) 일할까, 쉴까</span></a>": "<a href=\"02_labor_supply.html\"><span class=\"tw-badge\" style=\"--c:#138a52\">2</span><b>Gian cung lao động</b><span>CH02 · CH02 Cung lao động (1) Đi làm hay nghỉ</span></a>",
@@ -5911,5 +5909,10 @@
 "미국 연구의 VSL 추정치는 수백만~1천만 달러대로 폭이 넓어요. 안전규제(OSHA)의 비용과 편익을 비교할 때 이 값을 써요.": "Ước lượng VSL trong các nghiên cứu Mỹ nằm trong khoảng vài triệu đến khoảng 10 triệu đô la, khá rộng. Giá trị này được dùng khi so sánh chi phí và lợi ích của quy định an toàn (OSHA).",
 "Y = L<sup>0.5</sup>K<sup>0.5</sup>, w = 10, r = 20, Y = 100일 때 노동수요는?": "Với Y = L<sup>0,5</sup>K<sup>0,5</sup>, w = 10, r = 20, Y = 100, cầu lao động bằng bao nhiêu?",
 "교과서는 미국 연구들의 VSL을 수백만~1천만 달러대로 정리해요. 안전규제(OSHA)는 근로자가 위험을 정확히 알고 시장이 경쟁적이면 근로자 효용을 오히려 낮출 수 있지만, 근로자가 위험을 과소평가하면(그림 5-8) 규제가 후생을 높일 수 있어요. 해고가 잦은 일은 연간 근로시간이 적어 시급이 높아야 같은 연소득이 되고(그림 5-9), 건강보험을 주는 일자리는 그만큼 임금이 낮을 수 있어요.": "Sách giáo khoa tổng hợp VSL trong các nghiên cứu Mỹ ở khoảng vài triệu đến khoảng 10 triệu đô la. Quy định an toàn (OSHA) có thể làm giảm phúc lợi của người lao động nếu họ hiểu rõ rủi ro và thị trường cạnh tranh, nhưng nếu người lao động đánh giá thấp rủi ro (hình 5-8) thì quy định có thể nâng cao phúc lợi. Công việc hay bị sa thải có số giờ làm việc hằng năm ít nên phải trả lương theo giờ cao hơn để có cùng thu nhập năm (hình 5-9); công việc có bảo hiểm y tế có thể trả lương thấp hơn tương ứng.",
-"모의 자료의 계수(0.08·0.10 등)는 설명용이에요.": "Các hệ số trong dữ liệu mô phỏng (0.08·0.10 v.v.) chỉ dùng để giải thích."
+"모의 자료의 계수(0.08·0.10 등)는 설명용이에요.": "Các hệ số trong dữ liệu mô phỏng (0.08·0.10 v.v.) chỉ dùng để giải thích.",
+"단위비용 비교(산출 1 만드는 비용)": "So sánh chi phí đơn vị (chi phí để làm ra 1 sản phẩm)",
+"+11.7과 −9.1이 싸워서 +2.7만 남았네요. 한쪽만 보면 크게 틀리겠어요.": "+11,7 và −9,1 đấu nhau và chỉ còn +2,7. Nếu chỉ nhìn một phía thì sẽ sai lớn đấy.",
+"<b>숫자로 한 번 해 보기</b><span>σ = 0.6: 90-10 = e<sup>1.538</sup> ≈ <b>4.66</b></span><span>50-10 = 90-50 = e<sup>0.769</sup> ≈ <b>2.16</b></span><span>지니 = 2Φ(0.424) − 1 ≈ <b>0.33</b></span><span>하위 10%를 끌어올리면 50-10만 줄어요</span>": "<b>Thử làm bằng số</b><span>σ = 0,6: 90-10 = e<sup>1,538</sup> ≈ <b>4,66</b></span><span>50-10 = 90-50 = e<sup>0,769</sup> ≈ <b>2,16</b></span><span>Gini = 2Φ(0,424) − 1 ≈ <b>0,33</b></span><span>Nâng 10% thấp nhất chỉ làm giảm 50-10</span>",
+"레온티에프 min(aL, bK)": "Leontief min(aL, bK)",
+"<span data-tz=\"Asia/Seoul\"><b>서울</b><i>--:--</i></span><span data-tz=\"Europe/London\"><b>런던</b><i>--:--</i></span><span data-tz=\"America/New_York\"><b>뉴욕</b><i>--:--</i></span><span data-tz=\"Asia/Singapore\"><b>싱가포르</b><i>--:--</i></span>": "<span data-tz=\"Asia/Seoul\"><b>Seoul</b><i>--:--</i></span><span data-tz=\"Europe/London\"><b>London</b><i>--:--</i></span><span data-tz=\"America/New_York\"><b>New York</b><i>--:--</i></span><span data-tz=\"Asia/Singapore\"><b>Singapore</b><i>--:--</i></span>"
 }

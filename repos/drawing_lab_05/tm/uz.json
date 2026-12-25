@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -2566,7 +2565,6 @@
 "너무 기울어 넘어지는 것처럼 보인다": "Juda egilib yiqilayotgandek ko‘rinadi",
 "&#x27;feet firmly planted, stable&#x27;을 덧붙여 받침을 되살립니다.": "&#x27;feet firmly planted, stable&#x27; qo‘shib tayanchni tiklang.",
 "문이 왼쪽에 생긴다": "Eshik chapda chiqib qoladi",
-"&#x27;the door on the RIGHT side of the frame&#x27;처럼 대상의 자리를 적습니다.": "&#x27;the door on the RIGHT side of the frame&#x27; kabi narsaning joyini yozing.",
 "<span class=\"chip\">더 해 보기</span>같은 프롬프트에서 &#x27;C-shaped curve&#x27;를 빼고 만들어, 6부 f5와 비슷해지는지 비교해 보세요.": "<span class=\"chip\">Yana sinab ko‘ring</span>Xuddi shu matnda &#x27;C-shaped curve&#x27;ni olib tashlab yasang va 6-qism f5 ga o‘xshashini solishtiring.",
 "연습 2 · 무게를 몸으로 보이기": "Mashq 2 · og‘irlikni tana bilan ko‘rsatish",
 "<span class=\"chip\">목표</span>가벼운 우산을 든 하루와 무거운 상자를 든 하루를 차례로 만들어, 물건의 무게가 몸의 기울기로 보이는지 확인합니다.": "<span class=\"chip\">Maqsad</span>Yengil soyabon ko‘targan Haru va og‘ir quti ko‘targan Haruni ketma-ket yasab, buyum og‘irligi tana egilishi bilan ko‘rinadimi tekshiring.",
@@ -3136,7 +3134,6 @@
 "<b>무엇이 문제인가</b> — 콘티의 인물은 작아서 팔다리의 정확함보다 &#x27;몸 전체가 어느 쪽으로 흐르나&#x27;가 먼저 읽힙니다.": "<b>Muammo nimada</b> — konti shaxsi kichik bo‘lgani uchun qo‘l-oyoq aniqligidan ko‘ra «butun tana qaysi tomonga oqayapti» birinchi o‘qiladi.",
 "<b>조수</b> 선이 &#x27;얼마나&#x27; 휘었는지도 숫자로 말할 수 있어요?": "<b>Yordamchi</b> chiziq «qanchalik» egilganini ham raqam bilan ayta olasizmi?",
 "애니메이션 원화가들은 이것을 &#x27;라인 오브 액션&#x27;이라 부르며, 썸네일 단계에서 선 하나로 자세를 정합니다. 무술 장면도 칼이나 팔보다 몸의 중심축으로 먼저 리듬을 만듭니다.": "Animatsiya asosiy rassomlari buni «action line» deb atashadi va eskiz bosqichida bitta chiziq bilan holatni belgilaydi. Jang sahnasida ham qilich yoki qo‘ldan ko‘ra tananing markaziy o‘qi bilan ritm yaratiladi.",
-"AI 문장에서는 &#x27;whole body leaning forward in a C-shaped curve, pushing with full weight&#x27;처럼 몸 전체의 흐름을 적습니다.": "AI jumlasida «whole body leaning forward in a C-shaped curve, pushing with full weight» kabi butun tananing oqimini yozing.",
 "&#x27;pushing a heavy door&#x27;를 넣었는데 AI 그림의 인물이 팔만 뻗고 몸은 곧게 서 있습니다. 어떻게 할까요?": "«pushing a heavy door»ni kiritdingiz, lekin AI rasmidagi shaxs faqat qo‘lini cho‘zib, tanasi tik turibdi. Nima qilish kerak?",
 "동작 낱말만으로는 몸 전체가 따라오지 않을 때가 많습니다. &#x27;leaning forward with the whole body, back foot pushing off the floor, weight on the front leg&#x27;처럼 중심축과 발을 함께 적습니다.": "Faqat harakat so‘zlari bilan butun tana ko‘pincha ergashmaydi. «leaning forward with the whole body, back foot pushing off the floor, weight on the front leg» kabi markaziy o‘q va oyoqlarni birga yozing.",
 "원화에서는 이것을 &#x27;균형(밸런스)&#x27;이라고 부르고, 한 장짜리 그림도 무게중심 선을 그어 검사합니다. 서 있는 그림이 어딘가 넘어질 것 같으면 대부분 이 선이 받침 밖에 있습니다.": "Asosiy rassomlar buni «balans» deb atashadi va bitta rasmda ham og‘irlik markazi chizig‘ini tortib tekshiradi. Turgan rasm biror yoqqa yiqilayotgandek ko‘rinsa, ko‘pincha bu chiziq tayanch tashqarisida bo‘ladi.",
@@ -3155,5 +3152,7 @@
 "다시 만들 필요 없습니다. 6컷만 앞머리 부분을 칠하고 &#x27;a thick navy streak down the center of the bangs&#x27;로 부분 수정합니다. 다시 만들면 맞았던 다른 컷이 틀어질 수 있습니다.": "Qayta yaratish shart emas. 6-kadrdagi old sochni bo‘yab, «a thick navy streak down the center of the bangs» bilan qisman tahrirlang. Qayta yaratsangiz, to‘g‘ri chiqqan boshqa kadrlar buzilishi mumkin.",
 "<b>이렇게 푼다</b> — 글자·화살표를 지운 콘티 밑그림을 첨부하고, &#x27;밑그림을 얼마나 다시 그릴지(강도)&#x27;를 고릅니다. 강도가 낮으면 구도가 많이 남고, 높으면 그림이 많이 바뀝니다. 콘티의 구도를 지키며 완성하려면 0.35~0.6이 출발점입니다.": "<b>Shunday yechiladi</b> — harf va o‘qlar o‘chirilgan konti eskizini biriktiring va «eskizni qanchalik qayta chizish» (kuchi)ni tanlang. Kuch past bo‘lsa, kompozitsiya ko‘proq saqlanadi, yuqori bo‘lsa rasm ancha o‘zgaradi. Konti kompozitsiyasini saqlab yakunlash uchun 0,35–0,6 boshlang‘ich nuqta.",
 "사진 앱의 &#x27;필터 강도&#x27; 막대와 비슷합니다. 낮으면 원래 사진이 많이 남고, 높으면 필터 그림체가 덮습니다.": "Foto ilovasidagi «filtr kuchi» tugmasiga o‘xshaydi. Past bo‘lsa asl foto ko‘p qoladi, yuqori bo‘lsa filtr uslubi qoplaydi.",
-"<b>주의할 점</b> — 확률 값(0.9·0.97 등)은 원리를 보이기 위한 예시값입니다. 실제 확률은 도구·캐릭터·그림체에 따라 크게 다르고, 컷끼리 서로 독립이라는 가정도 단순화입니다.": "<b>Eʼtibor bering</b> — ehtimollik qiymatlari (0.9, 0.97 va h.k.) tamoyilni koʻrsatish uchun misol qiymatlar. Haqiqiy ehtimollik vosita, qahramon va chizma uslubiga qarab keskin farq qiladi; kadrlarning bir-biridan mustaqil ekani ham soddalashtirish."
+"<b>주의할 점</b> — 확률 값(0.9·0.97 등)은 원리를 보이기 위한 예시값입니다. 실제 확률은 도구·캐릭터·그림체에 따라 크게 다르고, 컷끼리 서로 독립이라는 가정도 단순화입니다.": "<b>Eʼtibor bering</b> — ehtimollik qiymatlari (0.9, 0.97 va h.k.) tamoyilni koʻrsatish uchun misol qiymatlar. Haqiqiy ehtimollik vosita, qahramon va chizma uslubiga qarab keskin farq qiladi; kadrlarning bir-biridan mustaqil ekani ham soddalashtirish.",
+"<b>실험 5-4</b><small>만드는 순서를 고르고 고칠 컷 수를 바꿔 보세요 · 막대는 예시 점수</small>": "<b>Tajriba 5-4</b><small>Ishlab chiqarish tartibini tanlang va tuzatiladigan kadrlar sonini oʻzgartiring · ustunlar namunaviy ballar</small>",
+"<b>말로 하면</b> — 덩어리마다 두 컷씩 골라 전체의 1/4만 완성합니다. 나머지는 같은 방법으로 직접 해 보는 연습으로 남깁니다. 완성 컷도 5부 2단계처럼 장수가 늘수록 모두 맞을 확률이 내려갑니다.": "<b>Soʻz bilan aytganda</b> — har bir boʻlakdan ikki kadrni tanlab, umumiy ishning faqat 1/4 qismini tugatasiz. Qolganlari xuddi shu usulda oʻzingiz bajaradigan mashq sifatida qoladi. Tugallangan kadrlar uchun ham, 5-qism 2-bosqichidagi kabi, kadrlar soni oshgan sari hammasi toʻgʻri chiqish ehtimoli pasayadi."
 }

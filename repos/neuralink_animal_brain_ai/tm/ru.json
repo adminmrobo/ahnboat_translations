@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "36 000 000 предложений. Словарь — 32 000 фрагментов слов.",
 "newstest2013 (개발 세트)": "newstest2013 (dev-набор)",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "Англо-немецкий dev-набор, на котором измерены варианты из таблицы 3.",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "Около 40 000 предложений для обучения синтаксическому разбору. Тест — раздел 23.",
 "★ 되찾기 장난감 데이터": "Игрушечные данные «вернуть ★»",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "Предложения из 8 видов символов, один ★ в первой трети. По 200 предложений на каждую длину, seed 3.",
@@ -862,11 +861,7 @@
 "내보낼 범위": "Что экспортировать",
 "꾸러미 ZIP 내려받기": "Скачать пакет ZIP",
 "함께 보기 · <a href=\"https://adminmrobo.github.io/ai_in_3d/\">신경망 연구소</a> — 퍼셉트론·CNN 같은 구조를 27층 건물에서 3D로 봅니다. 인공 뉴런 하나의 계산은 <a href=\"https://adminmrobo.github.io/ai_in_3d/math_behind_ai/#blueprint\">로비의 뉴런 설계도</a>에 있습니다.": "Смотрите также · <a href=\"https://adminmrobo.github.io/ai_in_3d/\">Лаборатория нейросетей</a> — структуры вроде перцептрона и CNN в трёхмерном здании на 27 этажей. Расчёт одного искусственного нейрона — в <a href=\"https://adminmrobo.github.io/ai_in_3d/math_behind_ai/#blueprint\">чертеже нейрона в холле</a>.",
-"Olkowicz, S. 외 (2016). Birds have primate-like numbers of neurons in the forebrain. <i>PNAS</i>.": "Olkowicz, S. et al. (2016). Birds have primate-like numbers of neurons in the forebrain. <i>PNAS</i>.",
-"Stacho, M. 외 (2020). A cortex-like canonical circuit in the avian forebrain. <i>Science</i> 369.": "Stacho, M. et al. (2020). A cortex-like canonical circuit in the avian forebrain. <i>Science</i> 369.",
-"Vrselja, Z. 외 (2019). Restoration of brain circulation and cellular functions hours post-mortem. <i>Nature</i> 568, 336–343.": "Vrselja, Z. et al. (2019). Restoration of brain circulation and cellular functions hours post-mortem. <i>Nature</i> 568, 336–343.",
 "Not a Tesla App, Update 2023.44.30.10 (FSD 12.1) 릴리스 노트 (제3자 사이트, 테슬라 공식 자료 대조 필요).": "Not a Tesla App, примечания к выпуску 2023.44.30.10 (FSD 12.1) (сторонний сайт, требуется сверка с официальными материалами Tesla).",
-"Redmon, J. 외 (2016). You Only Look Once: Unified, Real-Time Object Detection. CVPR.": "Redmon, J. et al. (2016). You Only Look Once: Unified, Real-Time Object Detection. CVPR.",
 "설명용 모형·도식인 것": "Условные модели и схемы",
 "동물 뇌 점구름(개략 모형), 퍼셉트론 입력값(예시값), 격자 확신도(예시값), 까마귀 보고 곡선(도식), 돼지 채널 신호와 다리 각도(설명용 모형), 원숭이 퐁(설명용 모형), 블록 도로 차(설명용 모형), 대결의 채널 데이터(설명용 모형), 드론 비행 코스와 드론 두뇌 설계도(설명용 모형), 실험 결과 카드의 그림(도식).": "облако точек мозга животных (приблизительная модель), входные значения перцептрона (примерные значения), примерные уверенности сетки (примерные значения), кривая сообщений вороны (схема), каналы сигналов свиньи и угол ноги (условная модель), Pong обезьяны (условная модель), машина по блочной дороге (условная модель), данные каналов в поединке (условная модель), курс полёта дрона и чертёж мозга дрона (условная модель), рисунки в карточке результатов опыта (схема).",
 "마인크래프트는 Mojang/Microsoft의 상표이며, 이 페이지의 블록 그림은 일반 블록 표현입니다. 뉴럴링크·테슬라는 각 회사의 상표이며 이 페이지는 두 회사와 관련이 없습니다. 기사 사진과 논문 그림은 쓰지 않고 새로 그렸습니다.": "Minecraft — торговая марка Mojang/Microsoft; блоки на этой странице — общее изображение блоков. Neuralink и Tesla — торговые марки соответствующих компаний; эта страница с ними не связана. Фотографии из статей и рисунки из статей не использовались, всё нарисовано заново.",
@@ -1792,5 +1787,10 @@
 "<span class=\"glabel\">가끔 모험(ε)</span><span id=\"epsBtns\" class=\"group\" role=\"group\" aria-label=\"탐험 비율\"></span>": "<span class=\"glabel\">Иногда исследовать (ε)</span><span id=\"epsBtns\" class=\"group\" role=\"group\" aria-label=\"Доля исследования\"></span>",
 "<span class=\"glabel\">회피 시작</span><span class=\"group\" id=\"trigBtns\" role=\"group\" aria-label=\"회피 시작 거리\"></span>": "<span class=\"glabel\">Начало уклонения</span><span class=\"group\" id=\"trigBtns\" role=\"group\" aria-label=\"Дистанция начала уклонения\"></span>",
 "<span class=\"glabel\">코스</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"코스 고르기\"></span>": "<span class=\"glabel\">Трасса</span><span class=\"group\" id=\"courseBtns\" role=\"group\" aria-label=\"Выбор трассы\"></span>",
-"테슬라는 FSD v12.1(2023년 12월)에서 시내 주행을 수백만 개 영상 클립으로 학습한 <b>하나의 end-to-end 신경망</b>으로 바꾸고, 명시적 C++ 코드 30만 줄 이상을 대체했다고 밝혔습니다.<sup>[11]</sup>": "Tesla в FSD v12.1 (декабрь 2023) заявила, что городское вождение переведено на <b>одну сквозную нейронную сеть</b>, обученную на миллионах видеоклипов, и что она заменила более 300 000 строк явного кода на C++.<sup>[11]</sup>"
+"테슬라는 FSD v12.1(2023년 12월)에서 시내 주행을 수백만 개 영상 클립으로 학습한 <b>하나의 end-to-end 신경망</b>으로 바꾸고, 명시적 C++ 코드 30만 줄 이상을 대체했다고 밝혔습니다.<sup>[11]</sup>": "Tesla в FSD v12.1 (декабрь 2023) заявила, что городское вождение переведено на <b>одну сквозную нейронную сеть</b>, обученную на миллионах видеоклипов, и что она заменила более 300 000 строк явного кода на C++.<sup>[11]</sup>",
+"Olkowicz, S. 외 (2016). Birds have primate-like numbers of neurons in the forebrain. <i>PNAS</i>.": "Olkowicz, S. и др. (2016). Birds have primate-like numbers of neurons in the forebrain. <i>PNAS</i>.",
+"Stacho, M. 외 (2020). A cortex-like canonical circuit in the avian forebrain. <i>Science</i> 369.": "Stacho, M. и др. (2020). A cortex-like canonical circuit in the avian forebrain. <i>Science</i> 369.",
+"Vrselja, Z. 외 (2019). Restoration of brain circulation and cellular functions hours post-mortem. <i>Nature</i> 568, 336–343.": "Vrselja, Z. и др. (2019). Restoration of brain circulation and cellular functions hours post-mortem. <i>Nature</i> 568, 336–343.",
+"Redmon, J. 외 (2016). You Only Look Once: Unified, Real-Time Object Detection. CVPR.": "Redmon, J. и др. (2016). You Only Look Once: Unified, Real-Time Object Detection. CVPR.",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

@@ -1324,7 +1324,6 @@
 "# 최종 모델 설정: 1부 3편에서 \"학습 데이터만\" 5-Fold 교차검증(MAE)으로 고른 값": "# Cấu hình mô hình cuối: giá trị được chọn trong Phần 1 Tập 3 bằng kiểm định chéo 5-Fold (MAE) chỉ trên dữ liệu học",
 "# (n_estimators 100/200/300 x max_depth 2/3/4 x learning_rate 0.05/0.1 중 1위)": "# (n_estimators 100/200/300 x max_depth 2/3/4 x learning_rate 0.05/0.1, hạng nhất)",
 "MODEL_KO = {\"Linear\": \"선형 회귀\", \"Ridge\": \"릿지\", \"Decision Tree\": \"의사결정나무\", \"KNN\": \"KNN\",": "MODEL_KO = {\"Linear\": \"Hồi quy tuyến tính\", \"Ridge\": \"Ridge\", \"Decision Tree\": \"Cây quyết định\", \"KNN\": \"KNN\",",
-"\"Gradient Boosting\": \"그래디언트 부스팅\"}": "\"Gradient Boosting\": \"Gradient Boosting\"}",
 "\"\"\"두 부가 같이 쓰는 모델 다섯. 표준화가 필요한 모델은 Pipeline 안에서 학습 데이터에만 fit.\"\"\"": "\"\"\"Năm mô hình dùng chung cho cả hai phần. Mô hình cần chuẩn hóa được fit trên dữ liệu học bên trong Pipeline.\"\"\"",
 "\"\"\"한 줄로: 읽기 -> 정리 -> X, y (원본 행 번호를 index 로 유지).\"\"\"": "\"\"\"Một dòng: đọc -> làm sạch -> X, y (giữ số dòng gốc làm index).\"\"\"",
 "평균": "Trung bình",
@@ -2382,5 +2381,10 @@
 "명(주황).": "người (màu cam).",
 "명 / ": "người / ",
 "명.": "người.",
-"<span class=\"tagx\">흔한 오해</span> 흔한 오해: “시험 비용이 더 싸니 그 k 가 맞다”. 흡연 규칙의 $50 차이는 엿본 대가.": "<span class=\"tagx\">Hiểu lầm thường gặp</span> Hiểu lầm thường gặp: “Chi phí trong tập kiểm tra rẻ hơn, nên k đó đúng”. Khác biệt $50 của quy tắc hút thuốc chỉ là lấy trộm một cái nhìn."
+"<span class=\"tagx\">흔한 오해</span> 흔한 오해: “시험 비용이 더 싸니 그 k 가 맞다”. 흡연 규칙의 $50 차이는 엿본 대가.": "<span class=\"tagx\">Hiểu lầm thường gặp</span> Hiểu lầm thường gặp: “Chi phí trong tập kiểm tra rẻ hơn, nên k đó đúng”. Khác biệt $50 của quy tắc hút thuốc chỉ là lấy trộm một cái nhìn.",
+"삐빅. 시험 고객 268명 모두에게 학습 평균 $13,250 만 말했더니 예측 합계가 실제 합계와 1.1% 차이. 저 천재인가요?": "Bíp. Chỉ cần nói với tất cả 268 khách hàng kiểm tra rằng trung bình học là $13,250, tổng dự đoán lệch so với tổng thực tế chỉ 1.1%. Bạn có thấy mình thông minh không?",
+"\"Gradient Boosting\": \"그래디언트 부스팅\"}": "\"Gradient Boosting\": \"Tăng cường gradient\"}",
+"모두에게 학습 데이터 평균 <b>$13,250</b> 만 답하기. 시험 데이터에서 MAE <b>$9,151</b>, R² <b>0</b> 근처, 고액 고객 MAE <b>$28,371</b>. 모든 점수는 이 숫자와 함께 읽습니다.": "Trả lời mọi người bằng trung bình dữ liệu huấn luyện <b>$13,250</b>. Trên dữ liệu kiểm tra MAE là <b>$9,151</b>, R² gần <b>0</b>, và MAE nhóm khách chi tiêu cao là <b>$28,371</b>. Mọi điểm số đều được đọc cùng với các con số này.",
+"모두에게 평균 $13,250 만 말해도 예측 합계는 −1.1% 로 맞는다. 그래도 한 사람당 $9,151 씩 틀리는 이유와, 대신 봐야 할 숫자.": "Chỉ cần nói trung bình $13,250 cho mọi người, tổng dự đoán vẫn khớp với sai số −1.1%. Tuy vậy mỗi người vẫn sai $9,151, đó là lý do, và đây là những con số nên nhìn vào thay thế.",
+"모든 가입자에게 학습 데이터 평균 $13,250만 답하는 방식으로, 모든 점수를 이 숫자와 함께 읽는 비교 기준이다.": "Cách trả lời mọi khách hàng bằng trung bình dữ liệu huấn luyện $13,250 là mốc so sánh để đọc mọi điểm số cùng với con số này."
 }

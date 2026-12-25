@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1046,5 +1045,6 @@
 "2,000바퀴 시험지 손실 {0} · 아직 내려가는 중": "2 000 aylanishda sinov yoʻqotishi {0} · hali ham pasayish davom etmoqda",
 "배치 1 · 16 · 118의 고친 횟수 11,800 · 800 · 100번과 손실 곡선, 2,000바퀴까지 학습 손실과 시험지 손실이 함께 내려갑니다.": "Paket 1 · 16 · 118 uchun yangilanish soni 11 800 · 800 · 100 va yoʻqotish egri chiziqlari; 2 000 aylanishgacha oʻquv yoʻqotishi va sinov yoʻqotishi birga pasaymoqda.",
 "배치 1 · 16 · 118, 2,000바퀴 손실": "Paket 1 · 16 · 118, 2 000 aylanishda yoʻqotish",
-"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Replika {2}\">{3}</button>"
+"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Replika {2}\">{3}</button>",
+"로치 vs 농어, 가중치 w1만 움직인 단면: 정답률은 계단 모양(기울기 0), 크로스 엔트로피 손실은 매끈한 비탈입니다.": "Rojach va Okun, faqat w1 vaznini siljitgan kesim: toʻgʻri javoblar ulushi pogʻonali (qiyaligi 0), kross-entropiya yoʻqotishi esa silliq yonbagʻir."
 }

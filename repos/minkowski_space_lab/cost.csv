@@ -134,3 +134,9 @@ ru,ru_001,1,52,1896,1,claude-haiku-5-5,api-batch,2026-11-29,153,53,0,1690
 ru,ru_r008,1,52,1896,1,claude-haiku-5-5,api-batch,2026-11-29,153,53,0,1690
 ru,ru_r004,1,52,1896,1,claude-haiku-5-5,api-batch,2026-11-29,153,53,0,1690
 ru,ru_r005,1,52,1896,1,claude-haiku-5-5,api-batch,2026-11-29,153,53,0,1690
+zh,zh_001,5,212,2183,1,claude-haiku-5-5,api-batch,2026-12-25,382,173,0,1628
+ru,ru_001,1,52,1896,1,claude-haiku-5-5,api-batch,2026-12-25,153,53,0,1690
+ja,ja_001,5,212,2261,1,claude-haiku-5-5,api-batch,2026-12-25,378,213,0,1670
+ru,ru_001,1,52,1951,1,claude-haiku-5-5,api-batch,2026-12-25,209,52,0,1690
+zh,zh_001,5,212,2261,1,claude-haiku-5-5,api-batch,2026-12-25,452,181,0,1628
+ja,ja_001,5,212,2320,1,claude-haiku-5-5,api-batch,2026-12-25,438,212,0,1670

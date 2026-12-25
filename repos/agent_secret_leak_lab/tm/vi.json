@@ -1298,7 +1298,6 @@
 "권장 인용: ": "Trích dẫn đề nghị: ",
 ", 관계 ": ", Quan hệ ",
 ", 문헌 ": ", Tài liệu ",
-"파일: manifest.json, page_meta.json, kg.json, kg.jsonld, kg.ttl, nodes.csv, edges.csv, references.csl.json, references.bib, references.ris, provenance.csv, README.txt": "File: manifest.json, page_meta.json, kg.json, kg.jsonld, kg.ttl, nodes.csv, edges.csv, references.csl.json, references.bib, references.ris, provenance.csv, README.txt",
 "채워 넣을 것:": "Cần điền:",
 "- 라이선스, 공개 주소 (page_meta.json)": "- Giấy phép, địa chỉ công khai (page_meta.json)",
 "주의: 페이지의 전이확률·우도비·비용은 예시값입니다. 실제 수치는 kg.json의 Claim 노드만.": "Lưu ý: xác suất chuyển, tỷ số khả năng và chi phí trên trang là giá trị ví dụ. Số liệu thực chỉ có trong các nút Claim của kg.json.",
@@ -1811,5 +1810,6 @@
 " 쪽입니다.": " .",
 "배 ": "Nói dễ hiểu, ",
 "의 ": "Điểm thuyết phục ",
-"모집단 비율 θ에 균등 사전을 두면 x = 1,122, N = 104,185일 때 사후분포는 Beta(1,123, 103,064), 평균 약 1.078%, 95% <span>신용구간</span>은 정규 근사로 약 1.015%~1.141%입니다. 이 구간은 \"수집된 공개 사본\"이라는 표본 틀 안에서만 뜻이 있어요.": "Với prior đều cho tỷ lệ tổng thể θ, khi x = 1,122 và N = 104,185, hậu nghiệm là Beta(1,123, 103,064), trung bình khoảng 1.078%, và <span>khoảng tin cậy</span> 95% theo xấp xỉ chuẩn là khoảng 1.015%–1.141%. Khoảng này chỉ có ý nghĩa trong khung mẫu \"các bản sao công khai đã thu thập\"."
+"모집단 비율 θ에 균등 사전을 두면 x = 1,122, N = 104,185일 때 사후분포는 Beta(1,123, 103,064), 평균 약 1.078%, 95% <span>신용구간</span>은 정규 근사로 약 1.015%~1.141%입니다. 이 구간은 \"수집된 공개 사본\"이라는 표본 틀 안에서만 뜻이 있어요.": "Với prior đều cho tỷ lệ tổng thể θ, khi x = 1,122 và N = 104,185, hậu nghiệm là Beta(1,123, 103,064), trung bình khoảng 1.078%, và <span>khoảng tin cậy</span> 95% theo xấp xỉ chuẩn là khoảng 1.015%–1.141%. Khoảng này chỉ có ý nghĩa trong khung mẫu \"các bản sao công khai đã thu thập\".",
+"파일: manifest.json, page_meta.json, kg.json, kg.jsonld, kg.ttl, nodes.csv, edges.csv, references.csl.json, references.bib, references.ris, provenance.csv, README.txt": "Tệp: manifest.json, page_meta.json, kg.json, kg.jsonld, kg.ttl, nodes.csv, edges.csv, references.csl.json, references.bib, references.ris, provenance.csv, README.txt"
 }

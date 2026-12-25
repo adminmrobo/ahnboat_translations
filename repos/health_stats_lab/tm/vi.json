@@ -2004,9 +2004,7 @@
 " — 주장에 출처가 없음 (질문으로 돌릴 것)": " — tuyên bố không có nguồn (chuyển thành câu hỏi)",
 "KG_00_registry.json 미포함": "Không gồm KG_00_registry.json",
 "<button class=\"bt primary\" data-zip=\"1\">꾸러미 ZIP (": "<button class=\"bt primary\" data-zip=\"1\">Gói ZIP (",
-"},\\n  author = {안상선},\\n  year = {2026},\\n  note = {": "},\\n  author = {Ahn Sangsun},\\n  year = {2026},\\n  note = {",
 "},\\n  howpublished = {온라인 해설 페이지}\\n}": "},\\n  howpublished = {Trang giải thích trực tuyến}\\n}",
-"TY  - ELEC\\nAU  - 안상선\\nTI  - ": "TY  - ELEC\\nAU  - Ahn Sangsun\\nTI  - ",
 "복사했습니다.": "Đã sao chép.",
 "복사가 막혀 있습니다. 위 글을 직접 선택해 주세요.": "Không thể sao chép tự động. Vui lòng chọn trực tiếp nội dung phía trên.",
 "위 글이 선택됐습니다. 직접 복사해 주세요.": "Nội dung phía trên đã được chọn. Vui lòng sao chép trực tiếp.",
@@ -2111,5 +2109,7 @@
 "개 (구역·문항 제외)": "mục (không tính phần và câu hỏi)",
 "개 파일)</button>": "tệp)</button>",
 "쪼개 보려면 쪼갤 목록이 있어야 합니다. 그런데 바이러스 변이는 목록이 미리 없습니다. 아미노산 자리 201곳에서 한 자리만 바뀌는 경우도 201 × 19 = 3,819가지이고, 동시에 두 자리가 바뀌면 7,256,100가지입니다 <sup>[계산]</sup>. 정답표를 만들어 놓고 배우는 방식은 쓸 수 없습니다. 그래서 <b>라벨 없이</b> 자료의 구조만으로 무리를 찾는 방법을 씁니다.": "Để tách chúng ra, cần có một danh sách các nhóm để tách. Nhưng với biến thể virus thì danh sách đó không có sẵn. Chỉ riêng việc tại 201 vị trí axit amin chỉ thay đổi một vị trí đã có 201 × 19 = 3.819 khả năng, và nếu hai vị trí đồng thời thay đổi thì có 7.256.100 khả năng <sup>[tính toán]</sup>. Không thể áp dụng cách lập sẵn bảng đáp án để học. Vì vậy, chúng tôi dùng phương pháp tìm nhóm chỉ dựa vào cấu trúc của dữ liệu <b>mà không cần nhãn</b>.",
-"1,000명 중 참 양성 9.9명, 거짓 양성 49.5명이므로 9.9 ÷ 59.4 ≈ 0.167입니다.": "Trong 1.000 người có 9,9 người dương tính thật và 49,5 người dương tính giả, nên 9,9 ÷ 59,4 ≈ 0,167."
+"1,000명 중 참 양성 9.9명, 거짓 양성 49.5명이므로 9.9 ÷ 59.4 ≈ 0.167입니다.": "Trong 1.000 người có 9,9 người dương tính thật và 49,5 người dương tính giả, nên 9,9 ÷ 59,4 ≈ 0,167.",
+"<p class=\"m\">이 모형은 하위집단을 서로 <b>독립</b>으로 만들었습니다. 실제 하위집단은 같은 참가자를 나눈 것이어서 상관이 있고, 그러면 1 − 0.95<sup>k</sup>는 상한에 가까운 값이 됩니다.</p>": "<p class=\"m\">Mô hình này làm các nhóm con <b>độc lập</b> với nhau. Các nhóm con thực tế chia từ cùng một người tham gia nên có tương quan, khi đó 1 − 0.95<sup>k</sup> sẽ là giá trị gần với cận trên.</p>",
+"},\\n  author = {안상선},\\n  year = {2026},\\n  note = {": "},\\n  author = {Ahn Sangsun},\\n  year = {2026},\\n  note = {"
 }

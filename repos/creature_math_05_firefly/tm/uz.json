@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1235,7 +1234,6 @@
 "심장 박동기(페이스메이커)는 다음 박동까지의 &#x27;위상&#x27;을 세다가 때가 되면 전기 신호를 보냅니다. 전력망의 발전기들도 교류의 위상을 맞춰야 전기를 함께 보낼 수 있습니다.": "Yurak stimulyatori (pacemaker) keyingi urishgacha bo‘lgan «fazani» sanaydi va vaqti kelganda elektr signali yuboradi. Elektr tarmog‘idagi generatorlar ham birgalikda quvvat uzatish uchun tok fazasini moslashtirishi kerak.",
 "이 방법의 한계 — 여기서는 단순하게 봤어요": "Bu usulning chegarasi — bu yerda soddalashtirildi",
 "진짜 반딧불이의 박자는 온도에 따라 달라지고(따뜻하면 빨라짐), 한 마리 안에서도 조금씩 흔들립니다. 여기서는 박자가 늘 일정한 시계라고 단순하게 봤습니다. 또 몇몇 반딧불이는 깜빡임을 여러 번 몰아서 하는데, 그런 묶음 박자는 다루지 않았습니다.": "Haqiqiy chaqnoq qurtlar taktini harorat o‘zgartiradi (issiq bo‘lsa tezroq), va bitta qurtning ichida ham biroz tebranadi. Bu yerda takt doim bir xil soat deb soddalashtirildi. Ba’zi qurtlar chaqnashni bir necha marta to‘plab qiladi — bunday guruhli takt bu yerda ko‘rib chiqilmadi.",
-"반딧불이 박자 관찰: Buck, J. (1988) Synchronous rhythmic flashing of fireflies. II. The Quarterly Review of Biology 63(3)": "Chaqnoq qurt taktini kuzatish: Buck, J. (1988) Synchronous rhythmic flashing of fireflies. II. The Quarterly Review of Biology 63(3)",
 "함께 읽으면 좋은 글 — 연구실의 다른 해설": "Birga o‘qish uchun foydali maqolalar — laboratoriyaning boshqa sharhlari",
 "<a href=\"https://adminmrobo.github.io/hello_space_lab/03_polar.html\">좌표 첫걸음 3장 극좌표 — 거리와 방향으로 찍는 점</a> <span>각도를 라디안으로 재는 법</span>": "<a href=\"https://adminmrobo.github.io/hello_space_lab/03_polar.html\">Koordinatalarga birinchi qadam, 3-bob qutb koordinatalari — masofa va yo‘nalish bilan belgilangan nuqta</a> <span>Burchakni radianda o‘lchash</span>",
 "<a href=\"https://adminmrobo.github.io/euclidean_space_lab/00_orientation.html\">자와 각도기의 방 0편 — 가방 점검</a> <span>원 위의 점 (cos θ, sin θ)</span>": "<a href=\"https://adminmrobo.github.io/euclidean_space_lab/00_orientation.html\">Chizg‘ich va transportir xonasi 0-qism — sumkani tekshirish</a> <span>Aylanadagi nuqta (cos θ, sin θ)</span>",
@@ -1724,7 +1722,6 @@
 "6장 15초 쇼츠: 질문, 실험 화면, 숫자 자막 세 개": "6-bob 15 soniyali shorts: savol, tajriba ekrani, raqamli subtitr uchta",
 "박수가 끝날 무렵, 처음엔 제각각이던 박수가 몇 사람이 박자를 맞추기 시작하면 순식간에 공연장 전체가 &#x27;짝, 짝&#x27; 한 박자가 됩니다. 모인 사람이 많을수록 남은 사람이 따라가기 쉬워지는 되먹임입니다.": "Qarsak oxirida boshida tarqoq bo'lgan qarsaklar bir necha kishi ritmga tushgach, bir zumda butun zal 'chak, chak' bir ritmga aylanadi. Ko'p kishi yig'ilgan sayin qolganlarga ergashish osonlashadi — bu teskari aloqa.",
 "심장의 박동 조율 세포(동방결절) 수천 개는 각자 조금씩 다른 박자를 가졌지만 서로 결합해 한 박자로 뜁니다. 전력망에서는 발전기 사이 연결이 문턱보다 약해지면 갑자기 박자가 무너져 정전이 퍼집니다.": "Yurak urishini boshqaruvchi hujayralar (sinus tugunidagi) minglab, har biri biroz boshqacha ritmda bo'lsa ham, bir-biriga bog'lanib bir ritmda uradi. Elektr tarmog'ida generatorlar orasidagi bog'lanish chegaradan pastga tushsa, ritm birdaniga buziladi va uzilish tarqaladi.",
-"원 논문: Kuramoto, Y. (1975) Self-entrainment of a population of coupled non-linear oscillators, Lecture Notes in Physics 39 · 해설: Strogatz, S. H. (2000) From Kuramoto to Crawford, Physica D 143": "Asl maqola: Kuramoto, Y. (1975) Self-entrainment of a population of coupled non-linear oscillators, Lecture Notes in Physics 39 · Sharh: Strogatz, S. H. (2000) From Kuramoto to Crawford, Physica D 143",
 "<a href=\"https://adminmrobo.github.io/fof-money-meridian-/03_fof_between_stations.html\">금융기관끼리 — 정거장 사이의 연결</a> <span>연결이 어느 지점을 넘으면 갑자기 바뀌는 상전이</span>": "<a href=\"https://adminmrobo.github.io/fof-money-meridian-/03_fof_between_stations.html\">Moliya muassasalari orasida — bekatlar orasidagi bog'lanish</a> <span>bog'lanish biror nuqtadan oshsa birdaniga o'zgaradigan fazaviy o'tish</span>",
 "<a href=\"https://adminmrobo.github.io/creature_math_03_amoeba/ch05.html\">아메바 수학 연구실 5장 분열 문턱</a> <span>생물 수학 시리즈의 다른 문턱</span>": "<a href=\"https://adminmrobo.github.io/creature_math_03_amoeba/ch05.html\">Amyoba matematika laboratoriyasi 5-bob bo'linish chegarasi</a> <span>biologik matematika seriyasidagi boshqa chegara</span>",
 "교안의 파이썬 코드로 보면 (몰라도 됩니다) <span class=\"sub\">python/ch06_threshold.py</span>": "Darsdagi Python kodi bilan ko'rish (bilmasangiz ham bo'ladi) <span class=\"sub\">python/ch06_threshold.py</span>",
@@ -1750,8 +1747,6 @@
 "<a class=\"playlink\" href=\"worksheet/ch06.html\">인쇄용 활동지 (질문 3개 · 실험 기록표 · AI 결과 확인표 · 교사용 답) →</a>": "<a class=\"playlink\" href=\"worksheet/ch06.html\">Chop etiladigan faoliyat varag'i (3 savol · tajriba jadvali · AI natija tekshiruvi · o'qituvchi javoblari) →</a>",
 "표지와 장면 그림 4장은 GPT 이미지 생성(CHIBI 스타일)으로 만듭니다. 요청 목록은 `img/jobs/`, 반딧불이 봇 설정 시트는 `img/refs/`에 둡니다. 그림이 들어오기 전에는 3D 놀이터 화면을 대신 씁니다.": "Muqova va 4 ta sahna rasmi GPT tasvir yaratish (CHIBI uslubi) orqali tayyorlanadi. So'rovlar ro'yxati `img/jobs/` da, chaqnoq qo'ng'iz botining sozlama varaqlari `img/refs/` da turadi. Rasmlar kelguncha o'rniga 3D o'yin maydoni ekrani ishlatiladi.",
 "참고": "Manbalar",
-"Kuramoto, Y. (1975). Self-entrainment of a population of coupled non-linear oscillators. *Lecture Notes in Physics* 39. — 쿠라모토 모형": "Kuramoto, Y. (1975). Self-entrainment of a population of coupled non-linear oscillators. *Lecture Notes in Physics* 39. — Kuramoto modeli",
-"Strogatz, S. H. (2000). From Kuramoto to Crawford. *Physica D* 143. — 문턱 K = 2γ 해설": "Strogatz, S. H. (2000). From Kuramoto to Crawford. *Physica D* 143. — K = 2γ chegarasi haqida izoh",
 "Mirollo, R. E., & Strogatz, S. H. (1990). Synchronization of pulse-coupled biological oscillators. *SIAM J. Appl. Math.* 50(6). — 펄스 결합": "Mirollo, R. E., & Strogatz, S. H. (1990). Synchronization of pulse-coupled biological oscillators. *SIAM J. Appl. Math.* 50(6). — Impuls bilan bogʻlangan tebranishlar",
 "<span class=\"who\">박사</span>얼마나 세게 당겨야 모이는지 알았습니다. 마지막 질문이 남았습니다. 모이기 시작한 무리가 거의 완벽한 한 박자가 되기까지 몇 초 걸릴까요? 다음 장에서 계산합니다.": "<span class=\"who\">Doktor</span>Qanchalik kuchli tortilsa, to‘planishini bildik. Oxirgi savol qoldi: to‘plangan to‘da deyarli mukammal bir taktga yetguncha necha soniya ketadi? Keyingi bobda hisoblaymiz.",
 "<a href=\"ch05.html\"><small>← 앞 장</small>5장 질서 지표</a><a class=\"next\" href=\"ch07.html\"><small>다음 장 →</small>7장 지수 감쇠</a>": "<a href=\"ch05.html\"><small>← Oldingi bob</small>5-bob Tartib ko‘rsatkichi</a><a class=\"next\" href=\"ch07.html\"><small>Keyingi bob →</small>7-bob Eksponensial so‘nish</a>",
@@ -1924,5 +1919,7 @@
 "숫자는 저장소의 python/ch05_order.py 실행 결과와 같습니다. 글 · 안상선 ((주)M-Robo 대표)": "Raqamlar omborning python/ch05_order.py ishga tushirish natijasi bilan bir xil. Matn · Ahn Sangsun (M-Robo kompaniyasi rahbari)",
 "숫자는 저장소의 python/ch06_threshold.py 실행 결과와 같습니다. 글 · 안상선 ((주)M-Robo 대표)": "Raqamlar omborning python/ch06_threshold.py ishga tushirish natijasi bilan bir xil. Matn · Ahn Sangsun (M-Robo kompaniyasi rahbari)",
 "숫자는 저장소의 python/ch07_decay.py 실행 결과와 같습니다. 글 · 안상선 ((주)M-Robo 대표)": "Raqamlar omborning python/ch07_decay.py ishga tushirish natijasi bilan bir xil. Matn · Ahn Sangsun (M-Robo kompaniyasi rahbari)",
-"글 · 안상선 ((주)M-Robo 대표) · Ahn Sangsun": "Matn · Ahn Sangsun (M-Robo kompaniyasi rahbari) · Ahn Sangsun"
+"글 · 안상선 ((주)M-Robo 대표) · Ahn Sangsun": "Matn · Ahn Sangsun (M-Robo kompaniyasi rahbari) · Ahn Sangsun",
+"반딧불이 박자 관찰: Buck, J. (1988) Synchronous rhythmic flashing of fireflies. II. The Quarterly Review of Biology 63(3)": "Buck, J. (1988) Fireflies’ synchronous rhythmic flashing. II. The Quarterly Review of Biology 63(3) — chiroq yonish ritmini kuzatish",
+"Strogatz, S. H. (2000). From Kuramoto to Crawford. *Physica D* 143. — 문턱 K = 2γ 해설": "Strogatz, S. H. (2000). From Kuramoto to Crawford. *Physica D* 143. — K = 2γ chegarasi boʻyicha sharh"
 }

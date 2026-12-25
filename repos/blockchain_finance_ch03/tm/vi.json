@@ -1406,8 +1406,6 @@
 "에너지 단위는 예시값이다. 이 대결은 에너지만 잰다. 보안성·탈중앙화는 ②칸에서 따로 본다.": "Đơn vị năng lượng là giá trị ví dụ. Đối đầu này chỉ đo năng lượng. Bảo mật và phi tập trung được xem riêng ở ô ②.",
 "정리": "Tóm tắt",
 "기준": "Tiêu chí",
-"작업증명 (PoW)": "Proof of Work (PoW)",
-"지분증명 (PoS)": "Proof of Stake (PoS)",
 "합의 메커니즘 기반": "Cơ sở đồng thuận",
 "컴퓨팅 파워": "Sức tính toán",
 "보유 암호화폐 양과 기간": "Lượng và thời gian coin nắm giữ",
@@ -1529,7 +1527,6 @@
 "두 방식이 동점이에요.": "hai cách hòa nhau.",
 "51% 공격 비용은 두 방식 모두 \"매우 높음\"(3점)이라 가중치를 올려도 차이가 생기지 않아요.": "Chi phí tấn công 51% đều \"rất cao\" (3 điểm) cho cả hai cách nên tăng trọng số cũng không tạo chênh lệch.",
 "초파리 (작업증명)": "Ruồi giấm (Proof of Work)",
-"주판봇 (지분증명)": "AbaBot (Proof of Stake)",
 "단위": "đơn vị",
 "에너지만 보면 지분증명이 훨씬 적게 든다. 보안과 탈중앙화는 다른 저울에 올려야 한다": "Chỉ xét năng lượng thì Proof of Stake tiêu tốn ít hơn nhiều. Bảo mật và phi tập trung phải đặt lên cái cân khác",
 "블록 100개에 쓴 에너지는 초파리 쪽 ": "Năng lượng tiêu tốn cho 100 khối: phía Ruồi giấm ",
@@ -2627,5 +2624,9 @@
 "33번째 반감기에 보상이 0사토시가 되어 새 코인 발행이 끝난다.": "Đến lần giảm một nửa thứ 33, phần thưởng về 0 satoshi và việc phát hành coin mới kết thúc.",
 "33번째까지 더한 총 발행량": "Tổng lượng phát hành cộng dồn đến lần thứ 33",
 "수수료가 0이면 33번째 반감기 뒤 블록 수입도 0이에요. 채굴할 이유가 사라져요.": "Nếu phí giao dịch bằng 0, thu nhập của khối sau lần giảm một nửa thứ 33 cũng bằng 0. Lúc đó không còn lý do để đào.",
-"실제로는 사토시(1억분의 1 BTC) 단위 정수로 나누므로 끝자리가 잘린다. 33번째 반감기에 보상이 0사토시가 되고, 합계는 20,999,999.9769 BTC다.": "Trên thực tế, phần thưởng được chia thành số nguyên đơn vị satoshi (1/100 triệu BTC) nên phần lẻ bị cắt bỏ. Đến kỳ giảm một nửa thứ 33, phần thưởng về 0 satoshi, và tổng cộng là 20.999.999,9769 BTC."
+"실제로는 사토시(1억분의 1 BTC) 단위 정수로 나누므로 끝자리가 잘린다. 33번째 반감기에 보상이 0사토시가 되고, 합계는 20,999,999.9769 BTC다.": "Trên thực tế, phần thưởng được chia thành số nguyên đơn vị satoshi (1/100 triệu BTC) nên phần lẻ bị cắt bỏ. Đến kỳ giảm một nửa thứ 33, phần thưởng về 0 satoshi, và tổng cộng là 20.999.999,9769 BTC.",
+"작업증명 (PoW)": "Bằng chứng công việc (PoW)",
+"지분증명 (PoS)": "Bằng chứng cổ phần (PoS)",
+"주판봇 (지분증명)": "AbaBot (Bằng chứng cổ phần)",
+"2024년 4월 19일 840,000번째 블록에서 보상이 6.25에서 3.125 BTC로 줄었다": "Vào ngày 19 tháng 4 năm 2024, tại khối thứ 840.000, phần thưởng đã giảm từ 6,25 xuống 3,125 BTC"
 }

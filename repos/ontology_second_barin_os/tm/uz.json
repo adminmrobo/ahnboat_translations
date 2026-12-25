@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1863,5 +1862,5 @@
 "</b>입니다. 묶음(14)과 맨 위 점(34)은 연결 수와 관계없이 고정입니다.": "</b> — bu. To‘plam (14) va yuqori nuqta (34) bog‘lanishlar soniga bog‘liq emas, doimiy.",
 "층 ": "qatlam ",
 " 실제 데이터에서 여섯 층에 든 개념은 \\'과적합\\' 하나입니다.": " Haqiqiy ma'lumotda olti qatlamdagi tushuncha \\'haddan tashqari moslashish\\' (overfitting) bitta.",
-"<b id=\"p1n\">3</b><span>조각 수</span>": "<b id=\"p1n\">3</b><span>bo‘lak soni</span>"
+"<b id=\"p1n\">3</b><span>조각 수</span>": "<b id=\"p1n\">3</b><span>boʻlaklar soni</span>"
 }

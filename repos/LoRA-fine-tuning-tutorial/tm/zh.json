@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -987,5 +986,6 @@
 "rank별 뒤집은 숫자 점수(LoRA 켬): rank 1 62.2 % (384개) · rank 2 88.0 % (768개) · rank 4 91.8 % (1,536개) · rank 8 94.9 % (3,072개) · rank 16 96.2 % (6,144개).": "各rank的翻转数字得分（开启LoRA）：rank 1 62.2 %（384个）· rank 2 88.0 %（768个）· rank 4 91.8 %（1,536个）· rank 8 94.9 %（3,072个）· rank 16 96.2 %（6,144个）。",
 "핵심 숫자 3개: **1,536개(W의 4.7%) · 91.8 % · 97.1 %**": "三个关键数字：**1,536个（W的4.7%）· 91.8 % · 97.1 %**",
 "데이터: scikit-learn에 들어 있는 손글씨 숫자 1,797장(UCI Optical Recognition of Handwritten Digits, 8×8)을 16×16으로 키워 썼습니다(scikit-learn 1.x `load_digits`, 2026-11-26 사용). 학습 1,347장 · 시험 450장.": "数据：使用scikit-learn自带的手写数字1,797张（UCI Optical Recognition of Handwritten Digits，8×8），放大为16×16使用（scikit-learn 1.x `load_digits`，2026-11-26使用）。训练1,347张 · 测试450张。",
-"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"第{2}句台词\">{3}</button>"
+"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"第{2}句台词\">{3}</button>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

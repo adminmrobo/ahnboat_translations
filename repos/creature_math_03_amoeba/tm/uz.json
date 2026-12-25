@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1358,7 +1357,6 @@
 "`img/`의 표지와 장면 그림 4장은 GPT 이미지 생성으로 만들었습니다(요청 목록 `img/jobs/gpt_jobs_r1.jsonl`, 아메바 봇 설정 시트 `img/refs/ref_amoebabot_sheet.png`). 연구실 공통 수위 기준을 따랐습니다.": "`img/` dagi muqova va 4 ta sahna rasmi GPT tasvir yaratish orqali tayyorlangan (so‘rovlar ro‘yxati `img/jobs/gpt_jobs_r1.jsonl`, amyoba bot sozlamalari varag‘i `img/refs/ref_amoebabot_sheet.png`). Laboratoriyaning umumiy yoshga mos mezoni qo‘llangan.",
 "![아메바 봇이 접시 위에서 1, 2, 4, 8마리로 늘어나는 장면](img/scene_04_doubling_trays.webp)": "![Amyoba bot idishda 1, 2, 4, 8 tagacha ko‘payadigan sahna](img/scene_04_doubling_trays.webp)",
 "참고": "Manbalar",
-"Blinn, J. F. (1982). A Generalization of Algebraic Surface Drawing. *ACM Transactions on Graphics*. — 거리장(메타볼)": "Blinn, J. F. (1982). A Generalization of Algebraic Surface Drawing. *ACM Transactions on Graphics*. — masofa maydoni (metaball)",
 "Perlin, K. (1985). An Image Synthesizer. *SIGGRAPH*. — 매끄러운 노이즈": "Perlin, K. (1985). An Image Synthesizer. *SIGGRAPH*. — silliq shovqin",
 "Lorensen, W. E., & Cline, H. E. (1987). Marching Cubes. *SIGGRAPH*. — 등치선 찾기": "Lorensen, W. E., & Cline, H. E. (1987). Marching Cubes. *SIGGRAPH*. — izosirt nuqtalarni topish",
 "3t² − 2t³. 0에서 1로 가되 양 끝 기울기가 0인 곡선": "3t² − 2t³. 0dan 1ga boradi, lekin ikki uchida egilish 0 bo‘lgan egri chiziq",
@@ -1923,9 +1921,9 @@
 "계산기가 제곱근을 구할 때, 개발자가 &#x27;어느 커밋부터 오류가 났나&#x27;를 찾을 때(git bisect), 3D 프로그램이 빛이 물체에 닿는 자리를 찾을 때 이분법을 씁니다.": "Kalkulyator ildizni hisoblaganda, dasturchi «qaysi commitdan xato boshlangan» deb izlaganda (git bisect), 3D dastur nur buyumga tegadigan joyni topganda ham ikkiga bo‘lish usuli ishlatiladi.",
 "<span class=\"who\">박사</span>아메바가 먹이를 찾아갑니다. 먹고 자라면 언젠가 둘로 나뉘어야 합니다. 다음 장에서는 &#x27;언제 허리가 끊어지는가&#x27;를 계산합니다.": "<span class=\"who\">Doktor</span> ameba ovqat izlab boradi. Ovqatlanib oʻsgach, bir kun ikkiga boʻlinishi kerak. Keyingi bobda «boʻlinish qachon sodir boʻladi» degan savolni hisoblaymiz.",
 "2^t 로 써서 주기 12를 빼먹는지 — 36초에 687억 마리가 나오면 그 실수입니다.": "2^t deb yozib, 12 davrni tushirib qoldirayotganingizni tekshiring — 36 soniyada 68.7 mlrd dona chiqsa, shu xato boʻladi.",
-"n = 4 대신 제곱(n = 2)만 쓰는지 — 출력의 &#x27;끝 ÷ 골짜기&#x27;가 1.77이 아니라 1.22만 나오면 혹이 뭉개진 것입니다.": "Faqat n = 4 emas, kvadrat (n = 2) ishlatilganmi — chiqishdagi «oxirgi ÷ chuqurlik» 1.77 emas, faqat 1.22 bo‘lsa, tepalik yo‘qolgan bo‘ladi.",
-"k번 반으로 나눈 횟수. 10번이면 1,024조각": "k marta ikkiga bo‘lish soni. 10 marta bo‘lsa 1 024 bo‘lak",
-"<b>하루</b> 열 번만 물어도 3을 1,024조각 낸 만큼 정확해지네요. 놀이터는 선마다 열세 번 물어요.": "<b>Haru</b> o‘nta marta so‘rasa ham, 3 ni 1 024 bo‘lakka bo‘lgandek aniqlashadi. O‘yin maydonchasi har chiziqda o‘n uchta marta so‘raydi.",
-"<b>왜 중요한가:</b> 반지름을 반으로 하면 몸의 양이 1/8씩, 둘 합쳐 1/4만 남아 몸의 3/4이 사라집니다.": "<b>Nega muhim:</b> Radius yarmiga tushsa, har bir jism hajmi 1/8 ga kamayadi, ikkalasi birgalikda 1/4 qoladi, ya’ni jismning 3/4 qismi yo‘qoladi.",
-"딸 반지름을 0.5로 하는지 — 그러면 몸의 양이 1/4만 남습니다. 0.7937인지 보세요.": "Qiz radiusini 0.5 deb olamizmi — unda jism hajmining faqat 1/4 qismi qoladi. 0.7937 ekanini ko‘ring."
+"n = 4 대신 제곱(n = 2)만 쓰는지 — 출력의 &#x27;끝 ÷ 골짜기&#x27;가 1.77이 아니라 1.22만 나오면 혹이 뭉개진 것입니다.": "n = 4 oʻrniga faqat kvadratni (n = 2) ishlatayotganingizni tekshiring — chiqishdagi «oxiri ÷ vodiy» 1.77 emas, balki faqat 1.22 chiqsa, qoʻhon yassilanib ketgan boʻladi.",
+"k번 반으로 나눈 횟수. 10번이면 1,024조각": "k marta ikkiga boʻlingan son. 10 marta boʻlinsa, 1,024 boʻlak",
+"<b>하루</b> 열 번만 물어도 3을 1,024조각 낸 만큼 정확해지네요. 놀이터는 선마다 열세 번 물어요.": "<b>Haru</b> Atigi oʻn marta soʻrasak ham, 3 ni 1,024 boʻlakka boʻlgandek aniq boʻlib qoladi. Oʻyingoh har bir chiziq uchun oʻn uch marta soʻraydi.",
+"<b>왜 중요한가:</b> 반지름을 반으로 하면 몸의 양이 1/8씩, 둘 합쳐 1/4만 남아 몸의 3/4이 사라집니다.": "<b>Nega muhim:</b> radiusni yarmiga kamaytirsangiz, tana hajmi har safar 1/8 ga tushadi, ikkalasi birgalikda atigi 1/4 qoladi va tananing 3/4 qismi yoʻqoladi.",
+"딸 반지름을 0.5로 하는지 — 그러면 몸의 양이 1/4만 남습니다. 0.7937인지 보세요.": "Qiz radiusini 0.5 qilib olayotganingizni tekshiring — u holda tana hajmi atigi 1/4 qoladi. 0.7937 ekanini koʻring."
 }

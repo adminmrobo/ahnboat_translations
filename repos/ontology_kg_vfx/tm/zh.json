@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1475,5 +1474,6 @@
 "술어의 앞자리 약속을 <span class=\"jt\" data-tip=\"술어 앞자리(주어)에 올 수 있는 종류. 영어로 domain.\">정의역</span>, 뒷자리 약속을 <span class=\"jt\" data-tip=\"술어 뒷자리(목적어)에 올 수 있는 종류. 영어로 range.\">치역</span>이라고 합니다. 이 약속 덕분에 방향이 뒤집힌 문장이 걸러집니다.": "将谓词前面的约定称为<span class=\"jt\" data-tip=\"谓词前面（主语）可以出现的种类。英文为 domain。\">定义域</span>，将后面的约定称为<span class=\"jt\" data-tip=\"谓词后面（宾语）可以出现的种类。英文为 range。\">值域</span>。借助这些约定，方向颠倒的句子会被过滤掉。",
 "대상마다 웹 주소(URI)를 붙이고 다른 데이터와 이어 공개하면 <span class=\"jt\" data-tip=\"Linked Open Data. 온톨로지로 뜻을 정리한 데이터를 웹 표준으로 공개하고 다른 데이터와 이은 것.\">LOD</span>가 됩니다.": "为每个对象分配网络地址（URI），并与其他数据相连公开，即成为<span class=\"jt\" data-tip=\"Linked Open Data。用本体整理含义的数据按照网络标准公开并与其他数据相连。\">LOD</span>。",
 "행렬 A가 <span class=\"jt\" data-tip=\"모든 벡터 v에 대해 v*Av ≥ 0인 행렬. 유사도(커널) 행렬이 대표적인 예.\">양의 준정부호</span>이면 ⟨u, v⟩<sub>A</sub> = u*Av 는 \"거의 내적\"(세미 내적)이 됩니다. 길이가 0인데 0이 아닌 벡터가 있을 수 있습니다.": "若矩阵 A 是<span class=\"jt\" data-tip=\"对所有向量 v 都满足 v*Av ≥ 0 的矩阵。相似度（核）矩阵是典型例子。\">半正定</span>的，则 ⟨u, v⟩<sub>A</sub> = u*Av 就是“近似内积”（半内积）。可能存在长度为 0 但并非零的向量。",
-"<div class=\"tools\"><input type=\"search\" placeholder=\"찾기 — 가중치, overfitting, 케니언, 냄새 기억 노트 …\" aria-label=\"지식 색인 검색\"></div>": "<div class=\"tools\"><input type=\"search\" placeholder=\"查找 — 权重、overfitting、肯尼恩、气味记忆笔记 …\" aria-label=\"知识索引搜索\"></div>"
+"<div class=\"tools\"><input type=\"search\" placeholder=\"찾기 — 가중치, overfitting, 케니언, 냄새 기억 노트 …\" aria-label=\"지식 색인 검색\"></div>": "<div class=\"tools\"><input type=\"search\" placeholder=\"查找 — 权重、overfitting、肯尼恩、气味记忆笔记 …\" aria-label=\"知识索引搜索\"></div>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

@@ -800,7 +800,6 @@
 "평균 제곱 오차(Mean Squared Error). 빗나간 거리를 제곱해 평균 낸 벌점": "MSE (Mean Squared Error). Hình phạt là trung bình bình phương khoảng cách sai",
 "확률적 경사 하강(Stochastic Gradient Descent) · 아담(Adaptive Moment Estimation). 손잡이를 고치는 방법의 이름": "SGD (Stochastic Gradient Descent) · Adam (Adaptive Moment Estimation). Tên các cách chỉnh tay quay",
 "합성곱 신경망(Convolutional Neural Network). 작은 창으로 사진을 훑는 신경망": "CNN (Convolutional Neural Network). Mạng nơ-ron quét ảnh bằng một ô nhỏ",
-"순환 신경망(Recurrent Neural Network) · 장단기 기억(Long Short-Term Memory) · 게이트 순환 유닛(Gated Recurrent Unit)": "RNN (Recurrent Neural Network) · LSTM (Long Short-Term Memory) · GRU (Gated Recurrent Unit)",
 "배치 정규화(Batch Normalization). 층을 지나는 숫자의 크기를 고르게 맞추는 방법": "Batch Normalization. Cách làm đều độ lớn các số đi qua lớp",
 "오늘의 수험생과 도우미 — 연구실 식구": "Thí sinh hôm nay và các trợ thủ — thành viên phòng nghiên cứu",
 "밑줄 친 말을 누르면 뜻이 나옵니다. 출제와 채점은 박사만 합니다.": "Nhấn vào chữ được gạch chân để xem nghĩa. Người ra đề và chấm điểm chỉ có Tiến sĩ.",
@@ -874,7 +873,6 @@
 "사진, 글, 소리, 영상": "Ảnh, chữ, âm thanh, video",
 "보기": "Ví dụ",
 "선형 회귀, 결정 나무, 랜덤 포레스트": "Hồi quy tuyến tính, cây quyết định, rừng ngẫu nhiên",
-"CNN, RNN, LSTM, 트랜스포머": "CNN, RNN, LSTM, Transformer",
 "왜 이 방법을 쓰나": "Vì sao dùng cách này",
 "<b>문제:</b> 사진이나 글은 \"어떤 단서를 볼지\"를 사람이 일일이 정하기 어렵습니다.": "<b>Vấn đề:</b> với ảnh hay chữ, khó để người tự chọn xem đặc trưng nào.",
 "<b>결과:</b> 뉴런 하나는 단순하지만, 층을 쌓으면 복잡한 무늬를 나타낼 수 있습니다.": "<b>Kết quả:</b> một nơ-ron đơn giản, nhưng xếp lớp thì có thể biểu diễn các hoa văn phức tạp.",
@@ -1269,7 +1267,6 @@
 "합성곱, 풀링, 전이 학습": "Tích chập, gộp, transfer learning",
 "7·8·10장": "Chương 7·8·10",
 "쪽지를 넘기며 읽거나, 한꺼번에 서로 견준다": "Lật mẩu nhớ từng cái hoặc so sánh cùng lúc",
-"RNN, LSTM, GRU, 트랜스포머": "RNN, LSTM, GRU, Transformer",
 "9·10장": "Chương 9·10",
 "종례": "Tổng kết cuối ngày",
 "문제로 확인한다. 노트의 숫자는 검산한다": "Kiểm tra bằng câu hỏi. Số trong sổ tay thì tự tính lại",
@@ -1737,7 +1734,6 @@
 "검증 벌점이 가장 낮은 때 (": "Điểm phạt kiểm định thấp nhất khi (",
 "멈춘 때 · 참는 횟수 ": "Dừng khi · số lần chờ ",
 "50에폭까지 갔을 때 검증 벌점": "Điểm phạt kiểm định khi chạy đủ 50 epoch",
-"1에폭의 이터레이션 · 배치 ": "Iteration trong 1 epoch · batch ",
 "이터레이션: 1000 ÷ <b>": "Iteration: 1000 ÷ <b>",
 " → 올림 ": " → làm tròn lên ",
 "훈련 벌점은 50에폭 내내 내려갑니다. 검증 벌점은 ": "Điểm phạt huấn luyện cứ giảm suốt 50 epoch. Điểm phạt kiểm định thấp nhất ở epoch ",
@@ -1927,5 +1923,9 @@
 "만 남습니다.": "chỉ còn lại.",
 "까지 커집니다.": "đến mức lớn.",
 "개</summary><span class=\"small\">": "khái niệm</summary><span class=\"small\">",
-"개는 위에 있어요.": "khái niệm ở trên."
+"개는 위에 있어요.": "khái niệm ở trên.",
+"순환 신경망(Recurrent Neural Network) · 장단기 기억(Long Short-Term Memory) · 게이트 순환 유닛(Gated Recurrent Unit)": "Mạng nơ-ron hồi quy (Recurrent Neural Network) · Bộ nhớ ngắn-dài hạn (Long Short-Term Memory) · Đơn vị hồi quy có cổng (Gated Recurrent Unit)",
+"1에폭의 이터레이션 · 배치 ": "Số vòng lặp trong 1 epoch · batch ",
+"CNN, RNN, LSTM, 트랜스포머": "CNN, RNN, LSTM, Transformer",
+"RNN, LSTM, GRU, 트랜스포머": "RNN, LSTM, GRU, Transformer"
 }

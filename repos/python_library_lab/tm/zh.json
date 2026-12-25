@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1231,7 +1230,6 @@
 "설치가 적고, 관리가 살아 있고, 할 일과 크기가 맞는 도구를 고르는 기준이다.": "选择安装少、维护活跃、与任务和规模相匹配的工具的标准。",
 "AI 추천 따져 보기": "审视 AI 的推荐",
 "AI에게 사정을 함께 알려 주고, 받은 답을 선택 기준으로 다시 따져 보는 방법이다.": "把具体情况一并告诉 AI，再按选择标准重新审视它给出的答案的方法。",
-"안상선 (2026). python_library_lab.": "Ahn Sangsun (2026). python_library_lab.",
 "설치 필요 없음": "无需安装",
 "계산기를 코드로 부르기": "用代码调用计算器",
 "책상 위 공학용 계산기": "桌上的工程计算器",
@@ -2547,5 +2545,16 @@
 "from bs4 import BeautifulSoup\nsoup = BeautifulSoup('<p>가격표</p>', 'html.parser')\nprint(soup.h1.text)": "from bs4 import BeautifulSoup\nsoup = BeautifulSoup('<p>价格表</p>', 'html.parser')\nprint(soup.h1.text)",
 "from bs4 import BeautifulSoup\nhtml = '<ul><li>커피 3000</li><li>라떼 4500</li></ul>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint(len(soup.find_all('li')))": "from bs4 import BeautifulSoup\nhtml = '<ul><li>咖啡 3000</li><li>拿铁 4500</li></ul>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint(len(soup.find_all('li')))",
 "ensure_ascii=False를 빼면 '라떼'가 \\ub77c\\ub5bc처럼 보여요. 고장이 아니라 영문자만 쓰는 안전 모드입니다. 사람이 읽을 파일이면 False로 주세요.": "缺少 ensure_ascii=False 时，“拿铁”会显示为 \\ub77c\\ub5bc 之类的形式。这不是故障，而是只使用 ASCII 字符的安全模式。如果文件要给人阅读，请设为 False。",
-"from nltk.tokenize import wordpunct_tokenize\nfrom nltk import FreqDist\n\nreview = \"Great latte! Great service, slow wifi. Great!\"\ntokens = wordpunct_tokenize(review.lower())   # 소문자로 바꾸고 자르기\nprint(\"조각:\", tokens)\n\nwords = [t for t in tokens if t.isalpha()]     # 문장 부호 빼기\nprint(\"단어 빈도 상위:\", FreqDist(words).most_common(2))\n\n# 한국어는 띄어쓰기만으로는 부족하다\nprint(\"한국어:\", wordpunct_tokenize(\"라떼가 맛있어요! 라떼는 최고\"))": "from nltk.tokenize import wordpunct_tokenize\nfrom nltk import FreqDist\n\nreview = \"Great latte! Great service, slow wifi. Great!\"\ntokens = wordpunct_tokenize(review.lower())   # 转为小写并切分\nprint(\"词元:\", tokens)\n\nwords = [t for t in tokens if t.isalpha()]     # 去掉标点\nprint(\"高频词:\", FreqDist(words).most_common(2))\n\n# 中文不能只靠空格切分\nprint(\"中文:\", wordpunct_tokenize(\"拿铁很好喝！拿铁最棒\"))"
+"from nltk.tokenize import wordpunct_tokenize\nfrom nltk import FreqDist\n\nreview = \"Great latte! Great service, slow wifi. Great!\"\ntokens = wordpunct_tokenize(review.lower())   # 소문자로 바꾸고 자르기\nprint(\"조각:\", tokens)\n\nwords = [t for t in tokens if t.isalpha()]     # 문장 부호 빼기\nprint(\"단어 빈도 상위:\", FreqDist(words).most_common(2))\n\n# 한국어는 띄어쓰기만으로는 부족하다\nprint(\"한국어:\", wordpunct_tokenize(\"라떼가 맛있어요! 라떼는 최고\"))": "from nltk.tokenize import wordpunct_tokenize\nfrom nltk import FreqDist\n\nreview = \"Great latte! Great service, slow wifi. Great!\"\ntokens = wordpunct_tokenize(review.lower())   # 转为小写并切分\nprint(\"词元:\", tokens)\n\nwords = [t for t in tokens if t.isalpha()]     # 去掉标点\nprint(\"高频词:\", FreqDist(words).most_common(2))\n\n# 中文不能只靠空格切分\nprint(\"中文:\", wordpunct_tokenize(\"拿铁很好喝！拿铁最棒\"))",
+"from pydantic import BaseModel, Field, ValidationError\n\nclass Order(BaseModel):\n    menu: str\n    qty: int = Field(gt=0, le=20)     # 1잔 이상 20잔 이하\n    price: float\n\nok = Order(menu=\"Latte\", qty=\"3\", price=4500)   # 글자 \"3\"은 숫자 3으로 바꿔 준다\nprint(\"통과:\", ok)\nprint(\"합계:\", ok.qty * ok.price)\n\nfor bad in [dict(menu=\"Tea\", qty=\"세 잔\", price=3500),\n            dict(menu=\"Tea\", qty=0, price=3500)]:\n    try:\n        Order(**bad)\n    except ValidationError as e:\n        print(\"거절:\", e.errors()[0][\"loc\"], \"-\", e.errors()[0][\"msg\"])": "from pydantic import BaseModel, Field, ValidationError\n\nclass Order(BaseModel):\n    menu: str\n    qty: int = Field(gt=0, le=20)     # 1杯以上20杯以下\n    price: float\n\nok = Order(menu=\"Latte\", qty=\"3\", price=4500)   # 字符串\"3\"会被转换为数字3\nprint(\"通过:\", ok)\nprint(\"合计:\", ok.qty * ok.price)\n\nfor bad in [dict(menu=\"Tea\", qty=\"세 잔\", price=3500),\n            dict(menu=\"Tea\", qty=0, price=3500)]:\n    try:\n        Order(**bad)\n    except ValidationError as e:\n        print(\"拒绝:\", e.errors()[0][\"loc\"], \"-\", e.errors()[0][\"msg\"])",
+"Pydantic이 '3'은 통과시키고 '세 잔'은 거절한 이유를 설명해 줘. 이렇게 자동으로 바꿔 주는 것이 위험할 수 있는 경우도 알려 줘.\n[출력 붙여 넣기]": "请解释Pydantic为什么让'3'通过而拒绝'세 잔'。也请说明这种自动转换在哪些情况下可能有风险。\n[粘贴输出]",
+"qty='세 잔'": "qty='세 잔'",
+"거절 '세 잔'": "拒绝 '세 잔'",
+"'3'은 숫자로 바뀌어 통과, '세 잔'과 0잔은 이유와 함께 거절됐어요.": "'3'被转换为数字而通过；“세 잔”和0杯则因原因被拒绝。",
+"안상선 (2026). python_library_lab.": "安相善 (2026). python_library_lab.",
+"출력에서 '라떼가'와 '라떼는'이 다른 조각으로 나온 이유와, 한국어 분석에는 어떤 도구(형태소 분석기)를 쓰는지 알려 줘.": "说明输出中“라떼가”和“라떼는”被拆成不同片段的原因，以及韩语分析使用哪种工具（词素分析器）。",
+"영어는 그 정도로도 시작할 수 있어요. 한국어는 '라떼가'·'라떼는'이 다른 단어가 돼 버려요. 출력 마지막 줄을 보세요.": "英语用这样就能开始。韩语的“라떼가”“라떼는”会被当成不同的词。请看输出的最后一行。",
+"조각: ['great', 'latte', '!', 'great', 'service', ',', 'slow', 'wifi', '.', 'great', '!']\n단어 빈도 상위: [('great', 3), ('latte', 1)]\n한국어: ['라떼가', '맛있어요', '!', '라떼는', '최고']": "片段：['great', 'latte', '!', 'great', 'service', ',', 'slow', 'wifi', '.', 'great', '!']\n词频前列：[('great', 3), ('latte', 1)]\n韩语：['라떼가', '맛있어요', '!', '라떼는', '최고']",
+"'great'가 3번. 한국어 줄에서는 '라떼가'와 '라떼는'이 따로 세어지는 한계도 보여요.": "“great”出现了3次。韩语那一行也显示了局限：“라떼가”和“라떼는”被分别计数。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

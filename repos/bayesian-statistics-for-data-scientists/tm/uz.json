@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -6382,5 +6381,6 @@
 "</a><a href=\"11_bayesian_vision.html\"><span class=\"ct th-11\" aria-hidden=\"true\"></span><b>11회차 · 해시태그 추천, 영상 진단의 불확실성, 베이지안 딥러닝</b><strong>이미지 &amp; 미디어 데이터 — 베이지안 컴퓨터 비전</strong><small>AI가 &quot;95% 확신&quot;이라고 말할 때, 정말 그만큼 믿어도 될까?</small>": "</a><a href=\"11_bayesian_vision.html\"><span class=\"ct th-11\" aria-hidden=\"true\"></span><b>11-mashg'ulot · hashteg tavsiyasi, video tashxisidagi noaniqlik, Bayes chuqur o'rganishi</b><strong>Tasvir va media ma'lumotlari — Bayes kompyuter ko'rishi</strong><small>AI \"95% ishonch\" deganda, haqiqatan ham shuncha ishonsa bo'ladimi?</small>",
 "AI가 &quot;95% 확신&quot;이라고 말할 때, 정말 그만큼 믿어도 될까?": "AI \"95% ishonch\" deganda, haqiqatan ham shuncha ishonsa bo'ladimi?",
 "<a href=\"11_bayesian_vision.html\"><span class=\"tw-badge\" style=\"--c:#2563c9\">11F</span><b>미디어·비전 AI랩</b><span>11회차 · 이미지 &amp; 미디어 데이터 — 베이지안 컴퓨터 비전</span></a>": "<a href=\"11_bayesian_vision.html\"><span class=\"tw-badge\" style=\"--c:#2563c9\">11-qavat</span><b>Media va ko'rish AI laboratoriyasi</b><span>11-mashg'ulot · Tasvir va media ma'lumotlari — Bayes kompyuter ko'rishi</span></a>",
-"회차별 배경 문헌(Bayes 1763, Metropolis 1953, Page·Brin 1999, Blei 2003, Gal·Ghahramani 2016 등)은 각 페이지의 꾸러미에 CSL-JSON·BibTeX·RIS로 들어 있으며, 서지 세부는 \"확인 필요\"로 표시했습니다.": "Har bir mashg'ulotning fon adabiyoti (Bayes 1763, Metropolis 1953, Page·Brin 1999, Blei 2003, Gal·Ghahramani 2016 va boshqalar) har bir sahifa to'plamida CSL-JSON, BibTeX va RIS formatida berilgan; bibliografik tafsilotlar \"tekshirish kerak\" deb belgilangan."
+"회차별 배경 문헌(Bayes 1763, Metropolis 1953, Page·Brin 1999, Blei 2003, Gal·Ghahramani 2016 등)은 각 페이지의 꾸러미에 CSL-JSON·BibTeX·RIS로 들어 있으며, 서지 세부는 \"확인 필요\"로 표시했습니다.": "Har bir mashg'ulotning fon adabiyoti (Bayes 1763, Metropolis 1953, Page·Brin 1999, Blei 2003, Gal·Ghahramani 2016 va boshqalar) har bir sahifa to'plamida CSL-JSON, BibTeX va RIS formatida berilgan; bibliografik tafsilotlar \"tekshirish kerak\" deb belgilangan.",
+"보고서엔 P90만 크게 쓰자. 경영진은 큰 숫자를 좋아해!": "Hisobotda faqat P90 ni katta qilib yozaylik. Rahbariyat katta raqamni yaxshi ko‘radi-ku!"
 }

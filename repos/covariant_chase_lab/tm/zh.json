@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -2336,7 +2335,6 @@
 "<b>조수 하루 · 주판봇 편</b>": "<b>助手 Haru · 算盘宝篇</b>",
 "요즘은 AI가 날씨를 예보한다던데, 그럼 태풍 진로도 다 맞히는 거 아니에요?": "现在听说 AI 也能做天气预报，那台风路径也能全部猜中吗？",
 "좋은 질문이에요. 먼저 전통 방식부터 볼까요? 수치예보는 물리 방정식을 컴퓨터 알고리즘으로 바꿔 슈퍼컴퓨터로 푸는 방식입니다<sup>[11]</sup>. 기상 인공지능은 지난 수십 년의 재분석 자료(ERA5)로 날씨가 어떻게 변해 가는지를 배웁니다<sup>[11]</sup>.": "好问题。我们先看传统方法。数值预报是把物理方程转换成计算机算法，用超级计算机求解<sup>[11]</sup>。气象人工智能则从过去几十年的再分析数据（ERA5）中学习天气如何变化<sup>[11]</sup>。",
-"<b class=\"t\">GraphCast</b><span class=\"yr\">구글 딥마인드 · Science 2023</span>": "<b class=\"t\">GraphCast</b><span class=\"yr\">Google DeepMind · Science 2023</span>",
 "그래프 신경망으로 만든 예보 모델입니다. 10일 예보를 TPU v4 한 대에서 1분 안에 내고, 단순한 태풍 추적기를 붙였을 때 진로를 ECMWF의 HRES보다 더 정확히 맞혔습니다<sup>[11]</sup>.": "这是用图神经网络构建的预报模型。在一台 TPU v4 上一分钟内给出 10 天的预报，加上简单的台风追踪器后，路径比 ECMWF 的 HRES 预报得更准<sup>[11]</sup>。",
 "<b class=\"t\">Pangu-Weather</b><span class=\"yr\">화웨이 클라우드 · Nature 2023</span>": "<b class=\"t\">Pangu-Weather</b><span class=\"yr\">华为云 · Nature 2023</span>",
 "<b class=\"t\">GenCast</b><span class=\"yr\">구글 딥마인드 · Nature (2024년 12월 공개)</span>": "<b class=\"t\">GenCast</b><span class=\"yr\">Google DeepMind · Nature（2024 年 12 月公开）</span>",
@@ -2637,5 +2635,7 @@
 "<div class=\"tools chips\" role=\"group\" aria-label=\"종류\"></div>": "<div class=\"tools chips\" role=\"group\" aria-label=\"类型\"></div>",
 "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"검색 결과\"></div>": "<div class=\"grid2\"><div class=\"list\" role=\"listbox\" aria-label=\"搜索结果\"></div>",
 "<div><div class=\"gbox\"><canvas aria-label=\"선택한 항목과 이웃 관계 그래프\"></canvas></div><div class=\"legend\"></div>": "<div><div class=\"gbox\"><canvas aria-label=\"所选项目及其邻接关系图\"></canvas></div><div class=\"legend\"></div>",
-"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载资源包 ZIP</button><span class=\"note zc\"></span></div>"
+"<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>选择范围与格式</h3><div class=\"tools sc\" role=\"group\" aria-label=\"范围\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">下载资源包 ZIP</button><span class=\"note zc\"></span></div>",
+"<b class=\"t\">GraphCast</b><span class=\"yr\">구글 딥마인드 · Science 2023</span>": "<b class=\"t\">GraphCast</b><span class=\"yr\">谷歌 DeepMind · Science 2023</span>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

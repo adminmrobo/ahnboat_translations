@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "36 000 000 предложений. Словарь — 32 000 фрагментов слов.",
 "newstest2013 (개발 세트)": "newstest2013 (dev-набор)",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "Англо-немецкий dev-набор, на котором измерены варианты из таблицы 3.",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "Около 40 000 предложений для обучения синтаксическому разбору. Тест — раздел 23.",
 "★ 되찾기 장난감 데이터": "Игрушечные данные «вернуть ★»",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "Предложения из 8 видов символов, один ★ в первой трети. По 200 предложений на каждую длину, seed 3.",
@@ -1036,5 +1035,6 @@
 "원작 아이디어: 고전 머신러닝 인포그래픽 카드(MindFrame Labs 표기)의 비지도학습 주제를 EP.07 지도학습의 짝으로 다시 구성했습니다. 원본 그림·숫자·로고는 쓰지 않았고, 하숙집 예시 데이터를 새로 만들어 다시 계산했습니다.\n  · 연표: Pearson 1901 (PCA) · Ward 1963 (계층 군집) · MacQueen 1967 (K-means) · Dempster, Laird &amp; Rubin 1977 (EM) · Rousseeuw 1987 (실루엣) · Ester, Kriegel, Sander &amp; Xu 1996 (DBSCAN) · Liu, Ting &amp; Zhou 2008 (Isolation Forest)\n  · <a href=\"https://www.ahnboat.xyz/\">AHNBOAT LAB</a> · 그림: <a href=\"https://adminmrobo.github.io/fruitfly-lab-expressions/\">캐릭터 팩</a>\n  · Reon Ahn's Page © 2022 Reon Ahn · <a href=\"https://creativecommons.org/licenses/by-nc/4.0/deed.ko\">CC BY-NC 4.0</a>": "Исходная идея: тема обучения без учителя из классической инфографики по машинному обучению (с пометкой MindFrame Labs) заново выстроена как пара к эпизоду EP.07 об обучении с учителем. Оригинальные рисунки, цифры и логотипы не использовались: данные о пансионах созданы заново и пересчитаны.\n  · Хронология: Pearson 1901 (PCA) · Ward 1963 (иерархическая кластеризация) · MacQueen 1967 (K-means) · Dempster, Laird &amp; Rubin 1977 (EM) · Rousseeuw 1987 (силуэт) · Ester, Kriegel, Sander &amp; Xu 1996 (DBSCAN) · Liu, Ting &amp; Zhou 2008 (Isolation Forest)\n  · <a href=\"https://www.ahnboat.xyz/\">AHNBOAT LAB</a> · Иллюстрации: <a href=\"https://adminmrobo.github.io/fruitfly-lab-expressions/\">набор персонажей</a>\n  · Reon Ahn's Page © 2022 Reon Ahn · <a href=\"https://creativecommons.org/licenses/by-nc/4.0/deed.ko\">CC BY-NC 4.0</a>",
 "어디에도 안 이어진 11채는 회색이에요. 외딴 집 10채가 다 들어 있어요.": "11 пансионов, не связанных ни с чем, показаны серым. Все 10 уединённых домов среди них.",
 "# 회색 11채": "# 11 серых",
-"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Реплика {2}\">{3}</button>"
+"<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Реплика {2}\">{3}</button>",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

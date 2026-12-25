@@ -791,7 +791,6 @@
 "\"무엇이 최고냐\"는 무엇으로 재느냐에 따라 바뀝니다. 같은 조건에서 여러 번 재야 공정한 결론이 나옵니다.": "\"Cái nào tốt nhất\" đổi theo cách đo. Đo nhiều lần trong cùng điều kiện mới cho kết luận công bằng.",
 "모델을 고를 때 속도(비용), 안정성, 정확도를 따로 봐야 합니다. 기록 하나만 보고 \"이게 최고\"라고 정하면 위험합니다.": "Khi chọn mô hình, phải xem riêng tốc độ (chi phí), độ ổn định và độ chính xác. Chỉ xem một con số rồi kết luận \"cái này tốt nhất\" là rất nguy hiểm.",
 "코드·수식을 몰라도 됩니다. 버튼을 누르면 이 페이지가 직접 계산합니다.": "Không cần biết mã hay công thức. Chỉ cần bấm nút, trang này sẽ tự tính.",
-"렐루 · 탄에이치 · 젤루 · 실루": "ReLU · tanh · GELU · SiLU",
 "1부에서 본 문들. ReLU는 꺾인 직선, tanh는 S자, GELU·SiLU는 부드럽게 꺾인 문": "Các cửa đã thấy ở Phần 1. ReLU là đường thẳng gãy, tanh là hình chữ S, GELU·SiLU là cửa gãy mềm",
 "He 초기화": "Khởi tạo He",
 "히 초기화": "Khởi tạo He",
@@ -2500,5 +2499,7 @@
 "<h3>범위와 형식 고르기</h3><div class=\"tools sc\" role=\"group\" aria-label=\"범위\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">꾸러미 ZIP 내려받기</button><span class=\"note zc\"></span></div>": "<h3>Chọn phạm vi và định dạng</h3><div class=\"tools sc\" role=\"group\" aria-label=\"Phạm vi\"></div><div class=\"tools\"><button class=\"bt primary zip\" type=\"button\">Tải xuống gói ZIP</button><span class=\"note zc\"></span></div>",
 "개 · ": "cái · ",
 "걸음)": "bước)",
-"이 1위였어요. ": "đứng nhất. "
+"이 1위였어요. ": "đứng nhất. ",
+"판정: 시그모이드 마지막 문은 0~1만 냅니다. 여기서는 시간을 100으로 나눠 맞췄지만, 범위를 벗어나는 값은 표현할 수 없어요. 숫자 예측에는 \"그대로\"가 맞습니다.": "Phán quyết: Lớp sigmoid cuối chỉ cho ra giá trị từ 0 đến 1. Ở đây thời gian đã được chia cho 100 để khớp, nhưng không thể biểu diễn giá trị nằm ngoài khoảng đó. Với dự đoán số, dùng \"nguyên giá trị\" mới đúng.",
+"렐루 · 탄에이치 · 젤루 · 실루": "ReLU · tanh · GELU · SiLU"
 }

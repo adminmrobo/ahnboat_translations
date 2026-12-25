@@ -773,7 +773,6 @@
 "양성 판정 중 진짜 비율. 드문 일일수록 낮아진다": "Tỉ lệ thật trong số dự đoán dương tính. Càng hiếm thì càng thấp",
 "확률분포(정규·포아송·지수·균등·이항)": "Phân phối xác suất (chuẩn, Poisson, mũ, đều, nhị thức)",
 "데이터 모양의 이름표. 확률 = 넓이": "Tên gọi cho hình dạng dữ liệu. Xác suất = diện tích",
-"엔트로피·교차 엔트로피·KL": "Entropy, cross-entropy & KL",
 "놀람 = −log p. 분류·LLM 손실": "Độ ngạc nhiên = −log p. Hàm mất mát cho phân loại & LLM",
 "특성 선택·다중공선성": "Chọn đặc trưng & đa cộng tuyến",
 "겹치는 특성은 하나 뺀다": "Các đặc trưng trùng lặp thì bỏ bớt một cái",
@@ -2774,5 +2773,8 @@
 "P(병 | 양성) = 0.0099 / 0.0594 ≈ 0.167 = 16.7%. 1,000명 중 진짜 환자 10명 중 약 10명이 양성, 건강한 990명 중 약 50명이 양성 → 양성 60명 중 진짜는 10명입니다.": "P(bệnh | dương tính) = 0,0099 / 0,0594 ≈ 0,167 = 16,7%. Trong 1.000 người, khoảng 10 người bệnh thật thì khoảng 10 người dương tính, còn 990 người khỏe thì khoảng 50 người dương tính → trong 60 người dương tính chỉ có 10 người bệnh thật.",
 "부품 공장의 검사기가 부품마다 점수를 냅니다. 점수가 임계값 이상이면 경보를 울리고 사람이 다시 봅니다. 하루 10,000개를 검사합니다. 불량을 놓치면 1개에 5만 원(반품·배상), 정상품에 경보가 울리면 1개에 5천 원(재검사 인건비)이 듭니다.": "Máy kiểm tra ở nhà máy linh kiện chấm điểm cho từng linh kiện. Nếu điểm từ ngưỡng trở lên thì báo động và người kiểm tra lại. Mỗi ngày kiểm tra 10.000 linh kiện. Bỏ sót hàng lỗi thì mỗi cái tốn 50.000 won (trả hàng, bồi thường), còn báo động nhầm hàng đạt chuẩn thì mỗi cái tốn 5.000 won (công kiểm tra lại).",
 "<span class=\"lv\">미션 2 · 함정 관찰</span>평균 ÷ 3만큼만 상담원을 두고, 전화를 다 받을 확률이 85%도 안 되는 것을 확인해 보세요.": "<span class=\"lv\">Nhiệm vụ 2 · Quan sát cái bẫy</span>Chỉ bố trí nhân viên tổng đài bằng trung bình ÷ 3, rồi xem xác suất nhận hết cuộc gọi có đạt được 85% hay không.",
-"14 등고선": "14 Đường đồng mức"
+"14 등고선": "14 Đường đồng mức",
+"<b>학교 수학으로 보면</b> — 고등학교 행렬(선택)의 연장. 대학 1학년 선형대수의 고유값 단원입니다. 여기서는 2 × 2만 봅니다.": "<b>Theo toán học phổ thông</b> — phần mở rộng của ma trận (tự chọn) ở trung học phổ thông. Đây là chủ đề giá trị riêng trong đại số tuyến tính năm nhất đại học. Ở đây chỉ xét ma trận 2 × 2.",
+"도미에 0.01만 줬다면 −ln 0.01 ≈ 4.61. 확률이 작아질수록 손실이 크게 뜁니다. 자신만만하게 틀리면 크게 벌받습니다.": "Nếu chỉ cho Đômi 0,01 thì −ln 0,01 ≈ 4,61. Xác suất càng nhỏ, hàm mất mát càng tăng vọt. Tự tin mà sai thì bị phạt nặng.",
+"엔트로피·교차 엔트로피·KL": "Entropy, entropy chéo, KL"
 }

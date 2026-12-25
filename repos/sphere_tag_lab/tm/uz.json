@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -942,7 +941,6 @@
 "사용자 제공 인포그래픽 20장 「The Convergence of Geometry and Computation」 외 (비유클리드 기하와 계산, 2026-12-03 확인. 작성자·원 게시물 주소 미확인)": "Foydalanuvchi taqdim etgan 20 varaqli infografika «The Convergence of Geometry and Computation» va boshqalar (evklid boʻlmagan geometriya va hisoblash, 2026-12-03 tekshirildi. Muallif va asl post manzili aniqlanmadi)",
 "주제 순서와 아이디어. 그림·숫자는 새로 그리고 새로 계산. 대응표는 정리 섹션": "Mavzu tartibi va gʻoyalar. Rasm va raqamlar qayta chizildi va qayta hisoblandi. Moslik jadvali — tahlil boʻlimida",
 "② 큰 원 거리, ④ 넘친 각과 넓이 — 교과서 표준 공식의 대조용 참고. 페이지 숫자는 code/check_numbers.js로 검산": "② katta doira masofasi, ④ ortiqcha burchak va yuza — standart darslik formulalari bilan solishtirish uchun. Sahifadagi raqamlar code/check_numbers.js bilan tekshirildi",
-"Flightradar24 Blog, \"Flight Paths and Great Circles – Why Are Great Circles the Shortest Flight Path?\" (2026-12-03 검색 확인)": "Flightradar24 Blog, \"Flight Paths and Great Circles – Why Are Great Circles the Shortest Flight Path?\" (2026-12-03 qidiruvda tekshirildi)",
 "③ 큰 원이 가장 짧은 항로이며 실제 비행은 항로·경유점을 따라 큰 원과 다를 수 있다는 점": "③ Katta doira eng qisqa uchish yoʻli, lekin haqiqiy parvoz yoʻnalish va oraliq nuqtalar boʻyicha katta doiradan farq qilishi mumkin",
 "Traveller (Australia), \"Why are Great Circle routes the shortest flight path? Singapore Airlines' Singapore to New York flight explained\" (2026-12-03 검색 확인)": "Traveller (Australia), \"Why are Great Circle routes the shortest flight path? Singapore Airlines' Singapore to New York flight explained\" (2026-12-03 qidiruvda tekshirildi)",
 "③ 아시아–북미 항로가 알래스카 쪽으로 휘는 예": "③ Osiyo–Shimoliy Amerika yoʻnalishi Alyaska tomonga egilishi misoli",
@@ -1983,5 +1981,7 @@
 " · 등록부 ": " · roʻyxatga olish ",
 "\\\"왜요?\\\"를 묻는 인턴. 순서대로 한 명씩 찾아요.": "Stajyor \\\"Nega?\\\" deb so'raydi. Ketma-ket bittadan topadi.",
 "\\\"어디에 써요?\\\"를 묻는 인턴. 응원 담당.": "Stajyor \\\"Qayerda ishlatiladi?\\\" deb so'raydi. U tashabbuskor.",
-"\\\"그거 둥근 땅에서도 맞아?\\\"를 묻고, 확인할 버튼을 알려 줘요.": "\\\"Bu dumaloq yerda ham to'g'rimi?\\\" deb so'raydi va tekshirish tugmasini ko'rsatadi."
+"\\\"그거 둥근 땅에서도 맞아?\\\"를 묻고, 확인할 버튼을 알려 줘요.": "\\\"Bu dumaloq yerda ham to'g'rimi?\\\" deb so'raydi va tekshirish tugmasini ko'rsatadi.",
+"12·13 천측 항법, 이슬람 천문학": "12·13 asr navigatsiyasi, Islom astronomiyasi",
+"Flightradar24 Blog, \"Flight Paths and Great Circles – Why Are Great Circles the Shortest Flight Path?\" (2026-12-03 검색 확인)": "Flightradar24 Blog, \"Flight Paths and Great Circles – Why Are Great Circles the Shortest Flight Path?\" (2026-12-03 da tekshirilgan)"
 }

@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -2292,7 +2291,6 @@
 "식이 두 개예요. 그리고 \"+1\"은 왜 자꾸 붙어요?": "Ikkita formula bor. Va \"+1\" nega doim qoʻshiladi?",
 "학교 수학으로 보면: 곱셈으로 개수 세기 (가로 × 세로)": "Maktab matematikasida: koʻpaytirish bilan sanash (eni × boʻyi)",
 "돋보기 층의 손잡이 수는 K h 곱하기 K w 곱하기 C in 더하기 1에 C out을 곱한 값. 점수 매기기 층은 n in 더하기 1에 n out을 곱한 값": "Lupa qatlamidagi tugmalar soni: K h koʻpaytirilgan K w koʻpaytirilgan C in qoʻshilgan 1, bu C out ga koʻpaytiriladi. Ball qatlami: n in qoʻshilgan 1, bu n out ga koʻpaytiriladi",
-"돋보기 층 = (K<sub>h</sub> × K<sub>w</sub> × C<sub>in</sub> + 1) × C<sub>out</sub><br>점수 층 = (n<sub>in</sub> + 1) × n<sub>out</sub>": "Lupa qatlami = (K<sub>h</sub> × K<sub>w</sub> × C<sub>in</sub> + 1) × C<sub>out</sub><br>Ball qatlami = (n<sub>in</sub> + 1) × n<sub>out</sub>",
 "돋보기의 세로 × 가로 칸 수": "Lupaning balandligi × kengligi katakchalari",
 "들어오는 판의 장 수 (흑백 1, 컬러 3)": "Kiruvchi xaritalar soni (qora-oq 1, rangli 3)",
 "돋보기 개수 = 나가는 무늬 지도 장 수": "Lupalar soni = chiquvchi naqsh xaritalari soni",
@@ -2843,5 +2841,6 @@
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)": "[Ko‘rish](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)": "[Ko‘rish](https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.vi.html)",
 "<b>하루 얼굴</b> · 8×8칸 · 숫자 64개<br><span class=\"small muted\">설명용 모형 · 실제 데이터 아님. 0과 1만 쓴 점 얼굴</span>": "<b>Haru yuzi</b> · 8×8 katak · 64 ta raqam<br><span class=\"small muted\">Tushuntirish modeli · haqiqiy maʼlumot emas. Faqat 0 va 1 bilan yozilgan nuqtali yuz</span>",
-"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — 2012-yilgi ImageNet musobaqasi gʻolibi, oʻqitish qatlamlari 8 ta, parametrlari taxminan 60 million"
+"AlexNet — 2012년 ImageNet 대회 우승, 학습 층 8개, 파라미터 약 6천만": "AlexNet — 2012-yilgi ImageNet musobaqasi gʻolibi, oʻqitish qatlamlari 8 ta, parametrlari taxminan 60 million",
+"돋보기 층 = (K<sub>h</sub> × K<sub>w</sub> × C<sub>in</sub> + 1) × C<sub>out</sub><br>점수 층 = (n<sub>in</sub> + 1) × n<sub>out</sub>": "Koʻz oynasi qatlami = (K<sub>h</sub> × K<sub>w</sub> × C<sub>in</sub> + 1) × C<sub>out</sub><br>Ball qatlami = (n<sub>in</sub> + 1) × n<sub>out</sub>"
 }

@@ -996,7 +996,6 @@
 "사전이 512개가 될 때까지 가장 잦은 짝을 하나씩 합칩니다.": "Cứ gộp cặp thường gặp nhất một lần cho đến khi từ điển đạt 512 mục.",
 "글을 토큰 번호 목록으로 바꿉니다. decode는 그 반대입니다.": "Chuyển đoạn văn thành danh sách số token. decode là chiều ngược lại.",
 "<span class=\"sec-tag\">4단계 · 발표 인턴 모아</span>": "<span class=\"sec-tag\">Bài 4 · Thực tập sinh Moa thuyết trình</span>",
-"<span class=\"hexno\">4</span>nanoGPT — GPT를 파일 두 개로": "<span class=\"hexno\">4</span>nanoGPT — GPT trong hai file",
 "사내 문서로 작은 글쓰기 모델을 학습해 본다면, 학습이 잘됐는지 무엇으로 알 수 있을까요?": "Nếu học một mô hình viết nhỏ bằng tài liệu nội bộ, bạn lấy gì để biết việc học đã tốt?",
 "네 번째는 nanoGPT예요! 파일 두 개로 GPT를 학습하는 저장소고, 별을 가장 많이 모았어요. 다만 지금은 설명서가 지원을 끝냈다고 적고 있어요.": "Bài thứ tư là nanoGPT! Đây là kho mã học GPT chỉ với hai file, và có số sao cao nhất. Tuy nhiên, hiện tại tài liệu ghi rằng đã ngừng hỗ trợ.",
 "<b>무엇을</b> · GPT(트랜스포머)를 학습하고 미세조정하는 가장 단순한 코드입니다.": "<b>Là gì</b> · Mã đơn giản nhất để huấn luyện và tinh chỉnh GPT (Transformer).",
@@ -1678,5 +1677,15 @@
 "<code>github.com/karpathy/minbpe</code><span>별 약 1.09만개</span><span>· 핵심 파일 3개</span>": "<code>github.com/karpathy/minbpe</code><span>khoảng 10.9K sao</span><span>· 3 tệp lõi</span>",
 "<code>github.com/karpathy/nanoGPT</code><span>별 약 6.44만개</span><span>· model.py 약 300줄 + train.py 약 300줄</span>": "<code>github.com/karpathy/nanoGPT</code><span>khoảng 64.4K sao</span><span>· model.py khoảng 300 dòng + train.py khoảng 300 dòng</span>",
 "<code>github.com/karpathy/build-nanogpt</code><span>별 약 0.55만개</span><span>· train_gpt2.py 521줄</span>": "<code>github.com/karpathy/build-nanogpt</code><span>khoảng 5.5K sao</span><span>· train_gpt2.py 521 dòng</span>",
-"<code>github.com/karpathy/llm.c</code><span>별 약 3.14만개</span><span>· train_gpt2.c 1,182줄</span>": "<code>github.com/karpathy/llm.c</code><span>khoảng 31.4K sao</span><span>· train_gpt2.c 1.182 dòng</span>"
+"<code>github.com/karpathy/llm.c</code><span>별 약 3.14만개</span><span>· train_gpt2.c 1,182줄</span>": "<code>github.com/karpathy/llm.c</code><span>khoảng 31.4K sao</span><span>· train_gpt2.c 1.182 dòng</span>",
+"사전 1,024개로는 \"강\"이라는 글자 하나도 토큰이 되지 못하고 바이트 조각으로 쪼개졌어요. 글자 종류(2,140종)가 사전 크기보다 많기 때문이에요.": "Với từ điển 1.024, ngay cả ký tự \"강\" cũng không thành token mà bị tách thành mảnh byte. Vì số loại ký tự (2.140) nhiều hơn kích thước từ điển.",
+"<span class=\"hexno\">4</span>nanoGPT — GPT를 파일 두 개로": "<span class=\"hexno\">4</span>nanoGPT — GPT trong hai tệp",
+"원조하긴 외국영화..\n매씨의 막장면에 그런 어쩌라면 끝까지 힘이 1점 나서 다르겠어도 일본지...ㅠ\n평점ㅋㅋㅋㅋㅋㅋ\n눈물 쓰는 그런 제작가 했다ㅜ\nㅋㅋㅋㅋㅋㅋㅋ 재미없는데": "Nói thật thì phim nước ngoài..\nCảnh kết của Mae-ssi nhảm nhí quá, cứ như bắt phải khóc đến cùng, kiểu đó làm mình cũng 1 điểm thôi dù khác mà phim Nhật...ㅠ\nĐiểm đánh giá ㅋㅋㅋㅋㅋㅋ\nKhóc sướt mướt kiểu đó là phim làm ẩu ㅜ\nㅋㅋㅋㅋㅋㅋㅋ Không thú vị",
+"1.87만": "18.700",
+"0.43만": "4.300",
+"1.09만": "10.900",
+"6.44만": "64.400",
+"0.55만": "5.500",
+"3.14만": "31.400",
+"말투는 그럴듯하지만 \"시간아하\", \"그름\" 같은 없는 말이 섞인다. 글자 종류가 많은 언어는 같은 양의 데이터로 배우기가 더 어렵다.": "Giọng điệu nghe có vẻ tự nhiên nhưng lẫn các từ không tồn tại như \"시간아하\", \"그름\". Ngôn ngữ có nhiều loại ký tự cũng khó học hơn với cùng lượng dữ liệu."
 }

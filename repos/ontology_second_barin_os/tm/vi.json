@@ -929,7 +929,6 @@
 "AI 비서: \"130쪽은 영역별 합일 뿐, 수준별 분류는 없다\"": "Trợ lý AI: \"130 trang chỉ là tổng theo lĩnh vực, không có phân loại theo cấp độ\"",
 "틀렸어요. 영역별 합도 130이지만, README에는 수준별 목록도 따로 있습니다. AI 비서가 그럴듯하게 틀린 예입니다.": "Sai. Tổng theo lĩnh vực cũng là 130, nhưng README còn có danh mục riêng theo cấp độ. Đây là ví dụ trợ lý AI sai một cách rất thuyết phục.",
 "\" data-v=\"1\">맞다</button><button class=\"bt\" data-i=\"": "\" data-v=\"1\">Đúng</button><button class=\"bt\" data-i=\"",
-"\" data-v=\"0\">틀리다</button></span><div class=\"res\" id=\"jr": "\" data-v=\"0\">Sai</button></span><div class=\"res\" id=\"jr",
 "<b style=\"color:var(--gfp)\">정답.</b> ": "<b style=\"color:var(--gfp)\">Chính xác.</b> ",
 "<b style=\"color:var(--eye)\">다시 확인해 보세요.</b> ": "<b style=\"color:var(--eye)\">Hãy kiểm tra lại nhé.</b> ",
 "용어집": "Bảng thuật ngữ",
@@ -1705,7 +1704,6 @@
 "<b>숫자로 한 번 해 보기</b> — 21 + 44 = 65, 여기에 65를 더하면 130. 30 + 47 = 77, 여기에 53을 더하면 130.": "<b>Thử tính bằng số</b> — 21 + 44 = 65, cộng thêm 65 được 130. 30 + 47 = 77, cộng thêm 53 được 130.",
 "<b style=\"color:var(--c-asst)\">조수</b> 아, 한 쪽도 빠지거나 겹치지 않게 나눴다는 확인이네요.": "<b style=\"color:var(--c-asst)\">Trợ lý</b> À, vậy đây là cách xác nhận không bên nào bị thiếu hay bị chồng lên nhau.",
 "도서관은 책을 분야별 서가에 한 번 꽂습니다. 그리고 \"처음 읽기 좋은 책\" 목록을 따로 붙여 둡니다. 책은 한 권인데 찾아가는 길이 둘입니다.": "Thư viện xếp sách lên kệ theo lĩnh vực một lần. Rồi họ dán thêm danh sách \"sách nên đọc đầu tiên\". Một cuốn sách, nhưng có hai đường để tìm tới.",
-"Second Brain OS에서는": "Trong Second Brain OS",
 "영역은 지도의 색으로, 수준은 README의 초급·중급·고급 목록으로 보여 줍니다. 그 밖에 용어 57개, 도구 106개, 자료 114개가 페이지와 따로 점이 됩니다.": "Lĩnh vực thể hiện bằng màu trên bản đồ, cấp độ thể hiện bằng danh sách cơ bản·trung cấp·nâng cao trong README. Ngoài ra còn 57 thuật ngữ, 106 công cụ và 114 tài liệu trở thành điểm riêng, tách khỏi trang.",
 "130쪽 말고도 지도에 올라간 것들이 있지. 함께 세어 볼까?": "Ngoài 130 trang, bản đồ còn có những thứ khác nữa. Đếm cùng nhé?",
 "<b class=\"name\">주판봇</b>": "<b class=\"name\">AbaBot</b>",
@@ -1863,5 +1861,6 @@
 "<h3>후보 통로 ": "<h3>Kênh ứng viên ",
 " (확정 아님)</h3><ul>": " (chưa xác nhận)</h3><ul>",
 "<b style=\"color:var(--c-asst)\">조수</b> 1만 개 중에 쉰 몇 개만 남으니 읽을 만하네요.": "<b style=\"color:var(--c-asst)\">Trợ lý</b> Trong 10.000 cái thì chỉ còn lại năm mươi mấy cái, đọc cũng được đấy.",
-"<b id=\"p1n\">3</b><span>조각 수</span>": "<b id=\"p1n\">3</b><span>Số mảnh</span>"
+"<b id=\"p1n\">3</b><span>조각 수</span>": "<b id=\"p1n\">3</b><span>Số mảnh</span>",
+"Second Brain OS에서는": "Trong Second Brain OS,"
 }

@@ -1710,7 +1710,6 @@
 "소수": "Số thập phân",
 "0 이상 1 미만에서 3개": "3 số từ 0 đến dưới 1",
 "고르기 · 섞기": "Chọn · xáo trộn",
-"choice는 [10, 30], permutation은 [4, 2, 3, 1, 0]": "choice cho [10, 30], permutation cho [4, 2, 3, 1, 0]",
 "분포에서 뽑기": "Lấy mẫu từ phân phối",
 "normal은 평균 근처에 많이 모이는 종 모양(정규분포)에서, uniform은 범위 안에서 고르게, binomial은 '동전을 n번 던져 앞면이 몇 번?' 같은 횟수를 뽑습니다. 많이 뽑을수록 평균이 이론값에 가까워져요.": "normal lấy từ phân phối chuông (phân phối chuẩn) tập trung quanh trung bình, uniform lấy đều trong khoảng, còn binomial lấy số lần như 'tung đồng xu n lần thì ra mặt sấp mấy lần?'. Lấy càng nhiều, trung bình càng gần giá trị lý thuyết.",
 "uniform은 새 배열을 주고, shuffle은 원래 배열을 바꿔요. 다른 치트시트에선 이게 뒤섞여 있었대요.": "uniform trả về mảng mới, còn shuffle làm thay đổi chính mảng gốc. Một số tài liệu tóm tắt khác lại trộn lẫn hai điều này.",
@@ -1937,7 +1936,6 @@
 "import numpy as np\\n\\na = np.array([[1, 2, 3],\\n              [4, 5, 6]])\\nprint(np.sum(a))              # 전부\\nprint(np.sum(a, axis=0))      # 열마다 (위아래로)\\nprint(np.sum(a, axis=1))      # 행마다 (좌우로)\\nk = np.sum(a, axis=1, keepdims=True)\\nprint(k.shape)\\nprint(a / k)                  # 행 합계로 나눠 비율 만들기": "import numpy as np\\n\\na = np.array([[1, 2, 3],\\n              [4, 5, 6]])\\nprint(np.sum(a))              # tất cả\\nprint(np.sum(a, axis=0))      # theo từng cột (từ trên xuống)\\nprint(np.sum(a, axis=1))      # theo từng hàng (từ trái sang phải)\\nk = np.sum(a, axis=1, keepdims=True)\\nprint(k.shape)\\nprint(a / k)                  # chia cho tổng từng hàng để ra tỉ lệ",
 "import numpy as np\\n\\na = np.array([[1, 2, 3],\\n              [4, 5, 6]])\\nprint(np.min(a), np.max(a))\\nprint(np.argmin(a), np.argmax(a))   # 펼친 번호\\nr, c = np.unravel_index(np.argmax(a), a.shape)\\nprint(r, c)                         # (행, 열)로\\nprint(np.ptp(a), np.prod(a))": "import numpy as np\\n\\na = np.array([[1, 2, 3],\\n              [4, 5, 6]])\\nprint(np.min(a), np.max(a))\\nprint(np.argmin(a), np.argmax(a))   # chỉ số khi trải phẳng\\nr, c = np.unravel_index(np.argmax(a), a.shape)\\nprint(r, c)                         # theo dạng (hàng, cột)\\nprint(np.ptp(a), np.prod(a))",
 "import numpy as np\\n\\na = np.array([1, 2, 3, 4, 5])\\nprint(np.mean(a), np.median(a))\\nprint(np.std(a))\\nprint(np.average(a, weights=[1, 1, 1, 1, 6]))  # 마지막 값에 무게": "import numpy as np\\n\\na = np.array([1, 2, 3, 4, 5])\\nprint(np.mean(a), np.median(a))\\nprint(np.std(a))\\nprint(np.average(a, weights=[1, 1, 1, 1, 6]))  # giá trị cuối có trọng số lớn",
-"import numpy as np\\n\\na = np.array([1, 2, 3, 4, 5])\\nprint(np.var(a))            # N으로 나눔\\nprint(np.var(a, ddof=1))    # N-1로 나눔\\nprint(np.percentile(a, 25), np.quantile(a, 0.75))": "import numpy as np\\n\\na = np.array([1, 2, 3, 4, 5])\\nprint(np.var(a))            # chia cho N\\nprint(np.var(a, ddof=1))    # chia cho N-1\\nprint(np.percentile(a, 25), np.quantile(a, 0.75))",
 "import numpy as np\\n\\ndaily = np.array([1, 2, 3])\\nprint(np.cumsum(daily))      # 누적 판매량\\nprint(np.cumprod(daily))\\ntotal = np.array([1, 4, 9])\\nprint(np.diff(total))        # 전날 대비 증가": "import numpy as np\\n\\ndaily = np.array([1, 2, 3])\\nprint(np.cumsum(daily))      # lượng bán tích lũy\\nprint(np.cumprod(daily))\\ntotal = np.array([1, 4, 9])\\nprint(np.diff(total))        # mức tăng so với hôm trước",
 "import numpy as np\\n\\ny = np.array([0., 1., 4.])     # x = 0, 1, 2에서의 값\\nprint(np.gradient(y))          # 점마다 기울기\\nprint(np.trapezoid([0, 1, 2], x=[0, 1, 2]))  # 넓이": "import numpy as np\\n\\ny = np.array([0., 1., 4.])     # giá trị tại x = 0, 1, 2\\nprint(np.gradient(y))          # độ dốc tại từng điểm\\nprint(np.trapezoid([0, 1, 2], x=[0, 1, 2]))  # diện tích",
 "import numpy as np\\n\\nu = np.array([1, 2, 3])\\nv = np.array([4, 5, 6])\\nprint(np.dot(u, v))            # 1*4 + 2*5 + 3*6\\nprint(u @ v)                   # 같은 계산\\nprint(np.linalg.norm(u))       # 길이 √14\\n\\nqty = np.array([3, 5, 2])            # 메뉴별 판매량\\nprice = np.array([4500, 5000, 3000]) # 메뉴별 가격\\nprint(qty @ price)                   # 총매출": "import numpy as np\\n\\nu = np.array([1, 2, 3])\\nv = np.array([4, 5, 6])\\nprint(np.dot(u, v))            # 1*4 + 2*5 + 3*6\\nprint(u @ v)                   # cùng phép tính\\nprint(np.linalg.norm(u))       # độ dài √14\\n\\nqty = np.array([3, 5, 2])            # lượng bán từng món\\nprice = np.array([4500, 5000, 3000]) # giá từng món\\nprint(qty @ price)                   # tổng doanh thu",
@@ -1992,5 +1990,6 @@
 "개로 계산해서 평균 ": "cái để tính, trung bình ",
 "로 더하면 숫자 ": "cộng theo axis= , được ",
 "개가 나와요.": "cái.",
-"로 나누면 딱 떨어지지 않아서 오류예요.": "không chia hết cho số đó nên bị lỗi."
+"로 나누면 딱 떨어지지 않아서 오류예요.": "không chia hết cho số đó nên bị lỗi.",
+"choice는 [10, 30], permutation은 [4, 2, 3, 1, 0]": "choice là [10, 30], permutation là [4, 2, 3, 1, 0]"
 }

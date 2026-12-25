@@ -250,3 +250,8 @@ vi,retry_001,3,194,2162,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,243,185,1
 ru,retry_001,6,629,2997,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,719,588,0,1690
 uz,retry_001,3,194,2213,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,247,204,1762,0
 ru,retry_002,2,182,2085,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,241,154,0,1690
+ja,ja_002,115,6571,12358,1,claude-haiku-5-5,api-batch,2026-12-25,5500,5188,0,1670
+ru,ru_001,2,182,2102,1,claude-haiku-5-5,api-batch,2026-12-25,248,164,0,1690
+ja,ja_001,95,11980,17889,1,claude-haiku-5-5,api-batch,2026-12-25,8904,7315,0,1670
+ru,ru_001,2,182,2149,1,claude-haiku-5-5,api-batch,2026-12-25,304,155,0,1690
+ja,ja_001,95,11980,19145,1,claude-haiku-5-5,api-batch,2026-12-25,8964,8511,0,1670

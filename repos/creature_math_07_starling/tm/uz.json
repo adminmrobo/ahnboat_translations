@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -1938,7 +1937,6 @@
 "공연장에서 박수가 처음엔 제각각이다가 어느 순간 &#x27;짝, 짝&#x27; 한 박자로 맞춰집니다. 소란(흔들림)이 크면 끝내 맞춰지지 않습니다.": "Konsertda qarsak avval tartibsiz, keyin birdan &#x27;tak, tak&#x27; bir zarbaga tushadi. Shovqin (tebranish) katta bo‘lsa oxirigacha tekislanmaydi.",
 "자석 속 작은 자석들의 방향(이징 모형), 고속도로 차량 흐름의 정체 전이, 상처를 메우러 함께 움직이는 세포 무리, 메뚜기 떼가 갑자기 한 방향으로 행진하는 현상을 같은 질서 지표로 연구합니다.": "Magnitdagi kichik magnitlar yo‘nalishi (Ising modeli), avtomagistraldagi tirbandlik o‘tishi, yarani yopish uchun birga harakatlanadigan hujayra to‘dalari, chigirtkalar to‘dasining to‘satdan bir tomonga yurishi — hammasi shu tartib ko‘rsatkichi bilan o‘rganiladi.",
 "빅섹 모형은 &#x27;이웃 방향 평균 + 흔들림&#x27;만 남긴 가장 단순한 무리입니다. 떨어지기·모이기가 없어 실제 새 무리와 모양은 다릅니다. 또 질서 지표가 얼마나 급하게 떨어지는지는 마리 수와 밀도에 따라 달라, 300마리 결과를 그대로 수천 마리에 쓸 수는 없습니다.": "Vicsek modeli &#x27;qo‘shnilar yo‘nalishining o‘rtachasi + tebranish&#x27;ni qoldirgan eng sodda to‘da. Yaqinlashish va tortishish yo‘q, shuning uchun haqiqiy qushlar to‘dasi shaklda farq qiladi. Tartib ko‘rsatkichi qanchalik tez pasayishi ham qushlar soni va zichligiga bog‘liq, shuning uchun 300 ta natijani to‘g‘ridan-to‘g‘ri minglab qushlarga qo‘llab bo‘lmaydi.",
-"이 모형의 원조: Vicsek, T. et al. (1995) Novel Type of Phase Transition in a System of Self-Driven Particles, Physical Review Letters 75(6)": "Modelning asosi: Vicsek, T. et al. (1995) Novel Type of Phase Transition in a System of Self-Driven Particles, Physical Review Letters 75(6)",
 "함께 보면 좋은 글: <a href=\"https://adminmrobo.github.io/vector_analysis_lab/\">벡터 분석 랩 — 네 개의 자로 읽는 화살표</a>": "Birga o‘qish uchun: <a href=\"https://adminmrobo.github.io/vector_analysis_lab/\">Vektor tahlil laboratoriyasi — to‘rt o‘lchagich bilan strelkalarni o‘qish</a>",
 "교안의 파이썬 코드로 보면 (몰라도 됩니다) <span class=\"sub\">python/ch06_order.py</span>": "Darsdagi Python kodi orqali (bilmasangiz ham bo‘ladi) <span class=\"sub\">python/ch06_order.py</span>",
 "단위벡터 합의 길이 ÷ N = φ": "Birlik vektorlar yig‘indisining uzunligi ÷ N = φ",
@@ -1964,5 +1962,6 @@
 "끌면 돌아가고, 휠이나 두 손가락으로 가까이 가면 새 한 마리가 몸(숫자 = 지금 보고 있는 이웃 수), 머리(모음), 날개 끝(자음 ㅅ)으로 되어 있는 것이 보입니다. 값을 바꾸며(넓은 화면은 오른쪽, 폰은 아래) 수학이 무리를 어떻게 바꾸는지 확인해 보세요.": "Sudrab aylantiring, g‘ildirak yoki ikki barmoq bilan yaqinlashsangiz, bitta qush tanadan (raqam = hozir ko‘rayotgan qo‘shnilar soni), boshdan (unli harf) va qanot uchlaridan (undosh ㅅ) iborat ekanini ko‘rasiz. Qiymatlarni o‘zgartirib (keng ekranda o‘ngda, telefonda pastda) matematika to‘dani qanday o‘zgartirishini tekshirib ko‘ring.",
 "몸통 숫자는 그 새가 보고 있는 이웃 수(9 이상은 9), 머리는 모음, 양 날개는 ㅅ입니다. 가까이 가 보면 보입니다.": "Tanadagi raqam — o‘sha qush ko‘rayotgan qo‘shnilar soni (9 va undan ko‘pi 9), bosh — unli harf, ikkala qanot — ㅅ. Yaqinlashsangiz ko‘rinadi.",
 "이웃이 아니라 전체 무리의 가운데를 쓰는지 — 무리 수가 11이 아니라 1만 나오면 의심하세요.": "Qo‘shnilar emas, butun to‘daning markazi ishlatilayaptimi — agar to‘dalar soni 11 emas, faqat 1 chiqsa, shubhalaning.",
-"3배 퍼졌을 때 무리 수: 거리 기준 <b>93</b>조각, 7마리 기준 <b>1</b>무리 그대로": "3 baravar tarqalganda to‘dalar soni: masofa mezoni bo‘yicha <b>93</b> bo‘lak, 7 ta qo‘shni mezoni bo‘yicha <b>1</b> to‘da o‘z holicha"
+"3배 퍼졌을 때 무리 수: 거리 기준 <b>93</b>조각, 7마리 기준 <b>1</b>무리 그대로": "3 baravar tarqalganda to‘dalar soni: masofa mezoni bo‘yicha <b>93</b> bo‘lak, 7 ta qo‘shni mezoni bo‘yicha <b>1</b> to‘da o‘z holicha",
+"이 모형의 원조: Vicsek, T. et al. (1995) Novel Type of Phase Transition in a System of Self-Driven Particles, Physical Review Letters 75(6)": "Bu modelning asoschisi: Vicsek, T. et al. (1995) Novel Type of Phase Transition in a System of Self-Driven Particles, Physical Review Letters 75(6)"
 }

@@ -79,3 +79,6 @@ ja,retry_001,1,178,2000,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,205,125,0
 uz,retry_001,1,178,2118,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,211,145,0,1762
 ru,retry_001,1,178,2015,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,204,121,0,1690
 vi,retry_001,1,178,2076,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,207,135,0,1734
+uz,uz_001,1,193,2102,1,claude-haiku-5-5,api-batch,2026-12-25,207,133,0,1762
+ja,ja_001,3,90,1987,1,claude-haiku-5-5,api-batch,2026-12-25,221,96,0,1670
+ja,ja_001,1,17,1863,1,claude-haiku-5-5,api-batch,2026-12-25,165,28,0,1670

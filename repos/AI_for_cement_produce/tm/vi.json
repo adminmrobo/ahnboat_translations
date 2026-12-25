@@ -1189,7 +1189,6 @@
 "전체 보기": "Tổng quan",
 "비스웜 · 의존도 · 포화와 상호작용": "Bầy ong · phụ thuộc · bão hòa và tương tác",
 "새 변수": "Biến mới",
-"산화물 → LSF·SM·AM·C3S": "Oxit → LSF·SM·AM·C3S",
 "교란변수 실험과 확인 카드 A": "Thí nghiệm biến gây nhiễu và thẻ kiểm tra A",
 "원가 최적화": "Tối ưu chi phí",
 "목표+마진을 지키는 최저 원가, 시나리오": "Chi phí thấp nhất giữ mục tiêu+biên, kịch bản",
@@ -1531,7 +1530,6 @@
 "중간·최종 성적표": "Bảng điểm giữa kỳ · cuối kỳ",
 "④ 시험": "④ Thí nghiệm",
 "— (맞히고 싶은 값)": "— (giá trị muốn dự đoán)",
-"💬 견학을 마치고": "💬 Sau khi tham quan xong",
 "와, 이제 표의 열 이름이 다 읽혀요! <code>blaine</code>은 '얼마나 곱게 갈았나', <code>free_lime</code>은 '덜 익은 밥알'이요.": "Ồ, giờ đọc được hết tên cột trong bảng rồi! <code>blaine</code> là 'nghiền mịn đến đâu', <code>free_lime</code> là 'hạt cơm chưa chín'.",
 "AI가 만든 코드를 실행하기 전에 <strong>출력(print) 부분을 먼저 읽어 보세요.</strong> 어떤 값을 확인하려고 하는지 알면 오류가 나도 스스로 고칠 확률이 높아집니다.": "Trước khi chạy đoạn mã do AI tạo ra, <strong>hãy đọc phần in kết quả (print) trước.</strong> Khi biết mình đang muốn kiểm tra giá trị nào, bạn sẽ dễ tự sửa được khi gặp lỗi hơn.",
 "v1.1 고친 곳 (2026-11-10, 저자 확인 필요)": "v1.1 Chỗ đã sửa (2026-11-10, cần tác giả xác nhận)",
@@ -4889,5 +4887,10 @@
 "<small>21:05 ~ 21:15</small>정리 · Q&amp;A": "<small>21:05 ~ 21:15</small>Tổng kết · Hỏi &amp; đáp",
 "<code>train_rows[\"time\"].iloc[cut]</code> — 210번째 줄 = 3월 4일 08:15": "<code>train_rows[\"time\"].iloc[cut]</code> — dòng thứ 210 = 08:15 ngày 4 tháng 3",
 "학습표 줄 이름표가 띄엄띄엄인데 이름표로 210번째를 찾아서": "Nhãn dòng của bảng huấn luyện thưa thớt, nên ta tìm dòng thứ 210 theo nhãn",
-"첫 화면(`index.html`)은 흰 배경 위에 **15개 공장 부지**를 3 × 5(또는 4 × 4) 격자로 놓은 3D 지도입니다. 한 주에 공장 하나이고, 건물 모양은 [시멘트 공장 World](https://adminmrobo.github.io/smart_factory_world/cement/)의 3D 공장에서 가져왔습니다. 부지를 누르면 그 주차의 주제와 해설 페이지 링크가 뜹니다. 4 × 4 배치에서는 16번째 부지가 공장 정문(공장 World 전체 보기)입니다.": "Màn hình đầu tiên (`index.html`) là bản đồ 3D với **15 khu đất nhà máy** xếp thành lưới 3 × 5 (hoặc 4 × 4) trên nền trắng. Mỗi tuần một nhà máy, và hình dạng tòa nhà lấy từ nhà máy 3D của [Cement Factory World](https://adminmrobo.github.io/smart_factory_world/cement/). Nhấn vào một khu đất sẽ hiện chủ đề tuần đó và liên kết trang giải thích. Với bố cục 4 × 4, khu đất thứ 16 là cổng nhà máy (xem toàn bộ Factory World)."
+"첫 화면(`index.html`)은 흰 배경 위에 **15개 공장 부지**를 3 × 5(또는 4 × 4) 격자로 놓은 3D 지도입니다. 한 주에 공장 하나이고, 건물 모양은 [시멘트 공장 World](https://adminmrobo.github.io/smart_factory_world/cement/)의 3D 공장에서 가져왔습니다. 부지를 누르면 그 주차의 주제와 해설 페이지 링크가 뜹니다. 4 × 4 배치에서는 16번째 부지가 공장 정문(공장 World 전체 보기)입니다.": "Màn hình đầu tiên (`index.html`) là bản đồ 3D với **15 khu đất nhà máy** xếp thành lưới 3 × 5 (hoặc 4 × 4) trên nền trắng. Mỗi tuần một nhà máy, và hình dạng tòa nhà lấy từ nhà máy 3D của [Cement Factory World](https://adminmrobo.github.io/smart_factory_world/cement/). Nhấn vào một khu đất sẽ hiện chủ đề tuần đó và liên kết trang giải thích. Với bố cục 4 × 4, khu đất thứ 16 là cổng nhà máy (xem toàn bộ Factory World).",
+"규격 42.5만 맞추면 톤당 7,200원(약 11%) 절감처럼 보이지만, 예측 42.8은 규격까지 여유가 0.3 MPa뿐이다. 모델 오차는 RMSE 2.3 MPa였다.": "Chỉ cần đạt quy cách 42.5 thì có vẻ tiết kiệm 7.200 won/tấn (khoảng 11%), nhưng dự đoán 42.8 chỉ dư 0,3 MPa so với quy cách. Sai số của mô hình là RMSE 2,3 MPa.",
+"규칙 설명할게요! 봉인관 부엉이가 K5·K6 가마 데이터를 봉투에 넣어 숨겼어요. 두 사람은 K1~K4만 보고 \"새 가마에서 R²가 이 정도 나올 거다\"라고 <b>약속</b>을 해요.": "Để mình giải thích luật nhé! Cú canh niêm phong đã giấu dữ liệu lò K5·K6 vào phong bì. Hai người chỉ nhìn K1~K4 rồi <b>hứa</b> rằng \"lò mới R² sẽ đạt tầm này\".",
+"예측이 42.5만 넘으면 출하하면 실제로는 규격 미달인 로트 ": "Nếu dự đoán vượt 42.5 mà xuất hàng, thì thực tế có thể là lô không đạt quy cách ",
+"💬 견학을 마치고": "💬 Sau khi tham quan",
+"산화물 → LSF·SM·AM·C3S": "Oxit → LSF·SM·AM·C3S"
 }

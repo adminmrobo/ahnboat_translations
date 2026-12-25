@@ -2485,7 +2485,6 @@
 "관측된 칸으로 축별 취향 벡터를 맞추고, 그 곱으로 빈칸을 채웁니다.": "Khớp vector sở thích từng trục từ ô đã quan sát, rồi tích của chúng điền ô trống.",
 "그리지 않은 장면 추천.": "Gợi ý cảnh chưa vẽ.",
 "텐서를 \"축이 여러 개인 숫자 상자\"로 시작해, 분야별 쓰임·연산·분해·학습을 거쳐 격투 게임 특별편까지 **직접 돌려 보며** 배우는 초보자용 해설 시리즈입니다. 박사 · 조수(하루) · 초파리 연구원 · 주판봇이 진행합니다.": "Loạt bài hướng dẫn cho người mới, bắt đầu từ \"hộp số có nhiều trục\", qua các lĩnh vực ứng dụng, phép tính, phân rã và học, đến phần đặc biệt về game đối kháng — **vừa xem vừa tự chạy thử**. Tiến sĩ · Trợ lý (Haru) · Nhà nghiên cứu Ruồi giấm · AbaBot dẫn dắt.",
-"**바로 보기 (GitHub Pages):** https://adminmrobo.github.io/what_is_tensor/": "**Xem ngay (GitHub Pages):** https://adminmrobo.github.io/what_is_tensor/",
 "글 · 안상선 ((주)M-Robo 대표) · 2026-11-07 · v1.0 · [저자 소개](https://adminmrobo.github.io/who_am_i/who_am_i.html)": "Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo) · 2026-11-07 · v1.0 · [Giới thiệu tác giả](https://adminmrobo.github.io/who_am_i/who_am_i.html)",
 "이 시리즈는 한국어 원본과 외국어판 6개로 볼 수 있다.": "Loạt bài có bản gốc tiếng Hàn và 6 bản dịch tiếng nước ngoài.",
 "고르는 방법: 화면 최상단 메뉴의 🌐 언어 선택 상자나 오른쪽 아래 🌐 배너에서 고른다. 고른 언어는 브라우저에 기억된다.": "Cách chọn: chọn ở hộp 🌐 Ngôn ngữ trên thanh menu đầu trang hoặc banner 🌐 góc dưới bên phải. Ngôn ngữ đã chọn được trình duyệt ghi nhớ.",
@@ -3640,5 +3639,6 @@
 "10,000² = 1억 칸 × 4바이트 = 4억 바이트 = 400 MB.": "10.000² = 100 triệu ô × 4 byte = 400 triệu byte = 400 MB.",
 "시간 60분, 돈 3만 원 안에서 가장 맛있는 저녁 메뉴를 고르는 것과 같습니다. 그리고 게임 회사는 어느 한쪽만 늘 이기지 않도록 숫자를 조금씩 고칩니다.": "Giống như chọn món tối ngon nhất trong 60 phút và 30.000 won. Còn nhà phát triển trò chơi thì sẽ chỉnh các con số một chút để không bên nào luôn thắng.",
 "단어가 12개일 때 13번째 단어를 넣으면 늘어나는 칸 수는? (원-핫 / 3차원 임베딩)": "Khi có 12 từ, thêm từ thứ 13 thì số ô tăng thêm là bao nhiêu? (one-hot / embedding 3 chiều)",
-"모든 데이터는 이 페이지가 만든 <b>설명용 모형</b>입니다. shape 숫자(768, 224 등)는 흔히 보는 크기를 예로 든 것입니다.": "Mọi dữ liệu đều là <b>mô hình minh họa</b> do trang này tạo ra. Các con số shape (768, 224 v.v.) chỉ là ví dụ về kích thước thường gặp."
+"모든 데이터는 이 페이지가 만든 <b>설명용 모형</b>입니다. shape 숫자(768, 224 등)는 흔히 보는 크기를 예로 든 것입니다.": "Mọi dữ liệu đều là <b>mô hình minh họa</b> do trang này tạo ra. Các con số shape (768, 224 v.v.) chỉ là ví dụ về kích thước thường gặp.",
+"**바로 보기 (GitHub Pages):** https://adminmrobo.github.io/what_is_tensor/": "**Xem trực tiếp (GitHub Pages):** https://adminmrobo.github.io/what_is_tensor/"
 }

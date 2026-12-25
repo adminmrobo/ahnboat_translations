@@ -390,7 +390,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600万文。語彙は32000の単語断片。",
 "newstest2013 (개발 세트)": "newstest2013（開発セット）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表3の変形実験を測った英→独の開発セット。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "構文解析の学習用に約4万文。試験は23節。",
 "★ 되찾기 장난감 데이터": "★ 取り戻しのおもちゃデータ",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8種類の記号からなる文、前の3分の1に ★ が一つ。長さごとに200文、乱数の種3。",
@@ -1208,5 +1207,6 @@
 "<b>② 굴림 조건이 원판을 둔하게 만듭니다.</b> 앞에서 계산한 1.5배 유효 관성입니다.": "<b>② 転がり条件が円板を重くします。</b> 先ほど計算した1.5倍の有効慣性です。",
 "<b>③ 질점 m이 두 식을 함께 흔듭니다.</b> 질점의 위치가 \\(\\psi\\)에, \\(\\psi\\)가 \\(\\varphi\\)에 달려 있어서, 질점이 돌 때마다 두 식에 힘이 들어옵니다.": "<b>③ 質点mが二つの式をいっしょに揺らします。</b> 質点の位置が\\(\\psi\\)に、\\(\\psi\\)が\\(\\varphi\\)に依存しているため、質点が回るたびに二つの式に力が入ってきます。",
 "① 재료: \\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)": "① 材料:\\(T = \\tfrac12 m\\dot x^2\\), \\(V = \\tfrac12 k x^2\\) → \\(L = \\tfrac12 m\\dot x^2 - \\tfrac12 k x^2\\)",
-"\\[ T_{\\text{원판}} = \\tfrac12 M\\dot x^2 + \\tfrac34 M(R-r)^2\\dot\\varphi^2 + M(R-r)\\,\\dot x\\,\\dot\\varphi\\sin\\varphi \\]\n\\[ T_m = \\tfrac12 m(\\dot x_m^2 + \\dot y_m^2), \\qquad V = Mg\\,[\\,x + (R-r)(1-\\cos\\varphi)\\,] + mg\\,y_m + \\tfrac12 k x^2 \\]": "\\[ T_{\\text{円板}} = \\tfrac12 M\\dot x^2 + \\tfrac34 M(R-r)^2\\dot\\varphi^2 + M(R-r)\\,\\dot x\\,\\dot\\varphi\\sin\\varphi \\]\n\\[ T_m = \\tfrac12 m(\\dot x_m^2 + \\dot y_m^2), \\qquad V = Mg\\,[\\,x + (R-r)(1-\\cos\\varphi)\\,] + mg\\,y_m + \\tfrac12 k x^2 \\]"
+"\\[ T_{\\text{원판}} = \\tfrac12 M\\dot x^2 + \\tfrac34 M(R-r)^2\\dot\\varphi^2 + M(R-r)\\,\\dot x\\,\\dot\\varphi\\sin\\varphi \\]\n\\[ T_m = \\tfrac12 m(\\dot x_m^2 + \\dot y_m^2), \\qquad V = Mg\\,[\\,x + (R-r)(1-\\cos\\varphi)\\,] + mg\\,y_m + \\tfrac12 k x^2 \\]": "\\[ T_{\\text{円板}} = \\tfrac12 M\\dot x^2 + \\tfrac34 M(R-r)^2\\dot\\varphi^2 + M(R-r)\\,\\dot x\\,\\dot\\varphi\\sin\\varphi \\]\n\\[ T_m = \\tfrac12 m(\\dot x_m^2 + \\dot y_m^2), \\qquad V = Mg\\,[\\,x + (R-r)(1-\\cos\\varphi)\\,] + mg\\,y_m + \\tfrac12 k x^2 \\]",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

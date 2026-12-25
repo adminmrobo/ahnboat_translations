@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -940,7 +939,6 @@
 "`page_template.html` + 데이터 → `index.html`": "`page_template.html` + maʼlumotlar → `index.html`",
 "다시 만들기 (저장소 맨 위 폴더에서):": "Qaytadan yaratish (repozitoriya ildiz papkasidan):",
 "실험 아이디어와 16줄 코드: “Machine Learning from Scratch, part 51: dropout” 릴. 원본 영상과 소리는 쓰지 않았고, 코드를 같은 시드로 다시 돌린 결과로 장면을 새로 그렸습니다.": "Tajriba gʻoyasi va 16 qatorli kod: “Machine Learning from Scratch, part 51: dropout” rolik. Asl video va ovoz ishlatilmagan; kod bir xil urugʻ bilan qayta ishga tushirilib, sahnalar yangidan chizilgan.",
-"드롭아웃 원 논문: Hinton et al., *Improving neural networks by preventing co-adaptation of feature detectors*, arXiv:1207.0580 (2012).": "Dropout asl maqolasi: Hinton et al., *Improving neural networks by preventing co-adaptation of feature detectors*, arXiv:1207.0580 (2012).",
 "하루 그림: [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/) 캐릭터 팩. 쓴 표정은 E07 설명, E01 기쁨, E08 안내, E04 놀람, E09 생각, E12 응원, E10 확인입니다.": "Haru rasmi: [fruitfly-lab-expressions](https://adminmrobo.github.io/fruitfly-lab-expressions/) xarakter toʻplami. Ishlatilgan ifodalar: E07 tushuntirish, E01 quvonch, E08 yoʻl-yoʻriq, E04 hayrat, E09 oʻylash, E12 qoʻllab-quvvatlash, E10 tasdiq.",
 "하루의 실험실 (조수 하루의 3차원 실험실)": "Haruning laboratoriyasi (yordamchi Haruning 3 oʻlchamli laboratoriyasi)",
 "이 페이지에 나온 개념, 방법, 생물 대응, 주장, 열린 질문을 한곳에 모았다. 검색하고, 항목을 눌러 이웃 관계를 보고, \"설명 보러 가기\"로 본문에 돌아간다.": "Bu sahifada chiqqan tushunchalar, usullar, biologik mosliklar, daʼvolar va ochiq savollar bir joyga yigʻilgan. Qidiring, bandni bosib qoʻshni aloqalarni koʻring va «Izohni koʻrish»dan matnga qayting.",
@@ -977,5 +975,6 @@
 "코드는 넘파이 16줄이에요. sin(3x)에 잡음을 더한 점 12개를 만들어요.": "Kod — 16 qator numpy. sin(3x) ga shovqin qoʻshilgan 12 ta nuqta yaratiladi.",
 "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"대사 {2}\">{3}</button>": "<button data-i=\"{0}\" class=\"{1}\" aria-label=\"Replik {2}\">{3}</button>",
 "<b>1-64-1</b><span>tanh · 60,000 스텝 · lr(학습률) 0.002 · p(끄는 확률) 0.5</span>": "<b>1-64-1</b><span>tanh · 60 000 qadam · oʻrganish tezligi (lr) 0.002 · p (oʻchirish ehtimoli) 0.5</span>",
-"드롭아웃은 마스크 한 줄이에요. 0이면 꺼지고, 살아남은 뉴런에는 1/(1−p)를 곱해요. p가 0.5라서 2예요.": "Dropout — bu bitta maska qatori. 0 boʻlsa neyron oʻchadi, qolgan neyronlarga esa 1/(1−p) koʻpaytiriladi. p 0.5 boʻlgani uchun bu koʻpaytma 2 ga teng."
+"드롭아웃은 마스크 한 줄이에요. 0이면 꺼지고, 살아남은 뉴런에는 1/(1−p)를 곱해요. p가 0.5라서 2예요.": "Dropout — bu bitta maska qatori. 0 boʻlsa neyron oʻchadi, qolgan neyronlarga esa 1/(1−p) koʻpaytiriladi. p 0.5 boʻlgani uchun bu koʻpaytma 2 ga teng.",
+"드롭아웃 원 논문: Hinton et al., *Improving neural networks by preventing co-adaptation of feature detectors*, arXiv:1207.0580 (2012).": "Dropout asl maqola: Hinton va boshq., *Improving neural networks by preventing co-adaptation of feature detectors*, arXiv:1207.0580 (2012)."
 }

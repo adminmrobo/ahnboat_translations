@@ -391,7 +391,6 @@
 "3600만 문장. 어휘 32000 단어 조각.": "3600 万句。词表 32000 个词片段。",
 "newstest2013 (개발 세트)": "newstest2013（开发集）",
 "표 3의 변형 실험을 잰 영-독 개발 세트.": "表 3 变体实验所用的英-德开发集。",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "구문 분석 학습용 약 4만 문장. 시험은 23절.": "句法分析训练用约 4 万句。测试为第 23 节。",
 "★ 되찾기 장난감 데이터": "★ 找回玩具数据",
 "8가지 기호 문장, 앞 3분의 1에 ★ 하나. 길이마다 200문장, 시드 3.": "8 种符号的句子，前三分之一处有一个 ★。每个长度 200 句，种子 3。",
@@ -1861,5 +1860,7 @@
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)": "[立即查看](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.ru.html)",
 "[바로 보기](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)": "[立即查看](https://adminmrobo.github.io/defense_for_ai_lab/practice/index.vi.html)",
 "<b>이 단계의 한계:</b> 출처 신뢰도 값(0.25, 1.5 등)은 교육용 가정값입니다. 실제 AI의 행동은 모델·버전·질문 표현에 따라 달라지므로 모델마다 실험으로 확인해야 합니다.": "<b>本阶段的局限：</b>来源可信度数值（0.25、1.5 等）是教学用假设值。真实 AI 的行为会因模型、版本和提问方式而不同，因此需要对每个模型分别通过实验加以验证。",
-"다시 만들기: `RETROFIT=<ai-lab-retrofit 폴더> sh make.sh`": "重新生成：`RETROFIT=<ai-lab-retrofit 폴더> sh make.sh`"
+"다시 만들기: `RETROFIT=<ai-lab-retrofit 폴더> sh make.sh`": "重新生成：`RETROFIT=<ai-lab-retrofit 폴더> sh make.sh`",
+"왼쪽은 시험지 미리보기, 오른쪽 표는 공격자 넷의 '정답이 새어 나갈 확률'입니다. 차단율은 모두 <b>교육용 가정값</b>이며, 공개 AI의 패치 차단율 0.70만 사례 1의 '열 번에 일곱 번꼴'을 빌려 왔습니다.": "左侧是试卷预览，右侧表格是四种攻击者“答案泄露”的概率。拦截率均为<b>教学用假设值</b>，其中公开AI的补丁拦截率0.70借用了案例1中“十次中约七次”的数据。",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

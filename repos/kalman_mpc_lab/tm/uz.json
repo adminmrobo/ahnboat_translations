@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -2053,5 +2052,8 @@
 "최적제어(폰트랴긴)": "Optimal boshqaruv (Pontryagin)",
 "시계열 예측": "Vaqt qatorlarini bashorat qilish",
 "안상선 (2026). 주판봇의 초파리 추적 대작전 ③.": "Ahn Sangsun (2026). Bobbot pashshani kuzatish katta operatsiyasi ③.",
-"글 · 안상선 ((주)M-Robo 대표) · Ahn Sangsun · 연구실 비전공자판 스킬(ai-lab-explainer-plain 1.6)": "Matn · Ahn Sangsun (M-Robo kompaniyasi rahbari) · Ahn Sangsun · Laboratoriyaga aloqasi yo‘q kishilar uchun ko‘nikma (ai-lab-explainer-plain 1.6)"
+"글 · 안상선 ((주)M-Robo 대표) · Ahn Sangsun · 연구실 비전공자판 스킬(ai-lab-explainer-plain 1.6)": "Matn · Ahn Sangsun (M-Robo kompaniyasi rahbari) · Ahn Sangsun · Laboratoriyaga aloqasi yo‘q kishilar uchun ko‘nikma (ai-lab-explainer-plain 1.6)",
+"하나만 보면 최대 1.1 빗나가지만, 평균은 0.03만 빗나갑니다. 단, 초파리가 가만히 있을 때만입니다.": "Bittasini qarasak eng ko‘pi bilan 1.1 xato qilamiz, ammo o‘rtacha xato atigi 0.03. Faqat pashsha tinch turgan holatda.",
+"섞은 값 21.6 만들기": "Aralashtirilgan qiymatni 21.6 qilish",
+"K < 0.2 만들기": "K < 0.2 qilish"
 }

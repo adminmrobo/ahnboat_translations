@@ -1385,7 +1385,6 @@
 "가장 넓은 길을 내는 선": "chọn đường thẳng kẻ con đường rộng nhất",
 "열이 많은 데이터에 강하다": "mạnh với dữ liệu nhiều cột",
 "커널을 쓰면 큰 데이터에서 느리다": "dùng kernel thì chậm với dữ liệu lớn",
-"마진, 서포트 벡터, 커널": "margin, support vector, kernel",
 "나이브 베이즈": "Naive Bayes",
 "단서로 확률을 거꾸로 계산": "tính ngược xác suất từ manh mối",
 "단순하고 빠르다": "đơn giản và nhanh",
@@ -1428,7 +1427,6 @@
 "선형 회귀, MSE": "hồi quy tuyến tính, MSE",
 "MSE를 점수 단위로 읽는다": "đọc MSE theo đơn vị điểm",
 "벌점이 줄어드는 쪽으로 한 걸음씩": "đi từng bước về phía sai số giảm",
-"경사 하강법, 학습률": "gradient descent, learning rate",
 "학습률을 배우는 값으로 안다": "coi learning rate là giá trị phải học",
 "직선은 기록이 있는 구간에서만 믿는다": "đường thẳng chỉ đáng tin trong khoảng có dữ liệu",
 "회귀의 가정, 외삽": "giả định của hồi quy, ngoại suy",
@@ -2121,7 +2119,9 @@
 "입문": "Nhập môn",
 "안상선 (2026). 하루에 다 끝내는 머신러닝 서머리 노트 — 오전반. AI 연구실 해설 대시보드, v1.0. https://adminmrobo.github.io/one_day_machine_learning/": "Ahn Sangsun (2026). Ghi chú tóm tắt học máy trong một ngày — Ca sáng. Bảng giải thích Phòng thí nghiệm AI, v1.0. https://adminmrobo.github.io/one_day_machine_learning/",
 "시간입니다.": "giờ.",
-"정답이 붙은 사진 100장과 정답 없는 사진 10만 장이 있습니다. 둘 다 쓰는 방법은?": "There are 100 labeled photos and 100,000 unlabeled photos. How do you use both?",
 "칸은 하나로 끝납니다. 대신 \"보리차가 녹차보다 2만큼 크다\"는 없는 순서가 생깁니다.": "Ô chỉ có một ngăn. Đổi lại, sẽ không có thứ tự kiểu \"trà lúa mạch lớn hơn trà xanh 2 đơn vị\".",
-"그럼 보리차가 녹차보다 2만큼 큰 거야? 순서가 없는 건 칸을 나눠.": "Vậy là trà lúa mạch lớn hơn trà xanh 2 đơn vị hả? Thứ không có thứ tự thì chia ra thành các ngăn riêng."
+"그럼 보리차가 녹차보다 2만큼 큰 거야? 순서가 없는 건 칸을 나눠.": "Vậy là trà lúa mạch lớn hơn trà xanh 2 đơn vị hả? Thứ không có thứ tự thì chia ra thành các ngăn riêng.",
+"마진, 서포트 벡터, 커널": "Lề, vectơ hỗ trợ, hạt nhân",
+"경사 하강법, 학습률": "Hạ gradient, tốc độ học",
+"정답이 붙은 사진 100장과 정답 없는 사진 10만 장이 있습니다. 둘 다 쓰는 방법은?": "Có 100 bức ảnh có nhãn và 100.000 bức ảnh không nhãn. Phương pháp nào dùng được cả hai?"
 }

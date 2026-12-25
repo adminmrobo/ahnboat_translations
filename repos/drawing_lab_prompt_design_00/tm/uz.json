@@ -705,7 +705,6 @@
 "퀴즈 {0}개, 배경 문헌 11개는 그래프에서 숨김": "{0} ta viktorina va 11 ta fon adabiyoti grafda yashirilgan",
 "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">한계: {1}</button><span class=\"arr\">→</span>": "<button class=\"s\" data-id=\"{0}\" style=\"border-color:#ef8f5b;color:#ef8f5b\">Chegara: {1}</button><span class=\"arr\">→</span>",
 "{0} 외": "{0} va boshq.",
-"{0} (Attention Is All You Need 해설)": "{0} (Attention Is All You Need tushuntirishi)",
 "안": "Ahn",
 "상선": "Sangsun",
 "공개 주소·라이선스 미정": "Ochiq manzil va litsenziya hali belgilanmagan",
@@ -3965,7 +3964,7 @@
 "<b>프롬프트가 급하다면</b>: 1부(일곱 갈래) → 7부(배역과 참고 그림) → 8부(조립) → 연습장.": "<b>Prompt shoshilinch kerak boʻlsa</b>: 1-boʻlim (yetti yoʻnalish) → 7-boʻlim (rollar va manba rasm) → 8-boʻlim (yigʻish) → mashgʻulot.",
 "1관은 그림을 <b>읽고</b>(일곱 갈래·몸·머리와 얼굴), 2관은 값을 <b>조립하고</b>(카메라와 빛·옷과 수위·화풍), 3관은 실제로 <b>찍고 검수합니다</b>(캐스팅·조립과 촬영·시사회). 앞 부에서 막히는 곳이 다음 부를 배우는 까닭이 됩니다.": "1-bobda rasmni <b>oʻqiysiz</b> (yetti yoʻnalish, tana, soch va yuz), 2-bobda qiymatlarni <b>yigʻasiz</b> (kamera va yorugʻlik, kiyim va ochiqlik darajasi, chizma uslubi), 3-bobda haqiqatan <b>suratga olasiz va tekshirasiz</b> (rol tanlash va yigʻish, suratga olish va koʻrish). Oldingi boʻlimda qiyinchilik tugagan joy keyingi boʻlimni oʻrganishga sabab boʻladi.",
 "<b style=\"color:var(--c-x)\">X3</b>스크립터 X3입니다. 12월 19일 밤부터 20일 오후까지 603컷을 찍었습니다.": "<b style=\"color:var(--c-x)\">X3</b>Skriptchi X3. 12-oy 19-kuni kechasidan 20-kuni tushgacha 603 kadr suratga oldim.",
-"<span class=\"tag how\">방법: 짝 배역</span><span class=\"tag day\">일상: 2인 1조</span>": "<span class=\"tag how\">Usul: juftlik rollari</span><span class=\"tag day\">Kundalik: 2 kishilik guruh</span>",
-"<b>쉽게 말하면</b> — 2인 1조를 고정하면 서로 호흡이 맞습니다.": "<b>Oddiy qilib aytganda</b> — 2 kishilik guruhni doimiy qilsangiz, ikkovi bir-biriga mos keladi.",
-"<span class=\"qok\" hidden>맞습니다.</span><span class=\"qno\" hidden>힌트: 2인 1조.</span>": "<span class=\"qok\" hidden>To‘g‘ri.</span><span class=\"qno\" hidden>Maslahat: 2 kishilik guruh.</span>"
+"<span class=\"tag how\">방법: 짝 배역</span><span class=\"tag day\">일상: 2인 1조</span>": "<span class=\"tag how\">usul: juft rollar</span><span class=\"tag day\">kundalik hayot: ikki kishilik guruh</span>",
+"<b>쉽게 말하면</b> — 2인 1조를 고정하면 서로 호흡이 맞습니다.": "<b>Oddiy qilib aytganda</b> — ikki kishilik guruhni oʻzgartirmasdan qoldirsangiz, ular bir-biriga yaxshi moslashadi.",
+"<span class=\"qok\" hidden>맞습니다.</span><span class=\"qno\" hidden>힌트: 2인 1조.</span>": "<span class=\"qok\" hidden>Toʻgʻri.</span><span class=\"qno\" hidden>Maslahat: ikki kishilik guruh.</span>"
 }
