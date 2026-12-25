@@ -2783,5 +2783,33 @@
    "added": "{\"new\": [\"vi\"], \"layout\": \"suffix\", \"ref\": \"ru\", \"made\": 1, \"touched\": 0, \"missing\": 0}"
   },
   "at": "2026-12-25T11:06:53"
+ },
+ "fruitfly-lab-expressions-for-lacal-LLM": {
+  "state": "올림",
+  "commit": "70bae7f",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "at": "2026-12-25T22:23:38"
+ },
+ "fruitfly-lab-gpt-image-gallery": {
+  "state": "올림",
+  "commit": "f3631b7",
+  "missing": {
+   "en": 0,
+   "zh": 0,
+   "ja": 0,
+   "ru": 0,
+   "uz": 0,
+   "vi": 0,
+   "README": 0
+  },
+  "at": "2026-12-25T22:30:00"
  }
 }
