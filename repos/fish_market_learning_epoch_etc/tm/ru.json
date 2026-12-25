@@ -3010,5 +3010,7 @@
 "1→2에포크에 손실이 0.160 줄었지만, 200→300에포크에는 0.049만 줄었습니다. 처음에 크게 배우고 갈수록 덜 배웁니다.": "От 1 до 2 эпохи функция потерь снизилась на 0.160, а от 200 до 300 — только на 0.049. Сначала модель учится быстро, а потом всё медленнее.",
 "<span class=\"cover-chip\">Fish Market 연구실 · 05</span>": "<span class=\"cover-chip\">Лаборатория Fish Market · 05</span>",
 "Fish Market(도미 35·빙어 14)": "Fish Market (Bream 35, Smelt 14)",
+"Pedregosa 외 (2011), Scikit-learn: Machine Learning in Python, JMLR 12.": "Pedregosa и др. (2011), Scikit-learn: Machine Learning in Python, JMLR 12.",
+"Robbins & Monro (1951), Breiman (1996), Freund & Schapire (1997), Zhu 외 (2009), Wolpert (1992).": "Robbins & Monro (1951), Breiman (1996), Freund & Schapire (1997), Zhu и др. (2009), Wolpert (1992).",
 "펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

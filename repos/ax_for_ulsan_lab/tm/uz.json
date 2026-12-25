@@ -29627,5 +29627,6 @@
 "<b id=\"ivv\">2</b>억 원": "<b id=\"ivv\">2</b> milliard won",
 "이 페이지의 예(재고 회전율, 예시값): 1년 매출원가 12억 원 ÷ 평균 재고 2억 원 = <b>6회</b>. 1년에 창고 재고가 여섯 번 바뀐다는 뜻이고, 365 ÷ 6 ≈ <b>61일</b>치 재고를 들고 있는 셈입니다.": "Bu sahifadagi misol (ombor aylanmasi, namunaviy qiymatlar): yillik sotilgan mahsulot tannarxi 12 milliard won ÷ o'rtacha ombor zaxirasi 2 milliard won = <b>6 marta</b>. Bu yiliga ombor zaxirasi olti marta almashinishini bildiradi va 365 ÷ 6 ≈ <b>61 kun</b>lik zaxira saqlanayotganini anglatadi.",
 "1년 매출원가 12억 원, 평균 재고 2억 원이면 재고 회전율은?": "Yillik sotilgan mahsulot tannarxi 12 milliard won, o'rtacha ombor zaxirasi 2 milliard won bo'lsa, ombor aylanmasi qancha?",
-"표: 매출원가 12억 · 평균 재고 2억 → 회전 6회 · 재고 일수 61일": "Jadval: sotilgan mahsulot tannarxi 12 milliard · o'rtacha zaxira 2 milliard → aylanish 6 marta · zaxira kunlari 61 kun"
+"표: 매출원가 12억 · 평균 재고 2억 → 회전 6회 · 재고 일수 61일": "Jadval: sotilgan mahsulot tannarxi 12 milliard · o'rtacha zaxira 2 milliard → aylanish 6 marta · zaxira kunlari 61 kun",
+"엑셀로 432만 줄 받으려다 컴퓨터가 멈췄어…": "Excel’da 4 320 000 qatorni yuklamoqchi bo‘lganimda kompyuter qotib qoldi…"
 }

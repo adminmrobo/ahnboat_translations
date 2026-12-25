@@ -1176,6 +1176,7 @@
 "근거는 뭐야? …SNS 댓글 몇 개가 전부구나.": "А основание какое? …Пара комментариев в соцсетях, и всё?",
 "팀장님께 물어봤는데, 실제로 보는 건 숫자 세 개래.": "Спросил руководителя группы — оказалось, смотрят на три числа.",
 "<span class=\"tag\">팀의 주장</span>\"우리 고객은 20대다\"<span class=\"badge hidden\" id=\"weak\">근거 약함</span>": "<span class=\"tag\">Тезис команды</span>«Наши клиенты — люди в возрасте 20 лет»<span class=\"badge hidden\" id=\"weak\">Слабое обоснование</span>",
+"우리 고객은 20대예요. 다들 그렇게 말하던데요?": "Наши клиенты — люди в возрасте 20 лет. Так все и говорят?",
 "펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "<span class=\"tag\" style=\"color:var(--green)\">해결</span><b>자료 마감 = 금요일 오후 5시</b>": "<span class=\"tag\" style=\"color:var(--green)\">Fixed</span><b>Data deadline = Friday 5 p.m.</b>"
 }

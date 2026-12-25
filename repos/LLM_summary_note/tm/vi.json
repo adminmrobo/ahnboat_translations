@@ -2817,5 +2817,7 @@
 "\"가격 [가림] 비싸요\"에서 왼쪽 \"가격\"만 보면 \"아주\"(2/3)를 고릅니다. 오른쪽 \"비싸요\"까지 보면 연습 글에 \"아주 비싸요\"가 없어 \"조금\"을 고릅니다. 양쪽을 보는 BERT가 이해에 강한 까닭입니다.": "Với \"가격 [che] 비싸요\", chỉ nhìn \"가격\" bên trái thì chọn \"아주\" (2/3). Nhưng nhìn thêm \"비싸요\" bên phải, trong câu luyện tập không có \"아주 비싸요\" nên chọn \"조금\". Đây là lý do BERT, nhìn cả hai phía, hiểu tốt hơn.",
 "<b>두 가지 숫자 줄:</b> ① 키워드 검색: TF-IDF·BM25. 글자가 같아야 닮습니다. ② 의미 검색: 문장 임베딩을 벡터 DB에 넣고 찾습니다. \"환불\"과 \"돈 돌려받기\"를 같은 뜻으로 봅니다.": "<b>Hai nhánh con số:</b> ① Tìm theo từ khóa: TF-IDF·BM25. Phải trùng chữ mới giống nhau. ② Tìm theo ngữ nghĩa: đưa embedding câu vào vector DB rồi tìm. Coi \"환불\" và \"돈 돌려받기\" là cùng nghĩa.",
 "\"했는데\", \"아직\" 같은 흔한 말이 겹쳐 닮음이 올라가기도 합니다. 높은 숫자도 읽어 보고 믿으세요.": "Những từ phổ biến như \"했는데\", \"아직\" trùng nhau cũng có thể kéo độ tương đồng lên. Ngay cả con số cao cũng phải đọc lại rồi mới tin.",
+"예: 배송비 친절해요": "Ví dụ: phí giao hàng dễ chịu",
+"<b>숫자로 한 번 해 보기:</b> 좋다 = (0.9, 0.8), 훌륭하다 = (0.85, 0.9). 내적 = 0.9×0.85 + 0.8×0.9 = 1.485. 길이는 √1.45 ≈ 1.204와 √1.5325 ≈ 1.238. 1.485 ÷ (1.204 × 1.238) ≈ <b>0.996</b>. 나쁘다 = (−0.8, −0.7)과 좋다의 닮음은 ≈ <b>−1.0</b>입니다.": "<b>Thử tính bằng số:</b> tốt = (0.9, 0.8), tuyệt vời = (0.85, 0.9). Tích vô hướng = 0.9×0.85 + 0.8×0.9 = 1.485. Độ dài là √1.45 ≈ 1.204 và √1.5325 ≈ 1.238. 1.485 ÷ (1.204 × 1.238) ≈ <b>0.996</b>. Độ tương đồng giữa xấu = (−0.8, −0.7) và tốt là ≈ <b>−1.0</b>.",
 "셀프 어텐션 (self-attention)": "Self-attention (self-attention)"
 }

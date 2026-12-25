@@ -2556,6 +2556,6 @@
 "조각: ['great', 'latte', '!', 'great', 'service', ',', 'slow', 'wifi', '.', 'great', '!']\n단어 빈도 상위: [('great', 3), ('latte', 1)]\n한국어: ['라떼가', '맛있어요', '!', '라떼는', '최고']": "断片: ['great', 'latte', '!', 'great', 'service', ',', 'slow', 'wifi', '.', 'great', '!']\n単語頻度上位: [('great', 3), ('latte', 1)]\n韓国語: ['라떼가', '맛있어요', '!', '라떼는', '최고']",
 "'great'가 3번. 한국어 줄에서는 '라떼가'와 '라떼는'이 따로 세어지는 한계도 보여요.": "'great'が3回。韓国語の行では「라떼가」と「라떼는」が別々に数えられるという限界も見えます。",
 "안상선 (2026). python_library_lab.": "Ahn Sangsun (2026). python_library_lab.",
-"펜 트리뱅크 WSJ": "Penn Treebank WSJ",
-"주판봇의 실습시험": "Ababot's practical exam"
+"주판봇의 실습시험": "アバボットの実習試験",
+"펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

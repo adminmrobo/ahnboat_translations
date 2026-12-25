@@ -19971,5 +19971,6 @@
 "같은 말이 되풀이되는 환각은 <b>압축률 · 분당 낱말 수</b>로 찾아 다시 돌려요 <span class=\"chip book\">책</span>": "重复同一句话的幻觉用<b>压缩率 · 每分钟词数</b>来发现并重新运行 <span class=\"chip book\">书</span>",
 "펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 "블랙웰 1,800 GB/s · 호퍼 900 GB/s": "Blackwell 1,800 GB/s · Hopper 900 GB/s",
-"루빈 (HBM4 · CPX)": "Rubin (HBM4 · CPX)"
+"루빈 (HBM4 · CPX)": "Rubin (HBM4 · CPX)",
+"<b class=\"l\">한 줄로</b>목소리는 <b>말하는 속도만 따라가면 충분</b> — 남는 힘은 더 많은 사람에게 동시에 나눠 줘요.": "<b class=\"l\">一句话总结</b>语音只需<b>跟上说话的速度就够了</b>——剩余的算力可以同时分给更多的人。"
 }

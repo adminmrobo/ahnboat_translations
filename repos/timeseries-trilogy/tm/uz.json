@@ -5693,5 +5693,11 @@
 "**[한국어](#ko) · [English](#en) · [中文](#zh) · [日本語](#ja) · [Oʻzbekcha](#uz) · [Русский](#ru) · [Tiếng Việt](#vi)**": "**[한국어](#ko) · [English](#en) · [中文](#zh) · [日本語](#ja) · [Oʻzbekcha](#uz) · [Русский](#ru) · [Tiếng Việt](#vi)**",
 "0 또는 1만 가진다": "Faqat 0 yoki 1 qiymatini oladi",
 "<b>5,450만+</b><span>초파리 뇌 시냅스 수</span>": "<b>5 450 mingdan ortiq</b><span>Meva pashshasi miyasidagi sinaplar soni</span>",
-"139,255 · 5,450만+": "139 255 · 5 450 mingdan ortiq"
+"139,255 · 5,450만+": "139 255 · 5 450 mingdan ortiq",
+"<span class=\"chip\">lv2 · 계산</span> 시냅스 5,450만 개 ÷ 뉴런 139,255개는 대략?": "<span class=\"chip\">lv2 · hisoblash</span> Sinapslar 54,500,000 ÷ neyronlar 139,255 taxminan nechta?",
+"초파리 뇌 배선도 숫자를 챙겨 왔어요. 뉴런 139,255개, 시냅스 5,450만 개가 넘어요.": "Drosophila miya simlanish xaritasi raqamlarini olib keldim. Neyronlar 139,255 ta, sinapslar 54,500,000 tadan ko‘p.",
+"2024년 다 자란 초파리 뇌 전체 배선도(<b>커넥톰</b>)가 나왔다. 뉴런 139,255개, 시냅스 5,450만 개 이상<a class=\"fn\" href=\"#src-dorkenwald2024neuronal\">[1]</a>. 뉴런 하나는 전체 중 아주 일부와만 이어져 있다(<b>희소 연결</b>).": "2024-yilda voyaga yetgan Drosophila miyasining to‘liq simlanish xaritasi (<b>konnektom</b>) e’lon qilindi. Neyronlar 139,255 ta, sinapslar 54,500,000 tadan ko‘p<a class=\"fn\" href=\"#src-dorkenwald2024neuronal\">[1]</a>. Bitta neyron butun to‘plamning juda kichik qismi bilan bog‘langan (<b>siyrak ulanish</b>).",
+"5,450만은 논문이 “이상”이라고 밝힌 하한이다. 그래서 391과 0.28%도 하한 쪽 어림이다.": "54,500,000 maqolada “dan ko‘p” deb ko‘rsatilgan quyi chegara. Shuning uchun 391 va 0,28% ham quyi chegaraga yaqin taxminlardir.",
+"다 자란 초파리 뇌 전체 배선도에는 뉴런 139,255개와 시냅스 5,450만 개 이상이 담겼다": "Voyaga yetgan Drosophila miyasining to‘liq simlanish xaritasida neyronlar 139,255 ta, sinapslar esa 54,500,000 tadan ko‘p",
+"시냅스 5,450만 개 ÷ 뉴런 139,255개는 대략?": "Sinapslar 54,500,000 ÷ neyronlar 139,255 taxminan nechta?"
 }

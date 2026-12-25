@@ -3828,5 +3828,6 @@
 "<span class=\"tag how\">방법: 미세 표정 조합</span><span class=\"tag day\">일상: 웃는데 눈은 안 웃는 얼굴</span>": "<span class=\"tag how\">Cách: tổ hợp biểu cảm nhỏ</span><span class=\"tag day\">Đời thường: cười mà mắt không cười</span>",
 "<b>무엇이 문제인가</b> — &#x27;smile&#x27; 하나로 모든 웃음을 적습니다.": "<b>Vấn đề là gì</b> — Ghi mọi nụ cười chỉ bằng một chữ &#x27;smile&#x27;.",
 "<b style=\"color:var(--c-x)\">스텝 X1</b>조명비 1:1.5라 미소 10%도 그림자에 묻히지 않아요.": "<b style=\"color:var(--c-x)\">Bước X1</b>Tỉ lệ đèn 1:1.5 nên ngay cả cười 10% cũng không bị bóng che.",
-"<b>스텝 X1</b><span>조명 담당. 색온도와 조명비를 맞추고 빛을 채점한다</span>": "<b>Bước X1</b><span>Phụ trách ánh sáng. Khớp nhiệt độ màu và tỉ lệ đèn, chấm điểm ánh sáng</span>"
+"<b>스텝 X1</b><span>조명 담당. 색온도와 조명비를 맞추고 빛을 채점한다</span>": "<b>Bước X1</b><span>Phụ trách ánh sáng. Khớp nhiệt độ màu và tỉ lệ đèn, chấm điểm ánh sáng</span>",
+"<b style=\"color:var(--c-robo)\">촬영기사 주판봇</b>smile! slight smile! very slight smile!": "<b style=\"color:var(--c-robo)\">Thợ quay phim AbaBot</b>smile! slight smile! very slight smile!"
 }

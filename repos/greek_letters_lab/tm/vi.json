@@ -3110,5 +3110,6 @@
 "로 · 시그마 · 타우 · 입실론": "Rho · Sigma · Tau · Upsilon",
 "로 · 시그마 · 타우 · 엡실론": "Rho · Sigma · Tau · Epsilon",
 "파이(피) · 카이 · 프사이 · 오메가": "Pi (Phi) · Chi · Psi · Omega",
-"파이 · 크사이 · 프사이 · 오메가": "Pi · Xi · Psi · Omega"
+"파이 · 크사이 · 프사이 · 오메가": "Pi · Xi · Psi · Omega",
+"10번 던져 앞면 6번 → <span class=\"hat\">θ</span> = 6 ÷ 10 = 0.6<br>100번 던져 앞면 52번 → <span class=\"hat\">θ</span> = 52 ÷ 100 = 0.52<br>1000번 던져 앞면 503번 → <span class=\"hat\">θ</span> = 503 ÷ 1000 = 0.503": "10 lần tung, 6 lần mặt sấp → <span class=\"hat\">θ</span> = 6 ÷ 10 = 0.6<br>100 lần tung, 52 lần mặt sấp → <span class=\"hat\">θ</span> = 52 ÷ 100 = 0.52<br>1000 lần tung, 503 lần mặt sấp → <span class=\"hat\">θ</span> = 503 ÷ 1000 = 0.503"
 }

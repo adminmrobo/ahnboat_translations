@@ -19959,5 +19959,6 @@
 "},\\n  author = {안상선},\\n  year = {2026},\\n  note = {": "},\\n  author = {Ahn Sangsun},\\n  year = {2026},\\n  note = {",
 "\\r\\nAU  - 안상선\\r\\nPY  - 2026\\r\\nN1  - ": "\\r\\nAU  - Ahn Sangsun\\r\\nPY  - 2026\\r\\nN1  - ",
 "블랙웰 1,800 GB/s · 호퍼 900 GB/s": "Blackwell 1.800 GB/s · Hopper 900 GB/s",
-"주판봇 · RTX 5090 (35 GB > 32 GB)": "AbaBot · RTX 5090 (35 GB > 32 GB)"
+"주판봇 · RTX 5090 (35 GB > 32 GB)": "AbaBot · RTX 5090 (35 GB > 32 GB)",
+"파이프라인 병렬 PP (pipeline parallelism)": "Song song đường ống PP (pipeline parallelism)"
 }

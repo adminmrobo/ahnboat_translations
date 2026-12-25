@@ -1419,5 +1419,6 @@
 "<b>해법:</b> 메모장을 파일처럼 열어 두고, 모델이 직접 더하고 고치고 지웁니다. 잘 지우는 법은 <span class=\"jt\" data-t=\"강화학습\">강화학습</span>으로 더 익힙니다.": "<b>Yechim:</b> Eslatma daftarini fayl kabi ochiq qoldiradi, model oʻzi qoʻshadi, tahrirlaydi va oʻchiradi. Yaxshi oʻchirishni <span class=\"jt\" data-t=\"강화학습\">mustahkamlovchi oʻrganish</span> orqali yanada yaxshi oʻrganadi.",
 "저자당 20편, 신규 저자 1편 제한. 2026 제출 약 20%가 상호 리뷰어 없음": "Har bir muallifga 20 ta maqola, yangi muallif uchun 1 ta cheklov. 2026-yilda topshirilgan maqolalarning taxminan 20% ida oʻzaro sharhlovchi yoʻq.",
 "CLM 정의와 수치(59.4%, 11.4%, 21.5%, 35.9점, 47.6%, 12%, 65%)와 한계": "CLM taʼrifi va raqamlar (59.4%, 11.4%, 21.5%, 35.9 ball, 47.6%, 12%, 65%) hamda cheklovlar.",
-"ICLR 제출본과 arXiv 공개본의 동일성 미확인": "ICLR ga topshirilgan nusxa bilan arXiv’dagi ochiq nusxa bir xilligi tasdiqlanmagan."
+"ICLR 제출본과 arXiv 공개본의 동일성 미확인": "ICLR ga topshirilgan nusxa bilan arXiv’dagi ochiq nusxa bir xilligi tasdiqlanmagan.",
+"알리바바가 공개한 언어모델 계열. 9B는 파라미터 90억 개라는 뜻.": "Alibaba taqdim etgan til modellari oilasi. 9B — 90 milliard parametrli degani."
 }

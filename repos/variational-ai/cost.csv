@@ -48,3 +48,4 @@ uz,retry_001,2,338,2481,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,399,320,1
 ru,retry_002,1,179,2127,1,claude-sonnet-5-5,api-retry-batch,2026-12-25,272,165,1690,0
 ru,ru_001,1,179,2141,1,claude-haiku-5-5,api-batch,2026-12-25,279,172,0,1690
 ru,ru_001,1,179,2188,1,claude-haiku-5-5,api-batch,2026-12-25,335,163,0,1690
+ru,ru_001,1,179,2188,1,claude-haiku-5-5,api-batch,2026-12-25,335,163,0,1690

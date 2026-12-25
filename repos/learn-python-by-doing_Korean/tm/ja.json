@@ -2273,5 +2273,10 @@
 "이 연습장의 숫자는 모두 백업 CSV 로 만들었다. <strong>Colab 에서 실제 환율을 받았더라도 다음 셀부터는 백업을 쓴다.</strong> 그래야 결과를 이 페이지와 맞춰 볼 수 있다.": "この練習帳の数字はすべてバックアップCSVで作った。<strong>Colabで実際の為替を取得できたとしても、次のセル以降はバックアップを使う。</strong>そうすればこのページの結果と照らし合わせられる。",
 "삐빅, 빈 표가 왔어. 그래도 멈추지 않았어!": "ピピッ、空の表が来たよ。でも止まらなかった！",
 "빈 표인데 오류가 안 났다고? 그럼 모르고 넘어갈 수도 있잖아.": "空の表なのにエラーが出なかった？ それじゃ気づかずに通りすぎるかもしれないじゃないか。",
+"yfinance 는 접속에 실패해도 오류 대신 <strong>빈 표</strong>를 돌려줄 때가 많다. 그래서 <code>try/except</code> 만으로는 부족하고 <code>live.empty</code> 를 꼭 확인한다. 백업은 영업일 260일, 세 통화의 종가다. 1월 2일 1달러는 1,458.7원이다.": "yfinanceは接続に失敗しても、エラーの代わりに<strong>空の表</strong>を返すことが多い。だから<code>try/except</code>だけでは足りず、<code>live.empty</code>を必ず確認する。バックアップは営業日260日分、3通貨の終値だ。1月2日の1ドルは1,458.7ウォンになる。",
+"<code>live</code> 는 열 이름이 두 줄(MultiIndex: <code>Price</code> × <code>Ticker</code>)인 표로 온다. <code>live[\"Close\"]</code> 로 종가만 꺼내면 백업 CSV 와 같은 모양이 된다. 값은 백업과 다르다.": "<code>live</code>は列名が二段になった表（MultiIndex：<code>Price</code> × <code>Ticker</code>）で返ってくる。<code>live[\"Close\"]</code>で終値だけを取り出すと、バックアップCSVと同じ形になる。値はバックアップとは異なる。",
+"<code>tickers</code> 에 <code>\"EURKRW=X\"</code> (유로)를 더해 본다. Colab 에서는 네 통화가 온다.": "<code>tickers</code>に<code>\"EURKRW=X\"</code>（ユーロ）を加えてみよう。Colabでは4通貨が返ってくる。",
+"<code>.mean()</code> 을 <code>.max()</code> 로 바꿔 달마다 가장 높았던 환율을 본다.": "<code>.mean()</code>を<code>.max()</code>に変えて、月ごとに最も高かった為替レートを見てみよう。",
+"Colab 왼쪽 파일 창에서 <code>price_tag_checked.csv</code> 를 내려받아 엑셀로 열어 본다. 한글 없이도 깨지지 않는지 확인한다.": "Colabの左側のファイルペインから<code>price_tag_checked.csv</code>をダウンロードして、エクセルで開いてみよう。ハングル文字がなくても文字化けしないか確認する。",
 "펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

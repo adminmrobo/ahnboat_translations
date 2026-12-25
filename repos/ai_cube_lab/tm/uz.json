@@ -4141,5 +4141,6 @@
 "② H → {I}: H의 10가지 움직임만으로 완성. 19,508,428,800가지(약 195억), 최대 18수.": "② H → {I}: faqat H ning 10 ta harakati bilan yakunlash. 19 508 428 800 holat (taxminan 195 milliard), eng ko‘pi 18 yurish.",
 "잉여류로 나누기: |G| ÷ |H| ≈ 22억 개 「방」(09·10장).": "Yonma-yon sinflarga bo‘lish: |G| ÷ |H| ≈ 22 milliard «xona» (09–10-boblar).",
 "방 하나를 통째로: 방 안 약 195억 상태를 한꺼번에 「20수 이하로 풀림」 확인하는 빠른 계산(2단계 알고리즘을 방 전체에 한 번에 적용).": "Bitta xonani butunicha: xona ichidagi taxminan 195 milliard holatni bir yo‘la «20 yurishdan kam bilan yechiladi»ga tekshirish (2-bosqich algoritmini butun xonaga bir marta qo‘llash).",
-"<b>앞 방법의 한계:</b> 20, 26, 45, 52, 18, 22억 … 기준 없이 외우면 반드시 섞여요.": "<b>Oldingi usulning chegarasi:</b> 20, 26, 45, 52, 18, 22 milliard … mezonsiz yodlasangiz, albatta aralashib ketadi."
+"<b>앞 방법의 한계:</b> 20, 26, 45, 52, 18, 22억 … 기준 없이 외우면 반드시 섞여요.": "<b>Oldingi usulning chegarasi:</b> 20, 26, 45, 52, 18, 22 milliard … mezonsiz yodlasangiz, albatta aralashib ketadi.",
+"원자료 「Subgroups and Coset Spaces: The Computational Divide-and-Conquer」: 잉여류 Hg, 개수 |G|/|H|.": "Manba «Subgroups and Coset Spaces: The Computational Divide-and-Conquer»: qo‘shni sinf Hg, soni |G|/|H|."
 }

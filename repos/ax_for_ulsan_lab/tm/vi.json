@@ -29579,5 +29579,6 @@
 "2라인": "Dòng 2",
 " — 시안 4만 4점 만점. 시안 2는 글자 철자(SAFTEY)가 틀렸습니다.": " — Thang điểm 4 điểm trên 4 mẫu. Mẫu 2 viết sai chính tả chữ (SAFTEY).",
 "\"더미 월 결산자료를 경영진용으로 요약해 줘.\"\\n[한 줄 추가] \"\\'대폭·상당히\\' 정도 형용사 금지, 모든 주장에 수치 근거 필수, 금액 단위 백만 원·소수점 1자리, 증감률 = 전월·전년동월 병기\"": "\"Hãy tóm tắt dữ liệu kết toán tháng giả định để dành cho ban giám đốc.\"\\n[Thêm một dòng] \"\\'Đáng kể·khá nhiều\\' và các tính từ mức độ tương tự bị cấm, mọi nhận định đều phải có căn cứ số liệu, đơn vị tiền là triệu won, một chữ số thập phân, tỷ lệ tăng giảm = ghi kèm so với tháng trước và cùng tháng năm trước\"",
-"“진짜최종” 파일들 이름 다 바꿨어요. 7 / 7!": "Đổi tên hết các file \"진짜최종\" rồi nè. 7 / 7!"
+"“진짜최종” 파일들 이름 다 바꿨어요. 7 / 7!": "Đổi tên hết các file \"진짜최종\" rồi nè. 7 / 7!",
+"\"출력 전 자체 점검하라:\\n□ 합계·증감률 검산 일치\\n□ 손익 ↔ 자금수지 정합성\\n□ 정도 형용사 0건\\n□ 모든 주장에 수치 근거\\n미충족 항목이 있으면 → 숨기거나 \\'통과한 척\\' 금지.\\n어떤 게 왜 미충족인지 먼저 보고 (예: 원가 명세 합계와 손익 매출원가가 3% 불일치), 그 다음 수정본을 제시하라.\"": "\"Trước khi xuất kết quả, hãy tự kiểm tra:\\n□ Tổng và tỷ lệ tăng giảm khớp khi đối chiếu lại\\n□ Lãi lỗ ↔ dòng tiền khớp nhau\\n□ Không có tính từ chỉ mức độ\\n□ Mọi nhận định đều có số liệu làm căn cứ\\nNếu có mục chưa đạt → không được giấu hay \\'làm như đã đạt\\'.\\nHãy báo trước mục nào chưa đạt và vì sao (ví dụ: tổng bảng chi phí lệch 3% so với giá vốn trong báo cáo lãi lỗ), rồi mới đưa bản sửa.\""
 }

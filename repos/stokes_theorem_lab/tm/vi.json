@@ -2175,5 +2175,10 @@
 "물은 눌려서 줄어들지 않습니다. 겉면 전체로는 반드시 1이 나가야 해요. 정상 출구로 0.8만 나왔다면 — 어딘가 새고 있습니다.": "Nước không bị nén nên không tự mất. Tổng ra mặt ngoài phải bằng đúng 1. Nếu cửa chính chỉ có 0,8 thì có chỗ đang rò.",
 "묶음 하나에 든 조각 수(8조각 ÷ 묶음 수)": "Số mảnh trong mỗi nhóm (8 mảnh ÷ số nhóm)",
 "<b>학교 수학으로 보면</b> 중학교 <b>도넛 모양(고리) 넓이 = 큰 원 − 작은 원</b>입니다. 안쪽을 반대로 도는 것은 \"작은 원을 빼는 것\"과 같습니다.": "<b>Nếu nhìn theo toán học ở trường</b>, diện tích hình vành khuyên (hình donut) = <b>hình tròn lớn − hình tròn nhỏ</b>. Đi ngược chiều ở phía trong cũng giống như \"trừ đi hình tròn nhỏ\".",
-"∮(P dx + Q dy) = ∬(Qₓ − Pᵧ) dA. 1828년 그린.": "∮(P dx + Q dy) = ∬(Qₓ − Pᵧ) dA. Green, 1828."
+"∮(P dx + Q dy) = ∬(Qₓ − Pᵧ) dA. 1828년 그린.": "∮(P dx + Q dy) = ∬(Qₓ − Pᵧ) dA. Green, 1828.",
+"여러분, 큰 계약입니다. 테마파크 \\\"하이퍼 파라미터\\\"의 개장 전 안전 점검을 맡았습니다.": "Thưa các bạn, đây là một hợp đồng lớn. Chúng tôi được giao kiểm tra an toàn trước khi công viên giải trí \\\"Siêu Tham Số\\\" mở cửa.",
+"\\\"안쪽을 다 재야 안전하다.\\\" 물레방아를 띄워 조각마다 회전을 재요.": "\\\"Đo hết bên trong mới an toàn.\\\" Thả bánh xe nước xuống và đo vòng quay của từng mảnh.",
+"\\\"테두리 한 바퀴면 충분하다.\\\" 빠르지만 가끔 너무 성급하게 확신해요.": "\\\"Chỉ cần đo một vòng viền là đủ.\\\" Nhanh thật, nhưng đôi khi lại quá vội vàng để tin chắc.",
+"초파리 팀. 실습실에서 하루를 똑같이 따라 하며 \\\"같은 방법이면 같은 값\\\"을 확인해요.": "Nhóm Ruồi giấm. Trong phòng thực hành, họ làm lại đúng từng bước của Haru để xác nhận \\\"cùng cách thì cùng kết quả\\\".",
+"주판봇 팀. 실습실에서 조건을 하나씩 바꿔 보며 \\\"무엇을 바꾸면 무엇이 변하나\\\"를 찾아요.": "Nhóm AbaBot. Trong phòng thực hành, họ đổi từng điều kiện một để tìm ra \\\"đổi cái gì thì cái gì thay đổi\\\"."
 }

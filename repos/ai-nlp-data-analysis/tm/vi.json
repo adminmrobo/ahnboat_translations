@@ -7385,5 +7385,8 @@
 "[\"먹\", \"었습니다\"]": "[\"먹\", \"었습니다\"]",
 "\"자동차가 빨라요\"의 \"가\" 하나 때문에 1이 안 되는 거네요. 그래도 0.91이면 거의 같은 뜻이에요!": "Chỉ vì \"가\" trong \"자동차가 빨라요\" mà không đạt 1. Nhưng 0.91 thì gần như cùng nghĩa!",
 "Kullback-Leibler, 쿨백-라이블러": "Kullback-Leibler, Kullback-Leibler",
-"\"나는 학생이다\"를 \"I am a student\"로 옮기려면, 입력 3단어를 출력 4단어로 바꿔야 해요. 길이도 어순도 달라요.": "Để dịch \"나는 학생이다\" thành \"I am a student\", phải đổi 3 từ đầu vào thành 4 từ đầu ra. Cả độ dài lẫn trật tự đều khác."
+"\"나는 학생이다\"를 \"I am a student\"로 옮기려면, 입력 3단어를 출력 4단어로 바꿔야 해요. 길이도 어순도 달라요.": "Để dịch \"나는 학생이다\" thành \"I am a student\", phải đổi 3 từ đầu vào thành 4 từ đầu ra. Cả độ dài lẫn trật tự đều khác.",
+"예시 리뷰 20개(중복·광고·태그·\"ㅋㅋ\" 포함)에서 가장 많이 나온 단어 5개를 뽑아, 그중 고객의 실제 관심사(배송·품질·가격·포장·환불, 빨라요·좋아요 등)가 몇 개인지 셉니다.": "Từ 20 đánh giá mẫu (có trùng lặp, quảng cáo, thẻ HTML, \"ㅋㅋ\"), lấy 5 từ xuất hiện nhiều nhất, rồi đếm xem có bao nhiêu từ thuộc mối quan tâm thật của khách hàng (giao hàng, chất lượng, giá, đóng gói, hoàn tiền, nhanh, tốt, v.v.).",
+"사람 눈에는 \"영화를\"에 영화가 보이는데, 컴퓨터에게는 아예 다른 단어였군요!": "Mắt người thấy \"영화\" trong \"영화를\", nhưng với máy tính đó là một từ hoàn toàn khác!",
+"공백으로 잘라도 \"영화를\"에 영화가 들어 있잖아. 그걸로 충분하지 않아?": "Tách theo khoảng trắng vẫn có \"영화\" trong \"영화를\" mà. Vậy chưa đủ sao?"
 }

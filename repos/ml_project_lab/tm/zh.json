@@ -6197,6 +6197,7 @@
 "코드 완성용 프롬프트": "代码完成用提示词",
 "그대로 복사해 AI에 붙여 넣으면 노트북을 완성할 수 있습니다. <strong>괄호 안 값을 본인 환경에 맞게 수정</strong>해 사용하십시오.": "直接复制粘贴给 AI 即可完成笔记本。<strong>请根据自己的环境修改括号中的值</strong>后使用。",
 "같은 방식으로 <span class=\"mono\">Claim = No</span> 인 고객 <strong>만</strong>을 대상으로 한 정확도도 산출하여 <strong>두 값을 나란히 비교</strong>합니다.": "同样地，仅针对 <span class=\"mono\">Claim = No</span> 的客户<strong>，</strong>计算准确率，并将<strong>两个数值并排比较</strong>。",
+"실제 <span class=\"mono\">Claim = Yes</span> 인 고객 <strong>만</strong>을 대상으로 모델의 예측 정확도를 산출합니다.": "仅针对实际 <span class=\"mono\">Claim = Yes</span> 的客户<strong>，</strong>计算模型的预测准确率。",
 "펜 트리뱅크 WSJ": "Penn Treebank WSJ",
 ",\\n  author = {안상선},\\n  title = {": ",\\n  author = {Ahn Sangsun},\\n  title = {"
 }

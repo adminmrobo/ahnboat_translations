@@ -1279,5 +1279,15 @@
 "<div class=\"say\" data-who=\"asst\" data-face=\"asst_report\">정답 수는 초파리 쪽 ": "<div class=\"say\" data-who=\"asst\" data-face=\"asst_report\">Toʻgʻri javoblar soni meva pashshasi tomonida ",
 "건, 주판봇 쪽 ": "ta, AbaBot tomonida ",
 "건이에요. 표는 아래 그대로예요.</div>": "ta. Jadval quyida shunday.</div>",
-"모든 가입자에게 학습 데이터 평균 $13,250만 답하는 방식으로, 모든 점수를 이 숫자와 함께 읽는 비교 기준이다.": "Har bir obunachiga oʻrtacha $13,250 oʻquv maʼlumoti bilan javob berish usuli; barcha ballarni shu raqam bilan solishtirish mezoni sifatida oʻqish kerak."
+"모든 가입자에게 학습 데이터 평균 $13,250만 답하는 방식으로, 모든 점수를 이 숫자와 함께 읽는 비교 기준이다.": "Har bir obunachiga oʻrtacha $13,250 oʻquv maʼlumoti bilan javob berish usuli; barcha ballarni shu raqam bilan solishtirish mezoni sifatida oʻqish kerak.",
+"기사에 맞는 사진을 AI가 고른다 — Photo+BoT": "Maqola uchun mos suratni AI tanlaydi — Photo+BoT",
+"연구실 식구들이 뉴스 화면과 픽셀 사진 창고 앞에 모여 있는 표지 그림": "Laboratoriya a'zolari yangiliklar ekrani va piksel suratlar ombori oldida to'planib turgan muqova rasmi",
+"아이디어를 시제품으로 만든 단계. 기사 글을 읽고 맥락에 맞는 사진을 추천하고, 그 사진으로 카드뉴스까지 자동으로 만든다.": "G'oya prototipga aylantirilgan bosqich. Maqola matnini o'qib, kontekstga mos suratni tavsiya qiladi va o'sha surat bilan karta-yangilikni avtomatik yaratadi.",
+"기자가 기사를 다 쓰고 나서 가장 오래 고민하는 게 뭔지 아세요? 맨 위에 올릴 사진 한 장이에요. 오늘은 그 고민을 덜어 주려던 서비스를 다시 켜 봅니다.": "Muharrir maqolani yozib bo'lgach, eng uzoq o'ylaydigan narsa nima ekanini bilasizmi? Eng yuqoriga qo'yiladigan bitta surat. Bugun o'sha tashvishni yengillashtirmoqchi bo'lgan xizmatni qayta ishga tushiramiz.",
+"이 페이지 아래쪽 서비스는 실제로 돌아가요. 기사 글을 붙여 넣으면 사진 추천과 카드뉴스가 바로 나옵니다.": "Bu sahifa pastidagi xizmat haqiqatan ishlaydi. Maqola matnini qo'yib, surat tavsiyasi va karta-yangilik darhol chiqadi.",
+"처음 오신 분께 — 이 페이지를 3줄로": "Birinchi marta kirgan kishiga — bu sahifa 3 qatorda",
+"<span class=\"tag\">무엇을:</span> 기사 글에서 중요한 단어를 뽑아 주제(테마)를 정하고, 같은 주제 표시(라벨)가 붙은 사진을 추천합니다.": "<span class=\"tag\">Nima qiladi:</span> maqola matnidan muhim so'zlarni ajratib, mavzuni (temani) belgilaydi va shu mavzu belgisi (yorliq) qo'yilgan suratlarni tavsiya qiladi.",
+"<span class=\"tag\">왜 중요한가:</span> 사진 한 장이 클릭을 좌우하고, 맞지 않는 사진은 오보나 제재로 이어질 수 있기 때문입니다.": "<span class=\"tag\">Nega muhim:</span> bitta surat klikni belgilaydi, mos kelmagan surat esa yolg'on xabar yoki jazoga olib kelishi mumkin.",
+"<span class=\"tag\">업무에서는:</span> 사진 고르는 시간을 줄이고, 같은 기사로 카드뉴스를 바로 만들어 여러 채널에 올립니다.": "<span class=\"tag\">Ishda:</span> surat tanlash vaqtini qisqartiradi va o'sha maqola bilan karta-yangilikni darhol yaratib, bir nechta kanalga joylash imkonini beradi.",
+"사람 검토(휴먼 인 더 루프)": "Inson tekshiruvi (inson halqada)"
 }

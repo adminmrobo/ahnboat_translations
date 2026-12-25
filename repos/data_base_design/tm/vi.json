@@ -6536,5 +6536,6 @@
 "ORDER BY 값 DESC;": "ORDER BY Giá trị DESC;",
 "② 개념 스키마 변경 (연락처→전화번호)": "② Thay đổi lược đồ khái niệm (연락처→전화번호)",
 "덧붙임: 대리키만 두면 <b>(20250101, DB설계)</b>를 두 번 넣어도 수강ID가 달라 막히지 않습니다. 대리키를 쓸 때는 (학번, 과목코드)에 UNIQUE를 따로 걸어야 중복 신청을 막습니다.": "Bổ sung: nếu chỉ dùng khóa thay thế, thì dù chèn <b>(20250101, DB설계)</b> hai lần, mã đăng ký (수강ID) vẫn khác nhau nên không bị chặn. Khi dùng khóa thay thế, cần đặt thêm UNIQUE riêng trên (학번, 과목코드) để ngăn đăng ký trùng.",
-" VALUES (1,'강남점','서울',10),(2,'수원점','경기',11);": " VALUES (1,'Gangnam','Seoul',10),(2,'Suwon','Gyeonggi',11);"
+" VALUES (1,'강남점','서울',10),(2,'수원점','경기',11);": " VALUES (1,'Gangnam','Seoul',10),(2,'Suwon','Gyeonggi',11);",
+"START TRANSACTION;\\nINSERT INTO students (id, name, student_id, grade, major, email)\\nVALUES (9, '박성호', '2023009', 1, '물리학과', 'sungho.park@example.com');\\nCOMMIT;\\nSTART TRANSACTION;\\nDELETE FROM students WHERE id = 9;\\nROLLBACK;\\nSELECT id, name FROM students WHERE id = 9;": "START TRANSACTION;\\nINSERT INTO students (id, name, student_id, grade, major, email)\\nVALUES (9, 'Park Sungho', '2023009', 1, 'Vật lý', 'sungho.park@example.com');\\nCOMMIT;\\nSTART TRANSACTION;\\nDELETE FROM students WHERE id = 9;\\nROLLBACK;\\nSELECT id, name FROM students WHERE id = 9;"
 }

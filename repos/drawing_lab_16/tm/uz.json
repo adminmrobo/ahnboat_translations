@@ -3283,5 +3283,6 @@
 "주판봇 문장 — &#x27;photorealistic anime, 8k, best quality&#x27;": "AbaBot jumlasi — &#x27;photorealistic anime, 8k, best quality&#x27;",
 "실제 결과(로컬): A는 완성 문장대로 실사풍 애니 전신입니다. B(&#x27;photorealistic anime, 8k&#x27;만)는 배경이 사라지고 3D 렌더처럼 매끈한 그림으로 넘어갔습니다.": "Haqiqiy natija (mahalliy): A to‘liq yozilgan jumlaga ko‘ra real ko‘rinishdagi anime tanasi. B (faqat &#x27;photorealistic anime, 8k&#x27;) orqa fon yo‘qolgan va 3D render kabi silliq rasmga aylangan.",
 "<b style=\"color:var(--c-teach)\">작화선생</b>주판봇은 &#x27;photorealistic anime, 8k&#x27;, 초파리는 &#x27;애니 화풍 + 효과 낱말 + 사진 막기 줄 + 기준 줄&#x27;로 세 사람을 그렸어요.": "<b style=\"color:var(--c-teach)\">Rassom o‘qituvchi</b>AbaBot &#x27;photorealistic anime, 8k&#x27;, Pashsha tadqiqotchisi esa &#x27;anime uslubi + effekt so‘zlari + fotorealizmni taqiqlash qatori + baholash qatori&#x27; bilan uchala shaxsni chizdi.",
-"refs: 받은 그림 + haru_full + haru_face\nPictures 2 and 3 are the character design references (full body and face)": "refs: qabul qilingan rasm + haru_full + haru_face\n2- va 3-rasmlar — qahramon dizaynining namunalari (to'liq tana va yuz)"
+"refs: 받은 그림 + haru_full + haru_face\nPictures 2 and 3 are the character design references (full body and face)": "refs: qabul qilingan rasm + haru_full + haru_face\n2- va 3-rasmlar — qahramon dizaynining namunalari (to'liq tana va yuz)",
+"soft glossy highlights on hair and skin (광택 → 4부 4단계)": "soch va teridagi yumshoq yaltiroq yorugʻlik (yaltiroqlik → 4-qism, 4-bosqich)"
 }
