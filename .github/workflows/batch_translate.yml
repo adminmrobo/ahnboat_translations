@@ -17,7 +17,7 @@ permissions:
 
 concurrency:
   group: batch-translate
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   run:

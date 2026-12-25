@@ -10,6 +10,11 @@ try:
     print('시험 요청 OK')
 except Exception as e:
     sys.exit('시험 요청 실패: %s' % str(e)[:300])
+if os.path.exists('batch_jobs/cancel.txt'):   # 멈춰 버린 일괄 요청 취소
+    for bid in open('batch_jobs/cancel.txt').read().split():
+        try: c.messages.batches.cancel(bid); print('취소', bid)
+        except Exception as e: print('취소 실패', bid, str(e)[:120])
+    os.remove('batch_jobs/cancel.txt')
 st = json.load(open(state_p)) if os.path.exists(state_p) else {'batches': []}
 if not st['batches']:
     reqs = [json.loads(l) for l in gzip.open(src, 'rt', encoding='utf-8') if l.strip()]
