@@ -14,7 +14,9 @@
   2. repos/<저장소>/kg/ 가 있으면 저장소 kg/ 로 복사하고 kg/reapply.py 로 원본(한국어) 페이지에 지식 색인을 붙임 (본문은 그대로)
   3. 언어팩(tools/langpack)과 번역 메모리(repos/<저장소>/tm/<언어>.json)로 extract → merge
   4. dist/ 결과(외국어판 6개·언어 전환이 붙은 한국어판·7개 언어 README)를 저장소에 덮어씀
-  5. 커밋 작성자·커미터 adminmrobo <sangsun.ahn@gmail.com>, 메시지 한 줄 → push
+  5. 유실 검사(tools/loss_guard.py): 자동 작업 전에 있던 내용이 하나라도 사라졌으면 그 저장소만 '멈춤'으로 두고 올리지 않음
+     (정말 지워도 되는 경우만 --allow-loss 저장소이름)
+  6. 커밋 작성자·커미터 adminmrobo <sangsun.ahn@gmail.com>, 메시지 한 줄 → push
 결과 기록: work/apply_log.json (저장소별 상태·번역 없는 문장 수)
 """
 import argparse, glob, json, os, re, shutil, subprocess, sys, datetime
@@ -111,7 +113,11 @@ def make_kgx(files):
             open(f[:-3] + '.%s.js' % L, 'w', encoding='utf-8').write(m.localize(src, ui.get(L, {}), L))
 
 
-def apply_one(name, work, token, dry):
+class Loss(Exception):
+    """자동 작업이 원래 내용을 지웠다 — 올리지 않고 멈춘다."""
+
+
+def apply_one(name, work, token, dry, allow_loss=False):
     pkg = os.path.join(ROOT, 'repos', name)
     os.makedirs(pkg, exist_ok=True) if False else None
     d = os.path.join(work, name)
@@ -125,6 +131,9 @@ def apply_one(name, work, token, dry):
     # 1-1. 리뷰 지적 등 원본 고치기 (번역보다 먼저 — 고친 문장이 번역판에도 들어가게)
     if apply_patches(d, name):
         did.append('원본 고치기')
+    sys.path.insert(0, HERE)
+    import loss_guard
+    before = loss_guard.snapshot(d)   # 자동 작업 전 모습 (끝나고 줄어든 것이 있는지 비교)
     # 2. 지식 색인
     if os.path.isdir(os.path.join(pkg, 'kg')):
         shutil.copytree(os.path.join(pkg, 'kg'), os.path.join(d, 'kg'), dirs_exist_ok=True)
@@ -217,6 +226,13 @@ def apply_one(name, work, token, dry):
     import pxfix
     if pxfix.sweep(d):
         did.append('그림 보정')
+    # 7. 유실 검사: 줄어든 내용이 있으면 커밋하지 않는다
+    lost = loss_guard.compare(before, d)
+    if lost:
+        print(loss_guard.report(lost), flush=True)
+        if not allow_loss:
+            raise Loss(loss_guard.report(lost))
+        print('  --allow-loss 로 허용되어 계속함')
     if not git(['status', '--porcelain'], d).stdout.strip():
         return {'state': '바뀐 것 없음', 'missing': stat}
     if dry:
@@ -234,6 +250,7 @@ def main():
     ap.add_argument('--only')
     ap.add_argument('--dry', action='store_true')
     ap.add_argument('--token-env')
+    ap.add_argument('--allow-loss', default='', help='유실 검사에 걸려도 올릴 저장소 (쉼표로)')
     ap.add_argument('--work', default=os.path.join(ROOT, 'work'))
     a = ap.parse_args()
     token = (os.environ.get(a.token_env) or '').strip() or None if a.token_env else None
@@ -247,13 +264,16 @@ def main():
     run_fail = 0
     for i, n in enumerate(names, 1):
         try:
-            res = apply_one(n, a.work, token, a.dry)
+            res = apply_one(n, a.work, token, a.dry, n in a.allow_loss.split(','))
+        except Loss as e:
+            res = {'state': '멈춤', 'error': str(e)[:3000]}
+            shutil.rmtree(os.path.join(a.work, n), ignore_errors=True)
         except Exception as e:
             res = {'state': '실패', 'error': str(e)[-800:]}
         res['at'] = datetime.datetime.now().isoformat(timespec='seconds')
         log[n] = res
         json.dump(log, open(logp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        if res['state'] == '실패':
+        if res['state'] in ('실패', '멈춤'):
             run_fail += 1
         print('[%d/%d] %s — %s%s' % (i, len(names), n, res['state'],
               (' ' + str(res.get('error', ''))[-200:].replace('\n', ' ')) if res['state'] == '실패' else ''), flush=True)
@@ -262,7 +282,7 @@ def main():
         c[v['state']] = c.get(v['state'], 0) + 1
     print('끝:', c, '— 기록', logp)
     if run_fail:
-        print('이번 실행에서 %d곳 실패' % run_fail)
+        print('이번 실행에서 %d곳 실패·멈춤 (멈춤 = 내용이 줄어들어 올리지 않음)' % run_fail)
         sys.exit(1)
 
 

@@ -11,6 +11,10 @@ on:
         description: "조립만 하고 올리지 않기"
         type: boolean
         default: false
+      allow_loss:
+        description: "내용이 줄어도 올릴 저장소 (보통은 비움)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -37,6 +41,7 @@ jobs:
           ARGS="--token-env PUSH_TOKEN"
           [ -n "${{ inputs.only }}" ] && ARGS="$ARGS --only ${{ inputs.only }}"
           [ "${{ inputs.dry }}" = "true" ] && ARGS="$ARGS --dry"
+          [ -n "${{ inputs.allow_loss }}" ] && ARGS="$ARGS --allow-loss ${{ inputs.allow_loss }}"
           python3 tools/apply_to_repos.py $ARGS
       - name: 기록 남기기
         if: always()
