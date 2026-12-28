@@ -1008,7 +1008,7 @@
 "20대 중반. 밝은 갈색 장발과 흰 프릴 머리띠, 카멜 카디건에 긴 흰 앞치마.": "Mid-20s. Light brown long hair with a white frilled headband, camel cardigan over a long white apron.",
 "작화선생": "Drawing Teacher",
 "Drawing Teacher · 교사 겸 모델": "Drawing Teacher · instructor and model",
-"30대 후반. 남색에 가까운 검은 단발에 노란 연필, 소매 걷은 회색 셔츠와 짙은 슬림 바지.": "Late 30s. Short black hair leaning toward navy, yellow pencil, grey shirt with sleeves rolled up, dark slim pants.",
+"20대 후반. 남색에 가까운 검은 단발에 노란 연필, 소매 걷은 회색 셔츠와 짙은 슬림 바지.": "Late 20s. Short black hair leaning toward navy, yellow pencil, grey shirt with sleeves rolled up, dark slim pants.",
 "복사됨": "Copied",
 "<div><b>6</b>포즈 문장</div><div><b>4</b>카메라 문장</div><div><b>2</b>컷 문장</div><div><b>{0}</b>참고 그림 (식구 4명)</div><div><b>{1} · {2} · {3}</b>통과 · 사람 확인 · 다시 뽑기</div>": "<div><b>6</b> pose sentences</div><div><b>4</b> camera sentences</div><div><b>2</b> frame sentences</div><div><b>{0}</b> reference images (4 family members)</div><div><b>{1} · {2} · {3}</b> passed · human check · redo</div>",
 "<button class=\"{0}\" data-k=\"{1}\">컷 {2} · {3}</button>": "<button class=\"{0}\" data-k=\"{1}\">Frame {2} · {3}</button>",
