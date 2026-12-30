@@ -126,7 +126,7 @@ def apply_one(name, work, token, dry, allow_loss=False):
     url = 'https://github.com/%s/%s.git' % (OWNER, name)
     if token:
         url = 'https://x-access-token:%s@github.com/%s/%s.git' % (token, OWNER, name)
-    git(['clone', '-q', '--depth', '1', url, d], work)
+    git(['clone', '-q', '--filter=blob:none', url, d], work)   # 예전 번역을 찾아야 하므로 기록은 모두, 내용은 필요할 때만
     did = []
     # 1-1. 리뷰 지적 등 원본 고치기 (번역보다 먼저 — 고친 문장이 번역판에도 들어가게)
     if apply_patches(d, name):
@@ -198,6 +198,27 @@ def apply_one(name, work, token, dry, allow_loss=False):
                 except ValueError:
                     pass
         dist = os.path.join(d, 'dist_lp_tmp')
+        # 번역 지키기: 번역 메모리에 없어 한국어로 남은 글은 저장소의 예전 외국어판 번역으로 채운다 (이미 있던 번역을 덮지 않게)
+        import keep_translated
+        kept, left = 0, []
+        for f in sorted(glob.glob(os.path.join(dist, '**', '*.html'), recursive=True)):
+            rel = os.path.relpath(f, dist).replace(os.sep, '/')
+            if not loss_guard.is_lang(rel):
+                continue
+            ko_rel = loss_guard.origin(rel)
+            ko = os.path.join(d, ko_rel)
+            if not os.path.exists(ko):
+                continue
+            L = re.search(r'(?:\.|^|/)(en|zh|ja|ru|uz|vi)(?:\.html$|/)', rel).group(1)
+            new = open(f, encoding='utf-8').read()
+            t, n, rest = keep_translated.fill(d, rel, ko_rel, new, open(ko, encoding='utf-8').read(), L)
+            if t != new:
+                open(f, 'w', encoding='utf-8').write(t)
+            kept += n
+            left += ['%s: %s' % (rel, s[:60]) for s in rest]
+        if kept or left:
+            print('  예전 번역으로 채움 %d · 아직 한국어 %d %s' % (kept, len(left), left[:3]), flush=True)
+        stat['kept'], stat['korean_left'] = kept, left[:60]
         for f in glob.glob(os.path.join(dist, '**', '*'), recursive=True):
             if os.path.isfile(f):
                 dst = os.path.join(d, os.path.relpath(f, dist))
