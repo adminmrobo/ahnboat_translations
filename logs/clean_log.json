@@ -1,0 +1,1239 @@
+[
+ {
+  "repo": "AI_Model_Review",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "AI_Model_Review_Fruit_fly_special",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "AI_for_cement_produce",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "AI_image_classification",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "Automate_prompt_lab",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "CNN-neural-network-tutorial",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "DL_model_hiring_committee",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "Data_visuialization_lecture_lab",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "Distance-metrics-tutorial",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "29702c6"
+ },
+ {
+  "repo": "Dropout-neural-network-tutorial",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "17dd2d3"
+ },
+ {
+  "repo": "Fish_Market_Data_Machine_Learning",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "40a3df8"
+ },
+ {
+  "repo": "Gen_AI_Hannam_univ",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "34f857c"
+ },
+ {
+  "repo": "LLM_evaluation",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "558fa60"
+ },
+ {
+  "repo": "LLM_summary_note",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "d667681"
+ },
+ {
+  "repo": "LoRA-fine-tuning-tutorial",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "dd37699"
+ },
+ {
+  "repo": "ML_00_Algorithm-family-build_01",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "6be9ebb"
+ },
+ {
+  "repo": "ML_00_Algorithm-family-build_02",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "3f78662"
+ },
+ {
+  "repo": "ML_00_Algorithm-family-build_03",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "18b8e1c"
+ },
+ {
+  "repo": "ML_model_hiring_committee",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "d4d1e75"
+ },
+ {
+  "repo": "Over_fitting_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "cd46f07"
+ },
+ {
+  "repo": "Recursive-Self-Improvement",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "1774e14"
+ },
+ {
+  "repo": "Regression_ridge_lasso",
+  "files": 8,
+  "odd": [],
+  "state": "올림",
+  "commit": "992227e"
+ },
+ {
+  "repo": "Reinforcement-Learning-lab_project_01",
+  "files": 70,
+  "odd": [],
+  "state": "올림",
+  "commit": "609607c"
+ },
+ {
+  "repo": "Stochastic_labs",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "1ef7394"
+ },
+ {
+  "repo": "Tokenization-BPE-tutorial",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "92f930a"
+ },
+ {
+  "repo": "adminmrobo-lhopital_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "51ada31"
+ },
+ {
+  "repo": "adminmrobo-structure_first_drawing_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "501d4f1"
+ },
+ {
+  "repo": "agentic_ai_crash_guide",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "9535de9"
+ },
+ {
+  "repo": "aging_ai_labor_research",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "17ac763"
+ },
+ {
+  "repo": "ahns_rewards_lab",
+  "files": 49,
+  "odd": [],
+  "state": "올림",
+  "commit": "51d30e0"
+ },
+ {
+  "repo": "ai_crime_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "b5bc135"
+ },
+ {
+  "repo": "ai_cube_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "7383b5c"
+ },
+ {
+  "repo": "ai_in_3d",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "53fd85d"
+ },
+ {
+  "repo": "ai_rendering",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "c058e0b"
+ },
+ {
+  "repo": "ai_series_03",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "2b0a487"
+ },
+ {
+  "repo": "ai_text_read_ability",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "c38d2b2"
+ },
+ {
+  "repo": "air_flow_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "f6bd73c"
+ },
+ {
+  "repo": "ax_for_product_lab",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "ax_for_ulsan_lab",
+  "files": 0,
+  "odd": [],
+  "state": "이미 깨끗함"
+ },
+ {
+  "repo": "backprop_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "e5dcaa0"
+ },
+ {
+  "repo": "basic_economic_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "d62396e"
+ },
+ {
+  "repo": "basic_statistics_lab",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "f8a6036"
+ },
+ {
+  "repo": "bayesian-statistics-for-data-scientists",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "a9740f6"
+ },
+ {
+  "repo": "blockchain_finance_ch01",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "d805969"
+ },
+ {
+  "repo": "blockchain_finance_ch02",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "9e274a2"
+ },
+ {
+  "repo": "blockchain_finance_ch03",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "ee0437e"
+ },
+ {
+  "repo": "catch_phishing",
+  "files": 49,
+  "odd": [],
+  "state": "올림",
+  "commit": "5109d16"
+ },
+ {
+  "repo": "character_x_ai",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "1f6dd79"
+ },
+ {
+  "repo": "character_x_ai_classify",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "e04a891"
+ },
+ {
+  "repo": "character_x_ai_generate",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "37c1a97"
+ },
+ {
+  "repo": "cnn_face_game_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "901967a"
+ },
+ {
+  "repo": "cost_theory_economic_view_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "e2e11d4"
+ },
+ {
+  "repo": "covariant_chase_lab",
+  "files": 49,
+  "odd": [],
+  "state": "올림",
+  "commit": "dce1a51"
+ },
+ {
+  "repo": "creature_math_01_jellyfish",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "1f972b6"
+ },
+ {
+  "repo": "creature_math_02_slime",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "a86d7b1"
+ },
+ {
+  "repo": "creature_math_03_amoeba",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "f9cedb8"
+ },
+ {
+  "repo": "creature_math_04_virus",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "546e1ee"
+ },
+ {
+  "repo": "creature_math_05_firefly",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "adefd51"
+ },
+ {
+  "repo": "creature_math_06_ant",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "53e48b3"
+ },
+ {
+  "repo": "creature_math_07_starling",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "82b979f"
+ },
+ {
+  "repo": "creature_math_08_snake",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "a537d22"
+ },
+ {
+  "repo": "creature_math_09_octopus",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "fff191f"
+ },
+ {
+  "repo": "curved_space_lab",
+  "files": 29,
+  "odd": [],
+  "state": "올림",
+  "commit": "9dc61b5"
+ },
+ {
+  "repo": "data_base_design",
+  "files": 119,
+  "odd": [],
+  "state": "올림",
+  "commit": "1cae986"
+ },
+ {
+  "repo": "data_science_for_business",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "fd4b91a"
+ },
+ {
+  "repo": "data_to_numbers_lab",
+  "files": 49,
+  "odd": [],
+  "state": "올림",
+  "commit": "36d3606"
+ },
+ {
+  "repo": "data_visualization_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "09aa97f"
+ },
+ {
+  "repo": "deep_learning_00_neural_net_learns",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "ead6d01"
+ },
+ {
+  "repo": "deep_learning_100min_lab",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "9f8af7d"
+ },
+ {
+  "repo": "deep_learning_class_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "bf689a1"
+ },
+ {
+  "repo": "deep_learning_model_design_lab_01",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "10ae84e"
+ },
+ {
+  "repo": "defense_for_ai_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "7be33b0"
+ },
+ {
+  "repo": "discrete_topology_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "9be3e31"
+ },
+ {
+  "repo": "drawing_lab_16",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "27910d0"
+ },
+ {
+  "repo": "drawing_lab_engine_part01",
+  "files": 2,
+  "odd": [],
+  "state": "올림",
+  "commit": "cd43322"
+ },
+ {
+  "repo": "drawing_lab_engine_part02",
+  "files": 2,
+  "odd": [],
+  "state": "올림",
+  "commit": "d5c1d86"
+ },
+ {
+  "repo": "drawing_lab_prompt_design_00",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "da17c16"
+ },
+ {
+  "repo": "first_principles_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "416abef"
+ },
+ {
+  "repo": "fish_market_learning_epoch_etc",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "3c17264"
+ },
+ {
+  "repo": "fof-money-meridian-",
+  "files": 21,
+  "odd": [],
+  "state": "올림",
+  "commit": "3a1f02d"
+ },
+ {
+  "repo": "formula_discovery_lab",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "ce68a5d"
+ },
+ {
+  "repo": "fruitfly-lab-expressions",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "3339000"
+ },
+ {
+  "repo": "fruitfly_special_04",
+  "files": 2,
+  "odd": [],
+  "state": "올림",
+  "commit": "e35a3d5"
+ },
+ {
+  "repo": "functional_analysis_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "8b02330"
+ },
+ {
+  "repo": "generative-ai-prompt-strategy",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "631a536"
+ },
+ {
+  "repo": "gradient_descent_zero_lab",
+  "files": 21,
+  "odd": [],
+  "state": "올림",
+  "commit": "bdc43bf"
+ },
+ {
+  "repo": "graph_theory_lab",
+  "files": 21,
+  "odd": [],
+  "state": "올림",
+  "commit": "400b574"
+ },
+ {
+  "repo": "greek_letters_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "47ea120"
+ },
+ {
+  "repo": "haru_3d_classic_learning_model_02_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "79477d5"
+ },
+ {
+  "repo": "haru_3d_reinforcement_learning_01_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "ca3ba74"
+ },
+ {
+  "repo": "heat_wave_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "ee9d319"
+ },
+ {
+  "repo": "hello_space_lab",
+  "files": 63,
+  "odd": [],
+  "state": "올림",
+  "commit": "7d440d1"
+ },
+ {
+  "repo": "hilbert_space_lab",
+  "files": 35,
+  "odd": [],
+  "state": "올림",
+  "commit": "ac2cb86"
+ },
+ {
+  "repo": "how_to_make_ai_model_factory_version",
+  "files": 56,
+  "odd": [],
+  "state": "올림",
+  "commit": "c731b32"
+ },
+ {
+  "repo": "how_to_start_db",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "e401aa5"
+ },
+ {
+  "repo": "industrial-accident-prediction",
+  "files": 49,
+  "odd": [],
+  "state": "올림",
+  "commit": "04f4285"
+ },
+ {
+  "repo": "inference_engineering_study",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "c36ad00"
+ },
+ {
+  "repo": "inference_engineering_study_week_01_textbook_ch01",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "bfa2482"
+ },
+ {
+  "repo": "inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "391f48e"
+ },
+ {
+  "repo": "inference_engineering_study_week_03_article_01",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "57722f5"
+ },
+ {
+  "repo": "inference_korea_study_page",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "afb5299"
+ },
+ {
+  "repo": "insurtech__case_classification_model_01",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "4bc96b5"
+ },
+ {
+  "repo": "insurtech__case_classification_model_02",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "5739837"
+ },
+ {
+  "repo": "insurtech__case_regreesion_model_01",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "5a90bb2"
+ },
+ {
+  "repo": "insurtech__case_regreesion_model_02",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "b76dba7"
+ },
+ {
+  "repo": "kalman_mpc_lab",
+  "files": 15,
+  "odd": [],
+  "state": "올림",
+  "commit": "b9f06f6"
+ },
+ {
+  "repo": "karpathy_method_korean",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "d0ab22e"
+ },
+ {
+  "repo": "kmeans_clustering_lab",
+  "files": 3,
+  "odd": [],
+  "state": "올림",
+  "commit": "a125fbc"
+ },
+ {
+  "repo": "knn_svc_svm_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "9b03a88"
+ },
+ {
+  "repo": "labor_economics",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "f64a3e1"
+ },
+ {
+  "repo": "lagrange_multiplier_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "7946d9c"
+ },
+ {
+  "repo": "learn-pandas-visually_korean",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "c507d88"
+ },
+ {
+  "repo": "learn-python-by-doing_Korean",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "b82c99a"
+ },
+ {
+  "repo": "likelihood_vs_probability",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "faa4fb7"
+ },
+ {
+  "repo": "llm_applied_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "139050b"
+ },
+ {
+  "repo": "llm_memory_trilogy",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "a052688"
+ },
+ {
+  "repo": "lock_and_key_lab",
+  "files": 70,
+  "odd": [],
+  "state": "올림",
+  "commit": "5a7bebc"
+ },
+ {
+  "repo": "machine_learning_in_3d",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "9b13867"
+ },
+ {
+  "repo": "machine_learning_model_atlas",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "5f7e6cf"
+ },
+ {
+  "repo": "markov_player",
+  "files": 7,
+  "odd": [
+   "markov_player.en.html",
+   "markov_player.html",
+   "markov_player.ja.html",
+   "markov_player.ru.html",
+   "markov_player.uz.html",
+   "markov_player.vi.html",
+   "markov_player.zh.html"
+  ],
+  "state": "올림",
+  "commit": "89c11ea"
+ },
+ {
+  "repo": "math_basic_for_ai_dictionary",
+  "files": 126,
+  "odd": [],
+  "state": "올림",
+  "commit": "05ea344"
+ },
+ {
+  "repo": "math_for_ai_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "339d38f"
+ },
+ {
+  "repo": "math_map_lab",
+  "files": 2,
+  "odd": [],
+  "state": "올림",
+  "commit": "87d6a09"
+ },
+ {
+  "repo": "micro_economics",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "3065e9d"
+ },
+ {
+  "repo": "minkowski_space_lab",
+  "files": 28,
+  "odd": [],
+  "state": "올림",
+  "commit": "c99cee8"
+ },
+ {
+  "repo": "ml_project_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "a3980ff"
+ },
+ {
+  "repo": "motion_ai_series_01",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "aeb48fc"
+ },
+ {
+  "repo": "motion_ai_series_lab",
+  "files": 8,
+  "odd": [],
+  "state": "올림",
+  "commit": "c7be518"
+ },
+ {
+  "repo": "movie_x_ai",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "3979732"
+ },
+ {
+  "repo": "moving_factory_dashboard",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "c2f71d4"
+ },
+ {
+  "repo": "mrobo_legacy_01_kisa",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "c452bfa"
+ },
+ {
+  "repo": "mrobo_legacy_02_kca",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "07abf1d"
+ },
+ {
+  "repo": "mrobo_legacy_03_bigkinds",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "7edb77b"
+ },
+ {
+  "repo": "mrobo_legacy_04_startup",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "ee7cf42"
+ },
+ {
+  "repo": "my_article_00_Korean_stockmarket_volatility_study",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "872eefa"
+ },
+ {
+  "repo": "my_article_07_media_blockchain",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "8cee5a1"
+ },
+ {
+  "repo": "my_article_08_poll_reweighting_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "f51e68d"
+ },
+ {
+  "repo": "my_article_09_color_vector_vs_text_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "e768c4d"
+ },
+ {
+  "repo": "nabla_field_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "8da3733"
+ },
+ {
+  "repo": "neural_net_from_scratch_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "3f17fad"
+ },
+ {
+  "repo": "neural_network_atlas",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "4804687"
+ },
+ {
+  "repo": "neural_see_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "d858afe"
+ },
+ {
+  "repo": "neuralink_animal_brain_ai",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "634f7f9"
+ },
+ {
+  "repo": "neuron_reaction",
+  "files": 28,
+  "odd": [],
+  "state": "올림",
+  "commit": "d1d5bae"
+ },
+ {
+  "repo": "nlp20_five_floor_map",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "0154a36"
+ },
+ {
+  "repo": "numpy_basic_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "c3788e9"
+ },
+ {
+  "repo": "ontology_kg_vfx",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "0bfb69e"
+ },
+ {
+  "repo": "ontology_review",
+  "files": 3,
+  "odd": [],
+  "state": "올림",
+  "commit": "782e392"
+ },
+ {
+  "repo": "ontology_second_barin_os",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "16c6be4"
+ },
+ {
+  "repo": "ontology_trend_report",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "363bbde"
+ },
+ {
+  "repo": "optimization_3d_map",
+  "files": 56,
+  "odd": [],
+  "state": "올림",
+  "commit": "b0a79b1"
+ },
+ {
+  "repo": "optimization_test_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "f7d5943"
+ },
+ {
+  "repo": "patent_lab",
+  "files": 50,
+  "odd": [],
+  "state": "올림",
+  "commit": "61c53ad"
+ },
+ {
+  "repo": "polygon_series_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "8c6f318"
+ },
+ {
+  "repo": "probability_distribution_dictionary",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "5cc6227"
+ },
+ {
+  "repo": "python-accounting-analytics",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "30485ef"
+ },
+ {
+  "repo": "python_library_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "e17a383"
+ },
+ {
+  "repo": "python_machine_learning_lab",
+  "files": 112,
+  "odd": [],
+  "state": "올림",
+  "commit": "774e197"
+ },
+ {
+  "repo": "reinforcement_learning_incentive_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "b513f5c"
+ },
+ {
+  "repo": "riemann_frontiers_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "9833d2f"
+ },
+ {
+  "repo": "riemann_hypothesis_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "03036a2"
+ },
+ {
+  "repo": "rulebase_to_agent",
+  "files": 106,
+  "odd": [],
+  "state": "올림",
+  "commit": "cb55eda"
+ },
+ {
+  "repo": "semi_supervised_fish_lab",
+  "files": 1,
+  "odd": [],
+  "state": "올림",
+  "commit": "e87c96d"
+ },
+ {
+  "repo": "smart_factory_world",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "9e0d9d0"
+ },
+ {
+  "repo": "smart_product",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "bbbda5e"
+ },
+ {
+  "repo": "sphere_tag_lab",
+  "files": 14,
+  "odd": [],
+  "state": "올림",
+  "commit": "2485fa3"
+ },
+ {
+  "repo": "statistics_note",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "5e33a20"
+ },
+ {
+  "repo": "stokes_theorem_lab",
+  "files": 35,
+  "odd": [],
+  "state": "올림",
+  "commit": "0599e76"
+ },
+ {
+  "repo": "technomagia_chronicles",
+  "files": 42,
+  "odd": [],
+  "state": "올림",
+  "commit": "d67614b"
+ },
+ {
+  "repo": "timeseries-trilogy",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "40b765d"
+ },
+ {
+  "repo": "topology_ai_lab",
+  "files": 21,
+  "odd": [],
+  "state": "올림",
+  "commit": "8c2cfbd"
+ },
+ {
+  "repo": "unsupervised_fish_lab",
+  "files": 49,
+  "odd": [],
+  "state": "올림",
+  "commit": "484ec40"
+ },
+ {
+  "repo": "valuation_without_revenue",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "b02ca93"
+ },
+ {
+  "repo": "vector_analysis_lab",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "804da7f"
+ },
+ {
+  "repo": "vector_db_lab",
+  "files": 70,
+  "odd": [],
+  "state": "올림",
+  "commit": "731efac"
+ },
+ {
+  "repo": "voice_x_ai",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "51bc0f1"
+ },
+ {
+  "repo": "what_is_tensor",
+  "files": 7,
+  "odd": [],
+  "state": "올림",
+  "commit": "ed18353"
+ }
+]
