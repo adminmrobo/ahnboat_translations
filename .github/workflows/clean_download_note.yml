@@ -1,0 +1,48 @@
+name: 내려받기 안내 문구 정리 (한 번만)
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "몇 곳만 (쉼표로, 비우면 전부)"
+        required: false
+        default: ""
+      dry:
+        description: "세어 보기만 하고 올리지 않기"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 토큰 고르기 (한 번에 올리기와 같은 방식)
+        env:
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+          HUB_KEY: ${{ secrets.ADMIN_PASSWORD || secrets.HUB_KEY }}
+        run: pip install -q cryptography && python3 tools/pick_token.py
+      - name: 저장소마다 고치고 올리기
+        env:
+          PUSH_TOKEN: ${{ env.GOOD_TOKEN }}
+          ONLY: ${{ inputs.only }}
+          DRY: ${{ inputs.dry }}
+        run: |
+          if [ -z "$PUSH_TOKEN" ]; then echo "쓸 수 있는 토큰이 없습니다"; exit 1; fi
+          ARGS=(--token-env PUSH_TOKEN)
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          [ "$DRY" = "true" ] && ARGS+=(--dry)
+          python3 tools/clean_download_note.py "${ARGS[@]}"
+      - name: 기록 남기기
+        if: always()
+        run: |
+          mkdir -p logs && cp work/clean_log.json logs/clean_log.json 2>/dev/null || true
+          git config user.name adminmrobo && git config user.email sangsun.ahn@gmail.com
+          git add logs && git commit -q -m "내려받기 문구 정리 기록 $(date -u +%F)" && (git pull -q --rebase && git push -q) || true
