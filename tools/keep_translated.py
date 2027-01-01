@@ -65,7 +65,8 @@ def outline(R):
 
 
 def name_of(tag):
-    return re.match(r'</?[\w-]+', tag).group(0).lower()
+    m = re.match(r'</?[\w-]+', tag)          # '값 < 0.05 …' 처럼 태그가 아닌 부등호는 이름이 없다
+    return m.group(0).lower() if m else '<'
 
 
 def whole(v, i):

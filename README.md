@@ -85,4 +85,6 @@ python3 tools/apply_to_repos.py                                         # 전부
 
 ## 2027-01-01 보강
 - **휴대폰 메뉴 겹침 보정**: 줄바꿈 보정의 `body *{min-width:0}` 때문에 상단 메뉴 글자가 눌려 서로 겹치던 것을 고쳤다. 메뉴 글자는 줄어들지 않고, 길면 메뉴 안에서 가로로 민다. 러시아어 시작 페이지 205쪽을 390px 폭으로 재 보니 37쪽(35개 저장소)이 겹쳤고, 새 규칙을 넣으면 0쪽이 된다. 이미 올라간 페이지는 '한 번에 올리기'를 돌려야 바뀐다(`math_basic_for_ai_dictionary`는 직접 고쳐 둠).
-- **주의**: `optimization_test_lab`, `math_basic_for_ai_dictionary`, `deep_learning_class_lab`의 외국어판은 2026-12-31~2027-01-01에 저장소에서 직접 고친 문장이 있고, 이 저장소의 번역 메모리(`tm`)에는 아직 없다. 메모리에 넣기 전에 다시 조립하면 그 문장이 번역 없이 남을 수 있다.
+- **번역 배우기** (`tools/learn_tm.py`): 저장소에서 직접 번역해 넣은 글을, 올라가 있는 외국어판에서 거꾸로 읽어 번역 메모리에 넣는다(API를 부르지 않음). 번역판을 직접 고쳤으면 '한 번에 올리기' 전에 `python3 tools/learn_tm.py 저장소이름 저장소폴더`를 먼저 돌린다. `optimization_test_lab`, `math_basic_for_ai_dictionary`, `deep_learning_class_lab`에는 이미 적용했다.
+- **조립 중단 고침** (`tools/keep_translated.py`): 본문의 `값 < 0.05` 같은 부등호를 태그로 읽어 조립이 멈추던 것을 고쳤다.
+- **틀린 번역 고침**: 수리 도감 일본어 메모리에 독일어로 들어 있던 글 90여 개, 두뇌 편 일본어·우즈베크어의 '규제 없음'.
