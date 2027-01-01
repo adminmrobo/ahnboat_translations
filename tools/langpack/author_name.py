@@ -25,6 +25,9 @@ LABEL = (r'(?:Written by|By|Author|Text|作者|撰文|文|执笔|执筆|執筆|�
          r'\s*[·・:：—–-]?\s*')
 
 
+CREATOR = re.compile(r'("creator"\s*:\s*\[\s*\{\s*"name"\s*:\s*")안상선(")')   # 페이지 정보의 저자 → 화면 아래 인용 줄
+
+
 def _swap(s):
     def one(m):
         a, b = s[m.start() - 1:m.start()], s[m.end():m.end() + 1]
@@ -49,6 +52,8 @@ def fix_unit(src, tr):
 
 def fix_page(s):
     s = CITE_PAGE.sub(lambda m: m[1] + NAME, s)
+    s = CREATOR.sub(lambda m: m[1] + NAME + m[2], s)
+    s = re.sub(r'("literal"\s*:\s*")안상선(")', lambda m: m[1] + NAME + m[2], s)   # 출처 목록의 저자
     return _swap(s)
 
 

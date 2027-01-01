@@ -94,4 +94,7 @@ python3 tools/apply_to_repos.py                                         # 전부
 - **번역 메모리**: 저장소 180여 곳의 약 8,900문장을 `Ahn Sangsun`으로 바로잡았다. 저자 이름이 주판봇·초파리 자리에 들어간 문장도 고쳤다.
 - **`tools/langpack/author_name.py`**: 번역을 받아들일 때(`absorb`), 그리고 조립을 마친 뒤 올리기 직전(`apply_to_repos.py` 6-1)에 이름을 맞춘다. 본문 속 학술 인용 `Ahn (2012)`는 그대로 둔다. 원문에 이름이 있는데 번역에 없으면 검사에서 떨어뜨린다(줄이 밀린 번역을 잡는다).
 - 직접 돌리기: `python3 tools/langpack/author_name.py 저장소폴더`, 번역 메모리는 `python3 tools/langpack/author_name.py --tm repos/*/tm partial/*/tm`
-- **남은 일**: `inference_engineering_study` 일본어와 `AI_for_cement_produce` 우즈베크어 메모리 일부는 번역이 한 줄씩 밀려 있다. 이름 줄만 고쳤고 나머지는 다시 번역해야 한다.
+- **밀린 번역**: `inference_engineering_study` 일본어(204줄)와 `AI_for_cement_produce` 우즈베크어 ch05(266줄)는 다시 번역했다(2027-01-01). 공개 페이지는 「한 번에 올리기」를 돌리면 바뀐다.
+- **인용 줄**: 외국어판 페이지 정보의 저자와 출처 목록의 저자도 Ahn Sangsun으로 바꾼다.
+- **지식 색인 사본**: `repos/<저장소>/kg`의 JSON보다 저장소 쪽 항목이 더 많으면 저장소 것을 그대로 둔다(`copy_kg`). 나중에 더한 장의 색인·출처가 지워지지 않게 하기 위해서다.
+- **새 페이지를 더했을 때**: `repos/<저장소>/config.json`의 `pages`에도 넣어야 외국어판이 만들어진다.

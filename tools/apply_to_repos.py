@@ -113,6 +113,26 @@ def make_kgx(files):
             open(f[:-3] + '.%s.js' % L, 'w', encoding='utf-8').write(m.localize(src, ui.get(L, {}), L))
 
 
+def copy_kg(src, dst):
+    """지식 색인 사본을 저장소에 넣는다. 저장소의 JSON 항목이 더 많으면(나중에 장을 더한 경우) 저장소 것을 그대로 둔다."""
+    def size(f):
+        try:
+            v = json.load(open(f, encoding='utf-8'))
+        except Exception:
+            return -1
+        return sum(len(a) for a in v.values() if isinstance(a, (list, dict))) if isinstance(v, dict) else len(v) if isinstance(v, list) else 0
+    kept = []
+    for r, _, fs in os.walk(src):
+        for f in fs:
+            s = os.path.join(r, f); t = os.path.join(dst, os.path.relpath(s, src))
+            if f.endswith('.json') and os.path.exists(t) and size(t) > size(s):
+                kept.append(os.path.relpath(t, dst)); continue
+            os.makedirs(os.path.dirname(t), exist_ok=True)
+            shutil.copy(s, t)
+    if kept:
+        print('  지식 색인: 저장소 쪽이 더 새것이라 그대로 둠', len(kept), kept[:4], flush=True)
+
+
 class Loss(Exception):
     """자동 작업이 원래 내용을 지웠다 — 올리지 않고 멈춘다."""
 
@@ -136,7 +156,7 @@ def apply_one(name, work, token, dry, allow_loss=False):
     before = loss_guard.snapshot(d)   # 자동 작업 전 모습 (끝나고 줄어든 것이 있는지 비교)
     # 2. 지식 색인
     if os.path.isdir(os.path.join(pkg, 'kg')):
-        shutil.copytree(os.path.join(pkg, 'kg'), os.path.join(d, 'kg'), dirs_exist_ok=True)
+        copy_kg(os.path.join(pkg, 'kg'), os.path.join(d, 'kg'))
         run([sys.executable, 'kg/reapply.py', '.'], d)
         did.append('지식 색인')
     # 3. 외국어판

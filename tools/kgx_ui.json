@@ -148,7 +148,10 @@
   "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>Study order — linking what to learn first with the limits</h3><div class=\"path ladder\"></div>",
   "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">To combine bundles from several pages and check them against the area map → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
   "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">This page has no prerequisite chain.</span>",
-  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": " source location(s) (page/figure numbers) — the loc column in provenance.csv is empty"
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": " source location(s) (page/figure numbers) — the loc column in provenance.csv is empty",
+  "<h3>사다리 경로 — 먼저 알아야 할 것과 한계의 사슬</h3><div class=\"path ladder\"></div>": "<h3>Learning path — what to know first, and the chain of limits</h3><div class=\"path ladder\"></div>",
+  "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">조수</div><p>출처 없는 주장은 꾸러미에 넣지 않았어요. 사람이 확인할 항목 ": "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">Assistant</div><p>I didn't include claims without sources in the package. Items for a person to verify: ",
+  "개는 아래에 있어요.</p></div>": " are listed below.</p></div>"
  },
  "zh": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (临时) · 骨架主题(lab:topic/*)为作者草稿</p>",
@@ -299,7 +302,10 @@
   "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>学习顺序 — 先修知识与局限之间的联系</h3><div class=\"path ladder\"></div>",
   "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">要将多页的合集与领域地图对照查看 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
   "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">本页没有先修知识链。</span>",
-  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "个原文位置(页·图编号) — provenance.csv 的 loc 列为空"
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "个原文位置(页·图编号) — provenance.csv 的 loc 列为空",
+  "<h3>사다리 경로 — 먼저 알아야 할 것과 한계의 사슬</h3><div class=\"path ladder\"></div>": "<h3>学习路径 — 先要了解什么，以及局限的链条</h3><div class=\"path ladder\"></div>",
+  "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">조수</div><p>출처 없는 주장은 꾸러미에 넣지 않았어요. 사람이 확인할 항목 ": "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">助手</div><p>没有出处的主张我没有放进资料包。需要人工确认的事项有 ",
+  "개는 아래에 있어요.</p></div>": "个见下方。</p></div>"
  },
  "ja": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (暫定) · 骨格トピック(lab:topic/*)は作成者の草稿です</p>",
@@ -450,7 +456,10 @@
   "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>学習の順序 — 先に知っておくべきことと限界のつながり</h3><div class=\"path ladder\"></div>",
   "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">複数のページの束をまとめて領域マップと照らし合わせるには → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
   "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">このページには前提の連鎖がありません。</span>",
-  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "件の原文位置(ページ・図番号) — provenance.csvのlocの欄が空になっています"
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "件の原文位置(ページ・図番号) — provenance.csvのlocの欄が空になっています",
+  "<h3>사다리 경로 — 먼저 알아야 할 것과 한계의 사슬</h3><div class=\"path ladder\"></div>": "<h3>学習の道すじ — 先に知っておくことと限界のつながり</h3><div class=\"path ladder\"></div>",
+  "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">조수</div><p>출처 없는 주장은 꾸러미에 넣지 않았어요. 사람이 확인할 항목 ": "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">アシスタント</div><p>出典のない主張はパッケージに入れませんでした。人が確認する項目は ",
+  "개는 아래에 있어요.</p></div>": "件は下にあります。</p></div>"
  },
  "ru": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (provisional) · Skeleton topics (lab:topic/*) are the author's draft</p>",
@@ -595,13 +604,16 @@
   "해결 과제": "Resolves task",
   "해결됨": "Resolved",
   "확률분포": "Probability distribution",
-  " 미확인 (빈칸으로 둠)": " 미확인 (빈칸으로 둠)",
-  "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>",
-  "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>",
-  "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>",
-  "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
-  "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">이 페이지에는 prerequisite chain이 없다.</span>",
-  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음"
+  " 미확인 (빈칸으로 둠)": " не проверено (оставлено пустым)",
+  "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">в тексте</a>",
+  "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>Цитировать эту страницу</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">Обычный текст</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">Копировать</button></div><pre class=\"cite pc\"></pre>",
+  "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>Порядок изучения — что нужно знать сначала и связь ограничений</h3><div class=\"path ladder\"></div>",
+  "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">Чтобы объединить пакеты нескольких страниц и сравнить с картой областей → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
+  "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">На этой странице нет цепочки пути изучения.</span>",
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": ": места в источнике (страница, номер рисунка) — столбец loc в provenance.csv пуст",
+  "<h3>사다리 경로 — 먼저 알아야 할 것과 한계의 사슬</h3><div class=\"path ladder\"></div>": "<h3>Путь изучения — что нужно знать сначала и цепочка ограничений</h3><div class=\"path ladder\"></div>",
+  "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">조수</div><p>출처 없는 주장은 꾸러미에 넣지 않았어요. 사람이 확인할 항목 ": "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">Ассистент</div><p>I did not include claims without sources in the package. Items for a human to verify: ",
+  "개는 아래에 있어요.</p></div>": " are listed below.</p></div>"
  },
  "uz": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (vaqtinchalik) · Asosiy mavzular (lab:topic/*) muallif qoralamasi</p>",
@@ -752,7 +764,10 @@
   "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>O'rganish ketma-ketligi — avval bilish kerak bo'lganlar va chegaralarning bog'lanishi</h3><div class=\"path ladder\"></div>",
   "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">Bir nechta sahifa to'plamini birlashtirib, soha xaritasi bilan solishtirish uchun → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
   "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">Bu sahifada prerequisite chain yo'q.</span>",
-  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "ta asl matn o'rni (sahifa·rasm raqami) — provenance.csv dagi loc ustuni bo'sh"
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "ta asl matn o'rni (sahifa·rasm raqami) — provenance.csv dagi loc ustuni bo'sh",
+  "<h3>사다리 경로 — 먼저 알아야 할 것과 한계의 사슬</h3><div class=\"path ladder\"></div>": "<h3>Oʻrganish yoʻli — avval nimani bilish kerak va cheklovlar zanjiri</h3><div class=\"path ladder\"></div>",
+  "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">조수</div><p>출처 없는 주장은 꾸러미에 넣지 않았어요. 사람이 확인할 항목 ": "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">Assistent</div><p>Manbasiz da’volarni to‘plamga qo‘shmadim. Inson tekshirishi kerak bo‘lgan elementlar ",
+  "개는 아래에 있어요.</p></div>": "tasi quyida.</p></div>"
  },
  "vi": {
   " (임시) · 뼈대 주제(lab:topic/*)는 작성자 초안</p>": " (provisional) · Skeleton topics (lab:topic/*) are the author's draft</p>",
@@ -897,12 +912,15 @@
   "해결 과제": "Resolved task",
   "해결됨": "Resolved",
   "확률분포": "Probability distribution",
-  " 미확인 (빈칸으로 둠)": " 미확인 (빈칸으로 둠)",
+  " 미확인 (빈칸으로 둠)": " chưa kiểm tra (để trống)",
   "\" style=\"color:var(--gfp,#5ee39c)\">본문</a>": "\" style=\"color:var(--gfp,#5ee39c)\">Bản văn</a>",
   "<h3>이 페이지 인용하기</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">일반 문장</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">복사</button></div><pre class=\"cite pc\"></pre>": "<h3>Trích dẫn trang này</h3><div class=\"tools\"><button class=\"tchip cf\" data-f=\"text\" aria-pressed=\"true\" style=\"background:var(--gfp,#5ee39c);border-color:var(--gfp,#5ee39c)\">Câu văn thông thường</button><button class=\"tchip cf\" data-f=\"bib\" aria-pressed=\"false\">BibTeX</button><button class=\"tchip cf\" data-f=\"ris\" aria-pressed=\"false\">RIS</button><button class=\"bt cp\" type=\"button\">Sao chép</button></div><pre class=\"cite pc\"></pre>",
   "<h3>학습 순서 — 먼저 알아야 할 것과 한계의 연결</h3><div class=\"path ladder\"></div>": "<h3>Thứ tự học — liên kết giữa những điều cần biết trước và giới hạn</h3><div class=\"path ladder\"></div>",
   "<p class=\"note\">여러 페이지의 꾸러미를 합쳐 영역 지도와 맞대어 보려면 → <a style=\"color:var(--gfp,#5ee39c)\" href=\"": "<p class=\"note\">Để gộp các gói từ nhiều trang và đối chiếu với bản đồ lĩnh vực → <a style=\"color:var(--gfp,#5ee39c)\" href=\"",
   "<span class=\"note\">이 페이지에는 사다리 사슬이 없다.</span>": "<span class=\"note\">Trang này không có chuỗi điều kiện tiên quyết.</span>",
-  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "vị trí nguyên bản (số trang·hình) — ô loc trong provenance.csv đang trống"
+  "개의 원문 위치(쪽·그림 번호) — provenance.csv의 loc 칸이 비어 있음": "vị trí nguyên bản (số trang·hình) — ô loc trong provenance.csv đang trống",
+  "<h3>사다리 경로 — 먼저 알아야 할 것과 한계의 사슬</h3><div class=\"path ladder\"></div>": "<h3>Lộ trình học — điều cần biết trước và chuỗi giới hạn</h3><div class=\"path ladder\"></div>",
+  "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">조수</div><p>출처 없는 주장은 꾸러미에 넣지 않았어요. 사람이 확인할 항목 ": "<div class=\"say\"><div class=\"who\" style=\"background:var(--c-asst,#ff86b8)\">Trợ lý</div><p>I did not put claims without sources into the package. Items for a person to check: ",
+  "개는 아래에 있어요.</p></div>": " are listed below.</p></div>"
  }
 }
