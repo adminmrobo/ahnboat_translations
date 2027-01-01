@@ -2300,6 +2300,443 @@
    "domain": [
     "ai"
    ]
+  },
+  {
+   "id": "lab:limitation/single-learning-rate",
+   "type": "Limitation",
+   "label": {
+    "ko": "학습률 하나로는 방향마다 못 맞춘다",
+    "en": "One learning rate cannot fit every direction"
+   },
+   "anchor": "#ch28",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:method/momentum",
+   "type": "Method",
+   "label": {
+    "ko": "모멘텀",
+    "en": "Momentum"
+   },
+   "anchor": "#ch29",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:limitation/momentum-not-always-faster",
+   "type": "Limitation",
+   "label": {
+    "ko": "모멘텀이 언제나 빠르지는 않다",
+    "en": "Momentum is not always faster"
+   },
+   "anchor": "#ch29",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:method/adagrad",
+   "type": "Method",
+   "label": {
+    "ko": "AdaGrad",
+    "en": "AdaGrad"
+   },
+   "anchor": "#ch30",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:concept/rare-input-advantage",
+   "type": "Concept",
+   "label": {
+    "ko": "드문 입력에 학습률이 큰 채로 남는다",
+    "en": "Larger learning rate survives for rare inputs"
+   },
+   "anchor": "#ch30",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:limitation/adagrad-stalls",
+   "type": "Limitation",
+   "label": {
+    "ko": "AdaGrad는 처음 학습률이 작으면 도중에 거의 멈춘다",
+    "en": "AdaGrad's step keeps shrinking"
+   },
+   "anchor": "#ch30",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:method/rmsprop",
+   "type": "Method",
+   "label": {
+    "ko": "RMSprop",
+    "en": "RMSprop"
+   },
+   "anchor": "#ch31",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:method/adam",
+   "type": "Method",
+   "label": {
+    "ko": "Adam",
+    "en": "Adam"
+   },
+   "anchor": "#ch32",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:concept/bias-correction",
+   "type": "Concept",
+   "label": {
+    "ko": "치우침 보정",
+    "en": "Bias correction"
+   },
+   "anchor": "#ch32",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:method/adamw",
+   "type": "Method",
+   "label": {
+    "ko": "AdamW",
+    "en": "AdamW"
+   },
+   "anchor": "#ch33",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:concept/weight-decay",
+   "type": "Concept",
+   "label": {
+    "ko": "가중치 감쇠 λ",
+    "en": "Weight decay"
+   },
+   "anchor": "#ch33",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:concept/decoupled-weight-decay",
+   "type": "Concept",
+   "label": {
+    "ko": "감쇠를 나누기 뒤로 빼기",
+    "en": "Decoupled weight decay"
+   },
+   "anchor": "#ch33",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:limitation/results-are-this-problem-only",
+   "type": "Limitation",
+   "label": {
+    "ko": "표의 횟수는 이 자료·이 모델의 값이다",
+    "en": "Step counts hold only for this data and model"
+   },
+   "anchor": "#ch32",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:quiz/pgdz-ch28-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "학습률 0.004에서 발산하는 까닭",
+    "en": "Check question ch28"
+   },
+   "anchor": "#ch28",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:quiz/pgdz-ch29-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "남기는 비율 0.9의 최대 배수",
+    "en": "Check question ch29"
+   },
+   "anchor": "#ch29",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:quiz/pgdz-ch30-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "기울기가 0인 번의 쌓은 값",
+    "en": "Check question ch30"
+   },
+   "anchor": "#ch30",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:quiz/pgdz-ch31-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "0.9 대신 0.5를 쓰면",
+    "en": "Check question ch31"
+   },
+   "anchor": "#ch31",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:quiz/pgdz-ch32-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "치우침 보정을 빼면",
+    "en": "Check question ch32"
+   },
+   "anchor": "#ch32",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:quiz/pgdz-ch33-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "λ를 아주 크게 두면",
+    "en": "Check question ch33"
+   },
+   "anchor": "#ch33",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:work/duchi2011adagrad",
+   "type": "Work",
+   "label": {
+    "ko": "Duchi (2011) Adaptive Subgradient Methods for Online Learning and Stochas",
+    "en": "Adaptive Subgradient Methods for Online Learning and Stochas"
+   },
+   "anchor": "#export",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:work/tieleman2012rmsprop",
+   "type": "Work",
+   "label": {
+    "ko": "Tieleman (2012) Lecture 6.5 — rmsprop: Divide the gradient by a running aver",
+    "en": "Lecture 6.5 — rmsprop: Divide the gradient by a running aver"
+   },
+   "anchor": "#export",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:work/kingma2015adam",
+   "type": "Work",
+   "label": {
+    "ko": "Kingma (2015) Adam: A Method for Stochastic Optimization",
+    "en": "Adam: A Method for Stochastic Optimization"
+   },
+   "anchor": "#export",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
+  },
+  {
+   "id": "lab:work/loshchilov2019adamw",
+   "type": "Work",
+   "label": {
+    "ko": "Loshchilov (2019) Decoupled Weight Decay Regularization",
+    "en": "Decoupled Weight Decay Regularization"
+   },
+   "anchor": "#export",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "optimization",
+   "page": "gdz-a_textbook"
   }
  ],
  "edges": [
@@ -3476,6 +3913,146 @@
    "s": "lab:task/fish-weight-regression",
    "p": "lab:relatedTo",
    "o": "lab:work/ahn2026fish",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/single-learning-rate",
+   "p": "lab:addressedBy",
+   "o": "lab:method/adagrad",
+   "anchor": "#ch30",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/momentum",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/momentum-not-always-faster",
+   "anchor": "#ch29",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adagrad",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/adagrad-stalls",
+   "anchor": "#ch30",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adagrad",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/rare-input-advantage",
+   "anchor": "#ch30",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/adagrad-stalls",
+   "p": "lab:addressedBy",
+   "o": "lab:method/rmsprop",
+   "anchor": "#ch31",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rmsprop",
+   "p": "lab:broader",
+   "o": "lab:method/adagrad",
+   "anchor": "#ch31",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/momentum",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/adam",
+   "anchor": "#ch32",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rmsprop",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/adam",
+   "anchor": "#ch32",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adam",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/bias-correction",
+   "anchor": "#ch32",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adamw",
+   "p": "lab:broader",
+   "o": "lab:method/adam",
+   "anchor": "#ch33",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adamw",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/decoupled-weight-decay",
+   "anchor": "#ch33",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/weight-decay",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/decoupled-weight-decay",
+   "anchor": "#ch33",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adam",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/results-are-this-problem-only",
+   "anchor": "#ch32",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adagrad",
+   "p": "lab:assertedIn",
+   "o": "lab:work/duchi2011adagrad",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/rare-input-advantage",
+   "p": "lab:assertedIn",
+   "o": "lab:work/duchi2011adagrad",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rmsprop",
+   "p": "lab:assertedIn",
+   "o": "lab:work/tieleman2012rmsprop",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adam",
+   "p": "lab:assertedIn",
+   "o": "lab:work/kingma2015adam",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/bias-correction",
+   "p": "lab:assertedIn",
+   "o": "lab:work/kingma2015adam",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adamw",
+   "p": "lab:assertedIn",
+   "o": "lab:work/loshchilov2019adamw",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/decoupled-weight-decay",
+   "p": "lab:assertedIn",
+   "o": "lab:work/loshchilov2019adamw",
    "anchor": "#export",
    "confidence": "high"
   }

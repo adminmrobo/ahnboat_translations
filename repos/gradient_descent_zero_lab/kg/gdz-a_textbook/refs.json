@@ -357,5 +357,181 @@
    "checkedBy": "페이지 출처 목록에서 옮김 (외부 대조 안 함)",
    "checkedSource": "page"
   }
+ },
+ {
+  "id": "duchi2011adagrad",
+  "type": "article-journal",
+  "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+  "author": [
+   {
+    "family": "Duchi",
+    "given": "John"
+   },
+   {
+    "family": "Hazan",
+    "given": "Elad"
+   },
+   {
+    "family": "Singer",
+    "given": "Yoram"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Journal of Machine Learning Research",
+  "volume": "12",
+  "page": "2121-2159",
+  "URL": "https://www.jmlr.org/papers/v12/duchi11a.html",
+  "lab": {
+   "work": "lab:work/duchi2011adagrad",
+   "role": "source",
+   "supports": [
+    "lab:method/adagrad",
+    "lab:concept/rare-input-advantage"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": true,
+    "doi": false
+   },
+   "checkedBy": "JMLR 서지 확인 (2027-01-01)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "tieleman2012rmsprop",
+  "type": "speech",
+  "title": "Lecture 6.5 — rmsprop: Divide the gradient by a running average of its recent magnitude",
+  "author": [
+   {
+    "family": "Tieleman",
+    "given": "Tijmen"
+   },
+   {
+    "family": "Hinton",
+    "given": "Geoffrey"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Neural Networks for Machine Learning (Coursera)",
+  "lab": {
+   "work": "lab:work/tieleman2012rmsprop",
+   "role": "source",
+   "supports": [
+    "lab:method/rmsprop"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "강의 자료로만 공개되어 심사를 거친 논문이 아님",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "kingma2015adam",
+  "type": "paper-conference",
+  "title": "Adam: A Method for Stochastic Optimization",
+  "author": [
+   {
+    "family": "Kingma",
+    "given": "Diederik P."
+   },
+   {
+    "family": "Ba",
+    "given": "Jimmy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "International Conference on Learning Representations (ICLR)",
+  "URL": "https://arxiv.org/abs/1412.6980",
+  "lab": {
+   "work": "lab:work/kingma2015adam",
+   "role": "source",
+   "supports": [
+    "lab:method/adam",
+    "lab:concept/bias-correction"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "서지 확인 (2027-01-01)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "loshchilov2019adamw",
+  "type": "paper-conference",
+  "title": "Decoupled Weight Decay Regularization",
+  "author": [
+   {
+    "family": "Loshchilov",
+    "given": "Ilya"
+   },
+   {
+    "family": "Hutter",
+    "given": "Frank"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "International Conference on Learning Representations (ICLR)",
+  "URL": "https://arxiv.org/abs/1711.05101",
+  "lab": {
+   "work": "lab:work/loshchilov2019adamw",
+   "role": "source",
+   "supports": [
+    "lab:method/adamw",
+    "lab:concept/decoupled-weight-decay"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "arXiv 1711.05101 확인 (2027-01-01). 2017년 공개, ICLR 2019 발표",
+   "checkedSource": "external"
+  }
  }
 ]
