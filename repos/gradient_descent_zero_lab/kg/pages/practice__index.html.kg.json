@@ -307,6 +307,101 @@
     "stats"
    ],
    "match": []
+  },
+  {
+   "id": "lab:simulation/optimizer-comparison-room",
+   "type": "Simulation",
+   "label": {
+    "ko": "방법 비교실",
+    "en": "Optimizer comparison room"
+   },
+   "page": "practice__index",
+   "anchor": "#t-methods",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "family": "optimization"
+  },
+  {
+   "id": "lab:method/adagrad",
+   "type": "Method",
+   "label": {
+    "ko": "AdaGrad",
+    "en": "AdaGrad"
+   },
+   "page": "practice__index",
+   "anchor": "#t-methods",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "family": "optimization"
+  },
+  {
+   "id": "lab:method/rmsprop",
+   "type": "Method",
+   "label": {
+    "ko": "RMSprop",
+    "en": "RMSprop"
+   },
+   "page": "practice__index",
+   "anchor": "#t-methods",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "family": "optimization"
+  },
+  {
+   "id": "lab:method/adam",
+   "type": "Method",
+   "label": {
+    "ko": "Adam",
+    "en": "Adam"
+   },
+   "page": "practice__index",
+   "anchor": "#t-methods",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "family": "optimization"
+  },
+  {
+   "id": "lab:method/momentum",
+   "type": "Method",
+   "label": {
+    "ko": "모멘텀",
+    "en": "Momentum"
+   },
+   "page": "practice__index",
+   "anchor": "#t-methods",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "domain": [
+    "ai"
+   ],
+   "match": [],
+   "family": "optimization"
   }
  ],
  "edges": [
@@ -420,6 +515,34 @@
    "anchor": "#t-scale",
    "confidence": "medium",
    "note": "다른 해설 페이지에서 확인된 관계"
+  },
+  {
+   "s": "lab:method/adagrad",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/optimizer-comparison-room",
+   "anchor": "#t-methods",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rmsprop",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/optimizer-comparison-room",
+   "anchor": "#t-methods",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/adam",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/optimizer-comparison-room",
+   "anchor": "#t-methods",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/momentum",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/optimizer-comparison-room",
+   "anchor": "#t-methods",
+   "confidence": "high"
   }
  ]
 }
