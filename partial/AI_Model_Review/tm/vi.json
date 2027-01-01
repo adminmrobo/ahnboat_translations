@@ -4516,7 +4516,7 @@
 "%)에 못 미쳤다.</p><p class=\"a\">이 결과는 \"이 데이터·이 신호·이 설정에서는 기준선을 이기지 못했다\"는 뜻이다. 신경망이 쓸모없다는 뜻이 아니다(섹션 3의 사례). 그러나 어떤 모델이든 이렇게 기준선과 같은 잣대로 비교해 이기는지를 먼저 확인해야 한다. 교육용 예시이며 투자 조언이 아니다.</p>": "%).</p><p class=\"a\">Kết quả này có nghĩa là \"với dữ liệu, tín hiệu và thiết lập này, không thắng được đường cơ sở\". Không có nghĩa mạng nơ-ron vô dụng (xem ví dụ mục 3). Nhưng với mọi mô hình, trước hết phải kiểm tra xem có thắng khi so với đường cơ sở bằng cùng thước đo hay không. Đây là ví dụ giáo dục, không phải lời khuyên đầu tư.</p>",
 "3-6 시계열·주가 · 코드 1: 기준선과 선형 모델을 워크포워드로 평가하기": "3-6 Chuỗi thời gian · giá cổ phiếu · Mã 1: đánh giá đường cơ sở và mô hình tuyến tính bằng walk-forward",
 "3-6 시계열·주가 · 코드 2: Keras LSTM을 같은 워크포워드로 평가하기": "3-6 Chuỗi thời gian · giá cổ phiếu · Mã 2: đánh giá LSTM Keras bằng cùng walk-forward",
-"딥러닝 A to Z 시리즈 3-6 · 글 안상선. CC BY-NC 4.0 (비상업적 이용, 출처 표기 필수). 위에서부터 차례로 실행한다(Shift + Enter).": "Deep Learning A to Z · 3-6 · Tác giả An Sangsun. CC BY-NC 4.0 (không thương mại, bắt buộc ghi nguồn). Chạy lần lượt từ trên xuống (Shift + Enter).",
+"딥러닝 A to Z 시리즈 3-6 · 글 안상선. CC BY-NC 4.0 (비상업적 이용, 출처 표기 필수). 위에서부터 차례로 실행한다(Shift + Enter).": "Deep Learning A to Z · 3-6 · Tác giả Ahn Sangsun. CC BY-NC 4.0 (không thương mại, bắt buộc ghi nguồn). Chạy lần lượt từ trên xuống (Shift + Enter).",
 "시계열 (Time series)": "Chuỗi thời gian (Time series)",
 "시간 순서대로 잰 숫자의 줄. 순서가 의미를 가진다.": "Dãy các số đo theo thứ tự thời gian. Thứ tự mang ý nghĩa.",
 "로그 수익률 (Log return)": "Lợi nhuận logarit (Log return)",

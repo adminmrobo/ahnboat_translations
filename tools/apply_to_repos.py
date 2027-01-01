@@ -247,6 +247,13 @@ def apply_one(name, work, token, dry, allow_loss=False):
     import pxfix
     if pxfix.sweep(d):
         did.append('그림 보정')
+    # 6-1. 저자 이름 고정: 번역판·README의 이름을 모두 Ahn Sangsun으로 (예전 번역을 되살린 글까지)
+    if os.path.exists(cfgp) or os.path.isdir(part):
+        sys.path.insert(0, os.path.join(HERE, 'langpack'))
+        import author_name
+        n = author_name.fix_dir(d)
+        if n:
+            print('  저자 이름 바로잡음:', n, '개 파일', flush=True)
     # 7. 유실 검사: 줄어든 내용이 있으면 커밋하지 않는다
     lost = loss_guard.compare(before, d)
     if lost:

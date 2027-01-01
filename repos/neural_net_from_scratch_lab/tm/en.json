@@ -1414,7 +1414,7 @@
 "[2,8,8,1]은 시드 0·2에서 빨랐지만 시드 1에서는 2000걸음 안에 0.05 아래로 못 갔다.": "[2,8,8,1] was fast at seeds 0 and 2, but at seed 1 it didn't get below 0.05 within 2000 steps.",
 "출력이 여러 개라면?": "What if there are several outputs?",
 "점을 세 무리 이상으로 나누려면 출력을 어떻게 바꿔야 할까 — 4편 소프트맥스.": "How should the outputs change to separate the points into three or more groups — softmax in Part 4.",
-"안상선 (2026). 신경망을 처음부터 3편 — 층을 부품으로 쌓기 (Layer 클래스). 신경망을 처음부터, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/ep03_layers.html": "Ahn, S. (2026). Neural networks from scratch, Part 3 — stacking layers as parts (Layer class). Neural networks from scratch, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/ep03_layers.html",
+"안상선 (2026). 신경망을 처음부터 3편 — 층을 부품으로 쌓기 (Layer 클래스). 신경망을 처음부터, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/ep03_layers.html": "Ahn Sangsun (2026). Neural networks from scratch, Part 3 — stacking layers as parts (Layer class). Neural networks from scratch, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/ep03_layers.html",
 "# 층 부품의 설계도": "# blueprint of a layer part",
 "# 받은 것 적기": "# store what was received",
 "# 계산하고 적기": "# compute and store",

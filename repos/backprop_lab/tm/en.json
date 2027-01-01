@@ -827,7 +827,7 @@
 "다층 퍼셉트론": "Multilayer perceptron",
 "활성화 함수": "Activation function",
 "미적분과 최적화 수학": "Calculus and optimization math",
-"안상선 (2026). 역전파 연구실 · 실험 노트 — 손잡이 33개를 한 번에 돌리는 법. 역전파 연구실 · 실험 노트 — 손잡이 33개를 한 번에 돌리는 법, v1.1.": "Ahn, S. (2026). Backprop Lab · Lab Notes — Turning 33 Knobs at Once. Backprop Lab · Lab Notes — Turning 33 Knobs at Once, v1.1.",
+"안상선 (2026). 역전파 연구실 · 실험 노트 — 손잡이 33개를 한 번에 돌리는 법. 역전파 연구실 · 실험 노트 — 손잡이 33개를 한 번에 돌리는 법, v1.1.": "Ahn Sangsun (2026). Backprop Lab · Lab Notes — Turning 33 Knobs at Once. Backprop Lab · Lab Notes — Turning 33 Knobs at Once, v1.1.",
 "역전파 연구실 (backprop_lab)": "Backprop Lab (backprop_lab)",
 "신경망이 **어떻게 스스로 고쳐지는지**를 초보자도 따라올 수 있게 보여 주는 해설 저장소입니다.": "A companion repository that shows, in a way beginners can follow, **how a neural network corrects itself**.",
 "읽는 순서: 텐서 연구실(`what_is_tensor`) → 활성화 함수(`neuron_reaction`) → **역전파 연구실**": "Suggested order: Tensor Lab (`what_is_tensor`) → Activation Functions (`neuron_reaction`) → **Backprop Lab**",

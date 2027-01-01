@@ -1648,14 +1648,14 @@
 "크게 걷다가 그릇 밖으로 날아갔어요…": "Katta qadam tashlab idishdan uchib ketdi…",
 "다음엔 알맞은 보폭으로 가면 돼요!": "Keyingi safar mos qadam bilan boring!",
 "④편에서는 안장이 아주 많은 딥러닝 지형으로 가.": "④-qismda egarlari juda ko‘p chuqur o‘rganish landshaftiga boramiz.",
-"안상선 (2026). 머신러닝 — 손실 그릇을 화살표로 내려가기. ∇ 특별편 — 좌표축 위의 그릇. (주)M-Robo. https://adminmrobo.github.io/vector_calculus_lab/03_machine_learning.html": "Anh Sangsun (2026). Mashinaviy o‘rganish — yo‘qotish idishida strelkalar bilan pastga tushish. ∇ maxsus qism — koordinata o‘qlaridagi idish. (M-Robo). https://adminmrobo.github.io/vector_calculus_lab/03_machine_learning.html",
+"안상선 (2026). 머신러닝 — 손실 그릇을 화살표로 내려가기. ∇ 특별편 — 좌표축 위의 그릇. (주)M-Robo. https://adminmrobo.github.io/vector_calculus_lab/03_machine_learning.html": "Ahn Sangsun (2026). Mashinaviy o‘rganish — yo‘qotish idishida strelkalar bilan pastga tushish. ∇ maxsus qism — koordinata o‘qlaridagi idish. (M-Robo). https://adminmrobo.github.io/vector_calculus_lab/03_machine_learning.html",
 "Lagrange Multipliers (인포그래픽) — matharium <span class=\"stamp\">원자료 이미지</span>": "Lagrange Multipliers (infografika) — matharium <span class=\"stamp\">manba tasviri</span>",
 "Hessian Matrix (인포그래픽) — matharium <span class=\"stamp\">원자료 이미지</span>": "Hessian Matrix (infografika) — matharium <span class=\"stamp\">manba tasviri</span>",
-"Fish Market 연구실 — 학습률·에포크 — 안상선 <span class=\"stamp\">확인</span>": "Fish Market laboratoriyasi — o‘rganish tezligi, epoch — Anh Sangsun <span class=\"stamp\">tasdiqlangan</span>",
+"Fish Market 연구실 — 학습률·에포크 — 안상선 <span class=\"stamp\">확인</span>": "Fish Market laboratoriyasi — o‘rganish tezligi, epoch — Ahn Sangsun <span class=\"stamp\">tasdiqlangan</span>",
 "<a href=\"02_integral.html\">← ②편 적분 쪽 — 세 정리</a><a href=\"04_deep_learning.html\">④편 딥러닝 →</a>": "<a href=\"02_integral.html\">← ②-qism Integral tomoni — uchta teorema</a><a href=\"04_deep_learning.html\">④-qism Chuqur o‘rganish →</a>",
 "Lagrange Multipliers (인포그래픽) · matharium": "Lagrange Multipliers (infografika) · matharium",
 "Hessian Matrix (인포그래픽) · matharium": "Hessian Matrix (infografika) · matharium",
-"Fish Market 연구실 — 학습률·에포크 · 안상선": "Fish Market laboratoriyasi — o‘rganish tezligi, epoch · Anh Sangsun",
+"Fish Market 연구실 — 학습률·에포크 · 안상선": "Fish Market laboratoriyasi — o‘rganish tezligi, epoch · Ahn Sangsun",
 "손실의 그래디언트 반대 방향으로 학습률만큼 반복해서 옮기는 방법.": "Yo‘qotish gradientining teskari yo‘nalishi bo‘yicha o‘rganish tezligi qadar takror-takror siljish usuli.",
 "울타리(예산, 크기 제한)가 있으면 바닥이 울타리 밖일 수 있습니다. 내려가기만으로는 부족합니다.": "Chegara (byudjet, hajm) bo‘lsa tag chegaradan tashqarida bo‘lishi mumkin. Faqat pastga tushish yetarli emas.",
 "안개 낀 산에서 발밑 경사만 보고 내려오기.": "Tumanli tog‘da oyoq ostidagi qiyalikka qarab tushish.",
@@ -2993,5 +2993,6 @@
 "x를 0.01 늘리면 y는 약 8 × 0.01만큼 변합니다(x = 1).": "x ni 0,01 ga oshirsak, y taxminan 8 × 0,01 ga o‘zgaradi (x = 1).",
 "<b>말로 먼저:</b> 놓치면 4만큼, 잘못 의심하면 1만큼 손해라면, 비쌀 확률이 20%만 넘어도 \"비싸다\"고 보는 편이 손해가 적습니다.": "<b>Avval so‘z bilan:</b> agar o‘tkazib yuborish 4 birlik, noto‘g‘ri shubhalanish esa 1 birlik zarar keltirsa, ehtimollik 20% dan oshsa ham \"qimmat\" deb hisoblash kamroq zarar keltiradi.",
 "생산 = L × K, &nbsp; 비용 L + 2K = 12 → ∇(LK) = λ∇(L + 2K)": "Ishlab chiqarish = L × K, &nbsp; xarajat L + 2K = 12 → ∇(LK) = λ∇(L + 2K)",
-"세로로 0.001만 비켜 서도 기울기 크기는 약 <b>0.002</b> → 빠져나오는 속도가 아주 느립니다": "Vertikal yoʻnalishda atigi 0.001 siljisangiz ham, qiyalik kattaligi taxminan <b>0.002</b> boʻladi → chiqib ketish tezligi juda sekin boʻladi"
+"세로로 0.001만 비켜 서도 기울기 크기는 약 <b>0.002</b> → 빠져나오는 속도가 아주 느립니다": "Vertikal yoʻnalishda atigi 0.001 siljisangiz ham, qiyalik kattaligi taxminan <b>0.002</b> boʻladi → chiqib ketish tezligi juda sekin boʻladi",
+"<b>한 줄 더</b> — y = x²을 1에서 3까지 보면 평균 기울기는 4이고, x = 2의 접선 기울기 2x도 정확히 4입니다. <a href=\"https://adminmrobo.github.io/adminmrobo-lhopital_lab/mean_value_theorem.html\">평균값 정리 자세히 보기 →</a>": "<b>Yana bir qator</b> — y = x² uchun 1 dan 3 gacha oʻrtacha qiyalik 4, x = 2 dagi urinma qiyaligi 2x ham aynan 4. <a href=\"https://adminmrobo.github.io/adminmrobo-lhopital_lab/mean_value_theorem.uz.html\">Oʻrta qiymat teoremasi haqida batafsil →</a>"
 }

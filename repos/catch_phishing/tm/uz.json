@@ -1497,7 +1497,7 @@
 "시험지로 설정을 고르면 반칙": "Test varaq bilan sozlamani tanlash qoidabuzarlik",
 "설정은 교차검증으로": "Sozlamani kross-validatsiya bilan tanlash kerak",
 "제4장 · 출전 모델과 예선": "4-bob · Chiqadigan modellar va oldingi bosqich",
-"안상선 (2026). 제4장 · 출전 모델과 예선. 피싱 사이트 탐지 연구실 (catch_phishing_lab) 4, v1.0.": "Anu Sangsun (2026). 4-bob · Chiqadigan modellar va oldingi bosqich. Fishing sayt aniqlash laboratoriyasi (catch_phishing_lab) 4, v1.0.",
+"안상선 (2026). 제4장 · 출전 모델과 예선. 피싱 사이트 탐지 연구실 (catch_phishing_lab) 4, v1.0.": "Ahn Sangsun (2026). 4-bob · Chiqadigan modellar va oldingi bosqich. Fishing sayt aniqlash laboratoriyasi (catch_phishing_lab) 4, v1.0.",
 "단서마다 무게(계수)를 곱해 더한 점수를 확률로 바꿔 고르는 모델. 세 정답이면 정답마다 점수를 하나씩 만듭니다.": "Har bir belgiga vazn (koeffitsiyent) koʻpaytirilib qoʻshilgan balni ehtimollikka aylantirib tanlaydigan model. Uch javob boʻlsa, har bir javob uchun alohida ball hosil qiladi.",
 "점수 여러 개를 합이 1인 확률로 바꾸는 계산. 점수가 클수록 확률이 커집니다.": "Bir necha ballni yigʻindisi 1 boʻladigan ehtimollikka aylantiruvchi hisob. Ball qancha katta boʻlsa, ehtimollik ham shuncha katta.",
 "작은 나무를 하나씩 차례로 더하며, 앞 나무들이 틀린 만큼을 다음 나무가 고쳐 나가는 모델입니다.": "Kichik daraxtlarni birma-bir qoʻshadi; oldingi daraxtlar xato qilgan qismni keyingisi tuzatadi.",

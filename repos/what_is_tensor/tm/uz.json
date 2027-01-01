@@ -3601,7 +3601,7 @@
 "특징 공학": "Xususiyat muhandisligi",
 "합동·닮음·변환": "Kongruentlik·o‘xshashlik·almashtirish",
 "행렬과 선형사상": "Matritsa va chiziqli akslantirish",
-"안상선 (2026). 텐서 연구실 · 목차. 텐서 연구실 · 목차, v1.1.": "An Sangsun (2026). Tenzor laboratoriyasi · mundarija. Tenzor laboratoriyasi · mundarija, v1.1.",
+"안상선 (2026). 텐서 연구실 · 목차. 텐서 연구실 · 목차, v1.1.": "Ahn Sangsun (2026). Tenzor laboratoriyasi · mundarija. Tenzor laboratoriyasi · mundarija, v1.1.",
 "프레임마다 누른 버튼 칸만 1, 나머지 0인 <b>원-핫</b> 행을 쌓으면 (16, 8) 행렬이 됩니다. 필살기 커맨드도 같은 모양의 '틀'이고, 입력과 틀을 원소별로 곱해 더하면(3장의 축약) 일치 점수가 나옵니다. 이렇게 날것의 입력을 모델이 쓰기 좋은 숫자로 바꾸는 일이 <b>특성공학</b>입니다.": "Har kadrda bosilgan tugma katagi 1, qolgani 0 bo‘lgan <b>one-hot</b> qatorlarni yig‘sak (16, 8) matritsa hosil bo‘ladi. Maxsus harakat buyrug‘i ham shunday shakldagi «shablon», kirish va shablonni element-bo‘yicha ko‘paytirib qo‘shsak (3-bobdagi qisqartirish) moslik ballini beradi. Xom kirishni modelga qulay raqamlarga aylantirish — <b>xususiyat muhandisligi</b>.",
 "줄이 틀과 칸마다 겹쳤습니다(곱해서 더한 값 = 틀 길이).</p>": "chiziq shablon va katakka mos tushdi (ko‘paytirib qo‘shilgan qiymat = shablon uzunligi).</p>",
 "가지)": "ta)",

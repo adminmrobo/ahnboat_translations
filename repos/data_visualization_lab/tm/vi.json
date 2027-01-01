@@ -1236,7 +1236,7 @@
 "`thumbs/cover.webp`(1200×678, 공유 미리보기) · `thumbs/cover_480.webp`(목차 썸네일)": "`thumbs/cover.webp`(1200×678, xem trước khi chia sẻ) · `thumbs/cover_480.webp`(ảnh thu nhỏ mục lục)",
 "생성 그림에 일정한 픽셀 격자가 없어(1~8배 격자 모두 오차가 큼) 정수배 확대 대신 원래 크기 그대로 WebP(품질 88)로 저장하고, 화면에서는 부드럽게 표시합니다.": "Ảnh được tạo không có lưới pixel đều (lệch lớn ở mọi lưới 1~8 lần), nên thay vì phóng to đúng bội số, ảnh được lưu WebP (chất lượng 88) ở kích thước gốc và hiển thị mượt trên màn hình.",
 "저작권": "Bản quyền",
-"차트 종류는 데이터 과학의 공용 지식이며, 이 페이지의 구성·설명·그림·코드는 저자의 독자 저작입니다. 캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다.": "Các loại biểu đồ là tri thức chung của khoa học dữ liệu; cấu trúc, mô tả, hình minh họa và mã của trang này là tác phẩm độc lập của tác giả. Tên, thiết lập và hình vẽ nhân vật không được sử dụng khi chưa có sự cho phép của tác giả An Sangsun.",
+"차트 종류는 데이터 과학의 공용 지식이며, 이 페이지의 구성·설명·그림·코드는 저자의 독자 저작입니다. 캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다.": "Các loại biểu đồ là tri thức chung của khoa học dữ liệu; cấu trúc, mô tả, hình minh họa và mã của trang này là tác phẩm độc lập của tác giả. Tên, thiết lập và hình vẽ nhân vật không được sử dụng khi chưa có sự cho phép của tác giả Ahn Sangsun.",
 "글 · 안상선 ((주)M-Robo 대표) · [저자 소개](https://adminmrobo.github.io/who_am_i/who_am_i.html)": "Biên soạn · Ahn Sangsun (Giám đốc điều hành M-Robo) · [Giới thiệu tác giả](https://adminmrobo.github.io/who_am_i/who_am_i.html)",
 "PR 곡선과 평균 정밀도를 그린다": "Vẽ đường PR và điểm trung bình chính xác (AP)",
 "양성(사기)이 전체의 1%뿐인 데이터입니다. 두 모델의 ROC AUC는 비슷한데 성능 차이를 더 잘 보여 주는 그림은?": "Dữ liệu chỉ có 1% là dương tính (gian lận). ROC AUC của hai mô hình gần như nhau, biểu đồ nào cho thấy rõ hơn sự khác biệt về hiệu năng?",

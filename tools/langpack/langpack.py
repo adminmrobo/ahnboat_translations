@@ -19,6 +19,8 @@
 설정: langpack/config.json (config.example.json 참고)
 """
 import json, re, sys, os, glob, csv, datetime, signal
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import author_name
 class _QuietPipe:
     """`| head`로 출력을 잘라도 명령은 끝까지 돈다 (v1.3). 읽는 쪽이 닫히면 남은 출력만 버린다.
     (v1.2의 SIGPIPE 기본 처리는 프로세스를 조용히 끝내서 seed·pending이 중간에 멈췄다.)"""
@@ -616,6 +618,7 @@ def nums(s, ko=False):
 def check_one(src, tr, L, ctx=''):
     if not isinstance(tr, str) or not tr.strip(): return ['빈 번역']
     errs = []
+    if author_name.KO in src and 'Ahn' not in tr: errs.append('저자 이름')   # 이름이 빠지거나 줄이 밀린 번역
     if ctx.startswith('code'):   # v1.3: 코드 골격(주석·문자열 글 밖)과 f-string 식이 원문과 같아야
         st = ctx[5:] or None
         if '\n' in tr: errs.append('줄바꿈')
@@ -678,6 +681,7 @@ def absorb(L, T, want, Uby):
         if uid not in T: bad[uid] = ['빠짐']; continue
         if isinstance(T[uid], str) and L not in ('zh', 'ja') and T[uid].strip():   # (패치) 앞뒤 공백은 원문에 맞춘다
             src = Uby[uid]['t']; T[uid] = src[:len(src) - len(src.lstrip())] + T[uid].strip() + src[len(src.rstrip()):]
+        T[uid] = author_name.fix_unit(Uby[uid]['t'], T[uid])   # 저자 이름은 모든 언어에서 Ahn Sangsun (번역 모델이 바꿔 적어도 여기서 되돌린다)
         e = check_one(Uby[uid]['t'], T[uid], L, Uby[uid].get('ctx', ''))
         if e: bad[uid] = e
         else: tm[tmkey(Uby[uid])] = T[uid]

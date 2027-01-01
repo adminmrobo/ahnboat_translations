@@ -772,7 +772,7 @@
 "장착 상태와 효과음 켬/끔은 읽는 사람의 브라우저에만 저장됩니다.": "Trạng thái trang bị và bật/tắt âm thanh chỉ được lưu trên trình duyệt của người đọc.",
 "고치는 법": "Cách chỉnh sửa",
 "src/data_ko.py·items.py에서 문구를 고친 뒤 `python3 build.py` → ai-lab-retrofit의 `retrofit.py dist/index.html --kg ../kg/kg.json --refs ../kg/refs.json --meta ../kg/meta.json -o ../index.html` → `python3 postfix.py ../index.html`(금지 표현 점검)": "Sau khi sửa văn bản trong src/data_ko.py·items.py, chạy `python3 build.py` → `retrofit.py dist/index.html --kg ../kg/kg.json --refs ../kg/refs.json --meta ../kg/meta.json -o ../index.html` trong ai-lab-retrofit → `python3 postfix.py ../index.html` (kiểm tra các cụm từ bị cấm)",
-"글 · 안상선 (https://adminmrobo.github.io/who_am_i/who_am_i.html) · (주)M-Robo 대표": "Viết bởi An Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · Giám đốc điều hành M-Robo",
+"글 · 안상선 (https://adminmrobo.github.io/who_am_i/who_am_i.html) · (주)M-Robo 대표": "Viết bởi Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · Giám đốc điều hành M-Robo",
 "AI 에이전트 공식 속성 가이드 — 하루봇을 만들며 배우는 13장": "Hướng dẫn thuộc tính công thức Tác tử AI — 13 chương học qua việc xây dựng Haru-bot",
 "조수 하루를 닮은 AI 에이전트 챗봇 &#x27;하루봇&#x27;을 만들며, 에이전트의 수학 공식 13개를 한 장씩 익히는 비전공자용 속성 가이드.": "Một hướng dẫn thuộc tính dành cho người không chuyên, giúp bạn học 13 công thức toán của agent AI qua việc xây dựng chatbot agent AI &#x27;HaruBot&#x27; giống trợ lý Haru, mỗi chương một công thức.",
 "AI 에이전트 속성 가이드": "Hướng dẫn thuộc tính tác tử AI",

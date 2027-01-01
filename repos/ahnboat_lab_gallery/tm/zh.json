@@ -781,7 +781,7 @@
 "닫기": "关闭",
 "<b>MONEY-ROBO</b>는 (주)M-Robo의 상표권이 있는 캐릭터입니다. 이 갤러리에 실린 MONEY-ROBO 그림은 기록 보관용이며, 비상업적 이용과 상업적 이용이 모두 제한됩니다.": "<b>MONEY-ROBO</b> 是 (株)M-Robo 拥有商标权的角色。本图库刊载的 MONEY-ROBO 图片仅作记录保存之用，非商业与商业用途均受限制。",
 "생성일은 그림 파일이 GitHub 저장소에 처음 올라간 날입니다. 프롬프트는 각 저장소의 그림 요청서(md)와 명세(json)에서 자동으로 연결했습니다. 시트에서 잘라 낸 컷은 원래 시트를 만든 프롬프트를 보여 줍니다.": "生成日期是图片文件首次上传到 GitHub 仓库的日期。提示词由各仓库的图片请求书（md）和规格（json）自动关联。从原图表中裁剪出的画面则显示制作该原图表的提示词。",
-"데이터: <a href=\"data/gallery.json\">gallery.json</a> · <a href=\"data/prompts.json\">prompts.json</a> · 저장소 <a href=\"https://github.com/adminmrobo/ahnboat_lab_gallery\">adminmrobo/ahnboat_lab_gallery</a> · 글 · 안상선 ((주)M-Robo 대표)": "数据：<a href=\"data/gallery.json\">gallery.json</a> · <a href=\"data/prompts.json\">prompts.json</a> · 仓库 <a href=\"https://github.com/adminmrobo/ahnboat_lab_gallery\">adminmrobo/ahnboat_lab_gallery</a> · 撰文 安尚善（(株)M-Robo CEO）",
+"데이터: <a href=\"data/gallery.json\">gallery.json</a> · <a href=\"data/prompts.json\">prompts.json</a> · 저장소 <a href=\"https://github.com/adminmrobo/ahnboat_lab_gallery\">adminmrobo/ahnboat_lab_gallery</a> · 글 · 안상선 ((주)M-Robo 대표)": "数据：<a href=\"data/gallery.json\">gallery.json</a> · <a href=\"data/prompts.json\">prompts.json</a> · 仓库 <a href=\"https://github.com/adminmrobo/ahnboat_lab_gallery\">adminmrobo/ahnboat_lab_gallery</a> · 撰文 Ahn Sangsun（(株)M-Robo CEO）",
 "박사": "博士",
 "박사님": "博士",
 "하루": "助手",
@@ -892,6 +892,6 @@
 "갱신": "更新",
 "**자동 갱신**: `.github/workflows/build.yml`이 15분마다 표지 현황(ahnboat_lab_cover_status)의 최신 커밋을 확인하고, 지난번에 만든 뒤로 바뀌었으면 갤러리를 다시 만들어 커밋합니다. 표지 현황 수집이 끝날 때 바로 부르는 신호도 받습니다.": "**自动更新**：`.github/workflows/build.yml` 每 15 分钟检查一次封面现状（ahnboat_lab_cover_status）的最新提交，若自上次生成后有变化，则重新生成图库并提交。封面现状收集完成时也会立即触发更新。",
 "표지 현황에 새로 잡힌 저장소는 `scripts/sync_repos.py`가 `scripts/repos.txt`에 자동으로 더합니다. 넣지 않을 저장소는 `scripts/repos_skip.txt`에 적습니다.": "封面现状中新发现的仓库会由 `scripts/sync_repos.py` 自动添加到 `scripts/repos.txt`。不需要收录的仓库请写入 `scripts/repos_skip.txt`。",
-"글 · 안상선 ((주)M-Robo 대표)": "撰文 安尚善（(株)M-Robo CEO）",
+"글 · 안상선 ((주)M-Robo 대표)": "撰文 Ahn Sangsun（(株)M-Robo CEO）",
 "펜 트리뱅크 WSJ": "Penn Treebank WSJ"
 }

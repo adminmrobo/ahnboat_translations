@@ -2991,5 +2991,6 @@
 "비용(만 원)": "Cost (10,000 KRW)",
 "만 원). 중요도를 바꾸면 줄다리기의 균형점이 경계를 따라 옮겨 갑니다.": "10,000 KRW). Change the importance weights and the balance point of the tug-of-war shifts along the boundary.",
 "생산 = L × K, &nbsp; 비용 L + 2K = 12 → ∇(LK) = λ∇(L + 2K)": "Output = L × K, &nbsp; cost L + 2K = 12 → ∇(LK) = λ∇(L + 2K)",
-"점수 = 장비 대수 × 시간, 비용 = 2 × 대수 + 시간 = 8(만 원)": "Score = number of devices × time, cost = 2 × devices + time = 8 (10,000 KRW)"
+"점수 = 장비 대수 × 시간, 비용 = 2 × 대수 + 시간 = 8(만 원)": "Score = number of devices × time, cost = 2 × devices + time = 8 (10,000 KRW)",
+"<b>한 줄 더</b> — y = x²을 1에서 3까지 보면 평균 기울기는 4이고, x = 2의 접선 기울기 2x도 정확히 4입니다. <a href=\"https://adminmrobo.github.io/adminmrobo-lhopital_lab/mean_value_theorem.html\">평균값 정리 자세히 보기 →</a>": "<b>One more line</b> — for y = x² from 1 to 3 the average slope is 4, and the tangent slope 2x at x = 2 is also exactly 4. <a href=\"https://adminmrobo.github.io/adminmrobo-lhopital_lab/mean_value_theorem.en.html\">More on the mean value theorem →</a>"
 }

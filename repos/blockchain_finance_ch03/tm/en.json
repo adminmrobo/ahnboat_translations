@@ -963,7 +963,7 @@
 "교안 비교표에서 두 방식의 평가가 같은 기준은?": "Which criterion gets the same rating for both methods in the handout's comparison table?",
 "보안성과 탈중앙화에 가중치를 크게 주면 이 페이지의 점수는?": "If you weight security and decentralization heavily, what do this page's scores show?",
 "합의 알고리즘": "Consensus algorithm",
-"안상선 (2026). 작업증명과 지분증명 — 한 표를 계산력으로 줄까, 지분으로 줄까. 연구실 해설 대시보드 · 블록체인 편 3장 「비트코인」 3-01, v1.0.": "Ahn, S. (2026). Proof of Work and Proof of Stake — give each vote to computing power, or to stake? Lab explainer dashboard · Blockchain unit, chapter 3 \"Bitcoin\" 3-01, v1.0.",
+"안상선 (2026). 작업증명과 지분증명 — 한 표를 계산력으로 줄까, 지분으로 줄까. 연구실 해설 대시보드 · 블록체인 편 3장 「비트코인」 3-01, v1.0.": "Ahn Sangsun (2026). Proof of Work and Proof of Stake — give each vote to computing power, or to stake? Lab explainer dashboard · Blockchain unit, chapter 3 \"Bitcoin\" 3-01, v1.0.",
 "왼쪽 막대: 작업증명 · 오른쪽: 지분증명": "Left bar: proof of work · right: proof of stake",
 "예시값 · 시드 ": "Example values · seed ",
 "블록 하나마다 채굴기 다섯 대가 모두 돈다": "For every block, all five mining rigs run",

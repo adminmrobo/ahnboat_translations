@@ -2223,7 +2223,7 @@
 "돌아가도 높이는 똑같았네요…": "Đi vòng mà độ cao vẫn y hệt…",
 "테두리만 봐도 되는 경우가 많다는 게 핵심이에요.": "Điểm chính là trong nhiều trường hợp chỉ cần nhìn biên là đủ.",
 "③편에서는 손실 언덕을 직접 내려가 볼 거야.": "Ở tài liệu ③, ta sẽ tự đi xuống đồi mất mát đấy.",
-"안상선 (2026). 렌더링 — 빛, 연기, 그리고 그림을 만드는 화살표. ∇ 특별편 — 좌표축 위의 그릇. (주)M-Robo. https://adminmrobo.github.io/vector_calculus_lab/05_rendering.html": "An Sangsun (2026). Kết xuất — ánh sáng, khói, và các mũi tên tạo nên hình ảnh. ∇ Số đặc biệt — cái chậu trên các trục tọa độ. (Cty) M-Robo. https://adminmrobo.github.io/vector_calculus_lab/05_rendering.html",
+"안상선 (2026). 렌더링 — 빛, 연기, 그리고 그림을 만드는 화살표. ∇ 특별편 — 좌표축 위의 그릇. (주)M-Robo. https://adminmrobo.github.io/vector_calculus_lab/05_rendering.html": "Ahn Sangsun (2026). Kết xuất — ánh sáng, khói, và các mũi tên tạo nên hình ảnh. ∇ Số đặc biệt — cái chậu trên các trục tọa độ. (Cty) M-Robo. https://adminmrobo.github.io/vector_calculus_lab/05_rendering.html",
 "<a href=\"04_deep_learning.html\">← ④편 딥러닝</a><a href=\"06_factory.html\">⑥편 공장 최적화 →</a>": "<a href=\"04_deep_learning.html\">← Số ④ Học sâu</a><a href=\"06_factory.html\">Số ⑥ Tối ưu nhà máy →</a>",
 "거리 지도의 법선": "Pháp tuyến trên bản đồ khoảng cách",
 "표면까지 거리 지도의 그래디언트로 표면 방향(법선)을 구하는 방법.": "Cách tìm hướng bề mặt (pháp tuyến) từ gradient của bản đồ khoảng cách tới bề mặt.",
@@ -2428,7 +2428,7 @@
 "비싼 데 몰아 쓰면 될 줄 알았어요…": "Tưởng dồn hết vào chỗ đắt là được…",
 "사람과 설비가 함께 있어야 잘 돌아가요!": "Người và thiết bị phải có mặt cùng nhau mới chạy tốt!",
 "마지막 ⑦편에서는 모델의 시간과 비용을 따져 보자.": "Số ⑦ cuối cùng sẽ xét thời gian và chi phí của mô hình.",
-"안상선 (2026). 공장 최적화 — 가마 온도, 들고 나는 양, 예산 안의 생산. ∇ 특별편 — 좌표축 위의 그릇. (주)M-Robo. https://adminmrobo.github.io/vector_calculus_lab/06_factory.html": "An Sangsun (2026). Tối ưu nhà máy — nhiệt độ lò, lượng vào ra, sản lượng trong ngân sách. ∇ Số đặc biệt — cái chậu trên các trục tọa độ. (Cty) M-Robo. https://adminmrobo.github.io/vector_calculus_lab/06_factory.html",
+"안상선 (2026). 공장 최적화 — 가마 온도, 들고 나는 양, 예산 안의 생산. ∇ 특별편 — 좌표축 위의 그릇. (주)M-Robo. https://adminmrobo.github.io/vector_calculus_lab/06_factory.html": "Ahn Sangsun (2026). Tối ưu nhà máy — nhiệt độ lò, lượng vào ra, sản lượng trong ngân sách. ∇ Số đặc biệt — cái chậu trên các trục tọa độ. (Cty) M-Robo. https://adminmrobo.github.io/vector_calculus_lab/06_factory.html",
 "<a href=\"05_rendering.html\">← ⑤편 렌더링</a><a href=\"07_fish_market.html\">⑦편 생선 분류 최적화 →</a>": "<a href=\"05_rendering.html\">← Số ⑤ Kết xuất</a><a href=\"07_fish_market.html\">Số ⑦ Tối ưu phân loại cá →</a>",
 "<b>예시값·설명용 모형인 것:</b> 가마 온도, 원료·클링커·가스 양, 생산식과 단가는 모두 가상 수치·예시값입니다.": "<b>Đây là mô hình ví dụ·minh họa:</b> nhiệt độ lò, lượng nguyên liệu·clinker·khí, công thức sản lượng và đơn giá đều là số giả định·giá trị ví dụ.",
 "열 퍼짐(라플라시안)": "Nhiệt lan (Laplace)",
@@ -2994,5 +2994,6 @@
 "`tools/content/edu.py` — 쉬운 말 보강: 방마다 박사의 현장 질문, 수식 앞 \"말로 먼저\", 식 조각 읽는 법, 손계산 보강, 편마다 AI 판단 코너 (문구만 고칠 때 이 파일)": "`tools/content/edu.py` — bổ sung ngôn ngữ dễ hiểu: câu hỏi hiện trường của Tiến sĩ ở mỗi phòng, \"nói bằng lời\" trước công thức, cách đọc từng mảnh công thức, bổ sung tính tay, và phần AI phán đoán ở mỗi bài (khi chỉ sửa câu chữ, sửa tệp này)",
 "`tools/content/easy.py` — 연구실 확장 2차: 조수 수식 상자의 「숫자로 한 번 해 보기」를 방마다 번호 단계 3개로(식 없이 숫자와 말로, 모두 다시 계산), 원래 식으로 푼 숫자는 「식으로 보기」 접기 안으로": "`tools/content/easy.py` — mở rộng phòng thí nghiệm lần 2: mục \"Thử với số\" trong hộp công thức của trợ lý được chia thành 3 bước đánh số ở mỗi phòng (chỉ bằng số và lời, không cần công thức, đều tính lại), còn lời giải bằng công thức gốc nằm trong mục gấp \"Xem bằng công thức\"",
 "`tools/lab.css` · `tools/lab_core.js` · `tools/lab_mods.js` — 디자인, 공용 모듈, 실험 패널 26종": "`tools/lab.css` · `tools/lab_core.js` · `tools/lab_mods.js` — thiết kế, mô-đun dùng chung, 26 bảng thí nghiệm",
-"`docs/PLAN_v2.1.md` — 기획안(페르소나 평가 반영)": "`docs/PLAN_v2.1.md` — kế hoạch thiết kế (có phản ánh đánh giá từ các persona)"
+"`docs/PLAN_v2.1.md` — 기획안(페르소나 평가 반영)": "`docs/PLAN_v2.1.md` — kế hoạch thiết kế (có phản ánh đánh giá từ các persona)",
+"<b>한 줄 더</b> — y = x²을 1에서 3까지 보면 평균 기울기는 4이고, x = 2의 접선 기울기 2x도 정확히 4입니다. <a href=\"https://adminmrobo.github.io/adminmrobo-lhopital_lab/mean_value_theorem.html\">평균값 정리 자세히 보기 →</a>": "<b>Thêm một dòng</b> — với y = x² từ 1 đến 3, độ dốc trung bình là 4, và độ dốc tiếp tuyến 2x tại x = 2 cũng đúng bằng 4. <a href=\"https://adminmrobo.github.io/adminmrobo-lhopital_lab/mean_value_theorem.vi.html\">Xem thêm về định lý giá trị trung bình →</a>"
 }

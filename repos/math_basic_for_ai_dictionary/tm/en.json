@@ -4247,7 +4247,7 @@
 "함수의 조건: 입력 하나에 출력이 하나로 정해진다. 서로 다른 입력이 같은 출력을 내는 것은 허용(예: x²에서 −1과 1 → 1).": "The rule for a function: one input gives exactly one output. It's fine for different inputs to give the same output (e.g., for x², −1 and 1 both give 1).",
 "주판봇의 \"√(−4) = −2\" 사건": "AbaBot's \"√(−4) = −2\" incident",
 "이 장의 한계": "Limits of this chapter",
-"안상선 (2026). 01장 수학 기초 — 변수·식·함수. 수리 도감 — 인공지능을 위한 수리적 기초, v1.0.": "Ahn, S. (2026). Chapter 01 Math basics — variables, expressions, functions. Math Guide for AI — The mathematical foundations for artificial intelligence, v1.0.",
+"안상선 (2026). 01장 수학 기초 — 변수·식·함수. 수리 도감 — 인공지능을 위한 수리적 기초, v1.0.": "Ahn Sangsun (2026). Chapter 01 Math basics — variables, expressions, functions. Math Guide for AI — The mathematical foundations for artificial intelligence, v1.0.",
 "맞았어요. ": "Correct. ",
 "힌트: ": "Hint: ",
 "<span id=\"st-t\"></span><button type=\"button\" id=\"st-g\">밑줄: 핵심</button>": "<span id=\"st-t\"></span><button type=\"button\" id=\"st-g\">Underline: key</button>",

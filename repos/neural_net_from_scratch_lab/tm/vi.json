@@ -1831,7 +1831,7 @@
 "보폭을 바꾸면 무엇이 달라지나 — 2편에서 다룬다.": "Đổi bước thì thay đổi gì — được đề cập ở phần 2.",
 "숨은 뉴런 8개는 각각 무엇을 맡았나?": "8 nơ-ron ẩn mỗi cái đảm nhận gì?",
 "학습 뒤 각 숨은 뉴런이 긋는 선은 사람이 정하지 않는다. 뉴런마다 어떤 선인지는 열린 질문.": "Sau khi học, không ai quyết định trước đường mỗi nơ-ron ẩn kẻ. Nơ-ron nào kẻ đường gì là câu hỏi còn mở.",
-"안상선 (2026). 신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR). 신경망을 처음부터, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/": "An Sangsun (2026). Mạng nơ-ron từ đầu phần 1 — mạng nơ-ron đầu tiên chỉ với 15 dòng mã (XOR). Mạng nơ-ron từ đầu, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/",
+"안상선 (2026). 신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR). 신경망을 처음부터, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/": "Ahn Sangsun (2026). Mạng nơ-ron từ đầu phần 1 — mạng nơ-ron đầu tiên chỉ với 15 dòng mã (XOR). Mạng nơ-ron từ đầu, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/",
 "숨은 뉴런 {0}개": "{0} nơ-ron ẩn",
 "# 숨은 층": "# Lớp ẩn",
 "# 예측": "# Dự đoán",

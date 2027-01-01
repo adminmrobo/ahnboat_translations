@@ -2044,7 +2044,7 @@
 "0.796이 0.604보다 크잖아! 큰 숫자가 이기는 거야!": "0.796 lớn hơn 0.604 mà! Số lớn hơn là thắng!",
 "실제 이탈 손님 49명 중 미리 찾아낸 수": "Số khách rời bỏ thực tế được phát hiện sớm trong 49 người",
 "지도학습 ① 분류와 회귀 — 택시 1,200건으로 첫 모델 — 요금은 선으로, 이탈은 경계로": "Học có giám sát ① Phân loại và hồi quy — mô hình đầu tiên với 1.200 chuyến taxi — giá bằng đường thẳng, rời đi bằng ranh giới",
-"안상선 (2026). 지도학습 ① 분류와 회귀 — 택시 1,200건으로 첫 모델 — 요금은 선으로, 이탈은 경계로. 파이썬 머신러닝 연구소 2층, v1.0. https://adminmrobo.github.io/python_machine_learning_lab/weeks/w02_classification_and_regression.html": "An Sangsun (2026). Học có giám sát ① Phân loại và hồi quy — mô hình đầu tiên với 1,200 chuyến taxi — giá cước bằng đường thẳng, rời bỏ bằng ranh giới. Viện nghiên cứu Học máy Python tầng 2, v1.0. https://adminmrobo.github.io/python_machine_learning_lab/weeks/w02_classification_and_regression.html",
+"안상선 (2026). 지도학습 ① 분류와 회귀 — 택시 1,200건으로 첫 모델 — 요금은 선으로, 이탈은 경계로. 파이썬 머신러닝 연구소 2층, v1.0. https://adminmrobo.github.io/python_machine_learning_lab/weeks/w02_classification_and_regression.html": "Ahn Sangsun (2026). Học có giám sát ① Phân loại và hồi quy — mô hình đầu tiên với 1,200 chuyến taxi — giá cước bằng đường thẳng, rời bỏ bằng ranh giới. Viện nghiên cứu Học máy Python tầng 2, v1.0. https://adminmrobo.github.io/python_machine_learning_lab/weeks/w02_classification_and_regression.html",
 "둘 다 아님": "Không phải cả hai",
 "정답이 사기/정상 두 종류 중 하나이므로 분류입니다.": "Đáp án chỉ thuộc một trong hai loại gian lận/bình thường nên là phân loại.",
 "중요하지 않아서": "Vì không quan trọng",

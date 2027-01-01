@@ -88,3 +88,10 @@ python3 tools/apply_to_repos.py                                         # 전부
 - **번역 배우기** (`tools/learn_tm.py`): 저장소에서 직접 번역해 넣은 글을, 올라가 있는 외국어판에서 거꾸로 읽어 번역 메모리에 넣는다(API를 부르지 않음). 번역판을 직접 고쳤으면 '한 번에 올리기' 전에 `python3 tools/learn_tm.py 저장소이름 저장소폴더`를 먼저 돌린다. `optimization_test_lab`, `math_basic_for_ai_dictionary`, `deep_learning_class_lab`에는 이미 적용했다.
 - **조립 중단 고침** (`tools/keep_translated.py`): 본문의 `값 < 0.05` 같은 부등호를 태그로 읽어 조립이 멈추던 것을 고쳤다.
 - **틀린 번역 고침**: 수리 도감 일본어 메모리에 독일어로 들어 있던 글 90여 개, 두뇌 편 일본어·우즈베크어의 '규제 없음'.
+
+## 2027-01-01 (2) 저자 이름 고정
+- **계기**: 번역 모델이 '안상선'을 安相善, Ан Сансун, An Sangsun 등 수백 가지로 바꿔 적거나 다른 이름(Anvar Sanoyev)을 지어냈고, 저장소에서 고쳐도 다음 조립 때 번역 메모리에서 되살아났다.
+- **번역 메모리**: 저장소 180여 곳의 약 8,900문장을 `Ahn Sangsun`으로 바로잡았다. 저자 이름이 주판봇·초파리 자리에 들어간 문장도 고쳤다.
+- **`tools/langpack/author_name.py`**: 번역을 받아들일 때(`absorb`), 그리고 조립을 마친 뒤 올리기 직전(`apply_to_repos.py` 6-1)에 이름을 맞춘다. 본문 속 학술 인용 `Ahn (2012)`는 그대로 둔다. 원문에 이름이 있는데 번역에 없으면 검사에서 떨어뜨린다(줄이 밀린 번역을 잡는다).
+- 직접 돌리기: `python3 tools/langpack/author_name.py 저장소폴더`, 번역 메모리는 `python3 tools/langpack/author_name.py --tm repos/*/tm partial/*/tm`
+- **남은 일**: `inference_engineering_study` 일본어와 `AI_for_cement_produce` 우즈베크어 메모리 일부는 번역이 한 줄씩 밀려 있다. 이름 줄만 고쳤고 나머지는 다시 번역해야 한다.

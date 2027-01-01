@@ -1097,7 +1097,7 @@
 "<b>왜 중요한가:</b> 사인파, 진행파, 삼각비와 벡터 더하기, 곡선의 길이, 방향마다 다른 마찰, 최댓값 찾기, 곡률 — 물리와 로봇 공학의 기본 도구가 모두 들어 있습니다.": "<b>Vì sao quan trọng:</b> Có đủ các công cụ cơ bản của vật lý và robot học: sóng sin, sóng lan truyền, lượng giác và cộng vector, độ dài đường cong, ma sát khác nhau theo hướng, tìm cực đại và độ cong.",
 "<b>현장에서는:</b> 뱀 로봇(재난 구조·배관 점검), 로봇 팔 계산, 소리·전파, 도로 설계, 자율주행 경로 따라가기에서 같은 계산을 씁니다.": "<b>Ngoài thực tế:</b> Các phép tính này dùng trong robot rắn (cứu hộ thảm họa, kiểm tra đường ống), tính toán cánh tay robot, âm thanh và sóng vô tuyến, thiết kế đường và đường đi của xe tự lái.",
 "코드와 수식을 몰라도 됩니다. 장마다 그림 → 움직이는 실험 → 숫자 한 번 → 파이썬 코드(접기) → 그 코드를 만드는 프롬프트 순서로 갑니다.": "Không cần biết mã hay công thức. Mỗi chương đi theo thứ tự: hình → thí nghiệm chuyển động → một con số → mã Python (thu gọn) → câu lệnh để AI viết mã đó.",
-"뱀 봇 설계도 — 주판봇이 그렸습니다": "Bản vẽ robot rắn — Ahn Sangsun đã vẽ",
+"뱀 봇 설계도 — 주판봇이 그렸습니다": "Bản vẽ robot rắn — AbaBot đã vẽ",
 "주판봇이 계산해 가며 그린 평면도입니다. 값은 놀이터와 같습니다(마찰 비 r = 10). 부품 번호를 누르면 아래 원리 카드로, 카드를 누르면 그 장으로 갑니다.": "Đây là mặt bằng do AbaBot tính toán và vẽ. Giá trị giống sân chơi (tỉ lệ ma sát r = 10). Bấm vào số bộ phận để xem thẻ nguyên lý bên dưới, bấm thẻ để chuyển đến chương đó.",
 "뱀 봇 설계도: 부품 7개와 치수, 설계자 서명란": "Bản vẽ robot rắn: 7 bộ phận, kích thước và ô ký tên người thiết kế",
 "뱀 봇 설계도": "Bản vẽ robot rắn",

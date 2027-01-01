@@ -1725,7 +1725,7 @@
 "숨은 뉴런 8개는 각각 무엇을 맡았나?": "8 ta yashirin neyron har biri nimaga javob berdi?",
 "학습 뒤 각 숨은 뉴런이 긋는 선은 사람이 정하지 않는다. 뉴런마다 어떤 선인지는 열린 질문.": "O'rganishdan keyin har bir yashirin neyron qaysi chiziqni chizishini odam belgilamaydi. Har bir neyron qanday chiziq ekani ochiq savol.",
 "신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR)": "Neyron tarmoqni noldan 1-qism — kodning 15 qatoridan birinchi neyron tarmoq (XOR)",
-"안상선 (2026). 신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR). 신경망을 처음부터, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/": "An Sangsun (2026). Neyron tarmoqni noldan 1-qism — 15 qator kod bilan birinchi neyron tarmoq (XOR). Neyron tarmoqni noldan, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/",
+"안상선 (2026). 신경망을 처음부터 1편 — 코드 15줄로 만드는 첫 신경망 (XOR). 신경망을 처음부터, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/": "Ahn Sangsun (2026). Neyron tarmoqni noldan 1-qism — 15 qator kod bilan birinchi neyron tarmoq (XOR). Neyron tarmoqni noldan, v1.0. https://adminmrobo.github.io/neural_net_from_scratch_lab/",
 "숨은 뉴런 {0}개": "yashirin neyron {0} ta",
 "# 숨은 층": "# yashirin qatlam",
 "# 예측": "# bashorat",
