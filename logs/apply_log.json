@@ -1,7 +1,7 @@
 {
  "deep_learning_class_lab": {
   "state": "올림",
-  "commit": "128b3d4",
+  "commit": "0226305",
   "missing": {
    "en": 0,
    "zh": 1,
@@ -31,11 +31,11 @@
     "w14_gpt_chatgpt.ru.html: при температуре 2.0 '죄장이'"
    ]
   },
-  "at": "2027-01-01T05:34:54"
+  "at": "2027-01-01T06:18:31"
  },
  "math_basic_for_ai_dictionary": {
   "state": "올림",
-  "commit": "948035f",
+  "commit": "a91539a",
   "missing": {
    "en": 4,
    "zh": 67,
@@ -51,11 +51,11 @@
     "09_distributions.zh.html: 이항 P(X=2) : 공식 0.3125 / scipy 0.3125 포아송 P(X=2) : 공식 0.2240 "
    ]
   },
-  "at": "2027-01-01T05:39:30"
+  "at": "2027-01-01T06:21:28"
  },
  "optimization_test_lab": {
   "state": "올림",
-  "commit": "9b188fa",
+  "commit": "32d16ce",
   "missing": {
    "en": 2,
    "zh": 13,
@@ -70,6 +70,6 @@
     "index.vi.html: 연습장 대사 속 주판봇은 1등이 나오는 순간 \"그것만 쓰면 된다\"고 말합니다. 확인 질문은 이것입니다. ① "
    ]
   },
-  "at": "2027-01-01T05:39:47"
+  "at": "2027-01-01T06:21:37"
  }
 }
