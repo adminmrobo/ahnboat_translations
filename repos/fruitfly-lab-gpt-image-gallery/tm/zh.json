@@ -8841,5 +8841,12 @@
 "<b>고르기</b>샘플 한 장과 인물 한 명": "<b>选择</b>一张样本和一个人物",
 "<b>▶ 누르기</b>단계가 차례로 켜져요": "<b>按 ▶</b>各步骤依次亮起",
 "<b>기록 누르기</b>쉬운 해설이 나와요": "<b>点击记录</b>显示简单解说",
-"<span class=\"ztx\"><b>자세히 보기</b><span>다소 어려울 수도 있지만, 흥미롭습니다. 유머 감각 제로인 주판봇이 보장해요!</span><small>이 페이지를 읽는 법과 숫자의 출처</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>查看详情</b><span>可能有点难，但很有意思。毫无幽默感的算盘宝向你保证！</span><small>本页读法与数字来源</small></span><span class=\"zop\"><i>展开 ▼</i><i>收起 ▲</i></span>"
+"<span class=\"ztx\"><b>자세히 보기</b><span>다소 어려울 수도 있지만, 흥미롭습니다. 유머 감각 제로인 주판봇이 보장해요!</span><small>이 페이지를 읽는 법과 숫자의 출처</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>查看详情</b><span>可能有点难，但很有意思。毫无幽默感的算盘宝向你保证！</span><small>本页读法与数字来源</small></span><span class=\"zop\"><i>展开 ▼</i><i>收起 ▲</i></span>",
+"<a class=\"i-g\" href=\"#lab\">미션 시작 ↓</a>": "<a class=\"i-g\" href=\"#lab\">开始任务 ↓</a>",
+"<span class=\"ztx\"><b>자세히 보기</b><span>다소 어려울 수도 있지만, 흥미롭습니다. 유머 감각 제로인 주판봇이 보장해요!</span><small>연구실 식구들의 자세한 대화, GPT와 로컬의 장수가 다른 까닭</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>查看详情</b><span>可能有点难，但很有意思。毫无幽默感的算盘宝向你保证！</span><small>实验室成员的详细对话，以及 GPT 与本地张数不同的原因</small></span><span class=\"zop\"><i>展开 ▼</i><i>收起 ▲</i></span>",
+"<span class=\"no\">2</span>캐릭터는 우리가 준 ref로, 스타일은 조건값으로": "<span class=\"no\">2</span>角色来自我们给的 ref，风格来自条件值",
+"같은 장면에 스타일 그림만 더했더니, 색이 GPT 그림에 가까워졌어!": "同一场景，只多给一张风格图，色彩就更接近 GPT 的图了！",
+"<span class=\"ztx\"><b>자세히 보기</b><small>움직이는 구조도, 우리가 준 참고 그림, 과정 페이지</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>查看详情</b><small>动态结构图、我们提供的参考图与过程页面</small></span><span class=\"zop\"><i>展开 ▼</i><i>收起 ▲</i></span>",
+"316자리의 평균으로 봐도 색 점수가 올랐어요!": "看 316 处的平均值，色彩分数也上升了！",
+"<span class=\"ztx\"><b>자세히 보기</b><small>점수표, 읽는 법, 실험 전체 분석</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>查看详情</b><small>分数表、读法与完整分析</small></span><span class=\"zop\"><i>展开 ▼</i><i>收起 ▲</i></span>"
 }

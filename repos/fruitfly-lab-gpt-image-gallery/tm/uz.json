@@ -8840,5 +8840,12 @@
 "<b>고르기</b>샘플 한 장과 인물 한 명": "<b>Tanlang</b>Bitta namuna va bitta qahramon",
 "<b>▶ 누르기</b>단계가 차례로 켜져요": "<b>▶ ni bosing</b>Bosqichlar birma-bir yonadi",
 "<b>기록 누르기</b>쉬운 해설이 나와요": "<b>Yozuvni bosing</b>Oddiy izoh chiqadi",
-"<span class=\"ztx\"><b>자세히 보기</b><span>다소 어려울 수도 있지만, 흥미롭습니다. 유머 감각 제로인 주판봇이 보장해요!</span><small>이 페이지를 읽는 법과 숫자의 출처</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>Batafsil</b><span>Biroz qiyin bo'lishi mumkin, lekin qiziq. Hazil tuyg'usi nolga teng AbaBot kafolat beradi!</span><small>sahifani o'qish usuli va raqamlar manbasi</small></span><span class=\"zop\"><i>Ochish ▼</i><i>Yopish ▲</i></span>"
+"<span class=\"ztx\"><b>자세히 보기</b><span>다소 어려울 수도 있지만, 흥미롭습니다. 유머 감각 제로인 주판봇이 보장해요!</span><small>이 페이지를 읽는 법과 숫자의 출처</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>Batafsil</b><span>Biroz qiyin bo'lishi mumkin, lekin qiziq. Hazil tuyg'usi nolga teng AbaBot kafolat beradi!</span><small>sahifani o'qish usuli va raqamlar manbasi</small></span><span class=\"zop\"><i>Ochish ▼</i><i>Yopish ▲</i></span>",
+"<a class=\"i-g\" href=\"#lab\">미션 시작 ↓</a>": "<a class=\"i-g\" href=\"#lab\">Missiyani boshlash ↓</a>",
+"<span class=\"ztx\"><b>자세히 보기</b><span>다소 어려울 수도 있지만, 흥미롭습니다. 유머 감각 제로인 주판봇이 보장해요!</span><small>연구실 식구들의 자세한 대화, GPT와 로컬의 장수가 다른 까닭</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>Batafsil</b><span>Biroz qiyin bo'lishi mumkin, lekin qiziq. Hazil tuyg'usi nolga teng AbaBot kafolat beradi!</span><small>laboratoriya a'zolarining batafsil suhbati va rasmlar soni nega farq qilishi</small></span><span class=\"zop\"><i>Ochish ▼</i><i>Yopish ▲</i></span>",
+"<span class=\"no\">2</span>캐릭터는 우리가 준 ref로, 스타일은 조건값으로": "<span class=\"no\">2</span>Personaj biz bergan ref orqali, uslub shart orqali",
+"같은 장면에 스타일 그림만 더했더니, 색이 GPT 그림에 가까워졌어!": "Xuddi shu sahnaga faqat uslub rasmi qo'shildi — ranglar GPT rasmiga yaqinlashdi!",
+"<span class=\"ztx\"><b>자세히 보기</b><small>움직이는 구조도, 우리가 준 참고 그림, 과정 페이지</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>Batafsil</b><small>harakatli sxema, biz bergan namuna rasmlar va jarayon sahifalari</small></span><span class=\"zop\"><i>Ochish ▼</i><i>Yopish ▲</i></span>",
+"316자리의 평균으로 봐도 색 점수가 올랐어요!": "316 ta o'rinning o'rtachasida ham rang bali oshdi!",
+"<span class=\"ztx\"><b>자세히 보기</b><small>점수표, 읽는 법, 실험 전체 분석</small></span><span class=\"zop\"><i>펼쳐 보기 ▼</i><i>접기 ▲</i></span>": "<span class=\"ztx\"><b>Batafsil</b><small>ballar jadvali, o'qish usuli va to'liq tahlil</small></span><span class=\"zop\"><i>Ochish ▼</i><i>Yopish ▲</i></span>"
 }

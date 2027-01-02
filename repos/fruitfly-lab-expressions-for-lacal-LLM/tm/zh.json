@@ -4623,5 +4623,7 @@
 "가져온 곳 (모두 5585장, 2027-01-02)": "取得来源（共5585张，2027-01-02）",
 "같은 장면을 GPT와 로컬 Qwen 2.1이 그린 그림(GPT 310 · 로컬 1213)": "GPT 与本地 Qwen 2.1 画的同一场景（GPT 310 · 本地 1213）",
 "연필선 격투 그림, GPT": "铅笔线条格斗图，GPT",
-"연필선 운동 그림, GPT": "铅笔线条运动图，GPT"
+"연필선 운동 그림, GPT": "铅笔线条运动图，GPT",
+"천장까지 그림이 꽂힌 둥근 도서관에서 사서 모아가 그림을 꺼내 주고, 아래층에서 주판봇이 그림 수레를 미는 픽셀 그림": "像素画：圆形图书馆里图片一直摆到玻璃穹顶，管理员 Moa 递出一张图，楼下算盘宝推着装满图片的小车",
+"<span style=\"position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.85);color:#77727b;font-size:10px;line-height:1;padding:4px 6px;border-radius:4px\">GPT로 생성</span>": "<span style=\"position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.85);color:#77727b;font-size:10px;line-height:1;padding:4px 6px;border-radius:4px\">由 GPT 生成</span>"
 }
