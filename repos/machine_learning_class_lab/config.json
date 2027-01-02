@@ -193,5 +193,15 @@
  "readmeLangSection": true,
  "readmeIndex": "index.html",
  "siteUrl": "https://adminmrobo.github.io/machine_learning_class_lab/",
- "noJsPages": []
+ "noJsPages": [],
+ "attrs": [
+  "alt",
+  "aria-label",
+  "placeholder",
+  "title",
+  "content",
+  "data-tip",
+  "data-why",
+  "data-exp"
+ ]
 }
