@@ -101,7 +101,7 @@ python3 tools/apply_to_repos.py                                         # 전부
 
 ## 2027-01-02 새 그림·만화 자동 반영
 - **새 그림**: 저장소에 `tools/sync_library.py`가 있으면 번역하기 전에 먼저 부른다. 원본 저장소에 새로 생긴 그림을 더하고 장수·분류를 다시 센다(지금은 `fruitfly-lab-expressions-for-lacal-LLM`). 받을 곳은 그 파일의 `SOURCES`에 적는다.
-- **만화 대시보드**: 저장소에 `tools/build_manga.py`가 있으면 외국어판을 조립한 뒤 부른다. 표지·만화·펼쳐보기·고르기 안내가 7개 언어로 다시 들어간다(`fruitfly-lab-pose-female-member`, `fruitfly-lab-gpt-image-gallery`, `fruitfly-lab-expressions-for-lacal-LLM`). 만화 글은 그 파일의 `TXT`에서만 고친다.
+- **만화 대시보드**: 저장소에 `tools/build_manga.py`가 있으면 외국어판을 조립한 뒤 부른다. 표지·만화·펼쳐보기·고르기 안내가 7개 언어로 다시 들어간다(`fruitfly-lab-pose-female-member`, `fruitfly-lab-gpt-image-gallery`, `fruitfly-lab-expressions-for-lacal-LLM`, `drawing_lab_local_qwen21`). 만화 글은 그 파일의 `TXT`에서만 고친다.
 - 새 그림의 설명(alt)은 번역 일괄 요청을 보내기 전까지 외국어판에서도 한국어로 보인다.
 
 ## 내려받기 안내 문구 정리 (한 번만)
