@@ -16,6 +16,7 @@
   4. dist/ 결과(외국어판 6개·언어 전환이 붙은 한국어판·7개 언어 README)를 저장소에 덮어씀
   5. 유실 검사(tools/loss_guard.py): 자동 작업 전에 있던 내용이 하나라도 사라졌으면 그 저장소만 '멈춤'으로 두고 올리지 않음
      (정말 지워도 되는 경우만 --allow-loss 저장소이름)
+     저장소에 tools/sync_library.py 가 있으면 1과 2 사이에(새 그림 더하기), tools/build_manga.py 가 있으면 5 바로 앞에(만화 다시 넣기) 부른다
   6. 커밋 작성자·커미터 adminmrobo <sangsun.ahn@gmail.com>, 메시지 한 줄 → push
 결과 기록: work/apply_log.json (저장소별 상태·번역 없는 문장 수)
 """
@@ -133,6 +134,18 @@ def copy_kg(src, dst):
         print('  지식 색인: 저장소 쪽이 더 새것이라 그대로 둠', len(kept), kept[:4], flush=True)
 
 
+def run_hook(d, script):
+    """저장소가 스스로 가진 갱신 도구를 부른다. 없으면 건너뛴다. 실패하면 그 저장소는 '실패'로 기록되고 올라가지 않는다."""
+    if not os.path.exists(os.path.join(d, script)):
+        return False
+    r = run([sys.executable, script], d)
+    print('  ' + script + ':', ' / '.join(r.stdout.strip().splitlines()[:5])[:300], flush=True)
+    for c in glob.glob(os.path.join(d, 'tools', '__pycache__')):
+        if not git(['ls-files', 'tools/__pycache__'], d).stdout.strip():
+            shutil.rmtree(c)
+    return True
+
+
 class Loss(Exception):
     """자동 작업이 원래 내용을 지웠다 — 올리지 않고 멈춘다."""
 
@@ -153,6 +166,9 @@ def apply_one(name, work, token, dry, allow_loss=False):
         did.append('원본 고치기')
     sys.path.insert(0, HERE)
     import loss_guard
+    # 1-2. 그림 모음 저장소: 원본 저장소에 새로 생긴 그림을 먼저 더한다 (번역판에도 새 그림이 함께 들어가게)
+    if run_hook(d, 'tools/sync_library.py'):
+        did.append('새 그림 반영')
     before = loss_guard.snapshot(d)   # 자동 작업 전 모습 (끝나고 줄어든 것이 있는지 비교)
     # 2. 지식 색인
     if os.path.isdir(os.path.join(pkg, 'kg')):
@@ -274,6 +290,9 @@ def apply_one(name, work, token, dry, allow_loss=False):
         n = author_name.fix_dir(d)
         if n:
             print('  저자 이름 바로잡음:', n, '개 파일', flush=True)
+    # 6-2. 만화 대시보드: 조립한 외국어판에 언어마다 준비된 만화 글·그림을 다시 넣는다
+    if run_hook(d, 'tools/build_manga.py'):
+        did.append('만화 대시보드')
     # 7. 유실 검사: 줄어든 내용이 있으면 커밋하지 않는다
     lost = loss_guard.compare(before, d)
     if lost:

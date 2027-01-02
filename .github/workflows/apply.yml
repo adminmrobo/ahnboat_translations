@@ -32,7 +32,7 @@ jobs:
         env:
           PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
           HUB_KEY: ${{ secrets.ADMIN_PASSWORD || secrets.HUB_KEY }}
-        run: pip install -q cryptography && python3 tools/pick_token.py
+        run: pip install -q cryptography pillow && python3 tools/pick_token.py
       - name: 저장소마다 조립·커밋·푸시
         env:
           PUSH_TOKEN: ${{ env.GOOD_TOKEN }}
